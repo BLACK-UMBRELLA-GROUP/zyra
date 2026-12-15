@@ -1,3 +1,10 @@
+import 'zyra_preview_context_menu.dart';
+import 'zyra_language_routes.dart';
+import 'zyra_input_reading_metrics.dart';
+import 'zyra_original_text_direction.dart';
+import 'zyra_app_copy.dart';
+import 'zyra_circle_sender_copy.dart';
+import 'zyra_planned_copy_keys.dart';
 import '../theme/zyra_button_style.dart';
 import 'dart:async';
 import '../widgets/zyra_developer_title.dart';
@@ -9,6 +16,8 @@ import 'package:flutter/rendering.dart' show ScrollDirection;
 import 'zyra_app_gold_preview.dart';
 import 'zyra_guardian_circle_preview.dart';
 import 'zyra_circle_topics_presentation.dart';
+import 'zyra_language_controller.dart';
+import 'zyra_translatable_text.dart';
 import 'zyra_one_journey_guardian_family_sheet.dart';
 import 'zyra_one_journey_monogram_presentation.dart';
 import 'zyra_guardian_circle_topic_options.dart';
@@ -160,7 +169,14 @@ class _ZyraGuardianCircleScreenState extends State<ZyraGuardianCircleScreen> {
   final _topicReadIds = <(String, String?)>{};
   ({String messageId, String? senderId})? _topicUnreadDivider;
   Set<String> _topicsSourceIds = {};
-  String? _topicsToast;
+  String? _topicsToastOriginal;
+  ZyraSourceCopy? _topicsToastCopy;
+  String? get _topicsToast => _topicsToastOriginal;
+  set _topicsToast(String? value) {
+    _topicsToastOriginal = value;
+    _topicsToastCopy = null;
+  }
+
   Timer? _topicsToastTimer;
   int _topicsEpoch = 0;
   Object? _topicsSheet;
@@ -653,7 +669,8 @@ class _ZyraGuardianCircleScreenState extends State<ZyraGuardianCircleScreen> {
       return;
     }
     await Navigator.of(context).push<void>(
-      MaterialPageRoute<void>(
+      zyraLanguageMaterialRoute<void>(
+        sourceContext: context,
         fullscreenDialog: true,
         builder: (childContext) {
           profileContext = childContext;
@@ -717,7 +734,8 @@ class _ZyraGuardianCircleScreenState extends State<ZyraGuardianCircleScreen> {
     );
     if (!_canActOnCircleRoute || !targetCurrent()) return;
     await Navigator.of(context).push<void>(
-      MaterialPageRoute<void>(
+      zyraLanguageMaterialRoute<void>(
+        sourceContext: context,
         fullscreenDialog: true,
         builder: (childContext) {
           archiveContext = childContext;
@@ -812,8 +830,10 @@ class _ZyraGuardianCircleScreenState extends State<ZyraGuardianCircleScreen> {
     }
 
     final route = RawDialogRoute<ZyraCircleDiscussionTopic>(
-      pageBuilder: (pickerContext, animation, secondaryAnimation) =>
-          picker(pickerContext),
+      pageBuilder: zyraLanguagePageBuilder(
+        context,
+        (pickerContext, animation, secondaryAnimation) => picker(pickerContext),
+      ),
       barrierDismissible: true,
       barrierLabel: MaterialLocalizations.of(context).modalBarrierDismissLabel,
       barrierColor: Colors.black.withValues(alpha: .36),
@@ -876,7 +896,7 @@ class _ZyraGuardianCircleScreenState extends State<ZyraGuardianCircleScreen> {
       context: context,
       isScrollControlled: true,
       backgroundColor: Colors.transparent,
-      builder: (sheetContext) {
+      builder: zyraLanguageRouteBuilder(context, (sheetContext) {
         bool sheetCurrent() =>
             sheetContext.mounted &&
             originalMessageCurrent() &&
@@ -898,7 +918,7 @@ class _ZyraGuardianCircleScreenState extends State<ZyraGuardianCircleScreen> {
             },
           ),
         );
-      },
+      }),
     );
     if (chosen == null ||
         !_canActOnCircleRoute ||
@@ -1207,8 +1227,9 @@ class _ZyraGuardianCircleScreenState extends State<ZyraGuardianCircleScreen> {
     }
   }
 
-  void _notice(String text) =>
-      ScaffoldMessenger.of(context).showSnackBar(SnackBar(content: Text(text)));
+  void _notice(String text) => ScaffoldMessenger.of(
+    context,
+  ).showSnackBar(SnackBar(content: ZyraAppText(text)));
 
   Future<void> _chooseContext() async {
     if (!_canActOnCircleRoute ||
@@ -1226,8 +1247,11 @@ class _ZyraGuardianCircleScreenState extends State<ZyraGuardianCircleScreen> {
       context: context,
       isScrollControlled: true,
       backgroundColor: Colors.transparent,
-      builder: (context) =>
-          _guardRoute(context, _MessageContextPicker(contexts: contexts)),
+      builder: zyraLanguageRouteBuilder(
+        context,
+        (context) =>
+            _guardRoute(context, _MessageContextPicker(contexts: contexts)),
+      ),
     );
     if (chosen != null &&
         _canActOnCircleRoute &&
@@ -1469,15 +1493,18 @@ class _ZyraGuardianCircleScreenState extends State<ZyraGuardianCircleScreen> {
       context: context,
       isScrollControlled: true,
       backgroundColor: Colors.transparent,
-      builder: (context) => _guardRoute(
+      builder: zyraLanguageRouteBuilder(
         context,
-        _CircleMembersSheet(
-          threadId: threadId,
-          expectedCount: _participantCount,
-          previewParticipants: previewParticipants,
-          seekerId: widget.seekerId,
-          seekerAvatar: _seekerAvatar,
-          canInteract: () => _canInteract,
+        (context) => _guardRoute(
+          context,
+          _CircleMembersSheet(
+            threadId: threadId,
+            expectedCount: _participantCount,
+            previewParticipants: previewParticipants,
+            seekerId: widget.seekerId,
+            seekerAvatar: _seekerAvatar,
+            canInteract: () => _canInteract,
+          ),
         ),
       ),
     );
@@ -1596,20 +1623,26 @@ class _ZyraGuardianCircleScreenState extends State<ZyraGuardianCircleScreen> {
                               children: [
                                 _loading
                                     ? const ZyraLoading(
-                                        label: 'Opening conversation…',
+                                        sourceCopy: true,
+                                        label: ZyraPlannedCopy.k12a7ad1d379e,
                                       )
                                     : !_available
-                                    ? ZyraUnknownErrorState(onRetry: _load)
+                                    ? ZyraUnknownErrorState(
+                                        sourceCopy: true,
+                                        onRetry: _load,
+                                      )
                                     : _messages.isEmpty &&
                                           _discussionMarkers.isEmpty
                                     ? const Center(
                                         child: Padding(
                                           padding: EdgeInsets.all(28),
                                           child: ZyraEmptyState(
+                                            sourceCopy: true,
                                             icon: Icons.forum_outlined,
-                                            title: 'Start the Guardian Circle',
+                                            title:
+                                                ZyraPlannedCopy.kee345815356b,
                                             message:
-                                                'A private place for the Seeker and their linked Guardians to talk together.',
+                                                ZyraPlannedCopy.k465666623aac,
                                           ),
                                         ),
                                       )
@@ -1620,7 +1653,7 @@ class _ZyraGuardianCircleScreenState extends State<ZyraGuardianCircleScreen> {
                                       ),
                                 if (_showDiscussControl && !dockDiscussion)
                                   Align(
-                                    alignment: Alignment.bottomLeft,
+                                    alignment: AlignmentDirectional.bottomStart,
                                     child: Padding(
                                       padding: const EdgeInsets.fromLTRB(
                                         18,
@@ -1812,8 +1845,13 @@ class _CircleHeader extends StatelessWidget {
           Expanded(
             child: Semantics(
               button: true,
-              label:
-                  'Guardian Circle, $participantCount ${participantCount == 1 ? 'member' : 'members'}, view members',
+              label: zyraAppCopy(
+                context,
+                participantCount == 1
+                    ? 'Guardian Circle, {0} member, view members'
+                    : 'Guardian Circle, {0} members, view members',
+                arguments: {'0': zyraAppArgument(context, participantCount)},
+              ),
               onTap: ZyraTapFeedback.onTap(context, onShowMembers),
               excludeSemantics: true,
               child: InkWell(
@@ -1834,17 +1872,23 @@ class _CircleHeader extends StatelessWidget {
                             ? SingleChildScrollView(
                                 scrollDirection: Axis.horizontal,
                                 primary: false,
-                                child: Text(
-                                  'Guardian Circle',
+                                child: ZyraAppText(
+                                  ZyraPlannedCopy.keaa684fa0ebf,
                                   softWrap: false,
                                   style: ZyraText.title(),
                                 ),
                               )
-                            : Text('Guardian Circle', style: ZyraText.title()),
+                            : ZyraAppText(
+                                ZyraPlannedCopy.keaa684fa0ebf,
+                                style: ZyraText.title(),
+                              ),
                       ),
                       const SizedBox(height: 2),
-                      Text(
-                        '$participantCount ${participantCount == 1 ? 'member' : 'members'}',
+                      ZyraAppText(
+                        participantCount == 1 ? '{0} member' : '{0} members',
+                        arguments: {
+                          '0': zyraAppArgument(context, participantCount),
+                        },
                         style: ZyraText.helper(),
                       ),
                     ],
@@ -1942,10 +1986,13 @@ class _CircleMembersSheetState extends State<_CircleMembersSheet> {
             ),
           ),
           const SizedBox(height: 18),
-          Text('Circle members', style: ZyraText.smallTitle()),
+          ZyraAppText('Circle members', style: ZyraText.smallTitle()),
           const SizedBox(height: 5),
-          Text(
-            '${widget.expectedCount} ${widget.expectedCount == 1 ? 'person' : 'people'} in this private conversation.',
+          ZyraAppText(
+            widget.expectedCount == 1
+                ? '{0} person in this private conversation.'
+                : '{0} people in this private conversation.',
+            arguments: {'0': zyraAppArgument(context, widget.expectedCount)},
             style: ZyraText.helper(),
           ),
           const SizedBox(height: 17),
@@ -1961,14 +2008,14 @@ class _CircleMembersSheetState extends State<_CircleMembersSheet> {
                 child: Column(
                   mainAxisSize: MainAxisSize.min,
                   children: [
-                    Text(
+                    ZyraAppText(
                       "Members couldn't be loaded.",
                       style: ZyraText.mainText(),
                     ),
                     const SizedBox(height: 10),
                     OutlinedButton(
                       onPressed: ZyraTapFeedback.onTap(context, _load),
-                      child: const Text('Try again'),
+                      child: const ZyraAppText(ZyraPlannedCopy.kd8b8392e2c54),
                     ),
                   ],
                 ),
@@ -2034,7 +2081,7 @@ class _CircleMemberRow extends StatelessWidget {
             children: [
               Text(participant.firstName, style: ZyraText.mainText()),
               const SizedBox(height: 2),
-              Text(participant.roleLabel, style: ZyraText.helper()),
+              ZyraAppText(participant.roleLabel, style: ZyraText.helper()),
             ],
           ),
         ),
@@ -2046,8 +2093,8 @@ class _CircleMemberRow extends StatelessWidget {
               borderRadius: BorderRadius.circular(20),
               border: Border.all(color: ZyraColors.surfaceEmphasisBorder),
             ),
-            child: Text(
-              'You',
+            child: ZyraAppText(
+              ZyraPlannedCopy.k08b041935798,
               style: ZyraText.detail(color: ZyraColors.goldText),
             ),
           ),
@@ -2067,7 +2114,10 @@ class _TodayDivider extends StatelessWidget {
         Expanded(child: Divider(color: ZyraColors.surfaceBorder)),
         Padding(
           padding: const EdgeInsets.symmetric(horizontal: 10),
-          child: Text('TODAY', style: ZyraText.chapterLabel()),
+          child: ZyraAppText(
+            ZyraPlannedCopy.kea4171ae8d53,
+            style: ZyraText.chapterLabel(),
+          ),
         ),
         Expanded(child: Divider(color: ZyraColors.surfaceBorder)),
       ],
@@ -2120,7 +2170,7 @@ class _FamilyMessageBubble extends StatelessWidget {
         ),
       );
     }
-    final senderIdentity = message.senderIdentityLabel;
+    final senderIdentity = zyraCircleSenderIdentityCopy(context, message);
     return GestureDetector(
       key: ValueKey('circle_message_${message.id}'),
       onLongPress: onReport == null && onChooseJourneyReference == null
@@ -2130,7 +2180,7 @@ class _FamilyMessageBubble extends StatelessWidget {
               final action = await showModalBottomSheet<_FamilyMessageAction>(
                 context: context,
                 backgroundColor: ZyraColors.modalSheetSurface,
-                builder: (sheetContext) {
+                builder: zyraLanguageRouteBuilder(context, (sheetContext) {
                   bool current() =>
                       sheetContext.mounted &&
                       canInteract?.call() != false &&
@@ -2143,10 +2193,10 @@ class _FamilyMessageBubble extends StatelessWidget {
                           ListTile(
                             key: ValueKey('circle_message_link_${message.id}'),
                             leading: const Icon(Icons.link_rounded),
-                            title: Text(
+                            title: ZyraAppText(
                               discussionTopic == null
-                                  ? 'Link a Journey'
-                                  : 'Change Journey reference',
+                                  ? "Link a Journey"
+                                  : "Change Journey reference",
                             ),
                             onTap: ZyraTapFeedback.onTap(context, () {
                               if (current()) {
@@ -2159,7 +2209,7 @@ class _FamilyMessageBubble extends StatelessWidget {
                         if (onReport != null)
                           ListTile(
                             leading: const Icon(Icons.flag_outlined),
-                            title: const Text('Report this message'),
+                            title: const ZyraAppText('Report this message'),
                             onTap: ZyraTapFeedback.onTap(context, () {
                               if (current()) {
                                 Navigator.of(
@@ -2172,7 +2222,7 @@ class _FamilyMessageBubble extends StatelessWidget {
                     ),
                   );
                   return sheetWrapper?.call(sheetContext, sheet) ?? sheet;
-                },
+                }),
               );
               if ((canOpen ?? canInteract)?.call() == false) return;
               if (action == _FamilyMessageAction.report) {
@@ -2182,7 +2232,9 @@ class _FamilyMessageBubble extends StatelessWidget {
               }
             },
       child: Align(
-        alignment: mine ? Alignment.centerRight : Alignment.centerLeft,
+        alignment: mine
+            ? AlignmentDirectional.centerEnd
+            : AlignmentDirectional.centerStart,
         child: Column(
           crossAxisAlignment: mine
               ? CrossAxisAlignment.end
@@ -2192,18 +2244,18 @@ class _FamilyMessageBubble extends StatelessWidget {
               constraints: BoxConstraints(
                 maxWidth: MediaQuery.sizeOf(context).width * 0.78,
               ),
-              margin: EdgeInsets.only(
-                left: mine ? 34 : 0,
-                right: mine ? 0 : 34,
+              margin: EdgeInsetsDirectional.only(
+                start: mine ? 34 : 0,
+                end: mine ? 0 : 34,
               ),
               padding: const EdgeInsets.fromLTRB(13, 10, 13, 8),
               decoration: BoxDecoration(
                 color: ZyraColors.surfaceFill,
-                borderRadius: BorderRadius.only(
-                  topLeft: const Radius.circular(18),
-                  topRight: const Radius.circular(18),
-                  bottomLeft: Radius.circular(mine ? 18 : 5),
-                  bottomRight: Radius.circular(mine ? 5 : 18),
+                borderRadius: BorderRadiusDirectional.only(
+                  topStart: const Radius.circular(18),
+                  topEnd: const Radius.circular(18),
+                  bottomStart: Radius.circular(mine ? 18 : 5),
+                  bottomEnd: Radius.circular(mine ? 5 : 18),
                 ),
                 border: Border.all(
                   color: mine
@@ -2218,7 +2270,11 @@ class _FamilyMessageBubble extends StatelessWidget {
                   if (!mine && senderIdentity != null) ...[
                     Text(
                       senderIdentity,
-                      style: ZyraText.helper(color: ZyraColors.actionFill),
+                      style: zyraAppReadingStyle(
+                        context,
+                        ZyraText.helper(color: ZyraColors.actionFill),
+                        text: senderIdentity,
+                      ),
                     ),
                     const SizedBox(height: 3),
                   ],
@@ -2237,7 +2293,7 @@ class _FamilyMessageBubble extends StatelessWidget {
                   Text(message.body, style: ZyraText.mainText()),
                   const SizedBox(height: 4),
                   Align(
-                    alignment: Alignment.centerRight,
+                    alignment: AlignmentDirectional.centerEnd,
                     child: Text(
                       _messageTime(message.createdAt),
                       style: ZyraText.detail(),
@@ -2250,6 +2306,14 @@ class _FamilyMessageBubble extends StatelessWidget {
               Padding(
                 padding: const EdgeInsets.only(bottom: 7),
                 child: ZyraMessageReceipt(
+                  sourceCopy: true,
+                  alignment: AlignmentDirectional.centerEnd,
+                  contentPadding: const EdgeInsetsDirectional.fromSTEB(
+                    8,
+                    4,
+                    3,
+                    4,
+                  ),
                   readBy: message.readBy
                       .map(
                         (reader) => ZyraMessageReader(
@@ -2295,7 +2359,11 @@ class _ReadOnlyBanner extends StatelessWidget {
       width: double.infinity,
       padding: const EdgeInsets.symmetric(horizontal: 18, vertical: 12),
       color: ZyraColors.surfaceFill,
-      child: Text(text, textAlign: TextAlign.center, style: ZyraText.helper()),
+      child: ZyraAppText(
+        text,
+        textAlign: TextAlign.center,
+        style: ZyraText.helper(),
+      ),
     );
   }
 }
@@ -2375,9 +2443,24 @@ class ZyraFamilyMessageComposer extends StatelessWidget {
     if (!compactDiscussion || viewport == null) {
       return double.infinity;
     }
+    final scoped = ZyraLanguageScope.maybeOf(context) != null;
+    final shown = controller.text.isEmpty ? hint : controller.text;
     final line = TextPainter(
-      text: TextSpan(text: 'M', style: Theme.of(context).textTheme.titleMedium),
-      textDirection: TextDirection.ltr,
+      text: TextSpan(
+        text: scoped && shown.isNotEmpty
+            ? shown.replaceAll(RegExp(r'[\r\n]'), ' ')
+            : 'M',
+        style: scoped
+            ? Theme.of(context).textTheme.titleMedium?.merge(
+                zyraAppReadingStyle(context, ZyraText.mainText(), text: shown),
+              )
+            : Theme.of(context).textTheme.titleMedium,
+      ),
+      maxLines: 1,
+      textDirection: scoped
+          ? zyraOriginalTextDirection(context, shown) ??
+                Directionality.of(context)
+          : TextDirection.ltr,
       textScaler: MediaQuery.textScalerOf(context),
     )..layout();
     final minimum = line.height + 28;
@@ -2391,200 +2474,241 @@ class ZyraFamilyMessageComposer extends StatelessWidget {
   }
 
   @override
-  Widget build(BuildContext context) => Padding(
-    padding: privateGuardian
-        ? const EdgeInsets.fromLTRB(21, 6, 21, 16)
-        : const EdgeInsets.fromLTRB(18, 6, 18, 12),
-    child: Column(
-      key: const ValueKey('guardian-circle-composer'),
-      mainAxisSize: MainAxisSize.min,
-      children: [
-        if (pendingDiscussionTopic case final topic?) ...[
-          Container(
-            key: const ValueKey('circle_pending_discussion_topic'),
-            padding: const EdgeInsets.only(left: 12, right: 4),
-            decoration: BoxDecoration(
-              color: ZyraColors.journeyGold.withValues(alpha: .065),
-              borderRadius: BorderRadius.circular(16),
-              border: Border.all(
-                color: ZyraColors.journeyGold.withValues(alpha: .3),
-                width: .7,
-              ),
-            ),
-            child: Row(
-              children: [
-                Expanded(
-                  child: SingleChildScrollView(
-                    scrollDirection: Axis.horizontal,
-                    primary: false,
-                    child: Text(
-                      topic.sharedSummaryLabel ??
-                          '${topic.isPast ? 'Past Journey' : 'Journey'} · ${topic.firstName}',
-                      key: ValueKey(
-                        'circle_pending_discussion_topic_${topic.id}',
-                      ),
-                      softWrap: false,
-                      style: ZyraText.helper(color: ZyraColors.goldText),
-                    ),
-                  ),
-                ),
-                IconButton(
-                  key: const ValueKey('circle_remove_pending_discussion_topic'),
-                  tooltip: 'Remove Journey',
-                  onPressed: ZyraTapFeedback.onTap(
-                    context,
-                    busy ? null : onRemoveDiscussionTopic,
-                  ),
-                  constraints: const BoxConstraints.tightFor(
-                    width: 44,
-                    height: 44,
-                  ),
-                  icon: Icon(
-                    Icons.close_rounded,
-                    size: 19,
-                    color: ZyraColors.journeyGold,
-                  ),
-                ),
-              ],
-            ),
-          ),
-          const SizedBox(height: 8),
-        ],
-        if (selectedContext != null) ...[
-          Container(
-            padding: const EdgeInsets.fromLTRB(7, 6, 4, 6),
-            decoration: BoxDecoration(
-              color: ZyraColors.cardSurface,
-              borderRadius: BorderRadius.circular(ZyraCardMetrics.innerRadius),
-              border: Border.all(color: ZyraColors.surfaceBorder, width: 0.7),
-            ),
-            child: Row(
-              children: [
-                Expanded(
-                  child: _MessageContextCard(
-                    context: selectedContext!,
-                    onTap: onOpenContext,
-                  ),
-                ),
-                IconButton(
-                  tooltip: 'Remove person',
-                  onPressed: ZyraTapFeedback.onTap(context, onRemoveContext),
-                  visualDensity: VisualDensity.compact,
-                  icon: Icon(
-                    Icons.close_rounded,
-                    size: 19,
-                    color: ZyraColors.foregroundSecondary,
-                  ),
-                ),
-              ],
-            ),
-          ),
-          const SizedBox(height: 8),
-        ],
-        Row(
-          crossAxisAlignment: privateGuardian
-              ? CrossAxisAlignment.center
-              : CrossAxisAlignment.end,
-          children: [
-            if (discussionAction != null) ...[
-              discussionAction!,
-              const SizedBox(width: 9),
-            ],
-            Expanded(
-              child: Container(
-                constraints: BoxConstraints(
-                  minHeight: privateGuardian ? 46 : 52,
-                ),
-                padding: const EdgeInsets.symmetric(horizontal: 5),
-                decoration: BoxDecoration(
-                  color: ZyraColors.surfaceFill,
-                  borderRadius: BorderRadius.circular(
-                    privateGuardian ? 16 : 20,
-                  ),
-                  border: Border.all(
-                    color: ZyraColors.surfaceBorder,
-                    width: 0.8,
-                  ),
-                  boxShadow: [
-                    BoxShadow(
-                      color: Colors.black.withValues(alpha: 0.10),
-                      blurRadius: 16,
-                      offset: const Offset(0, 6),
-                    ),
-                  ],
-                ),
-                child: Row(
-                  crossAxisAlignment: CrossAxisAlignment.end,
-                  children: [
-                    if (contextEnabled)
-                      Padding(
-                        padding: const EdgeInsets.only(bottom: 4),
-                        child: IconButton(
-                          tooltip: 'Discuss someone',
-                          onPressed: ZyraTapFeedback.onTap(
-                            context,
-                            busy ? null : onChooseContext,
-                          ),
-                          visualDensity: VisualDensity.compact,
-                          style: IconButton.styleFrom(
-                            backgroundColor: selectedContext == null
-                                ? Colors.transparent
-                                : ZyraColors.actionFill.withValues(alpha: 0.14),
-                          ),
-                          icon: Icon(
-                            Icons.person_add_alt_1_outlined,
-                            size: 21,
-                            color: selectedContext == null
-                                ? ZyraColors.foregroundSecondary
-                                : ZyraColors.surfaceSignal,
-                          ),
-                        ),
-                      ),
-                    Expanded(
-                      child: ConstrainedBox(
-                        constraints: BoxConstraints(
-                          maxHeight: _maximumEditorHeight(context),
-                        ),
-                        child: TextField(
-                          controller: controller,
-                          style: ZyraText.mainText(),
-                          maxLength: 2000,
-                          maxLines: 4,
-                          minLines: 1,
-                          textCapitalization: TextCapitalization.sentences,
-                          textInputAction: TextInputAction.newline,
-                          decoration: InputDecoration(
-                            hintText: hint,
-                            isDense: privateGuardian,
-                            hintMaxLines: compactDiscussion ? 1 : null,
-                            hintStyle: ZyraText.mainText(
-                              color: ZyraColors.ink(0.48),
-                            ),
-                            counterText: '',
-                            border: InputBorder.none,
-                            enabledBorder: InputBorder.none,
-                            focusedBorder: InputBorder.none,
-                            contentPadding: EdgeInsets.symmetric(
-                              horizontal: 9,
-                              vertical: privateGuardian ? 11 : 14,
-                            ),
-                          ),
-                        ),
-                      ),
-                    ),
-                  ],
+  Widget build(BuildContext context) => SafeArea(
+    top: false,
+    left: false,
+    right: false,
+    bottom: ZyraLanguageScope.maybeOf(context) != null,
+    child: Padding(
+      padding: privateGuardian
+          ? const EdgeInsets.fromLTRB(21, 6, 21, 16)
+          : const EdgeInsets.fromLTRB(18, 6, 18, 12),
+      child: Column(
+        key: const ValueKey('guardian-circle-composer'),
+        mainAxisSize: MainAxisSize.min,
+        children: [
+          if (pendingDiscussionTopic case final topic?) ...[
+            Container(
+              key: const ValueKey('circle_pending_discussion_topic'),
+              padding: const EdgeInsetsDirectional.only(start: 12, end: 4),
+              decoration: BoxDecoration(
+                color: ZyraColors.journeyGold.withValues(alpha: .065),
+                borderRadius: BorderRadius.circular(16),
+                border: Border.all(
+                  color: ZyraColors.journeyGold.withValues(alpha: .3),
+                  width: .7,
                 ),
               ),
+              child: Row(
+                children: [
+                  Expanded(
+                    child: SingleChildScrollView(
+                      scrollDirection: Axis.horizontal,
+                      primary: false,
+                      child: Text(
+                        zyraCircleTopicLabel(context, topic),
+                        key: ValueKey(
+                          'circle_pending_discussion_topic_${topic.id}',
+                        ),
+                        softWrap: false,
+                        style: zyraAppReadingStyle(
+                          context,
+                          ZyraText.helper(color: ZyraColors.goldText),
+                          text: zyraCircleTopicLabel(context, topic),
+                        ),
+                      ),
+                    ),
+                  ),
+                  IconButton(
+                    key: const ValueKey(
+                      'circle_remove_pending_discussion_topic',
+                    ),
+                    tooltip: zyraAppCopy(context, 'Remove Journey'),
+                    onPressed: ZyraTapFeedback.onTap(
+                      context,
+                      busy ? null : onRemoveDiscussionTopic,
+                    ),
+                    constraints: const BoxConstraints.tightFor(
+                      width: 44,
+                      height: 44,
+                    ),
+                    icon: Icon(
+                      Icons.close_rounded,
+                      size: 19,
+                      color: ZyraColors.journeyGold,
+                    ),
+                  ),
+                ],
+              ),
             ),
-            const SizedBox(width: 9),
-            ZyraCircleSendButton(
-              busy: busy,
-              onSend: onSend,
-              privateGuardian: privateGuardian,
-            ),
+            const SizedBox(height: 8),
           ],
-        ),
-      ],
+          if (selectedContext != null) ...[
+            Container(
+              padding: const EdgeInsets.fromLTRB(7, 6, 4, 6),
+              decoration: BoxDecoration(
+                color: ZyraColors.cardSurface,
+                borderRadius: BorderRadius.circular(
+                  ZyraCardMetrics.innerRadius,
+                ),
+                border: Border.all(color: ZyraColors.surfaceBorder, width: 0.7),
+              ),
+              child: Row(
+                children: [
+                  Expanded(
+                    child: _MessageContextCard(
+                      context: selectedContext!,
+                      onTap: onOpenContext,
+                    ),
+                  ),
+                  IconButton(
+                    tooltip: zyraAppCopy(context, "Remove person"),
+                    onPressed: ZyraTapFeedback.onTap(context, onRemoveContext),
+                    visualDensity: VisualDensity.compact,
+                    icon: Icon(
+                      Icons.close_rounded,
+                      size: 19,
+                      color: ZyraColors.foregroundSecondary,
+                    ),
+                  ),
+                ],
+              ),
+            ),
+            const SizedBox(height: 8),
+          ],
+          Row(
+            crossAxisAlignment: privateGuardian
+                ? CrossAxisAlignment.center
+                : CrossAxisAlignment.end,
+            children: [
+              if (discussionAction != null) ...[
+                discussionAction!,
+                const SizedBox(width: 9),
+              ],
+              Expanded(
+                child: Container(
+                  constraints: BoxConstraints(
+                    minHeight: privateGuardian ? 46 : 52,
+                  ),
+                  padding: const EdgeInsets.symmetric(horizontal: 5),
+                  decoration: BoxDecoration(
+                    color: ZyraColors.surfaceFill,
+                    borderRadius: BorderRadius.circular(
+                      privateGuardian ? 16 : 20,
+                    ),
+                    border: Border.all(
+                      color: ZyraColors.surfaceBorder,
+                      width: 0.8,
+                    ),
+                    boxShadow: [
+                      BoxShadow(
+                        color: Colors.black.withValues(alpha: 0.10),
+                        blurRadius: 16,
+                        offset: const Offset(0, 6),
+                      ),
+                    ],
+                  ),
+                  child: Row(
+                    crossAxisAlignment: CrossAxisAlignment.end,
+                    children: [
+                      if (contextEnabled)
+                        Padding(
+                          padding: const EdgeInsets.only(bottom: 4),
+                          child: IconButton(
+                            tooltip: zyraAppCopy(context, 'Discuss someone'),
+                            onPressed: ZyraTapFeedback.onTap(
+                              context,
+                              busy ? null : onChooseContext,
+                            ),
+                            visualDensity: VisualDensity.compact,
+                            style: IconButton.styleFrom(
+                              backgroundColor: selectedContext == null
+                                  ? Colors.transparent
+                                  : ZyraColors.actionFill.withValues(
+                                      alpha: 0.14,
+                                    ),
+                            ),
+                            icon: Icon(
+                              Icons.person_add_alt_1_outlined,
+                              size: 21,
+                              color: selectedContext == null
+                                  ? ZyraColors.foregroundSecondary
+                                  : ZyraColors.surfaceSignal,
+                            ),
+                          ),
+                        ),
+                      Expanded(
+                        child: ValueListenableBuilder<TextEditingValue>(
+                          valueListenable: controller,
+                          builder: (context, editing, _) => ConstrainedBox(
+                            constraints: BoxConstraints(
+                              maxHeight: _maximumEditorHeight(context),
+                            ),
+                            child: TextField(
+                              contextMenuBuilder:
+                                  zyraPreviewTextFieldContextMenu(context),
+                              controller: controller,
+                              style: zyraAppReadingStyle(
+                                context,
+                                ZyraText.mainText(),
+                                text: editing.text,
+                              ),
+                              strutStyle: zyraInputStrut(context, editing.text),
+                              textDirection: editing.text.isEmpty
+                                  ? null
+                                  : zyraOriginalTextDirection(
+                                      context,
+                                      editing.text,
+                                    ),
+                              textAlign:
+                                  zyraOriginalTextAlign(
+                                    context,
+                                    TextAlign.start,
+                                  ) ??
+                                  TextAlign.start,
+                              maxLength: 2000,
+                              maxLines: 4,
+                              minLines: 1,
+                              textCapitalization: TextCapitalization.sentences,
+                              textInputAction: TextInputAction.newline,
+                              decoration: InputDecoration(
+                                hintText: hint,
+                                isDense: privateGuardian,
+                                hintMaxLines: compactDiscussion ? 1 : null,
+                                hintStyle: zyraAppReadingStyle(
+                                  context,
+                                  ZyraText.mainText(
+                                    color: ZyraColors.ink(0.48),
+                                  ),
+                                  text: hint,
+                                ),
+                                counterText: '',
+                                border: InputBorder.none,
+                                enabledBorder: InputBorder.none,
+                                focusedBorder: InputBorder.none,
+                                contentPadding: EdgeInsets.symmetric(
+                                  horizontal: 9,
+                                  vertical: privateGuardian ? 11 : 14,
+                                ),
+                              ),
+                            ),
+                          ),
+                        ),
+                      ),
+                    ],
+                  ),
+                ),
+              ),
+              const SizedBox(width: 9),
+              ZyraCircleSendButton(
+                busy: busy,
+                onSend: onSend,
+                privateGuardian: privateGuardian,
+              ),
+            ],
+          ),
+        ],
+      ),
     ),
   );
 }
@@ -2629,10 +2753,10 @@ class _MessageContextPicker extends StatelessWidget {
               ),
             ),
             const SizedBox(height: 18),
-            Text('Discuss someone', style: ZyraText.smallTitle()),
+            ZyraAppText('Discuss someone', style: ZyraText.smallTitle()),
             const SizedBox(height: 5),
-            Text(
-              'Add a person to your next message so everyone knows who the conversation is about.',
+            ZyraAppText(
+              "Add a person to your next message so everyone knows who the conversation is about.",
               style: ZyraText.helper(),
             ),
             const SizedBox(height: 17),
@@ -2645,7 +2769,7 @@ class _MessageContextPicker extends StatelessWidget {
                     if (contexts.any((item) => item.kind == group.$1)) ...[
                       Padding(
                         padding: const EdgeInsets.fromLTRB(2, 4, 2, 7),
-                        child: Text(
+                        child: ZyraAppText(
                           group.$2,
                           style: ZyraText.chapterLabel(
                             color: ZyraColors.foregroundMuted,
@@ -2674,8 +2798,8 @@ class _MessageContextPicker extends StatelessWidget {
                 ),
                 const SizedBox(width: 6),
                 Expanded(
-                  child: Text(
-                    'Archived history is never available here.',
+                  child: ZyraAppText(
+                    "Archived history is never available here.",
                     style: ZyraText.helper(),
                   ),
                 ),
@@ -2719,7 +2843,7 @@ class _MessageContextChoice extends StatelessWidget {
                 children: [
                   Text(item.firstName, style: ZyraText.mainText()),
                   const SizedBox(height: 2),
-                  Text(item.stateLabel, style: ZyraText.helper()),
+                  ZyraAppText(item.stateLabel, style: ZyraText.helper()),
                 ],
               ),
             ),
@@ -2748,7 +2872,14 @@ class _MessageContextCard extends StatelessWidget {
   @override
   Widget build(BuildContext context) => Semantics(
     button: onTap != null,
-    label: 'Open ${this.context.firstName} ${this.context.stateLabel}',
+    label: zyraAppCopy(
+      context,
+      'Open {0} {1}',
+      arguments: {
+        '0': this.context.firstName,
+        '1': zyraAppCopy(context, this.context.stateLabel),
+      },
+    ),
     child: Material(
       color: ZyraColors.cardSurface,
       borderRadius: BorderRadius.circular(ZyraCardMetrics.innerRadius),
@@ -2781,7 +2912,7 @@ class _MessageContextCard extends StatelessWidget {
                       overflow: TextOverflow.ellipsis,
                       style: ZyraText.mainText(),
                     ),
-                    Text(
+                    ZyraAppText(
                       this.context.stateLabel,
                       maxLines: 1,
                       overflow: TextOverflow.ellipsis,

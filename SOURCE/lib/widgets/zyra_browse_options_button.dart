@@ -1,3 +1,4 @@
+import '../dev/zyra_app_copy.dart';
 import 'zyra_tap_feedback.dart';
 import 'package:flutter/material.dart';
 
@@ -121,8 +122,12 @@ class _ZyraBrowseOptionsButtonState extends State<ZyraBrowseOptionsButton>
     return IconButton(
       key: const ValueKey('concept_browse_menu'),
       tooltip: name == null || name.isEmpty
-          ? 'Profiles options'
-          : 'Profiles options for $name',
+          ? zyraAppCopy(context, 'Profiles options')
+          : zyraAppCopy(
+              context,
+              'Profiles options for {0}',
+              arguments: {'0': name},
+            ),
       onPressed: ZyraTapFeedback.onTap(context, () => open(person)),
       color: ZyraColors.journeyGold,
       constraints: const BoxConstraints(minWidth: 48, minHeight: 48),

@@ -1,3 +1,4 @@
+import '../../dev/zyra_app_copy.dart';
 import '../../widgets/zyra_floating_surface.dart';
 // Generic per-option preference screen. Every possible answer receives its
 // own explicit Prefer this / Open to this / Not for me choice.
@@ -61,6 +62,15 @@ class TrafficLightQuestionScreen extends StatefulWidget {
   final bool confirming;
   final bool confirmEveryTap;
 
+  /// Optional planned-copy display lookup. Stored options, IDs, selected state
+  /// and callbacks retain their original values. Arguments are display-only.
+  final String Function(
+    BuildContext context,
+    String source,
+    Map<String, Object> arguments,
+  )?
+  copyText;
+
   final ValueChanged<Map<String, TrafficLight>> onChanged;
   final ValueChanged<Set<String>> onHardRequirementChanged;
 
@@ -79,6 +89,7 @@ class TrafficLightQuestionScreen extends StatefulWidget {
     this.onReconfirm,
     this.confirming = false,
     this.confirmEveryTap = false,
+    this.copyText,
   });
 
   @override
@@ -135,6 +146,15 @@ class _TrafficLightQuestionScreenState
     widget.onHardRequirementChanged(Set<String>.from(_hard));
   }
 
+  String _copy(String source, {Map<String, Object> arguments = const {}}) {
+    final copy = widget.copyText;
+    if (copy != null) return copy(context, source, arguments);
+    return source.replaceAllMapped(
+      RegExp(r'\{(\w+)\}'),
+      (match) => arguments[match[1]]?.toString() ?? match[0]!,
+    );
+  }
+
   @override
   Widget build(BuildContext context) {
     final showHard = widget.hardRequirementSupported;
@@ -154,8 +174,20 @@ class _TrafficLightQuestionScreenState
               ),
             ),
             child: Text(
-              'Your answer: ${widget.yourAnswer}',
-              style: ZyraText.subtext(size: 12.5),
+              _copy(
+                'Your answer: {0}',
+                arguments: {'0': _copy(widget.yourAnswer)},
+              ),
+              style: (widget.copyText != null
+                  ? zyraAppReadingStyle(
+                      context,
+                      (ZyraText.subtext(size: 12.5)),
+                      text: (_copy(
+                        'Your answer: {0}',
+                        arguments: {'0': _copy(widget.yourAnswer)},
+                      )),
+                    )
+                  : (ZyraText.subtext(size: 12.5))),
             ),
           ),
           SizedBox(height: 18),
@@ -190,7 +222,18 @@ class _TrafficLightQuestionScreenState
                   Row(
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
-                      Expanded(child: Text(option, style: ZyraText.option())),
+                      Expanded(
+                        child: Text(
+                          _copy(option),
+                          style: (widget.copyText != null
+                              ? zyraAppReadingStyle(
+                                  context,
+                                  (ZyraText.option()),
+                                  text: (_copy(option)),
+                                )
+                              : (ZyraText.option())),
+                        ),
+                      ),
                       if (check) ...[
                         const SizedBox(width: 8),
                         Container(
@@ -203,11 +246,22 @@ class _TrafficLightQuestionScreenState
                             border: Border.all(color: checkBorder),
                           ),
                           child: Text(
-                            missing ? 'Not set' : 'Check',
-                            style: ZyraText.subtext(
-                              size: 10.5,
-                              color: checkInk,
-                            ),
+                            _copy(missing ? 'Not set' : 'Check'),
+                            style: (widget.copyText != null
+                                ? zyraAppReadingStyle(
+                                    context,
+                                    (ZyraText.subtext(
+                                      size: 10.5,
+                                      color: checkInk,
+                                    )),
+                                    text: (_copy(
+                                      missing ? 'Not set' : 'Check',
+                                    )),
+                                  )
+                                : (ZyraText.subtext(
+                                    size: 10.5,
+                                    color: checkInk,
+                                  ))),
                           ),
                         ),
                       ] else if (widget.yourAnswers.contains(option)) ...[
@@ -226,10 +280,18 @@ class _TrafficLightQuestionScreenState
                             ),
                           ),
                           child: Text(
-                            'YOUR ANSWER',
-                            style: ZyraText.chapterLabel(
-                              color: ZyraColors.ink(0.70),
-                            ),
+                            _copy('YOUR ANSWER'),
+                            style: (widget.copyText != null
+                                ? zyraAppReadingStyle(
+                                    context,
+                                    (ZyraText.chapterLabel(
+                                      color: ZyraColors.ink(0.70),
+                                    )),
+                                    text: (_copy('YOUR ANSWER')),
+                                  )
+                                : (ZyraText.chapterLabel(
+                                    color: ZyraColors.ink(0.70),
+                                  ))),
                           ),
                         ),
                       ],
@@ -238,8 +300,18 @@ class _TrafficLightQuestionScreenState
                   if (check && !missing) ...[
                     const SizedBox(height: 4),
                     Text(
-                      'Saved before as “No preference”. Tap a light to confirm.',
-                      style: ZyraText.subtext(size: 11.5, color: checkInk),
+                      _copy(
+                        'Saved before as “No preference”. Tap a light to confirm.',
+                      ),
+                      style: (widget.copyText != null
+                          ? zyraAppReadingStyle(
+                              context,
+                              (ZyraText.subtext(size: 11.5, color: checkInk)),
+                              text: (_copy(
+                                'Saved before as “No preference”. Tap a light to confirm.',
+                              )),
+                            )
+                          : (ZyraText.subtext(size: 11.5, color: checkInk))),
                     ),
                   ],
                   SizedBox(height: 11),
@@ -247,10 +319,14 @@ class _TrafficLightQuestionScreenState
                     children: [
                       Expanded(
                         child: _LightButton(
+                          sourceCopy: widget.copyText != null,
                           key: ValueKey('preference_${option}_green'),
                           light: TrafficLight.green,
-                          label: 'Prefer this',
-                          semanticLabel: 'Prefer this for $option',
+                          label: _copy('Prefer this'),
+                          semanticLabel: _copy(
+                            'Prefer this for {0}',
+                            arguments: {'0': _copy(option)},
+                          ),
                           active: current == TrafficLight.green,
                           onTap: canChoose
                               ? () => _choose(option, TrafficLight.green)
@@ -260,10 +336,14 @@ class _TrafficLightQuestionScreenState
                       SizedBox(width: 7),
                       Expanded(
                         child: _LightButton(
+                          sourceCopy: widget.copyText != null,
                           key: ValueKey('preference_${option}_yellow'),
                           light: TrafficLight.yellow,
-                          label: 'Open to this',
-                          semanticLabel: 'Open to this: $option',
+                          label: _copy('Open to this'),
+                          semanticLabel: _copy(
+                            'Open to this: {0}',
+                            arguments: {'0': _copy(option)},
+                          ),
                           active: current == TrafficLight.yellow,
                           onTap: canChoose
                               ? () => _choose(option, TrafficLight.yellow)
@@ -273,10 +353,14 @@ class _TrafficLightQuestionScreenState
                       SizedBox(width: 7),
                       Expanded(
                         child: _LightButton(
+                          sourceCopy: widget.copyText != null,
                           key: ValueKey('preference_${option}_red'),
                           light: TrafficLight.red,
-                          label: 'Not for me',
-                          semanticLabel: 'Not for me: $option',
+                          label: _copy('Not for me'),
+                          semanticLabel: _copy(
+                            'Not for me: {0}',
+                            arguments: {'0': _copy(option)},
+                          ),
                           active: isRed,
                           onTap: canChoose
                               ? () => _choose(option, TrafficLight.red)
@@ -298,8 +382,8 @@ class _TrafficLightQuestionScreenState
                             : () => _toggleHardOption(option),
                       ),
                       child: Padding(
-                        padding: const EdgeInsets.only(
-                          left: 2,
+                        padding: const EdgeInsetsDirectional.only(
+                          start: 2,
                           top: 2,
                           bottom: 2,
                         ),
@@ -315,8 +399,20 @@ class _TrafficLightQuestionScreenState
                             SizedBox(width: 9),
                             Expanded(
                               child: Text(
-                                'Never introduce anyone who answered "$option".',
-                                style: ZyraText.subtext(size: 12),
+                                _copy(
+                                  'Never introduce anyone who answered "{0}".',
+                                  arguments: {'0': _copy(option)},
+                                ),
+                                style: (widget.copyText != null
+                                    ? zyraAppReadingStyle(
+                                        context,
+                                        (ZyraText.subtext(size: 12)),
+                                        text: (_copy(
+                                          'Never introduce anyone who answered "{0}".',
+                                          arguments: {'0': _copy(option)},
+                                        )),
+                                      )
+                                    : (ZyraText.subtext(size: 12))),
                               ),
                             ),
                           ],
@@ -343,12 +439,26 @@ class _TrafficLightQuestionScreenState
         if (_allRed) ...[
           SizedBox(height: 4),
           Text(
-            _hard.length == widget.options.length
-                ? 'You have ruled out every answer to this question, so nobody who '
-                      'answers it can be introduced to you.'
-                : "You're not open to any answer here. ZYRA can still introduce "
-                      'people, but this question will count against every one of them.',
-            style: ZyraText.subtext(size: 11.5),
+            _copy(
+              _hard.length == widget.options.length
+                  ? 'You have ruled out every answer to this question, so nobody who '
+                        'answers it can be introduced to you.'
+                  : "You're not open to any answer here. ZYRA can still introduce "
+                        'people, but this question will count against every one of them.',
+            ),
+            style: (widget.copyText != null
+                ? zyraAppReadingStyle(
+                    context,
+                    (ZyraText.subtext(size: 11.5)),
+                    text: (_copy(
+                      _hard.length == widget.options.length
+                          ? 'You have ruled out every answer to this question, so nobody who '
+                                'answers it can be introduced to you.'
+                          : "You're not open to any answer here. ZYRA can still introduce "
+                                'people, but this question will count against every one of them.',
+                    )),
+                  )
+                : (ZyraText.subtext(size: 11.5))),
           ),
           SizedBox(height: 4),
         ],
@@ -358,9 +468,25 @@ class _TrafficLightQuestionScreenState
           SizedBox(height: 6),
           Text(
             _hard.length == 1
-                ? 'ZYRA will never introduce someone with that answer.'
-                : 'ZYRA will never introduce someone with any of those ${_hard.length} answers.',
-            style: ZyraText.subtext(size: 11.5),
+                ? _copy('ZYRA will never introduce someone with that answer.')
+                : _copy(
+                    'ZYRA will never introduce someone with any of those {0} answers.',
+                    arguments: {'0': _hard.length},
+                  ),
+            style: (widget.copyText != null
+                ? zyraAppReadingStyle(
+                    context,
+                    (ZyraText.subtext(size: 11.5)),
+                    text: (_hard.length == 1
+                        ? _copy(
+                            'ZYRA will never introduce someone with that answer.',
+                          )
+                        : _copy(
+                            'ZYRA will never introduce someone with any of those {0} answers.',
+                            arguments: {'0': _hard.length},
+                          )),
+                  )
+                : (ZyraText.subtext(size: 11.5))),
           ),
         ],
       ],
@@ -373,6 +499,7 @@ class _LightButton extends StatelessWidget {
   final String label;
   final String semanticLabel;
   final bool active;
+  final bool sourceCopy;
   final VoidCallback? onTap;
 
   const _LightButton({
@@ -381,6 +508,7 @@ class _LightButton extends StatelessWidget {
     required this.label,
     required this.semanticLabel,
     required this.active,
+    this.sourceCopy = false,
     required this.onTap,
   });
 
@@ -439,14 +567,25 @@ class _LightButton extends StatelessWidget {
                 SizedBox(height: 6),
                 Text(
                   label,
-                  maxLines: 2,
+                  maxLines: sourceCopy ? null : 2,
                   textAlign: TextAlign.center,
-                  style: ZyraText.subtext(
-                    size: 10.5,
-                    color: active
-                        ? ZyraColors.espresso
-                        : ZyraColors.secondaryText,
-                  ),
+                  style: (sourceCopy
+                      ? zyraAppReadingStyle(
+                          context,
+                          (ZyraText.subtext(
+                            size: 10.5,
+                            color: active
+                                ? ZyraColors.espresso
+                                : ZyraColors.secondaryText,
+                          )),
+                          text: (label),
+                        )
+                      : (ZyraText.subtext(
+                          size: 10.5,
+                          color: active
+                              ? ZyraColors.espresso
+                              : ZyraColors.secondaryText,
+                        ))),
                 ),
               ],
             ),

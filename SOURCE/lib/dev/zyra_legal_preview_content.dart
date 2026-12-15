@@ -5,6 +5,7 @@ class ZyraLegalPreviewPage {
   const ZyraLegalPreviewPage({
     required this.title,
     required this.date,
+    this.dateParts,
     required this.webAddress,
     required this.sections,
     this.summary,
@@ -13,6 +14,8 @@ class ZyraLegalPreviewPage {
 
   final String title;
   final String date;
+  // The written source date stays original; display never parses it.
+  final ({int year, int month, int day})? dateParts;
   final String webAddress;
   final List<ZyraLegalPreviewSection> sections;
   final List<String>? summary;
@@ -31,6 +34,7 @@ const zyraLegalPreviewPages = {
   ZyraLegalPreviewDocument.privacy: ZyraLegalPreviewPage(
     title: 'Privacy policy',
     date: '24 Nov 2026',
+    dateParts: (year: 2026, month: 11, day: 24),
     webAddress: 'zyraconnect.app/privacy',
     summary: [
       'We never sell your information or show your exact location.',
@@ -134,6 +138,7 @@ const zyraLegalPreviewPages = {
   ZyraLegalPreviewDocument.terms: ZyraLegalPreviewPage(
     title: 'Terms of use',
     date: '24 Nov 2026',
+    dateParts: (year: 2026, month: 11, day: 24),
     webAddress: 'zyraconnect.app/terms',
     summary: [
       'ZYRA is for adults aged 18 and over who are serious about marriage.',
@@ -222,6 +227,7 @@ const zyraLegalPreviewPages = {
   ZyraLegalPreviewDocument.photos: ZyraLegalPreviewPage(
     title: 'How photos are kept safe',
     date: '24 Nov 2026',
+    dateParts: (year: 2026, month: 11, day: 24),
     webAddress: 'zyraconnect.app/photo-safety',
     lead:
         'Your photos are for people serious about marriage — and their families.',

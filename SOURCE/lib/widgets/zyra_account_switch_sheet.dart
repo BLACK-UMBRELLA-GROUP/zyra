@@ -1,3 +1,5 @@
+import '../dev/zyra_app_copy.dart';
+import '../dev/zyra_planned_copy_keys.dart';
 import 'zyra_floating_surface.dart';
 import 'zyra_tap_feedback.dart';
 import 'package:flutter/material.dart';
@@ -185,7 +187,10 @@ class ZyraAccountSwitchButton extends StatelessWidget {
           key: const ValueKey('switch-account-button'),
           onPressed: ZyraTapFeedback.onTap(context, onPressed),
           icon: const Icon(Icons.swap_horiz_rounded, size: 16),
-          label: Text('Switch', style: ZyraText.button(size: 13)),
+          label: ZyraAppText(
+            ZyraPlannedCopy.k39921a740bf2,
+            style: ZyraText.button(size: 13),
+          ),
           style: OutlinedButton.styleFrom(
             foregroundColor: ZyraColors.foreground,
             backgroundColor: ZyraColors.surfaceFill,

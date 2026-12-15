@@ -2062,7 +2062,7 @@ void main() {
       await tap(tester, _key('dev_done'));
       await tap(tester, _key('signup_continue_setup'));
       expect(
-        find.textContaining('0/${_setupPartnerChoiceCount('male')} answered'),
+        find.textContaining('\u20660/${_setupPartnerChoiceCount('male')}\u2069 answered'),
         findsOneWidget,
       );
       await tap(tester, _key('signup_preferences_next'));
@@ -2123,14 +2123,14 @@ void main() {
       await tap(tester, _key('signup_verify_now'));
       await tap(tester, _key('signup_finish_setup'));
       expect(
-        find.textContaining('0/${_setupPartnerChoiceCount('female')} answered'),
+        find.textContaining('\u20660/${_setupPartnerChoiceCount('female')}\u2069 answered'),
         findsOneWidget,
       );
       await tap(tester, _key('signup_preferences_later'));
       await finishFirstTour(tester);
       await tap(tester, _key('signup_continue_setup'));
       expect(
-        find.textContaining('0/${_setupPartnerChoiceCount('female')} answered'),
+        find.textContaining('\u20660/${_setupPartnerChoiceCount('female')}\u2069 answered'),
         findsOneWidget,
       );
       await dispose(tester);

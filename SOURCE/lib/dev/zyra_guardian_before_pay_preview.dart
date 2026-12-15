@@ -1,3 +1,5 @@
+import 'zyra_app_copy.dart';
+import 'zyra_planned_copy_keys.dart';
 import '../theme/zyra_button_style.dart';
 import 'package:flutter/material.dart';
 
@@ -12,11 +14,13 @@ class ZyraGuardianBeforePayPreview extends StatefulWidget {
     required this.seekerFirstName,
     required this.canAct,
     this.onNotice,
+    this.onSourceNotice,
   });
 
   final String seekerFirstName;
   final bool Function() canAct;
   final ValueChanged<String>? onNotice;
+  final ValueChanged<ZyraSourceCopy>? onSourceNotice;
 
   @override
   State<ZyraGuardianBeforePayPreview> createState() =>
@@ -29,6 +33,18 @@ class _ZyraGuardianBeforePayPreviewState
 
   bool _canAct() =>
       mounted && ModalRoute.of(context)?.isCurrent == true && widget.canAct();
+
+  void _sourceNotice(ZyraSourceCopy copy) {
+    if (widget.onSourceNotice case final callback?) {
+      callback(copy);
+    } else if (widget.onNotice case final callback?) {
+      callback(copy.original);
+    } else {
+      ScaffoldMessenger.maybeOf(
+        context,
+      )?.showSnackBar(SnackBar(content: Text(copy.display(context))));
+    }
+  }
 
   void _notice(String message) {
     if (widget.onNotice case final callback?) {
@@ -55,46 +71,39 @@ class _ZyraGuardianBeforePayPreviewState
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
-          Text(
-            'Guardian One makes chat possible. It does not guarantee it.',
-            style: style,
-          ),
+          ZyraAppText(ZyraPlannedCopy.k7df4e94c22f9, style: style),
           const SizedBox(height: 14),
           const Divider(height: 1, color: Color(0xFFE6DED3)),
           const SizedBox(height: 14),
           Text.rich(
-            TextSpan(
-              style: style,
-              children: [
-                TextSpan(
-                  text: '$name decides. ',
+            zyraAppRichCopy(
+              context,
+              '{lead} {0} chooses a Main Guardian and switches chat on or off for every other Guardian, Journey by Journey.',
+              arguments: {'0': name},
+              highlighted: {
+                'lead': ZyraRichCopyPart(
+                  '{0} decides.',
+                  arguments: {'0': name},
                   style: const TextStyle(fontWeight: FontWeight.w600),
                 ),
-                TextSpan(
-                  text:
-                      '$name chooses a Main Guardian and switches chat '
-                      'on or off for every other Guardian, Journey by Journey.',
-                ),
-              ],
+              },
+              style: style,
             ),
           ),
           const SizedBox(height: 14),
           const Divider(height: 1, color: Color(0xFFE6DED3)),
           const SizedBox(height: 14),
           Text.rich(
-            TextSpan(
-              style: style,
-              children: const [
-                TextSpan(
-                  text: 'Chat follows the Journey. ',
+            zyraAppRichCopy(
+              context,
+              '{lead} It opens at the stages that allow it, and stops if the Journey ends or either family blocks.',
+              highlighted: const {
+                'lead': ZyraRichCopyPart(
+                  'Chat follows the Journey.',
                   style: TextStyle(fontWeight: FontWeight.w600),
                 ),
-                TextSpan(
-                  text:
-                      'It opens at the stages that allow it, and stops '
-                      'if the Journey ends or either family blocks.',
-                ),
-              ],
+              },
+              style: style,
             ),
           ),
         ],
@@ -129,8 +138,11 @@ class _ZyraGuardianBeforePayPreviewState
           ),
           const SizedBox(width: 12),
           Expanded(
-            child: Text(
-              'I understand ${widget.seekerFirstName} decides.',
+            child: ZyraAppText(
+              ZyraPlannedCopy.k4000cfc6826d,
+              arguments: {
+                "0": zyraAppArgument(context, widget.seekerFirstName),
+              },
               style: ZyraText.mainText(),
             ),
           ),
@@ -160,7 +172,10 @@ class _ZyraGuardianBeforePayPreviewState
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.stretch,
                     children: [
-                      Text('Before you pay', style: ZyraText.pageTitle()),
+                      ZyraAppText(
+                        ZyraPlannedCopy.kc8b88fdbd5c0,
+                        style: ZyraText.pageTitle(),
+                      ),
                       const SizedBox(height: 22),
                       _card(),
                       const SizedBox(height: 6),
@@ -187,12 +202,13 @@ class _ZyraGuardianBeforePayPreviewState
                             shape: const StadiumBorder(),
                           ),
                         ),
-                        child: const Text('Continue to Apple'),
+                        child: const ZyraAppText(ZyraPlannedCopy.k8a3768510305),
                       ),
                       const SizedBox(height: 8),
                       ZyraPurchaseFinePrint(
                         offer: ZyraPurchaseOffer.guardianOne,
                         onNotice: widget.onNotice,
+                        onSourceNotice: _sourceNotice,
                         canAct: _canAct,
                         canRetainLegal: widget.canAct,
                       ),

@@ -1,3 +1,4 @@
+import '../../dev/zyra_app_copy.dart';
 import '../../widgets/zyra_tap_feedback.dart';
 
 import 'package:flutter/material.dart';
@@ -274,23 +275,39 @@ class _AvatarAdjustScreenState extends State<AvatarAdjustScreen> {
     }
 
     final title = textHeight(
-      'Adjust avatar',
-      ZyraText.heading(size: _preview ? 28 : 20),
+      zyraAppCopy(context, 'Adjust avatar'),
+      zyraAppReadingStyle(
+        context,
+        ZyraText.heading(size: _preview ? 28 : 20),
+        text: zyraAppCopy(context, 'Adjust avatar'),
+      ),
       constraints.maxWidth - (_preview ? 40 : 82),
     );
     final instructions = textHeight(
-      'Drag in any direction to position your avatar.',
-      ZyraText.subtext(size: 13),
+      zyraAppCopy(context, 'Drag in any direction to position your avatar.'),
+      zyraAppReadingStyle(
+        context,
+        ZyraText.subtext(size: 13),
+        text: zyraAppCopy(
+          context,
+          'Drag in any direction to position your avatar.',
+        ),
+      ),
       constraints.maxWidth - 95,
     );
     // Preserve full-size text and a usable avatar when the title/instructions
     // exhaust the viewport. Ordinary screens retain the centered composition.
     final label = Theme.of(context).textTheme.labelLarge!;
-    final controls = textHeight(
-      'Reset',
-      label,
-      (constraints.maxWidth - 60) / 2 - 48,
-    );
+    final controls = ['Reset', 'Save']
+        .map((key) {
+          final shown = zyraAppCopy(context, key);
+          return textHeight(
+            shown,
+            zyraAppReadingStyle(context, label, text: shown),
+            (constraints.maxWidth - 60) / 2 - 48,
+          );
+        })
+        .reduce((a, b) => a > b ? a : b);
     final headerHeight =
         (title < 48 && !_preview ? 48.0 : title) + (_preview ? 24 : 15);
     final controlsHeight = (controls + 16).clamp(48.0, double.infinity) + 30;
@@ -312,7 +329,7 @@ class _AvatarAdjustScreenState extends State<AvatarAdjustScreen> {
           ),
         if (!_preview) const SizedBox(width: 4),
         Expanded(
-          child: Text(
+          child: ZyraAppText(
             'Adjust avatar',
             style: ZyraText.heading(size: _preview ? 28 : 20),
           ),
@@ -364,7 +381,7 @@ class _AvatarAdjustScreenState extends State<AvatarAdjustScreen> {
       Icon(Icons.open_with_rounded, size: 18, color: ZyraColors.ink(.68)),
       const SizedBox(width: 9),
       Flexible(
-        child: Text(
+        child: ZyraAppText(
           'Drag in any direction to position your avatar.',
           textAlign: TextAlign.center,
           style: ZyraText.subtext(size: 13),
@@ -391,7 +408,7 @@ class _AvatarAdjustScreenState extends State<AvatarAdjustScreen> {
                 _alignmentY = 0;
               });
             }),
-            child: const Text('Reset'),
+            child: const ZyraAppText('Reset'),
           ),
         ),
         const SizedBox(width: 12),
@@ -399,7 +416,7 @@ class _AvatarAdjustScreenState extends State<AvatarAdjustScreen> {
           child: FilledButton(
             key: const ValueKey('avatar-adjust-save'),
             onPressed: _tap(context, _save),
-            child: const Text('Save'),
+            child: const ZyraAppText('Save'),
           ),
         ),
       ],

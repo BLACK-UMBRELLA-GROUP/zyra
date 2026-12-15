@@ -1,3 +1,5 @@
+import 'zyra_app_copy.dart';
+import 'zyra_planned_copy_keys.dart';
 import '../widgets/zyra_profile_content_sheet.dart';
 import '../theme/zyra_button_style.dart';
 import 'package:flutter/material.dart';
@@ -30,8 +32,9 @@ class ZyraSeekerPlacesPreview extends StatelessWidget {
         _ListSection(heading: 'JOURNEY PLACES', rows: journeys),
         _Caption(
           isOne
-              ? 'Seeker One has 3 Journey places. A place frees up when a Journey ends.'
-              : 'Seeker Basic has 1 Journey place. A place frees up when a Journey ends.',
+              ? 'Seeker One has {0} Journey places. A place frees up when a Journey ends.'
+              : 'Seeker Basic has {0} Journey place. A place frees up when a Journey ends.',
+          arguments: {'0': zyraAppArgument(context, isOne ? 3 : 1)},
         ),
         if (family != null) ...[
           _ListSection(heading: 'ZYRA FAMILY PLACES', rows: family),
@@ -80,7 +83,19 @@ class ZyraGuardianPlacesPreview extends StatelessWidget {
             ZyraProfileSmallPageRow(
               icon: Icons.security,
               title: plan,
+              titleCopy: ZyraSourceCopy(plan),
               subtitle: detail,
+              subtitleCopy: payer != null
+                  ? ZyraSourceCopy.capture(
+                      'Paid by {0}’s ZYRA Family',
+                      arguments: {'0': payer},
+                    )
+                  : isBasic
+                  ? const ZyraSourceCopy('You pay nothing')
+                  : const ZyraSourceCopy(
+                      'You pay £{0} a month',
+                      arguments: {'0': ZyraPoundsArgument(1999)},
+                    ),
             ),
           ],
         ),
@@ -91,7 +106,11 @@ class ZyraGuardianPlacesPreview extends StatelessWidget {
                   ZyraProfileSmallPageRow(
                     icon: Icons.person_outline,
                     title: 'No Seekers yet',
+                    titleCopy: ZyraSourceCopy('No Seekers yet'),
                     subtitle: 'Use + in the Seekers tab to add one',
+                    subtitleCopy: ZyraSourceCopy(
+                      'Use + in the Seekers tab to add one',
+                    ),
                   ),
                 ]
               : seekers,
@@ -206,12 +225,22 @@ class ZyraInvitePreview extends StatelessWidget {
           ZyraProfileSmallPageRow(
             icon: Icons.person_outline,
             title: 'They choose their own role',
+            titleCopy: ZyraSourceCopy('They choose their own role'),
             subtitle: 'Seeker or Guardian, when they sign up.',
+            subtitleCopy: ZyraSourceCopy(
+              'Seeker or Guardian, when they sign up.',
+            ),
           ),
           ZyraProfileSmallPageRow(
             icon: Icons.visibility_off_outlined,
             title: 'You don’t see them unless you’d see anyone',
+            titleCopy: ZyraSourceCopy(
+              'You don’t see them unless you’d see anyone',
+            ),
             subtitle: 'An invite doesn’t link you or start anything.',
+            subtitleCopy: ZyraSourceCopy(
+              'An invite doesn’t link you or start anything.',
+            ),
           ),
         ],
       ),
@@ -231,12 +260,14 @@ class ZyraRequestRestartPreview extends StatelessWidget {
     required this.subjectId,
     required this.sent,
     required this.unavailableReason,
+    this.unavailableReasonCopy,
     required this.onRequest,
   });
 
   final String name, subjectId;
   final bool sent;
   final String? unavailableReason;
+  final ZyraSourceCopy? unavailableReasonCopy;
   final VoidCallback onRequest;
 
   @override
@@ -259,18 +290,26 @@ class ZyraRequestRestartPreview extends StatelessWidget {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
-              Text(
-                'A new Journey, not a reopened one',
+              ZyraAppText(
+                ZyraPlannedCopy.k69f75b620933,
                 style: ZyraText.smallTitle().copyWith(height: 1.3),
               ),
               const SizedBox(height: 8),
-              Text(
-                '$name would need to accept a new request. Your ended Journey and its Timeline stay as they are.',
+              ZyraAppText(
+                ZyraPlannedCopy.kb6515ad4eb3d,
+                arguments: {"0": zyraAppArgument(context, name)},
                 style: _secondary(14),
               ),
               if (reason != null) ...[
                 const SizedBox(height: 8),
-                Text(reason, style: _secondary(14)),
+                Text(
+                  unavailableReasonCopy?.display(context) ?? reason,
+                  style: zyraAppReadingStyle(
+                    context,
+                    _secondary(14),
+                    text: unavailableReasonCopy?.display(context) ?? reason,
+                  ),
+                ),
               ],
             ],
           ),
@@ -282,13 +321,23 @@ class ZyraRequestRestartPreview extends StatelessWidget {
             ZyraProfileSmallPageRow(
               icon: Icons.schedule,
               title: 'You can ask once',
+              titleCopy: const ZyraSourceCopy('You can ask once'),
+              subtitleCopy: ZyraSourceCopy.capture(
+                '{0} can accept or decline. If declined, you can’t ask again.',
+                arguments: {'0': name},
+              ),
               subtitle:
                   '$name can accept or decline. If declined, you can’t ask again.',
             ),
             const ZyraProfileSmallPageRow(
               icon: Icons.history,
               title: 'Seeker One: your last 5 ended Journeys',
+              titleCopy: ZyraSourceCopy(
+                'Seeker One: your last {0} ended Journeys',
+                arguments: {'0': 5},
+              ),
               subtitle: 'Older ones can’t be restarted.',
+              subtitleCopy: ZyraSourceCopy('Older ones can’t be restarted.'),
             ),
           ],
         ),
@@ -312,6 +361,7 @@ class _Page extends StatelessWidget {
   @override
   Widget build(BuildContext context) => ZyraProfileSheetScope.of(context)
       ? ZyraProfileSheetBody(
+          sourceCopy: true,
           key: ValueKey(id),
           scrollKey: ValueKey('${id}_scroll'),
           title: title,
@@ -334,7 +384,7 @@ class _Page extends StatelessWidget {
                         child: Column(
                           crossAxisAlignment: CrossAxisAlignment.stretch,
                           children: [
-                            Text(title, style: ZyraText.pageTitle()),
+                            ZyraAppText(title, style: ZyraText.pageTitle()),
                             const SizedBox(height: 18),
                             ...children,
                           ],
@@ -405,8 +455,11 @@ class ZyraProfileSmallPageRow extends StatelessWidget {
     required this.icon,
     required this.title,
     this.subtitle,
+    this.titleCopy,
+    this.subtitleCopy,
   });
 
+  final ZyraSourceCopy? titleCopy, subtitleCopy;
   final IconData icon;
   final String title;
   final String? subtitle;
@@ -423,10 +476,24 @@ class ZyraProfileSmallPageRow extends StatelessWidget {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              Text(title, style: ZyraText.body(size: 14)),
+              Text(
+                titleCopy?.display(context) ?? title,
+                style: zyraAppReadingStyle(
+                  context,
+                  ZyraText.body(size: 14),
+                  text: titleCopy?.display(context) ?? title,
+                ),
+              ),
               if (subtitle case final text?) ...[
                 const SizedBox(height: 3),
-                Text(text, style: _secondary(13, height: 1.45)),
+                Text(
+                  subtitleCopy?.display(context) ?? text,
+                  style: zyraAppReadingStyle(
+                    context,
+                    _secondary(13, height: 1.45),
+                    text: subtitleCopy?.display(context) ?? text,
+                  ),
+                ),
               ],
             ],
           ),
@@ -471,7 +538,11 @@ class _RoleCard extends StatelessWidget {
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
-                      Text('$role profile', style: ZyraText.body(size: 20)),
+                      ZyraAppText(
+                        '{0} profile',
+                        arguments: {'0': zyraAppCopy(context, role)},
+                        style: ZyraText.body(size: 20),
+                      ),
                       if (plan case final text?) ...[
                         const SizedBox(height: 2),
                         Text(text, style: _secondary(13)),
@@ -489,8 +560,8 @@ class _RoleCard extends StatelessWidget {
                     ),
                     child: Padding(
                       padding: const EdgeInsets.only(left: 8),
-                      child: Text(
-                        'Using now',
+                      child: ZyraAppText(
+                        ZyraPlannedCopy.kc5d6413c0ac3,
                         style: ZyraText.body(
                           size: 12,
                           color: ZyraColors.greenText,
@@ -510,6 +581,10 @@ class _RoleCard extends StatelessWidget {
                     : 'small_pages_switch_role',
               ),
               label: plan == null ? 'Add a $role profile' : 'Switch to $role',
+              labelCopy: ZyraSourceCopy.capture(
+                plan == null ? 'Add a {0} profile' : 'Switch to {0}',
+                arguments: {'0': ZyraSourceCopy(role)},
+              ),
               inCard: true,
               onPressed: onAction,
             ),
@@ -554,6 +629,7 @@ class _Action extends StatelessWidget {
   const _Action({
     super.key,
     required this.label,
+    this.labelCopy,
     this.inCard = false,
     required this.onPressed,
     this.outlined = false,
@@ -561,6 +637,7 @@ class _Action extends StatelessWidget {
   });
 
   final String label;
+  final ZyraSourceCopy? labelCopy;
   final bool inCard;
   final VoidCallback? onPressed;
   final bool outlined;
@@ -590,7 +667,7 @@ class _Action extends StatelessWidget {
         apply: !outlined,
       ),
       child: Text(
-        label,
+        labelCopy?.display(context) ?? zyraAppCopy(context, label),
         textAlign: TextAlign.center,
         style: ZyraText.button(size: inCard ? 13 : 14),
       ),
@@ -606,8 +683,10 @@ class _SectionLabel extends StatelessWidget {
   final String text;
 
   @override
-  Widget build(BuildContext context) =>
-      Text(text, style: ZyraText.chapterLabel(color: ZyraColors.secondaryText));
+  Widget build(BuildContext context) => ZyraAppText(
+    text,
+    style: ZyraText.chapterLabel(color: ZyraColors.secondaryText),
+  );
 }
 
 TextStyle _secondary(double size, {double height = 1.5}) => ZyraText.body(
@@ -616,16 +695,18 @@ TextStyle _secondary(double size, {double height = 1.5}) => ZyraText.body(
 ).copyWith(height: height);
 
 class _Caption extends StatelessWidget {
-  const _Caption(this.text);
+  const _Caption(this.text, {this.arguments = const {}});
 
   final String text;
+  final Map<String, String> arguments;
 
   @override
   Widget build(BuildContext context) => Padding(
     padding: const EdgeInsets.fromLTRB(2, 4, 2, 0),
     // These captions can sit under the floating card’s shadow.
-    child: Text(
+    child: ZyraAppText(
       text,
+      arguments: arguments,
       style: _secondary(13).copyWith(color: ZyraColors.strongSecondaryText),
     ),
   );
@@ -640,6 +721,6 @@ class _Intro extends StatelessWidget {
   @override
   Widget build(BuildContext context) => Padding(
     padding: EdgeInsets.fromLTRB(2, 4, 2, bottom),
-    child: Text(text, style: _secondary(14)),
+    child: ZyraAppText(text, style: _secondary(14)),
   );
 }

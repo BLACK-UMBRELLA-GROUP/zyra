@@ -1,3 +1,6 @@
+import 'zyra_language_routes.dart';
+import 'zyra_app_copy.dart';
+import 'zyra_planned_copy_keys.dart';
 import '../theme/zyra_button_style.dart';
 import '../widgets/zyra_developer_title.dart';
 import '../widgets/zyra_floating_surface.dart';
@@ -894,7 +897,9 @@ class _CompatibilityEditorScreenState extends State<CompatibilityEditorScreen> {
     }
     ScaffoldMessenger.of(context).showSnackBar(
       const SnackBar(
-        content: Text('Your changes could not be saved. Please try again.'),
+        content: ZyraAppText(
+          'Your changes could not be saved. Please try again.',
+        ),
       ),
     );
   }
@@ -930,9 +935,9 @@ class _CompatibilityEditorScreenState extends State<CompatibilityEditorScreen> {
             0,
           ),
           child: Align(
-            alignment: Alignment.centerLeft,
+            alignment: AlignmentDirectional.centerStart,
             child: ZyraDeveloperTitle(
-              child: Text(kind.label, style: ZyraText.heading(size: 28)),
+              child: ZyraAppText(kind.label, style: ZyraText.heading(size: 28)),
             ),
           ),
         ),
@@ -944,8 +949,8 @@ class _CompatibilityEditorScreenState extends State<CompatibilityEditorScreen> {
           12,
         ),
         child: Align(
-          alignment: Alignment.centerLeft,
-          child: Text(
+          alignment: AlignmentDirectional.centerStart,
+          child: ZyraAppText(
             kind.description,
             style: ZyraText.subtext(size: 13, color: ZyraColors.ink(0.56)),
           ),
@@ -1019,7 +1024,7 @@ class _CompatibilityEditorScreenState extends State<CompatibilityEditorScreen> {
                           height: 18,
                           child: CircularProgressIndicator(strokeWidth: 1.5),
                         )
-                      : const Text('Save changes'),
+                      : const ZyraAppText(ZyraPlannedCopy.kdd0ae7a5cbcf),
                 ),
               ),
             ),
@@ -1254,7 +1259,8 @@ class _PreferenceGroupsState extends State<_PreferenceGroups> {
   Future<void> _openCategory(OnboardingCategory category) async {
     if (!_editorCurrent(context, widget.owner)) return;
     await Navigator.of(context).push<void>(
-      MaterialPageRoute(
+      zyraLanguageMaterialRoute(
+        sourceContext: context,
         builder: (_) => _PreferenceCategoryEditor(
           category: category,
           draft: widget.draft,
@@ -1329,6 +1335,8 @@ class _PreferenceGroupsState extends State<_PreferenceGroups> {
                 _PreferenceRow(
                   key: ValueKey('edit-preferences-${category.id}'),
                   label: category.name,
+                  labelCopy: ZyraSourceCopy(category.name),
+                  valueCopy: _preferenceCategoryCountCopy(draft, category),
                   value: _preferenceCategoryStatus(
                     draft,
                     category,
@@ -1355,7 +1363,8 @@ class _PreferenceGroupsState extends State<_PreferenceGroups> {
               onTap: () async {
                 if (!_editorCurrent(context, widget.owner)) return;
                 await Navigator.of(context).push<void>(
-                  MaterialPageRoute(
+                  zyraLanguageMaterialRoute(
+                    sourceContext: context,
                     builder: (_) => _PreferenceCategoryEditor(
                       category: category,
                       draft: draft,
@@ -1408,6 +1417,21 @@ class _PreferenceCategoryEditorState extends State<_PreferenceCategoryEditor> {
             _PreferenceRow(
               key: ValueKey('edit-lights-${question.responseKey}'),
               label: question.prompt,
+              labelCopy: ZyraSourceCopy(question.prompt),
+              valueCopy: () {
+                final values = setup
+                    ? widget.quickCheck!.setup!.valuesFor(question)
+                    : widget.draft.valuesFor(question);
+                return values.isEmpty
+                    ? const ZyraSourceCopy('Not set')
+                    : ZyraSourceCopy.capture(
+                        '{0} of {1}',
+                        arguments: {
+                          '0': values.length,
+                          '1': question.options.length,
+                        },
+                      );
+              }(),
               value: () {
                 final values = setup
                     ? widget.quickCheck!.setup!.valuesFor(question)
@@ -1435,7 +1459,7 @@ class _PreferenceCategoryEditorState extends State<_PreferenceCategoryEditor> {
 
   Widget _plannedLabel(String text) => Padding(
     padding: const EdgeInsets.fromLTRB(2, 2, 2, 8),
-    child: Text(text, style: ZyraText.label()),
+    child: ZyraAppText(text, style: ZyraText.label()),
   );
 
   @override
@@ -1462,7 +1486,7 @@ class _PreferenceCategoryEditorState extends State<_PreferenceCategoryEditor> {
               Semantics(
                 header: true,
                 child: ZyraDeveloperTitle(
-                  child: Text(
+                  child: ZyraAppText(
                     widget.category.name,
                     style: ZyraText.heading(size: 28),
                   ),
@@ -1499,7 +1523,7 @@ class _PreferenceCategoryEditorState extends State<_PreferenceCategoryEditor> {
               child: Semantics(
                 header: true,
                 child: ZyraDeveloperTitle(
-                  child: Text(
+                  child: ZyraAppText(
                     widget.category.name,
                     style: ZyraText.heading(size: 28),
                   ),
@@ -1548,7 +1572,7 @@ class _PreferenceCategoryEditorState extends State<_PreferenceCategoryEditor> {
             children: [
               Padding(
                 padding: EdgeInsets.fromLTRB(2, isSetup ? 2 : 14, 2, 8),
-                child: Text(
+                child: ZyraAppText(
                   isSetup ? 'FROM YOUR PROFILE SET-UP' : 'PARTNER PREFERENCES',
                   style: ZyraText.label(),
                 ),
@@ -1572,7 +1596,8 @@ Future<void> _openPreferenceQuestion(
 }) async {
   if (!_editorCurrent(context, owner)) return;
   final result = await Navigator.of(context).push<_PreferenceEditResult>(
-    MaterialPageRoute(
+    zyraLanguageMaterialRoute(
+      sourceContext: context,
       builder: (_) => _PreferenceQuestionEditor(
         question: question,
         draft: draft,
@@ -1684,7 +1709,12 @@ class _PreferenceQuestionEditorState extends State<_PreferenceQuestionEditor> {
       return true;
     } catch (_) {
       if (mounted && _editorCurrent(context, widget.owner)) {
-        _message('Your changes could not be saved. Please try again.');
+        _message(
+          'Your changes could not be saved. Please try again.',
+          copy: const ZyraSourceCopy(
+            'Your changes could not be saved. Please try again.',
+          ),
+        );
       }
       return false;
     } finally {
@@ -1692,14 +1722,14 @@ class _PreferenceQuestionEditorState extends State<_PreferenceQuestionEditor> {
     }
   }
 
-  void _message(String text, {bool confirmed = false}) {
+  void _message(String text, {bool confirmed = false, ZyraSourceCopy? copy}) {
     if (confirmed) {
-      showZyraPreferenceToast(context, text);
+      showZyraPreferenceToast(context, copy?.display(context) ?? text);
       return;
     }
     ScaffoldMessenger.of(context)
       ..hideCurrentSnackBar()
-      ..showSnackBar(SnackBar(content: Text(text)));
+      ..showSnackBar(SnackBar(content: Text(copy?.display(context) ?? text)));
   }
 
   @override
@@ -1728,17 +1758,40 @@ class _PreferenceQuestionEditorState extends State<_PreferenceQuestionEditor> {
             Semantics(
               header: true,
               child: ZyraDeveloperTitle(
-                child: Text(
-                  'Partner preference',
+                child: ZyraAppText(
+                  ZyraPlannedCopy.k2a3851bb1170,
                   style: ZyraText.heading(size: 28),
                 ),
               ),
             ),
             const SizedBox(height: 16),
           ],
-          Text(widget.question.prompt, style: ZyraText.smallTitle()),
+          Text(
+            (widget.owner?.preview == true
+                ? zyraAppCopy(context, widget.question.prompt)
+                : widget.question.prompt),
+            style: (widget.owner?.preview == true
+                ? zyraAppReadingStyle(
+                    context,
+                    (ZyraText.smallTitle()),
+                    text: ((widget.owner?.preview == true
+                        ? zyraAppCopy(context, widget.question.prompt)
+                        : widget.question.prompt)),
+                  )
+                : (ZyraText.smallTitle())),
+          ),
           const SizedBox(height: 20),
           TrafficLightQuestionScreen(
+            copyText: widget.owner?.preview == true
+                ? (context, source, arguments) => zyraAppCopy(
+                    context,
+                    source,
+                    arguments: arguments.map(
+                      (name, value) =>
+                          MapEntry(name, zyraAppArgument(context, value)),
+                    ),
+                  )
+                : null,
             key: ValueKey('edit-preference-${widget.question.responseKey}'),
             yourAnswer: '',
             yourAnswers: _asStringSet(
@@ -1976,8 +2029,11 @@ class _PreferenceRow extends StatelessWidget {
     required this.label,
     required this.value,
     required this.onTap,
+    this.labelCopy,
+    this.valueCopy,
   });
   final String label, value;
+  final ZyraSourceCopy? labelCopy, valueCopy;
   final VoidCallback onTap;
 
   @override
@@ -1995,14 +2051,17 @@ class _PreferenceRow extends StatelessWidget {
                   crossAxisAlignment: CrossAxisAlignment.stretch,
                   children: [
                     Text(
-                      label,
+                      labelCopy?.display(context) ?? label,
                       style: ZyraText.mainText().copyWith(height: 1.35),
                     ),
                     const SizedBox(height: 4),
                     Row(
                       mainAxisAlignment: MainAxisAlignment.end,
                       children: [
-                        Text(value, style: ZyraText.helper()),
+                        Text(
+                          valueCopy?.display(context) ?? value,
+                          style: ZyraText.helper(),
+                        ),
                         const SizedBox(width: 10),
                         Icon(
                           Icons.chevron_right,
@@ -2017,7 +2076,7 @@ class _PreferenceRow extends StatelessWidget {
                   children: [
                     Expanded(
                       child: Text(
-                        label,
+                        labelCopy?.display(context) ?? label,
                         style: ZyraText.mainText().copyWith(height: 1.35),
                       ),
                     ),
@@ -2025,8 +2084,8 @@ class _PreferenceRow extends StatelessWidget {
                     ConstrainedBox(
                       constraints: BoxConstraints(maxWidth: box.maxWidth * .4),
                       child: Text(
-                        value,
-                        textAlign: TextAlign.right,
+                        valueCopy?.display(context) ?? value,
+                        textAlign: TextAlign.end,
                         style: ZyraText.helper(),
                       ),
                     ),
@@ -2069,7 +2128,7 @@ class _QuickCheckCard extends StatelessWidget {
     child: Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        Text('QUICK CHECK', style: ZyraText.label()),
+        ZyraAppText('QUICK CHECK', style: ZyraText.label()),
         const SizedBox(height: 6),
         Text(
           '$count ${count == 1 ? 'answer' : 'answers'} to check',
@@ -2078,20 +2137,18 @@ class _QuickCheckCard extends StatelessWidget {
         if (!hasMissing) ...[
           const SizedBox(height: 4),
           Text.rich(
-            TextSpan(
-              children: [
-                const TextSpan(text: 'The amber light now means '),
-                TextSpan(
-                  text: '“Open to this”',
+            zyraAppRichCopy(
+              context,
+              'The amber light now means {meaning}. Tap a light again on each one, even if it stays amber, so it counts.',
+              highlighted: {
+                'meaning': ZyraRichCopyPart(
+                  '“Open to this”',
                   style: ZyraText.subtext(
                     size: 13,
                   ).copyWith(fontWeight: FontWeight.w500),
                 ),
-                const TextSpan(
-                  text:
-                      '. Tap a light again on each one, even if it stays amber, so it counts.',
-                ),
-              ],
+              },
+              style: ZyraText.subtext(size: 13),
             ),
             style: ZyraText.subtext(size: 13),
           ),
@@ -2108,7 +2165,7 @@ class _QuickCheckCard extends StatelessWidget {
               foregroundColor: ZyraColors.espresso,
             ),
           ),
-          child: const Text('Check now'),
+          child: const ZyraAppText('Check now'),
         ),
       ],
     ),
@@ -2167,7 +2224,7 @@ class _LightMeaning extends StatelessWidget {
         decoration: BoxDecoration(color: color, shape: BoxShape.circle),
       ),
       const SizedBox(height: 6),
-      Text(label, style: ZyraText.detail()),
+      ZyraAppText(label, style: ZyraText.detail()),
     ],
   );
 }
@@ -2413,7 +2470,10 @@ class _EditorScaffold extends StatelessWidget {
                       Padding(
                         padding: const EdgeInsets.fromLTRB(20, 16, 20, 16),
                         child: ZyraDeveloperTitle(
-                          child: Text(title, style: ZyraText.heading(size: 28)),
+                          child: ZyraAppText(
+                            title,
+                            style: ZyraText.heading(size: 28),
+                          ),
                         ),
                       ),
                     Expanded(child: content),
@@ -2470,8 +2530,8 @@ class _BottomSave extends StatelessWidget {
               context,
               enabled ? onPressed : null,
             ),
-            child: Text(
-              'Use this answer',
+            child: ZyraAppText(
+              ZyraPlannedCopy.kba0b0418e3c3,
               style: ZyraText.button(size: 14, color: ZyraColors.espresso),
             ),
           ),
@@ -2514,6 +2574,25 @@ Set<String> _asStringSet(dynamic value) {
   if (value is List) return value.map((item) => item.toString()).toSet();
   if (value == null) return const {};
   return {value.toString()};
+}
+
+ZyraSourceCopy _preferenceCategoryCountCopy(
+  ZyraCompatibilityDraft draft,
+  OnboardingCategory category,
+) {
+  final questions = draft.preferenceQuestions(category);
+  final total = questions.fold<int>(
+    0,
+    (count, question) => count + question.options.length,
+  );
+  final answered = questions.fold<int>(
+    0,
+    (count, question) => count + draft.valuesFor(question).length,
+  );
+  return ZyraSourceCopy.capture(
+    '{0} of {1}',
+    arguments: {'0': answered, '1': total},
+  );
 }
 
 String _preferenceCategoryStatus(

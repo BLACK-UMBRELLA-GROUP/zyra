@@ -1,3 +1,5 @@
+import 'zyra_app_copy.dart';
+import 'zyra_planned_copy_keys.dart';
 import '../theme/zyra_button_style.dart';
 import 'package:flutter/material.dart';
 
@@ -9,6 +11,72 @@ import '../widgets/zyra_confirm_sheet.dart';
 import '../widgets/zyra_developer_title.dart';
 import '../widgets/zyra_floating_surface.dart';
 import '../widgets/zyra_tap_feedback.dart';
+
+/// Copy metadata accompanies the original gift record. It does not infer a
+/// gift kind from title/detail strings or grant a gift or entitlement.
+@immutable
+class ZyraEidGiftCopy {
+  const ZyraEidGiftCopy({required this.title, required this.detail});
+  static ZyraEidGiftCopy? fromInputs({
+    required ZyraPreviewEid eid,
+    required bool guardian,
+    required bool one,
+    required bool paid,
+  }) {
+    if (eid == ZyraPreviewEid.none || (one && !paid)) return null;
+    if (!one) {
+      return guardian
+          ? const ZyraEidGiftCopy(
+              title: ZyraSourceCopy(
+                '{0} days of Guardian One',
+                arguments: {'0': 3},
+              ),
+              detail: ZyraSourceCopy(
+                'For {0} days from Eid day you can chat in your Seekers’ Journeys and write in the Guardian Circle. It stops by itself — nothing to pay.',
+                arguments: {'0': 3},
+              ),
+            )
+          : const ZyraEidGiftCopy(
+              title: ZyraSourceCopy(
+                '{0} Compatibility Unlock',
+                arguments: {'0': 1},
+              ),
+              detail: ZyraSourceCopy(
+                'A small Eid gift. Use it on your Journey — see how you match on one topic.',
+              ),
+            );
+    }
+    if (!guardian && eid == ZyraPreviewEid.fitr) {
+      return const ZyraEidGiftCopy(
+        title: ZyraSourceCopy('{0} Compatibility Unlocks', arguments: {'0': 3}),
+        detail: ZyraSourceCopy(
+          'Added to your account. Use them on any Journey, any time.',
+        ),
+      );
+    }
+    final pence = guardian
+        ? ZyraMembershipCatalog.guardianOneMonthlyPence
+        : ZyraMembershipCatalog.seekerOneMonthlyPence;
+    return ZyraEidGiftCopy(
+      title: const ZyraSourceCopy(
+        '{0}% off your next month',
+        arguments: {'0': 25},
+      ),
+      detail: ZyraSourceCopy(
+        'Your next {0} payment is £{1} instead of £{2}. Nothing to do — it applies by itself.',
+        arguments: {
+          '0': guardian
+              ? const ZyraSourceCopy('Guardian One')
+              : const ZyraSourceCopy('Seeker One'),
+          '1': ZyraPoundsArgument(pence * 3 ~/ 4),
+          '2': ZyraPoundsArgument(pence),
+        },
+      ),
+    );
+  }
+
+  final ZyraSourceCopy title, detail;
+}
 
 class ZyraPauseBeforeDeleteCard extends StatelessWidget {
   const ZyraPauseBeforeDeleteCard({super.key, required this.onPause});
@@ -37,15 +105,27 @@ class ZyraPauseBeforeDeleteCard extends StatelessWidget {
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                Text('Need a break instead?', style: ZyraText.smallTitle()),
+                ZyraAppText(
+                  ZyraPlannedCopy.kc9a834c47323,
+                  style: ZyraText.smallTitle(),
+                ),
                 const SizedBox(height: 5),
                 _copy(
-                  'Pause My Profile hides you and keeps everything as it is. Come back whenever you’re ready.',
+                  const ZyraSourceCopy(
+                    'Pause My Profile hides you and keeps everything as it is. Come back whenever you’re ready.',
+                  ),
                   13,
                 ),
                 const SizedBox(height: 7),
                 _copy(
-                  'If you delete and come back later, you start again: a new identity check, and the ${ZyraMembershipCatalog.pounds(ZyraMembershipCatalog.basicJoiningPence)} joining fee if you choose Seeker Basic.',
+                  const ZyraSourceCopy(
+                    'If you delete and come back later, you start again: a new identity check, and the £{0} joining fee if you choose Seeker Basic.',
+                    arguments: {
+                      '0': ZyraPoundsArgument(
+                        ZyraMembershipCatalog.basicJoiningPence,
+                      ),
+                    },
+                  ),
                   13,
                 ),
                 const SizedBox(height: 10),
@@ -63,7 +143,7 @@ class ZyraPauseBeforeDeleteCard extends StatelessWidget {
                     apply: false,
                   ),
                   onPressed: ZyraTapFeedback.onTap(context, onPause),
-                  child: const Text('Pause my profile'),
+                  child: const ZyraAppText(ZyraPlannedCopy.kc1efb59d44cf),
                 ),
               ],
             ),
@@ -103,16 +183,44 @@ class ZyraRetentionPreviewSheet extends StatelessWidget {
               const _GiftSymbol(size: 55),
               const SizedBox(height: 13),
               Text(
-                offer.title,
+                (offer.growth
+                        ? ZyraSourceCopy(
+                            'Half price for {0} months?',
+                            arguments: {'0': offer.mode.discountMonths},
+                          )
+                        : const ZyraSourceCopy('Stay for half price?'))
+                    .display(context),
                 textAlign: TextAlign.center,
-                style: ZyraText.smallTitle(),
+                style: zyraAppReadingStyle(
+                  context,
+                  ZyraText.smallTitle(),
+                  text:
+                      (offer.growth
+                              ? ZyraSourceCopy(
+                                  'Half price for {0} months?',
+                                  arguments: {'0': offer.mode.discountMonths},
+                                )
+                              : const ZyraSourceCopy('Stay for half price?'))
+                          .display(context),
+                ),
               ),
               const SizedBox(height: 6),
               Center(
                 child: SizedBox(
                   width: 300,
                   child: _copy(
-                    '${offer.amountLine} ${offer.afterLine}',
+                    ZyraSourceCopy(
+                      offer.growth
+                          ? '£{0} a month for the next {1} months. After that it’s £{2} a month, as now.'
+                          : 'Your next month is £{0} instead of £{1}. After that it’s £{2} a month, as now.',
+                      arguments: {
+                        '0': ZyraPoundsArgument(offer.fullPrice ~/ 2),
+                        '1': offer.growth
+                            ? offer.mode.discountMonths
+                            : ZyraPoundsArgument(offer.fullPrice),
+                        '2': ZyraPoundsArgument(offer.fullPrice),
+                      },
+                    ),
                     13,
                     center: true,
                   ),
@@ -123,14 +231,25 @@ class ZyraRetentionPreviewSheet extends StatelessWidget {
                 child: SizedBox(
                   width: 300,
                   child: _copy(
-                    'A thank-you for being with us. Offered ${offer.timing}. Charged to your Apple ID; cancel any time in App Store.',
+                    ZyraSourceCopy(
+                      offer.growth
+                          ? 'A thank-you for being with us. Offered once every {0} months. Charged to your Apple ID; cancel any time in App Store.'
+                          : 'A thank-you for being with us. Offered once a year. Charged to your Apple ID; cancel any time in App Store.',
+                      arguments: {if (offer.growth) '0': offer.mode.waitMonths},
+                    ),
                     12,
                     center: true,
                   ),
                 ),
               ),
               const SizedBox(height: 16),
-              _GoldAction(label: offer.stayLabel, onPressed: onStay),
+              _GoldAction(
+                label: ZyraSourceCopy(
+                  offer.growth ? 'Stay for £{0} a month' : 'Stay for £{0}',
+                  arguments: {'0': ZyraPoundsArgument(offer.fullPrice ~/ 2)},
+                ),
+                onPressed: onStay,
+              ),
               const SizedBox(height: 8),
               TextButton(
                 key: const ValueKey('retention_offer_continue'),
@@ -145,7 +264,7 @@ class ZyraRetentionPreviewSheet extends StatelessWidget {
                   textStyle: ZyraText.button(size: 13),
                 ),
                 onPressed: ZyraTapFeedback.onTap(context, onContinue),
-                child: const Text('Continue to cancel'),
+                child: const ZyraAppText(ZyraPlannedCopy.kec1c08b54f56),
               ),
             ],
           ),
@@ -160,23 +279,29 @@ class ZyraEidGiftPreviewPage extends StatelessWidget {
     super.key,
     required this.firstName,
     required this.gift,
+    this.copy,
     required this.onThanks,
   });
 
   final String firstName;
   final ZyraEidGiftPreview gift;
+  final ZyraEidGiftCopy? copy;
   final VoidCallback onThanks;
 
   @override
   Widget build(BuildContext context) => _OfferPage(
     title: 'Eid Mubarak',
     center: true,
-    footer: _GoldAction(label: 'Thank you', onPressed: onThanks),
+    footer: _GoldAction(
+      label: const ZyraSourceCopy('Thank you'),
+      onPressed: onThanks,
+    ),
     children: [
       const _GiftSymbol(size: 84),
       const SizedBox(height: 18),
-      Text(
-        'Eid Mubarak, $firstName',
+      ZyraAppText(
+        ZyraPlannedCopy.k33ab82ec7c38,
+        arguments: {"0": zyraAppArgument(context, firstName)},
         textAlign: TextAlign.center,
         style: ZyraText.bigLine(),
       ),
@@ -184,7 +309,9 @@ class ZyraEidGiftPreviewPage extends StatelessWidget {
       Padding(
         padding: const EdgeInsets.symmetric(horizontal: 25),
         child: _copy(
-          'Thank you for being part of ZYRA. May Allah accept from you and your family.',
+          const ZyraSourceCopy(
+            'Thank you for being part of ZYRA. May Allah accept from you and your family.',
+          ),
           13,
           center: true,
         ),
@@ -195,15 +322,35 @@ class ZyraEidGiftPreviewPage extends StatelessWidget {
           padding: const EdgeInsets.all(18),
           child: Column(
             children: [
-              Text('YOUR EID GIFT', style: ZyraText.label()),
-              const SizedBox(height: 8),
-              Text(
-                gift.title,
-                textAlign: TextAlign.center,
-                style: ZyraText.smallTitle(),
+              ZyraAppText(
+                ZyraPlannedCopy.kedbcd83ba84d,
+                style: ZyraText.label(),
               ),
               const SizedBox(height: 8),
-              _copy(gift.detail, 13, center: true),
+              Text(
+                copy?.title.display(context) ?? gift.title,
+                textAlign: TextAlign.center,
+                style: zyraAppReadingStyle(
+                  context,
+                  ZyraText.smallTitle(),
+                  text: copy?.title.display(context) ?? gift.title,
+                ),
+              ),
+              const SizedBox(height: 8),
+              copy == null
+                  ? Text(
+                      gift.detail,
+                      textAlign: TextAlign.center,
+                      style: zyraAppReadingStyle(
+                        context,
+                        ZyraText.body(
+                          size: 13,
+                          color: ZyraColors.secondaryText,
+                        ),
+                        text: gift.detail,
+                      ),
+                    )
+                  : _copy(copy!.detail, 13, center: true),
             ],
           ),
         ),
@@ -260,21 +407,24 @@ class _ZyraRamadanDrawPreviewPageState
                 ),
                 const SizedBox(width: 12),
                 Expanded(
-                  child: Text(
-                    'You’re in. We’ll tell you on Eid al-Fitr if you’ve won. Ramadan Mubarak.',
+                  child: ZyraAppText(
+                    "You’re in. We’ll tell you on Eid al-Fitr if you’ve won. Ramadan Mubarak.",
                     style: ZyraText.mainText(),
                   ),
                 ),
               ],
             ),
           )
-        : _GoldAction(label: 'Enter the draw', onPressed: widget.onEnter),
+        : _GoldAction(
+            label: const ZyraSourceCopy('Enter the draw'),
+            onPressed: widget.onEnter,
+          ),
     children: [
       const SizedBox(height: 12),
       const _GiftSymbol(size: 76),
       const SizedBox(height: 14),
-      Text(
-        'Ramadan Mubarak',
+      ZyraAppText(
+        ZyraPlannedCopy.k820a561c3714,
         textAlign: TextAlign.center,
         style: ZyraText.bigLine(),
       ),
@@ -282,14 +432,17 @@ class _ZyraRamadanDrawPreviewPageState
       Padding(
         padding: const EdgeInsets.symmetric(horizontal: 26),
         child: _copy(
-          'Enter once for a chance to win 6 months of ZYRA One. Free to enter — no payment and nothing to buy.',
+          const ZyraSourceCopy(
+            'Enter once for a chance to win {0} months of ZYRA One. Free to enter — no payment and nothing to buy.',
+            arguments: {'0': 6},
+          ),
           13,
           center: true,
         ),
       ),
       const SizedBox(height: 30),
-      Text(
-        'HOW IT WORKS',
+      ZyraAppText(
+        ZyraPlannedCopy.k6a4cc4c27d2f,
         style: ZyraText.chapterLabel(color: ZyraColors.secondaryText),
       ),
       const SizedBox(height: 10),
@@ -300,20 +453,29 @@ class _ZyraRamadanDrawPreviewPageState
             children: [
               _drawStep(
                 Icons.touch_app_outlined,
-                'Tap Enter once',
-                'One entry per person. Any member can enter.',
+                const ZyraSourceCopy('Tap Enter once'),
+                const ZyraSourceCopy(
+                  'One entry per person. Any member can enter.',
+                ),
               ),
               const Divider(height: 1, color: ZyraColors.divider),
               _drawStep(
                 Icons.event_outlined,
-                'Winners chosen after Ramadan',
-                'At random, and told in the app on Eid al-Fitr.',
+                const ZyraSourceCopy('Winners chosen after Ramadan'),
+                const ZyraSourceCopy(
+                  'At random, and told in the app on Eid al-Fitr.',
+                ),
               ),
               const Divider(height: 1, color: ZyraColors.divider),
               _drawStep(
                 Icons.verified_user_outlined,
-                'Win 6 months of ZYRA One',
-                'Seeker One or Guardian One. It doesn’t renew by itself.',
+                const ZyraSourceCopy(
+                  'Win {0} months of ZYRA One',
+                  arguments: {'0': 6},
+                ),
+                const ZyraSourceCopy(
+                  'Seeker One or Guardian One. It doesn’t renew by itself.',
+                ),
               ),
             ],
           ),
@@ -328,20 +490,32 @@ class _ZyraRamadanDrawPreviewPageState
         ),
         child: Row(
           children: [
-            Expanded(child: Text('Official rules', style: ZyraText.mainText())),
-            _copy(_rulesOpen ? 'Hide' : 'Read', 13),
+            Expanded(
+              child: ZyraAppText(
+                ZyraPlannedCopy.k773d6dee2ace,
+                style: ZyraText.mainText(),
+              ),
+            ),
+            _copy(ZyraSourceCopy(_rulesOpen ? 'Hide' : 'Read'), 13),
           ],
         ),
       ),
       if (_rulesOpen)
         _copy(
-          'ZYRA (Black Umbrella Group) runs this draw. Free to enter, one entry per person, open to members aged 18 and over. Winners are chosen at random after Ramadan and must have a verified ZYRA account to claim. The prize is 6 months of Seeker One or Guardian One, with no renewal charge. Apple is not a sponsor of this draw and is not involved in it in any way.',
+          const ZyraSourceCopy(
+            'ZYRA (Black Umbrella Group) runs this draw. Free to enter, one entry per person, open to members aged {0} and over. Winners are chosen at random after Ramadan and must have a verified ZYRA account to claim. The prize is {1} months of Seeker One or Guardian One, with no renewal charge. Apple is not a sponsor of this draw and is not involved in it in any way.',
+            arguments: {'0': 18, '1': 6},
+          ),
           14,
         ),
     ],
   );
 
-  Widget _drawStep(IconData icon, String title, String detail) => Padding(
+  Widget _drawStep(
+    IconData icon,
+    ZyraSourceCopy title,
+    ZyraSourceCopy detail,
+  ) => Padding(
     padding: const EdgeInsets.symmetric(vertical: 12),
     child: Row(
       crossAxisAlignment: CrossAxisAlignment.start,
@@ -352,7 +526,14 @@ class _ZyraRamadanDrawPreviewPageState
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              Text(title, style: ZyraText.mainText()),
+              Text(
+                title.display(context),
+                style: zyraAppReadingStyle(
+                  context,
+                  ZyraText.mainText(),
+                  text: title.display(context),
+                ),
+              ),
               const SizedBox(height: 3),
               _copy(detail, 13),
             ],
@@ -404,7 +585,9 @@ class _OfferPage extends StatelessWidget {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
-            ZyraDeveloperTitle(child: Text(title, style: ZyraText.pageTitle())),
+            ZyraDeveloperTitle(
+              child: ZyraAppText(title, style: ZyraText.pageTitle()),
+            ),
             const SizedBox(height: 15),
             Expanded(
               child: LayoutBuilder(
@@ -443,7 +626,7 @@ class _OfferPage extends StatelessWidget {
 class _GoldAction extends StatelessWidget {
   const _GoldAction({required this.label, required this.onPressed});
 
-  final String label;
+  final ZyraSourceCopy label;
   final VoidCallback onPressed;
 
   @override
@@ -463,7 +646,15 @@ class _GoldAction extends StatelessWidget {
         ),
       ),
       onPressed: ZyraTapFeedback.onTap(context, onPressed),
-      child: Text(label, textAlign: TextAlign.center),
+      child: Text(
+        label.display(context),
+        textAlign: TextAlign.center,
+        style: zyraAppReadingStyle(
+          context,
+          const TextStyle(),
+          text: label.display(context),
+        ),
+      ),
     ),
   );
 }
@@ -488,8 +679,18 @@ class _GiftSymbol extends StatelessWidget {
   );
 }
 
-Widget _copy(String text, double size, {bool center = false}) => Text(
-  text,
-  textAlign: center ? TextAlign.center : TextAlign.start,
-  style: ZyraText.body(size: size, color: ZyraColors.secondaryText),
-);
+Widget _copy(ZyraSourceCopy copy, double size, {bool center = false}) =>
+    Builder(
+      builder: (context) {
+        final text = copy.display(context);
+        return Text(
+          text,
+          textAlign: center ? TextAlign.center : TextAlign.start,
+          style: zyraAppReadingStyle(
+            context,
+            ZyraText.body(size: size, color: ZyraColors.secondaryText),
+            text: text,
+          ),
+        );
+      },
+    );

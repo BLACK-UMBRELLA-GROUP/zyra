@@ -1,3 +1,5 @@
+import '../dev/zyra_app_copy.dart';
+import '../dev/zyra_planned_copy_keys.dart';
 // Shared error / empty / disabled-state widgets — implements APP/UX
 // Writing/ERROR_AND_EMPTY_STATE_STANDARD_CURRENT_VERSION_V1.md (DR-ZYRA-080).
 // Every screen should use these rather than one-off Text() error strings,
@@ -17,7 +19,14 @@ import '../dev/zyra_one_journey_monogram_presentation.dart';
 /// Sits directly under a form field — no icon, no modal, low emphasis.
 class ZyraFieldError extends StatelessWidget {
   final String? message;
-  const ZyraFieldError(this.message, {super.key});
+  final bool sourceCopy;
+  final Map<String, String> messageArguments;
+  const ZyraFieldError(
+    this.message, {
+    super.key,
+    this.sourceCopy = false,
+    this.messageArguments = const {},
+  });
 
   @override
   Widget build(BuildContext context) {
@@ -25,8 +34,16 @@ class ZyraFieldError extends StatelessWidget {
     return Padding(
       padding: const EdgeInsets.only(top: 6, left: 4),
       child: Text(
-        message!,
-        style: ZyraText.subtext(size: 12, color: ZyraColors.destructive),
+        sourceCopy
+            ? zyraAppCopy(context, message!, arguments: messageArguments)
+            : message!,
+        style: zyraAppReadingStyle(
+          context,
+          (ZyraText.subtext(size: 12, color: ZyraColors.destructive)),
+          text: (sourceCopy
+              ? zyraAppCopy(context, message!, arguments: messageArguments)
+              : message!),
+        ),
       ),
     );
   }
@@ -40,6 +57,8 @@ class ZyraErrorBanner extends StatelessWidget {
   final String? referenceCode;
   final VoidCallback? onRetry;
   final VoidCallback? onDismiss;
+  final bool sourceCopy;
+  final Map<String, String> messageArguments;
 
   const ZyraErrorBanner({
     super.key,
@@ -47,10 +66,15 @@ class ZyraErrorBanner extends StatelessWidget {
     this.referenceCode,
     this.onRetry,
     this.onDismiss,
+    this.sourceCopy = false,
+    this.messageArguments = const {},
   });
 
   @override
   Widget build(BuildContext context) {
+    final displayMessage = sourceCopy && message.isNotEmpty
+        ? zyraAppCopy(context, message, arguments: messageArguments)
+        : message;
     return ClipRRect(
       borderRadius: BorderRadius.circular(ZyraCardMetrics.floatingRadius),
       child: BackdropFilter(
@@ -71,15 +95,30 @@ class ZyraErrorBanner extends StatelessWidget {
               Expanded(
                 flex: 3,
                 child: referenceCode == null
-                    ? Text(message, style: ZyraText.mainText())
+                    ? Text(
+                        displayMessage,
+                        style: zyraAppReadingStyle(
+                          context,
+                          (ZyraText.mainText()),
+                          text: (displayMessage),
+                        ),
+                      )
                     : Column(
                         mainAxisSize: MainAxisSize.min,
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
-                          Text(message, style: ZyraText.mainText()),
+                          Text(
+                            displayMessage,
+                            style: zyraAppReadingStyle(
+                              context,
+                              (ZyraText.mainText()),
+                              text: (displayMessage),
+                            ),
+                          ),
                           const SizedBox(height: 4),
                           ZyraReferenceLabel(
                             prefix: 'Reference:',
+                            sourceCopy: sourceCopy,
                             code: referenceCode!,
                             style: ZyraText.helper(),
                           ),
@@ -94,8 +133,8 @@ class ZyraErrorBanner extends StatelessWidget {
                     style: TextButton.styleFrom(
                       padding: const EdgeInsets.symmetric(horizontal: 8),
                     ),
-                    child: Text(
-                      'Try again',
+                    child: ZyraAppText(
+                      ZyraPlannedCopy.kd8b8392e2c54,
                       style: ZyraText.body(
                         size: 13,
                       ).copyWith(fontWeight: FontWeight.w500),
@@ -139,6 +178,8 @@ class ZyraEmptyState extends StatelessWidget {
   final Key? titleKey;
   final Key? ctaKey;
   final bool Function()? canAct;
+  final bool sourceCopy;
+  final Map<String, String> titleArguments, messageArguments, ctaArguments;
 
   const ZyraEmptyState({
     super.key,
@@ -151,14 +192,26 @@ class ZyraEmptyState extends StatelessWidget {
     this.titleKey,
     this.ctaKey,
     this.canAct,
+    this.sourceCopy = false,
+    this.titleArguments = const {},
+    this.messageArguments = const {},
+    this.ctaArguments = const {},
   });
 
   Widget _heading(BuildContext context) => LayoutBuilder(
     builder: (context, constraints) {
-      final style = ZyraText.bigLine().copyWith(height: 1.2);
+      final displayTitle = sourceCopy && title!.isNotEmpty
+          ? zyraAppCopy(context, title!, arguments: titleArguments)
+          : title!;
+      final originalStyle = ZyraText.bigLine().copyWith(height: 1.2);
+      final style = zyraAppReadingStyle(
+        context,
+        originalStyle,
+        text: displayTitle,
+      );
       final scaler = MediaQuery.textScalerOf(context);
       var widest = 0.0;
-      for (final word in title!.split(RegExp(r'\s+'))) {
+      for (final word in displayTitle.split(RegExp(r'\s+'))) {
         final painter = TextPainter(
           text: TextSpan(
             text: word,
@@ -171,7 +224,7 @@ class ZyraEmptyState extends StatelessWidget {
         painter.dispose();
       }
       return Text(
-        title!,
+        displayTitle,
         key: titleKey,
         style: style,
         textAlign: TextAlign.center,
@@ -211,8 +264,24 @@ class ZyraEmptyState extends StatelessWidget {
               ConstrainedBox(
                 constraints: const BoxConstraints(maxWidth: 270),
                 child: Text(
-                  message,
-                  style: ZyraText.helper().copyWith(height: 1.5),
+                  sourceCopy && message.isNotEmpty
+                      ? zyraAppCopy(
+                          context,
+                          message,
+                          arguments: messageArguments,
+                        )
+                      : message,
+                  style: zyraAppReadingStyle(
+                    context,
+                    (ZyraText.helper().copyWith(height: 1.5)),
+                    text: (sourceCopy && message.isNotEmpty
+                        ? zyraAppCopy(
+                            context,
+                            message,
+                            arguments: messageArguments,
+                          )
+                        : message),
+                  ),
                   textAlign: TextAlign.center,
                 ),
               ),
@@ -239,10 +308,22 @@ class ZyraEmptyState extends StatelessWidget {
                   shape: const StadiumBorder(),
                 ),
                 child: Text(
-                  ctaLabel!,
-                  style: ZyraText.button(
-                    size: 12.5,
-                    color: ZyraColors.journeyGold,
+                  sourceCopy && ctaLabel!.isNotEmpty
+                      ? zyraAppCopy(context, ctaLabel!, arguments: ctaArguments)
+                      : ctaLabel!,
+                  style: zyraAppReadingStyle(
+                    context,
+                    (ZyraText.button(
+                      size: 12.5,
+                      color: ZyraColors.journeyGold,
+                    )),
+                    text: (sourceCopy && ctaLabel!.isNotEmpty
+                        ? zyraAppCopy(
+                            context,
+                            ctaLabel!,
+                            arguments: ctaArguments,
+                          )
+                        : ctaLabel!),
                   ),
                 ),
               ),
@@ -268,11 +349,17 @@ class ZyraEmptyState extends StatelessWidget {
 /// exception or blank screen.
 class ZyraUnknownErrorState extends StatelessWidget {
   final VoidCallback? onRetry;
-  const ZyraUnknownErrorState({super.key, this.onRetry});
+  final bool sourceCopy;
+  const ZyraUnknownErrorState({
+    super.key,
+    this.onRetry,
+    this.sourceCopy = false,
+  });
 
   @override
   Widget build(BuildContext context) {
     return ZyraEmptyState(
+      sourceCopy: sourceCopy,
       icon: Icons.refresh,
       message:
           "Something didn't quite work. Please try again — and if it keeps happening, let us know.",
@@ -287,15 +374,30 @@ class ZyraUnknownErrorState extends StatelessWidget {
 /// rather than silently greying out.
 class ZyraDisabledHint extends StatelessWidget {
   final String message;
-  const ZyraDisabledHint(this.message, {super.key});
+  final bool sourceCopy;
+  final Map<String, String> messageArguments;
+  const ZyraDisabledHint(
+    this.message, {
+    super.key,
+    this.sourceCopy = false,
+    this.messageArguments = const {},
+  });
 
   @override
   Widget build(BuildContext context) {
     return Padding(
       padding: const EdgeInsets.only(top: 10),
       child: Text(
-        message,
-        style: ZyraText.subtext(size: 12, color: ZyraColors.ink(0.55)),
+        sourceCopy && message.isNotEmpty
+            ? zyraAppCopy(context, message, arguments: messageArguments)
+            : message,
+        style: zyraAppReadingStyle(
+          context,
+          (ZyraText.subtext(size: 12, color: ZyraColors.ink(0.55))),
+          text: (sourceCopy && message.isNotEmpty
+              ? zyraAppCopy(context, message, arguments: messageArguments)
+              : message),
+        ),
         textAlign: TextAlign.center,
       ),
     );
@@ -307,7 +409,13 @@ class ZyraDisabledHint extends StatelessWidget {
 class ZyraAddCircle extends StatelessWidget {
   final VoidCallback onTap;
   final String? label;
-  const ZyraAddCircle({super.key, required this.onTap, this.label});
+  final bool sourceCopy;
+  const ZyraAddCircle({
+    super.key,
+    required this.onTap,
+    this.label,
+    this.sourceCopy = false,
+  });
 
   @override
   Widget build(BuildContext context) => Material(
@@ -315,7 +423,11 @@ class ZyraAddCircle extends StatelessWidget {
     child: InkWell(
       borderRadius: BorderRadius.circular(48),
       onTap: ZyraTapFeedback.onTap(context, onTap),
-      child: ZyraEmptyState(icon: Icons.add_outlined, message: label ?? ''),
+      child: ZyraEmptyState(
+        icon: Icons.add_outlined,
+        message: label ?? '',
+        sourceCopy: sourceCopy,
+      ),
     ),
   );
 }

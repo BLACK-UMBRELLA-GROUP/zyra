@@ -1,3 +1,4 @@
+import '../dev/zyra_app_copy.dart';
 // ZYRA loading indicator — what a user sees in a GAP.
 //
 // NEW 2026-08-08. Founder: "the gaps when the app is loading… I'm thinking
@@ -273,7 +274,7 @@ class _ZyraQuietLoadingState extends State<ZyraQuietLoading>
         child: Semantics(
           container: true,
           liveRegion: feedback,
-          label: feedback ? 'Updating ZYRA' : null,
+          label: feedback ? zyraAppCopy(context, 'Updating ZYRA') : null,
           child: ExcludeSemantics(
             child: SizedBox.expand(
               child: DecoratedBox(
@@ -285,7 +286,7 @@ class _ZyraQuietLoadingState extends State<ZyraQuietLoading>
                           alignment: Alignment.bottomCenter,
                           child: Padding(
                             padding: const EdgeInsets.all(24),
-                            child: Text(
+                            child: ZyraAppText(
                               'Updating…',
                               key: const ValueKey('zyra_quiet_loading_status'),
                               textAlign: TextAlign.center,
@@ -318,10 +319,24 @@ class ZyraLoading extends StatefulWidget {
   /// delayed feedback, never an immediate call-site label or wordmark.
   final String? label;
 
-  const ZyraLoading({super.key, this.style, this.label}) : fullScreen = false;
+  final bool sourceCopy;
+  final Map<String, String> labelArguments;
 
-  const ZyraLoading.fullScreen({super.key, this.style, this.label})
-    : fullScreen = true;
+  const ZyraLoading({
+    super.key,
+    this.style,
+    this.label,
+    this.sourceCopy = false,
+    this.labelArguments = const {},
+  }) : fullScreen = false;
+
+  const ZyraLoading.fullScreen({
+    super.key,
+    this.style,
+    this.label,
+    this.sourceCopy = false,
+    this.labelArguments = const {},
+  }) : fullScreen = true;
 
   @override
   State<ZyraLoading> createState() => _ZyraLoadingState();
@@ -419,7 +434,7 @@ class _ZyraLoadingState extends State<ZyraLoading>
             builder: (context, _) => _build(style),
           );
     final indicator = Semantics(
-      label: 'Loading',
+      label: zyraAppCopy(context, 'Loading'),
       child: KeyedSubtree(
         key: ValueKey('zyra_loading_${style.name}'),
         child: motion,
@@ -434,9 +449,25 @@ class _ZyraLoadingState extends State<ZyraLoading>
               indicator,
               SizedBox(height: 18),
               Text(
-                widget.label!,
+                widget.sourceCopy && widget.label!.isNotEmpty
+                    ? zyraAppCopy(
+                        context,
+                        widget.label!,
+                        arguments: widget.labelArguments,
+                      )
+                    : widget.label!,
                 textAlign: TextAlign.center,
-                style: ZyraText.subtext(color: ZyraColors.ink(0.70)),
+                style: zyraAppReadingStyle(
+                  context,
+                  (ZyraText.subtext(color: ZyraColors.ink(0.70))),
+                  text: (widget.sourceCopy && widget.label!.isNotEmpty
+                      ? zyraAppCopy(
+                          context,
+                          widget.label!,
+                          arguments: widget.labelArguments,
+                        )
+                      : widget.label!),
+                ),
               ),
             ],
           );

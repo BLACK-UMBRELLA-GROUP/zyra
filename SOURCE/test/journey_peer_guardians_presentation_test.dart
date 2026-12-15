@@ -14,6 +14,7 @@ import 'support/zyra_natural_scroll_expectation.dart';
 import 'package:zyra/widgets/zyra_pull_down_back_scope.dart';
 
 import 'support/zyra_hidden_dev_controls_driver.dart';
+import 'support/zyra_rendered_text.dart';
 
 const _captureDirectory = String.fromEnvironment(
   'ZYRA_PEER_GUARDIAN_CAPTURE_DIR',
@@ -291,7 +292,7 @@ void main() {
   ) async {
     await _mount(tester, wrapPull: true);
     expect(find.text('Journey with Sara'), findsOneWidget);
-    final title = tester.widget<Text>(_key('peer_guardians_title'));
+    final title = renderedText(tester, _key('peer_guardians_title'));
     expect(title.data, 'Guardians');
     expect(title.textAlign, TextAlign.left);
     expect(title.style, ZyraText.pageTitle());

@@ -1,3 +1,6 @@
+import '../dev/zyra_original_text_direction.dart';
+import '../dev/zyra_app_copy.dart';
+import '../dev/zyra_language_controller.dart';
 import '../theme/zyra_button_style.dart';
 import 'dart:async';
 
@@ -31,8 +34,17 @@ Future<bool?> showZyraConfirm({
   void Function(ModalRoute<bool> route)? onOpening,
   VoidCallback? onConfirmedPop,
   ZyraHapticLevel Function()? hapticLevel,
+  bool sourceCopy = false,
+  Map<String, String> titleArguments = const {},
+  Map<String, String> bodyArguments = const {},
+  Map<String, String> primaryArguments = const {},
+  Map<String, String> secondaryArguments = const {},
+  Map<String, String> busyArguments = const {},
+  Map<String, String> errorArguments = const {},
 }) {
   final navigator = Navigator.of(context, rootNavigator: true);
+  final sourceDirection = Directionality.of(context);
+  final sourceLanguage = ZyraLanguageScope.previewOf(context);
   final origin = ModalRoute.of(context);
   final feedback = context.getInheritedWidgetOfExactType<ZyraTapFeedback>();
   late final ModalBottomSheetRoute<bool> route;
@@ -94,7 +106,9 @@ Future<bool?> showZyraConfirm({
     enableDrag: onCommit == null,
     backgroundColor: Colors.transparent,
     elevation: 0,
-    barrierLabel: secondaryLabel,
+    barrierLabel: sourceCopy && secondaryLabel.isNotEmpty
+        ? zyraAppCopy(context, secondaryLabel, arguments: secondaryArguments)
+        : secondaryLabel,
     modalBarrierColor: const Color(0x611E1610),
     sheetAnimationStyle:
         MediaQuery.disableAnimationsOf(context) ||
@@ -108,6 +122,14 @@ Future<bool?> showZyraConfirm({
           canPop: !status.busy,
           child: ZyraConfirmSheet(
             surfaceKey: sheetKey,
+            sourceCopy: sourceCopy,
+            titleArguments: titleArguments,
+            bodyArguments: bodyArguments,
+            primaryArguments: status.busy && busyLabel != null
+                ? busyArguments
+                : primaryArguments,
+            secondaryArguments: secondaryArguments,
+            errorArguments: errorArguments,
             title: title,
             body: body,
             primaryLabel: status.busy
@@ -128,14 +150,19 @@ Future<bool?> showZyraConfirm({
         ),
       );
       final visibility = visibilityListenable;
-      return visibility == null
-          ? sheet
-          : ListenableBuilder(
-              listenable: visibility,
-              child: sheet,
-              builder: (context, child) =>
-                  isVisible?.call() == false ? const SizedBox.shrink() : child!,
-            );
+      return zyraCarryLanguage(
+        sourceLanguage,
+        sourceDirection,
+        visibility == null
+            ? sheet
+            : ListenableBuilder(
+                listenable: visibility,
+                child: sheet,
+                builder: (context, child) => isVisible?.call() == false
+                    ? const SizedBox.shrink()
+                    : child!,
+              ),
+      );
     },
   );
   onOpening?.call(route);
@@ -162,8 +189,20 @@ class ZyraConfirmSheet extends StatelessWidget {
     this.destructive = true,
     this.primaryKey,
     this.secondaryKey,
+    this.sourceCopy = false,
+    this.titleArguments = const {},
+    this.bodyArguments = const {},
+    this.primaryArguments = const {},
+    this.secondaryArguments = const {},
+    this.errorArguments = const {},
   });
 
+  final bool sourceCopy;
+  final Map<String, String> titleArguments,
+      bodyArguments,
+      primaryArguments,
+      secondaryArguments,
+      errorArguments;
   final String title, body, primaryLabel, secondaryLabel;
   final IconData icon;
   final String? personName, error;
@@ -250,11 +289,22 @@ class ZyraConfirmSheet extends StatelessWidget {
                                           )
                                         : Text(
                                             name.characters.first.toUpperCase(),
+                                            textDirection: sourceCopy
+                                                ? zyraOriginalTextDirection(
+                                                    context,
+                                                    name,
+                                                  )
+                                                : null,
                                             textScaler: TextScaler.noScaling,
-                                            style: ZyraText.heading(
-                                              size: 24,
-                                              color: ZyraColors.journeyGold,
-                                              exempt: true,
+                                            style: zyraAppReadingStyle(
+                                              context,
+                                              (ZyraText.heading(
+                                                size: 24,
+                                                color: ZyraColors.journeyGold,
+                                                exempt: true,
+                                              )),
+                                              text: (name.characters.first
+                                                  .toUpperCase()),
                                             ),
                                           ),
                                   ),
@@ -265,11 +315,27 @@ class ZyraConfirmSheet extends StatelessWidget {
                                 header: true,
                                 sortKey: const OrdinalSortKey(0),
                                 child: Text(
-                                  title,
+                                  sourceCopy && title.isNotEmpty
+                                      ? zyraAppCopy(
+                                          context,
+                                          title,
+                                          arguments: titleArguments,
+                                        )
+                                      : title,
                                   textAlign: TextAlign.center,
-                                  style: ZyraText.heading(
-                                    size: 20,
-                                  ).copyWith(fontWeight: FontWeight.w300),
+                                  style: zyraAppReadingStyle(
+                                    context,
+                                    (ZyraText.heading(
+                                      size: 20,
+                                    ).copyWith(fontWeight: FontWeight.w300)),
+                                    text: (sourceCopy && title.isNotEmpty
+                                        ? zyraAppCopy(
+                                            context,
+                                            title,
+                                            arguments: titleArguments,
+                                          )
+                                        : title),
+                                  ),
                                 ),
                               ),
                               const SizedBox(height: 6),
@@ -279,11 +345,27 @@ class ZyraConfirmSheet extends StatelessWidget {
                                     maxWidth: 290,
                                   ),
                                   child: Text(
-                                    body,
+                                    sourceCopy && body.isNotEmpty
+                                        ? zyraAppCopy(
+                                            context,
+                                            body,
+                                            arguments: bodyArguments,
+                                          )
+                                        : body,
                                     textAlign: TextAlign.center,
-                                    style: ZyraText.body(
-                                      size: 13,
-                                      color: ZyraColors.secondaryText,
+                                    style: zyraAppReadingStyle(
+                                      context,
+                                      (ZyraText.body(
+                                        size: 13,
+                                        color: ZyraColors.secondaryText,
+                                      )),
+                                      text: (sourceCopy && body.isNotEmpty
+                                          ? zyraAppCopy(
+                                              context,
+                                              body,
+                                              arguments: bodyArguments,
+                                            )
+                                          : body),
                                     ),
                                   ),
                                 ),
@@ -293,17 +375,36 @@ class ZyraConfirmSheet extends StatelessWidget {
                                 Semantics(
                                   liveRegion: true,
                                   child: Text(
-                                    message,
+                                    sourceCopy && message.isNotEmpty
+                                        ? zyraAppCopy(
+                                            context,
+                                            message,
+                                            arguments: errorArguments,
+                                          )
+                                        : message,
                                     textAlign: TextAlign.center,
-                                    style: ZyraText.body(
-                                      size: 13,
-                                      color: ZyraColors.dangerText,
+                                    style: zyraAppReadingStyle(
+                                      context,
+                                      (ZyraText.body(
+                                        size: 13,
+                                        color: ZyraColors.dangerText,
+                                      )),
+                                      text: (sourceCopy && message.isNotEmpty
+                                          ? zyraAppCopy(
+                                              context,
+                                              message,
+                                              arguments: errorArguments,
+                                            )
+                                          : message),
                                     ),
                                   ),
                                 ),
                               ],
                               const SizedBox(height: 16),
                               ZyraConfirmActions(
+                                sourceCopy: sourceCopy,
+                                primaryArguments: primaryArguments,
+                                secondaryArguments: secondaryArguments,
                                 primaryLabel: primaryLabel,
                                 secondaryLabel: secondaryLabel,
                                 onConfirm: onConfirm,
@@ -400,7 +501,12 @@ class ZyraConfirmActions extends StatelessWidget {
     this.primaryKey,
     this.secondaryKey,
     this.destructive = false,
+    this.sourceCopy = false,
+    this.primaryArguments = const {},
+    this.secondaryArguments = const {},
   });
+  final bool sourceCopy;
+  final Map<String, String> primaryArguments, secondaryArguments;
   final String primaryLabel, secondaryLabel;
   final VoidCallback? onConfirm, onKeep;
   final Key? primaryKey, secondaryKey;
@@ -428,11 +534,23 @@ class ZyraConfirmActions extends StatelessWidget {
             : ZyraButtonStyle.main(),
         onPressed: onConfirm,
         child: Text(
-          primaryLabel,
+          sourceCopy && primaryLabel.isNotEmpty
+              ? zyraAppCopy(context, primaryLabel, arguments: primaryArguments)
+              : primaryLabel,
           textAlign: TextAlign.center,
-          style: ZyraText.button(
-            size: 14,
-            color: destructive ? ZyraColors.dangerText : ZyraColors.espresso,
+          style: zyraAppReadingStyle(
+            context,
+            (ZyraText.button(
+              size: 14,
+              color: destructive ? ZyraColors.dangerText : ZyraColors.espresso,
+            )),
+            text: (sourceCopy && primaryLabel.isNotEmpty
+                ? zyraAppCopy(
+                    context,
+                    primaryLabel,
+                    arguments: primaryArguments,
+                  )
+                : primaryLabel),
           ),
         ),
       ),
@@ -449,9 +567,25 @@ class ZyraConfirmActions extends StatelessWidget {
           textStyle: ZyraText.button(size: 13),
         ),
         child: Text(
-          secondaryLabel,
+          sourceCopy && secondaryLabel.isNotEmpty
+              ? zyraAppCopy(
+                  context,
+                  secondaryLabel,
+                  arguments: secondaryArguments,
+                )
+              : secondaryLabel,
           textAlign: TextAlign.center,
-          style: ZyraText.button(size: 13, color: ZyraColors.secondaryText),
+          style: zyraAppReadingStyle(
+            context,
+            (ZyraText.button(size: 13, color: ZyraColors.secondaryText)),
+            text: (sourceCopy && secondaryLabel.isNotEmpty
+                ? zyraAppCopy(
+                    context,
+                    secondaryLabel,
+                    arguments: secondaryArguments,
+                  )
+                : secondaryLabel),
+          ),
         ),
       ),
     ],

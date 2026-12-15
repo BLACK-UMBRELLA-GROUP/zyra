@@ -14,6 +14,10 @@ import 'zyra_preview_navigation_checkpoint.dart';
 import 'zyra_concept_preview_boundary.dart';
 import 'zyra_local_photo_import.dart';
 import 'zyra_draft_compatibility_access_store.dart';
+import 'zyra_language_controller.dart';
+import 'zyra_translation_service.dart';
+import '../widgets/zyra_loading.dart';
+import '../widgets/zyra_full_screen_error.dart';
 
 class _DraftOwner extends ChangeNotifier {
   _DraftOwner({required this.generation, required this.userId})
@@ -92,7 +96,12 @@ class ViewRequestDraftScreen extends StatefulWidget {
   State<ViewRequestDraftScreen> createState() => _ViewRequestDraftScreenState();
 }
 
-class _ViewRequestDraftScreenState extends State<ViewRequestDraftScreen> {
+class _ViewRequestDraftScreenState extends State<ViewRequestDraftScreen>
+    with WidgetsBindingObserver {
+  ZyraLanguageController? _language;
+  bool _languageFailed = false;
+  int _languageLoad = 0;
+  final _translation = ZyraIosTranslationService();
   late final _DraftOwner _owner;
   @override
   void initState() {
@@ -102,6 +111,40 @@ class _ViewRequestDraftScreenState extends State<ViewRequestDraftScreen> {
       userId: widget.ownerId,
     );
     _owner.addListener(_authorityChanged);
+    WidgetsBinding.instance.addObserver(this);
+    if (_owner.current) _loadLanguage();
+  }
+
+  Future<void> _loadLanguage() async {
+    if (!mounted || !_owner.current) return;
+    final load = ++_languageLoad;
+    if (mounted) setState(() => _languageFailed = false);
+    try {
+      final language = await ZyraLanguageController.load(
+        preferredPhoneLanguages:
+            WidgetsBinding.instance.platformDispatcher.locales,
+      );
+      if (!mounted || !_owner.current || load != _languageLoad) {
+        language.dispose();
+        return;
+      }
+      language.phoneLanguagesChanged(
+        WidgetsBinding.instance.platformDispatcher.locales,
+      );
+      setState(() => _language = language);
+    } catch (_) {
+      if (mounted && _owner.current && load == _languageLoad) {
+        setState(() => _languageFailed = true);
+      }
+    }
+  }
+
+  @override
+  void didChangeLocales(List<Locale>? locales) {
+    _language?.phoneLanguagesChanged(
+      locales ?? WidgetsBinding.instance.platformDispatcher.locales,
+    );
+    if (mounted) setState(() {});
   }
 
   void _authorityChanged() {
@@ -130,6 +173,9 @@ class _ViewRequestDraftScreenState extends State<ViewRequestDraftScreen> {
 
   @override
   void dispose() {
+    _languageLoad++;
+    WidgetsBinding.instance.removeObserver(this);
+    _language?.dispose();
     _owner.removeListener(_authorityChanged);
     _owner.dispose();
     super.dispose();
@@ -145,36 +191,53 @@ class _ViewRequestDraftScreenState extends State<ViewRequestDraftScreen> {
         ),
       );
     }
-    return ZyraDeveloperSeekerScope(
-      preview: true,
-      child: ZyraConceptPreviewBoundary(
-        child: ZyraOneJourneyConceptShell(
-          canAct: () => _canAct,
-          canActInOwnedDialog: () => mounted && _owner.current,
-          localPhotoImport: widget.localPhotoImport,
-          compatibilityAccess: widget.compatibilityAccess,
-          onExit: _close,
-          onRoleChanged: widget.onRoleChanged == null
-              ? null
-              : (guardian) {
-                  if (_canAct) widget.onRoleChanged!(guardian);
-                },
-          initialGuardianRole: widget.initialGuardianRole,
-          initialSeekerBasic: widget.initialSeekerBasic,
-          initialGuardianBasic: widget.initialGuardianBasic,
-          fixture: widget.fixture,
-          initialCheckpoint: widget.initialCheckpoint,
-          restoreLocation: widget.restoreLocation,
-          onCheckpoint: widget.onCheckpoint == null
-              ? null
-              : (checkpoint) {
-                  if (_canAct) widget.onCheckpoint!(checkpoint);
-                },
-          onPresentationReady: widget.onPresentationReady == null
-              ? null
-              : () {
-                  if (_canAct) widget.onPresentationReady!();
-                },
+    final language = _language;
+    if (language == null) {
+      return _languageFailed
+          ? ZyraFullScreenError.frameworkFallback(
+              onRestart: _loadLanguage,
+              referenceCode: 'ZY-PREVIEW',
+            )
+          : const ZyraLoading();
+    }
+    return ZyraLanguageHost(
+      controller: language,
+      translation: _translation,
+      region: ZyraPhoneRegionFormat.live(
+        () => WidgetsBinding.instance.platformDispatcher.locale,
+      ),
+      canAct: () => mounted && _owner.current,
+      child: ZyraDeveloperSeekerScope(
+        preview: true,
+        child: ZyraConceptPreviewBoundary(
+          child: ZyraOneJourneyConceptShell(
+            canAct: () => _canAct,
+            canActInOwnedDialog: () => mounted && _owner.current,
+            localPhotoImport: widget.localPhotoImport,
+            compatibilityAccess: widget.compatibilityAccess,
+            onExit: _close,
+            onRoleChanged: widget.onRoleChanged == null
+                ? null
+                : (guardian) {
+                    if (_canAct) widget.onRoleChanged!(guardian);
+                  },
+            initialGuardianRole: widget.initialGuardianRole,
+            initialSeekerBasic: widget.initialSeekerBasic,
+            initialGuardianBasic: widget.initialGuardianBasic,
+            fixture: widget.fixture,
+            initialCheckpoint: widget.initialCheckpoint,
+            restoreLocation: widget.restoreLocation,
+            onCheckpoint: widget.onCheckpoint == null
+                ? null
+                : (checkpoint) {
+                    if (_canAct) widget.onCheckpoint!(checkpoint);
+                  },
+            onPresentationReady: widget.onPresentationReady == null
+                ? null
+                : () {
+                    if (_canAct) widget.onPresentationReady!();
+                  },
+          ),
         ),
       ),
     );

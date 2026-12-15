@@ -1,3 +1,6 @@
+import 'zyra_app_copy.dart';
+import 'zyra_reference_copy.dart';
+import 'zyra_planned_copy_keys.dart';
 import '../theme/zyra_button_style.dart';
 import 'dart:math' as math;
 
@@ -211,14 +214,26 @@ class _ZyraCompatibilityScoreReaderState
         mounted && identical(widget, owner) && revision == _personRevision;
     return Semantics(
       container: true,
-      label: 'Page ${_page + 1} of $_pageCount: ${_name(_page)}',
+      label: zyraAppCopy(
+        context,
+        'Page {0} of {1}: {2}',
+        arguments: {
+          '0': zyraAppArgument(context, _page + 1),
+          '1': zyraAppArgument(context, _pageCount),
+          '2': zyraAppCopy(context, _name(_page)),
+        },
+      ),
       child: ZyraProfilesDots(
         count: _pageCount,
         index: _page,
         dotKey: (index) => ValueKey('draft_compatibility_score_dot_$index'),
         targetKey: (index) =>
             ValueKey('draft_compatibility_score_dot_target_$index'),
-        itemLabel: (index) => 'Show ${_name(index)}',
+        itemLabel: (index) => zyraAppCopy(
+          context,
+          'Show {0}',
+          arguments: {'0': zyraAppCopy(context, _name(index))},
+        ),
         exposeSemanticAction: true,
         canAct: current,
         onSelected: (index) {
@@ -287,14 +302,15 @@ class _ZyraCompatibilityScoreReaderState
                   ),
                 ),
                 const SizedBox(height: 12),
-                Text(
-                  'You and $_personName',
+                ZyraAppText(
+                  ZyraPlannedCopy.k347e12983789,
+                  arguments: {"0": zyraAppArgument(context, _personName)},
                   textAlign: TextAlign.center,
                   style: ZyraText.bigLine(color: _ink),
                 ),
                 const SizedBox(height: 4),
-                Text(
-                  'OVERALL COMPATIBILITY',
+                ZyraAppText(
+                  ZyraPlannedCopy.k10a80d3e8695,
                   key: const ValueKey('draft_compatibility_score_title_0'),
                   textAlign: TextAlign.center,
                   style: ZyraText.label(),
@@ -304,7 +320,12 @@ class _ZyraCompatibilityScoreReaderState
                 if (widget.guardian case final guardian?)
                   guardian
                 else if (widget.guardians.isNotEmpty) ...[
-                  _label('${_personName.toUpperCase()}’S GUARDIANS'),
+                  _label(
+                    ZyraSourceCopy.capture(
+                      '{0}’S GUARDIANS',
+                      arguments: {'0': _personName.toUpperCase()},
+                    ),
+                  ),
                   _guardians(),
                 ],
                 if (widget.areaGate == null) _strongest(),
@@ -318,9 +339,18 @@ class _ZyraCompatibilityScoreReaderState
     );
   }
 
-  Widget _label(String title) => Padding(
-    padding: const EdgeInsets.fromLTRB(2, 14, 2, 6),
-    child: Text(title, style: ZyraText.label()),
+  Widget _label(ZyraSourceCopy title) => Builder(
+    builder: (context) => Padding(
+      padding: const EdgeInsets.fromLTRB(2, 14, 2, 6),
+      child: Text(
+        title.display(context),
+        style: zyraAppReadingStyle(
+          context,
+          ZyraText.label(),
+          text: title.display(context),
+        ),
+      ),
+    ),
   );
 
   BoxDecoration _ivoryCard() => BoxDecoration(
@@ -368,7 +398,7 @@ class _ZyraCompatibilityScoreReaderState
                         style: ZyraText.mainText(color: _ink),
                       ),
                       Text(
-                        '${person.relation}${person.main ? ' · Main Guardian' : ''}',
+                        '${zyraReferenceCopy(context, ZyraReferenceCopyKind.relationship, person.relation)}${person.main ? ' · ${zyraAppCopy(context, 'Main Guardian')}' : ''}',
                         style: ZyraText.helper(color: _muted),
                       ),
                     ],
@@ -402,7 +432,7 @@ class _ZyraCompatibilityScoreReaderState
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        _label('STRONGEST AREAS'),
+        _label(const ZyraSourceCopy('STRONGEST AREAS')),
         Container(
           key: const ValueKey('draft_compatibility_strongest_areas'),
           decoration: _ivoryCard(),
@@ -416,7 +446,7 @@ class _ZyraCompatibilityScoreReaderState
                   child: Row(
                     children: [
                       Expanded(
-                        child: Text(
+                        child: ZyraAppText(
                           area.label,
                           style: ZyraText.mainText(color: _ink),
                         ),
@@ -432,7 +462,7 @@ class _ZyraCompatibilityScoreReaderState
                           borderRadius: BorderRadius.circular(999),
                           border: Border.all(color: ZyraColors.goldTextFill),
                         ),
-                        child: Text(
+                        child: ZyraAppText(
                           ZyraCompatibilityBand.strong.label,
                           style: ZyraText.helper(
                             color: _ink,
@@ -480,14 +510,15 @@ class _ZyraCompatibilityScoreReaderState
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
-                Text(
-                  'Every area',
+                ZyraAppText(
+                  "Every area",
                   key: const ValueKey('draft_compatibility_score_title_1'),
                   style: ZyraText.smallTitle(color: _ink),
                 ),
                 const SizedBox(height: 4),
-                Text(
-                  'How you and $_personName line up, area by area.',
+                ZyraAppText(
+                  "How you and {0} line up, area by area.",
+                  arguments: {"0": zyraAppArgument(context, _personName)},
                   style: ZyraText.helper(color: _muted),
                 ),
                 const SizedBox(height: 6),
@@ -539,10 +570,18 @@ class _ZyraCompatibilityScoreReaderState
             ),
             child: Text(
               gate.guardian
-                  ? 'See Guardian One'
+                  ? zyraAppCopy(context, 'See Guardian One')
                   : hasUnlock
-                  ? 'See every area for $_personName'
-                  : 'Get an Unlock for $_personName',
+                  ? zyraAppCopy(
+                      context,
+                      "See every area for {0}",
+                      arguments: {"0": zyraAppArgument(context, _personName)},
+                    )
+                  : zyraAppCopy(
+                      context,
+                      "Get an Unlock for {0}",
+                      arguments: {"0": zyraAppArgument(context, _personName)},
+                    ),
               textAlign: TextAlign.center,
               style: ZyraText.helper(color: ZyraColors.espresso),
             ),
@@ -552,8 +591,19 @@ class _ZyraCompatibilityScoreReaderState
           const SizedBox(height: 7),
           Text(
             hasUnlock
-                ? 'Uses 1 Unlock · ${gate.balance} left'
-                : '0 Unlocks left',
+                ? zyraAppCopy(
+                    context,
+                    "Uses {0} Unlock · {1} left",
+                    arguments: {
+                      "0": zyraAppArgument(context, 1),
+                      "1": zyraAppArgument(context, gate.balance),
+                    },
+                  )
+                : zyraAppCopy(
+                    context,
+                    "{0} Unlocks left",
+                    arguments: {"0": zyraAppArgument(context, 0)},
+                  ),
             textAlign: TextAlign.center,
             style: ZyraText.helper().copyWith(height: 1.2, letterSpacing: 0),
           ),
@@ -569,8 +619,8 @@ class _ZyraCompatibilityScoreReaderState
               padding: const EdgeInsets.symmetric(horizontal: 4, vertical: 6),
               tapTargetSize: MaterialTapTargetSize.shrinkWrap,
             ),
-            child: Text(
-              'Seeker One shows every area in every Journey ›',
+            child: ZyraAppText(
+              "Seeker One shows every area in every Journey ›",
               textAlign: TextAlign.center,
               style: ZyraText.helper(
                 color: ZyraColors.goldText,
@@ -585,6 +635,7 @@ class _ZyraCompatibilityScoreReaderState
   Widget _number(int score) => LayoutBuilder(
     builder: (context, constraints) {
       const size = 31.0;
+      final scoreText = '${zyraAppArgument(context, score)}%';
       var style = DefaultTextStyle.of(context).style
           .merge(ZyraText.heading(size: size, color: _ink))
           .copyWith(height: 1.08, inherit: false);
@@ -594,10 +645,10 @@ class _ZyraCompatibilityScoreReaderState
       double widthAt(double fontSize) {
         final measured = TextPainter(
           text: TextSpan(
-            text: '$score%',
+            text: scoreText,
             style: style.copyWith(fontSize: fontSize),
           ),
-          textDirection: Directionality.of(context),
+          textDirection: TextDirection.ltr,
           textScaler: MediaQuery.textScalerOf(context),
           locale: Localizations.maybeLocaleOf(context),
         )..layout();
@@ -626,10 +677,14 @@ class _ZyraCompatibilityScoreReaderState
         fitted = lower;
       }
       return Text(
-        '$score%',
+        scoreText,
+        textDirection: TextDirection.ltr,
         key: const ValueKey('draft_compatibility_overall_score'),
-        semanticsLabel:
-            'Score preview: Overall with $_personName, $score percent aligned. Not a real profile result.',
+        semanticsLabel: zyraAppCopy(
+          context,
+          'Score preview: Overall with {0}, {1} percent aligned. Not a real profile result.',
+          arguments: {'0': _personName, '1': zyraAppArgument(context, score)},
+        ),
         softWrap: false,
         textAlign: TextAlign.center,
         style: style.copyWith(fontSize: fitted),

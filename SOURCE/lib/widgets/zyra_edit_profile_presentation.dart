@@ -1,3 +1,6 @@
+import '../dev/zyra_reference_copy.dart';
+import '../dev/zyra_app_copy.dart';
+import '../dev/zyra_planned_copy_keys.dart';
 import 'package:flutter/gestures.dart';
 import 'package:flutter/material.dart';
 
@@ -64,7 +67,7 @@ class _ZyraEditProfilePresentationState
     children: [
       Padding(
         padding: const EdgeInsets.only(left: 2, bottom: 10),
-        child: Text(
+        child: ZyraAppText(
           title,
           style: ZyraText.body(
             size: 11,
@@ -182,13 +185,17 @@ class _ZyraEditProfilePresentationState
           _row(
             'edit_profile_nationality',
             'Nationality',
-            widget.nationality,
+            zyraReferenceCopy(
+              context,
+              ZyraReferenceCopyKind.nationality,
+              widget.nationality,
+            ),
             widget.onNationality,
           ),
           _row(
             'edit_profile_ethnicity',
             'Ethnicity',
-            widget.ethnicity,
+            zyraReferenceEthnicitiesCopy(context, widget.ethnicity),
             widget.onEthnicity,
           ),
         ]),
@@ -208,8 +215,8 @@ class _ZyraEditProfilePresentationState
         ]),
         Padding(
           padding: const EdgeInsets.fromLTRB(2, 4, 2, 0),
-          child: Text(
-            'Your Journey Bio is shown only to someone you are in a Journey with.',
+          child: ZyraAppText(
+            ZyraPlannedCopy.kecefd87de2b0,
             style: ZyraText.body(
               size: 13,
               color: ZyraColors.secondaryStrong,
@@ -257,22 +264,19 @@ class _ZyraEditProfilePresentationState
         Padding(
           padding: const EdgeInsets.fromLTRB(2, 4, 2, 0),
           child: Text.rich(
-            TextSpan(
-              children: [
-                const TextSpan(
-                  text:
-                      'These come from your identity check and can’t be changed here. If one is wrong, ',
-                ),
-                TextSpan(
-                  text: 'contact support',
+            zyraAppRichCopy(
+              context,
+              'These come from your identity check and can’t be changed here. If one is wrong, {support}.',
+              highlighted: {
+                'support': ZyraRichCopyPart(
+                  'contact support',
                   recognizer: _support,
                   style: const TextStyle(
                     color: ZyraColors.goldText,
                     decoration: TextDecoration.underline,
                   ),
                 ),
-                const TextSpan(text: '.'),
-              ],
+              },
             ),
             key: const ValueKey('edit_profile_open_support'),
             style: ZyraText.body(
@@ -290,8 +294,8 @@ class _ZyraEditProfilePresentationState
         Padding(
           padding: const EdgeInsets.fromLTRB(20, 16, 20, 18),
           child: ZyraDeveloperTitle(
-            child: Text(
-              'Edit profile',
+            child: ZyraAppText(
+              ZyraPlannedCopy.k15c4aa13037e,
               key: const ValueKey('edit_profile_preview_title'),
               style: ZyraText.heading(size: 28),
             ),

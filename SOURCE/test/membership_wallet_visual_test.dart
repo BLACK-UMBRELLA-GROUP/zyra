@@ -21,6 +21,7 @@ import 'package:zyra/theme/zyra_text.dart';
 import 'package:zyra/widgets/zyra_membership_choices.dart';
 
 import 'support/zyra_hidden_dev_controls_driver.dart';
+import 'support/zyra_rendered_text.dart';
 
 const _captureDirectory = String.fromEnvironment(
   'ZYRA_MEMBERSHIP_WALLET_CAPTURE_DIR',
@@ -545,9 +546,10 @@ void main() {
       );
       expect(find.text('Unlocks remaining'), findsNothing);
       expect(
-        tester
-            .widget<Text>(_key('draft_compatibility_store_balance_count'))
-            .data,
+        renderedText(
+          tester,
+          _key('draft_compatibility_store_balance_count'),
+        ).data,
         '1',
       );
       expect(_key('draft_compatibility_store_use_unlocks'), findsNothing);

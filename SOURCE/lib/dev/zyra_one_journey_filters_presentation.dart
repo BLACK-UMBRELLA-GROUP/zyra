@@ -1,3 +1,9 @@
+import 'zyra_original_text_direction.dart';
+import 'zyra_input_reading_metrics.dart';
+import 'zyra_preview_context_menu.dart';
+import 'zyra_app_copy.dart';
+import 'zyra_reference_copy.dart';
+import 'zyra_planned_copy_keys.dart';
 import '../theme/zyra_button_style.dart';
 import '../widgets/zyra_developer_title.dart';
 import '../widgets/zyra_floating_surface.dart';
@@ -409,7 +415,7 @@ class _FiltersState extends State<ZyraOneJourneyFiltersPresentation> {
             mainAxisAlignment: MainAxisAlignment.spaceBetween,
             children: [
               Flexible(child: _text(low, size: 12)),
-              Flexible(child: _text(high, size: 12, align: TextAlign.right)),
+              Flexible(child: _text(high, size: 12, align: TextAlign.end)),
             ],
           ),
           label,
@@ -443,7 +449,7 @@ class _FiltersState extends State<ZyraOneJourneyFiltersPresentation> {
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
               details,
-              Align(alignment: Alignment.centerRight, child: action),
+              Align(alignment: AlignmentDirectional.centerEnd, child: action),
             ],
           )
         : Row(
@@ -524,9 +530,18 @@ class _FiltersState extends State<ZyraOneJourneyFiltersPresentation> {
             ),
             size: 14,
           ),
-          _text('Your country of residence. Tap to choose another.', size: 12),
+          _text(
+            zyraAppCopy(
+              context,
+              'Your country of residence. Tap to choose another.',
+            ),
+            size: 12,
+          ),
         ] else if (f.where == ZyraBrowseWhere.worldwide)
-          _text('Members anywhere in the world.', align: TextAlign.center)
+          _text(
+            zyraAppCopy(context, 'Members anywhere in the world.'),
+            align: TextAlign.center,
+          )
         else ...[
           KeyedSubtree(
             key: const ValueKey('concept_filter_origin_row'),
@@ -663,13 +678,25 @@ class _FiltersState extends State<ZyraOneJourneyFiltersPresentation> {
         for (final e in zyraEthnicities)
           if (e.code != 'prefer_not_to_say') e.code: e.name,
     };
+    final kindOfCopy = nationality
+        ? ZyraReferenceCopyKind.nationality
+        : ZyraReferenceCopyKind.ethnicity;
+    final displayedLabels = {
+      for (final entry in labels.entries)
+        entry.key: zyraReferenceCopy(context, kindOfCopy, entry.value),
+    };
     final query = active ? _search.text.trim() : '';
     final suggestions =
         (query.isEmpty
                 ? (nationality ? _popularNationality : _popularEthnicity)
                 : labels.keys.where(
                     (c) =>
-                        labels[c]!.toLowerCase().contains(query.toLowerCase()),
+                        labels[c]!.toLowerCase().contains(
+                          query.toLowerCase(),
+                        ) ||
+                        displayedLabels[c]!.toLowerCase().contains(
+                          query.toLowerCase(),
+                        ),
                   ))
             .where((c) => !values.contains(c))
             .take(8)
@@ -681,12 +708,24 @@ class _FiltersState extends State<ZyraOneJourneyFiltersPresentation> {
         KeyedSubtree(
           key: nationality ? _nationalitySearchKey : _ethnicitySearchKey,
           child: TextField(
+            contextMenuBuilder: zyraPreviewTextFieldContextMenu(context),
             key: ValueKey('filter_search_$kind'),
             controller: active ? _search : null,
             focusNode: active ? _focus : null,
             enabled: _paintEnabled,
             textInputAction: TextInputAction.done,
-            style: ZyraText.subheading(),
+            style: zyraAppReadingStyle(
+              context,
+              ZyraText.subheading(),
+              text: query,
+            ),
+            strutStyle: zyraInputStrut(context, query),
+            textDirection: query.isEmpty
+                ? null
+                : zyraOriginalTextDirection(context, query),
+            textAlign:
+                zyraOriginalTextAlign(context, TextAlign.start) ??
+                TextAlign.start,
             onChanged: (_) {
               if (guard()) setState(() {});
             },
@@ -697,8 +736,20 @@ class _FiltersState extends State<ZyraOneJourneyFiltersPresentation> {
               if (guard()) _focus.unfocus();
             },
             decoration: InputDecoration(
-              hintText: 'Search any $kind',
-              hintStyle: ZyraText.subheading(color: ZyraColors.secondaryText),
+              hintText: zyraAppCopy(
+                context,
+                nationality ? 'Search any nationality' : 'Search any ethnicity',
+              ),
+              hintStyle: zyraAppReadingStyle(
+                context,
+                ZyraText.subheading(color: ZyraColors.secondaryText),
+                text: zyraAppCopy(
+                  context,
+                  nationality
+                      ? 'Search any nationality'
+                      : 'Search any ethnicity',
+                ),
+              ),
               prefixIcon: Icon(
                 Icons.search,
                 size: 18,
@@ -738,21 +789,34 @@ class _FiltersState extends State<ZyraOneJourneyFiltersPresentation> {
             spacing: 8,
             runSpacing: 8,
             children: [
-              for (final c in values) _chip(page, c, labels[c]!, true),
+              for (final c in values) _chip(page, c, displayedLabels[c]!, true),
             ],
           ),
         ],
         const SizedBox(height: 14),
-        Text(query.isEmpty ? 'POPULAR' : 'MATCHES', style: ZyraText.label()),
+        ZyraAppText(
+          query.isEmpty ? 'POPULAR' : 'MATCHES',
+          style: ZyraText.label(),
+        ),
         const SizedBox(height: 8),
         if (suggestions.isEmpty && query.isNotEmpty)
-          _text('No $kind called “$query”.', size: 12)
+          _text(
+            zyraAppCopy(
+              context,
+              nationality
+                  ? 'No nationality called “{q}”.'
+                  : 'No ethnicity called “{q}”.',
+              arguments: {'q': query},
+            ),
+            size: 12,
+          )
         else
           Wrap(
             spacing: 8,
             runSpacing: 8,
             children: [
-              for (final c in suggestions) _chip(page, c, labels[c]!, false),
+              for (final c in suggestions)
+                _chip(page, c, displayedLabels[c]!, false),
             ],
           ),
       ],
@@ -805,8 +869,8 @@ class _FiltersState extends State<ZyraOneJourneyFiltersPresentation> {
               size: 26,
             ),
             const SizedBox(height: 10),
-            Text(
-              'Comes with Seeker One',
+            ZyraAppText(
+              ZyraPlannedCopy.k0e3246e76c2a,
               textAlign: TextAlign.center,
               style: ZyraText.smallTitle().copyWith(height: 1.2),
             ),
@@ -814,8 +878,8 @@ class _FiltersState extends State<ZyraOneJourneyFiltersPresentation> {
             Center(
               child: ConstrainedBox(
                 constraints: const BoxConstraints(maxWidth: 270),
-                child: Text(
-                  'Seeker Basic filters by age and location. Seeker One adds nationality and ethnicity.',
+                child: ZyraAppText(
+                  ZyraPlannedCopy.k84b71fa84090,
                   textAlign: TextAlign.center,
                   style: ZyraText.helper().copyWith(height: 1.3),
                 ),
@@ -844,7 +908,10 @@ class _FiltersState extends State<ZyraOneJourneyFiltersPresentation> {
                   textStyle: ZyraText.helper(),
                 ),
               ),
-              child: const Text('See Seeker One', textAlign: TextAlign.center),
+              child: const ZyraAppText(
+                ZyraPlannedCopy.k0894e85a7cfe,
+                textAlign: TextAlign.center,
+              ),
             ),
           ],
         ),
@@ -898,7 +965,9 @@ class _FiltersState extends State<ZyraOneJourneyFiltersPresentation> {
           ),
           const SizedBox(height: 6),
           Text(
-            locked ? 'SEEKER ONE' : _currentChoice(page),
+            locked
+                ? zyraAppCopy(context, "Seeker One").toUpperCase()
+                : _currentChoice(page),
             key: const ValueKey('filter_current_choice'),
             textAlign: TextAlign.center,
             style: ZyraText.label(color: locked ? ZyraColors.goldText : null),
@@ -965,7 +1034,10 @@ class _FiltersState extends State<ZyraOneJourneyFiltersPresentation> {
               children: [
                 Expanded(
                   child: ZyraDeveloperTitle(
-                    child: Text('Filters', style: ZyraText.pageTitle()),
+                    child: ZyraAppText(
+                      ZyraPlannedCopy.k546ebb8eb993,
+                      style: ZyraText.pageTitle(),
+                    ),
                   ),
                 ),
                 _button(
@@ -991,7 +1063,21 @@ class _FiltersState extends State<ZyraOneJourneyFiltersPresentation> {
                   size: 6,
                   lift: 0,
                   canAct: canPage,
-                  itemLabel: (i) => 'Show ${_names[i]}, filter ${i + 1} of 4',
+                  itemLabel: (i) => zyraAppCopy(
+                    context,
+                    'Show {0}',
+                    arguments: {
+                      '0': zyraAppCopy(
+                        context,
+                        '{0}, filter {1} of {2}',
+                        arguments: {
+                          '0': zyraAppCopy(context, _names[i]),
+                          '1': zyraAppArgument(context, i + 1),
+                          '2': zyraAppArgument(context, _names.length),
+                        },
+                      ),
+                    },
+                  ),
                   exposeSemanticAction: true,
                   onSelected: (value) {
                     if (canPage()) _track.animateTo(value);
@@ -1013,7 +1099,15 @@ class _FiltersState extends State<ZyraOneJourneyFiltersPresentation> {
                   canStartAt: _canStartSwipe,
                   onSettled: _page,
                   itemBuilder: (context, page) => Semantics(
-                    label: '${_names[page]}, filter ${page + 1} of 4',
+                    label: zyraAppCopy(
+                      context,
+                      "{0}, filter {1} of {2}",
+                      arguments: {
+                        "0": zyraAppCopy(context, _names[page]),
+                        "1": zyraAppArgument(context, page + 1),
+                        "2": zyraAppArgument(context, 4),
+                      },
+                    ),
                     container: true,
                     explicitChildNodes: true,
                     child: GestureDetector(
@@ -1061,7 +1155,10 @@ class _FiltersState extends State<ZyraOneJourneyFiltersPresentation> {
                   can ? widget.onApply : null,
                   canAct: guard,
                 ),
-                child: const Text('Show profiles', textAlign: TextAlign.center),
+                child: const ZyraAppText(
+                  ZyraPlannedCopy.kabd1094c05cb,
+                  textAlign: TextAlign.center,
+                ),
               ),
             ],
           ],

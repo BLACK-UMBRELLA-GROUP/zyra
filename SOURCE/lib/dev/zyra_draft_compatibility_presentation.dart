@@ -1,3 +1,5 @@
+import 'zyra_app_copy.dart';
+import 'zyra_planned_copy_keys.dart';
 import '../theme/zyra_button_style.dart';
 import 'dart:ui' as ui;
 import 'dart:math' as math;
@@ -99,7 +101,15 @@ class ZyraDraftCompatibilityPresentation extends StatelessWidget {
                           const SizedBox(width: 6),
                           Flexible(
                             child: Text(
-                              '$balance ${balance == 1 ? 'Unlock' : 'Unlocks'}',
+                              balance == 1
+                                  ? ZyraSourceCopy.capture(
+                                      "{0} Unlock",
+                                      arguments: {"0": balance},
+                                    ).display(context)
+                                  : ZyraSourceCopy.capture(
+                                      "{0} Unlocks",
+                                      arguments: {"0": balance},
+                                    ).display(context),
                               key: const ValueKey(
                                 'draft_compatibility_balances',
                               ),
@@ -142,8 +152,8 @@ class ZyraDraftCompatibilityPresentation extends StatelessWidget {
                           shape: const RoundedRectangleBorder(),
                           tapTargetSize: MaterialTapTargetSize.shrinkWrap,
                         ),
-                        child: Text(
-                          'Get more ›',
+                        child: ZyraAppText(
+                          ZyraPlannedCopy.k3a51b41a2f80,
                           textAlign: TextAlign.center,
                           style: ZyraText.helper(
                             color: ZyraColors.goldTextStrong,
@@ -182,8 +192,8 @@ class ZyraDraftCompatibilityPresentation extends StatelessWidget {
                   shape: const StadiumBorder(),
                 ),
               ),
-              child: Text(
-                'Unlock compatibility',
+              child: ZyraAppText(
+                ZyraPlannedCopy.kdf2018f680ee,
                 textAlign: TextAlign.center,
                 style: ZyraText.button(size: 14),
               ),
@@ -248,14 +258,26 @@ class ZyraDraftCompatibilityPresentation extends StatelessWidget {
     ],
   );
 
-  Widget _facts() => IntrinsicHeight(
+  Widget _facts(BuildContext context) => IntrinsicHeight(
     child: Row(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
         for (final (index, fact) in [
-          (Icons.insights, 'Overall + 12 areas'),
-          (Icons.lock_open_outlined, 'Uses 1 Unlock'),
-          (Icons.bookmark_border, 'Stays open for $_visibleName'),
+          (
+            Icons.insights,
+            ZyraSourceCopy.capture("Overall + {0} areas", arguments: {"0": 12}),
+          ),
+          (
+            Icons.lock_open_outlined,
+            ZyraSourceCopy.capture("Uses {0} Unlock", arguments: {"0": 1}),
+          ),
+          (
+            Icons.bookmark_border,
+            ZyraSourceCopy.capture(
+              "Stays open for {0}",
+              arguments: {"0": _visibleName},
+            ),
+          ),
         ].indexed) ...[
           if (index != 0) const SizedBox(width: 8),
           Expanded(
@@ -281,7 +303,7 @@ class ZyraDraftCompatibilityPresentation extends StatelessWidget {
                   ),
                   const SizedBox(height: 6),
                   Text(
-                    fact.$2,
+                    fact.$2.display(context),
                     textAlign: TextAlign.center,
                     style: ZyraText.helper(
                       color: ZyraColors.espresso,
@@ -296,7 +318,7 @@ class ZyraDraftCompatibilityPresentation extends StatelessWidget {
     ),
   );
 
-  Widget _lockedAreas() => Container(
+  Widget _lockedAreas(BuildContext context) => Container(
     key: const ValueKey('draft_compatibility_card'),
     padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 2),
     decoration: BoxDecoration(
@@ -310,7 +332,7 @@ class ZyraDraftCompatibilityPresentation extends StatelessWidget {
         for (final (index, label) in [
           'Overall',
           ...ZyraCompatibilityArea.values.take(6).map((area) => area.label),
-          '+ 6 more areas',
+          '+ {0} more areas',
         ].indexed) ...[
           if (index != 0)
             Padding(
@@ -323,7 +345,13 @@ class ZyraDraftCompatibilityPresentation extends StatelessWidget {
               children: [
                 Expanded(
                   child: Text(
-                    label,
+                    index == 7
+                        ? zyraAppCopy(
+                            context,
+                            label,
+                            arguments: {'0': zyraAppArgument(context, 6)},
+                          )
+                        : zyraAppCopy(context, label),
                     style: ZyraText.mainText(
                       color: index == 7
                           ? ZyraColors.secondaryText
@@ -385,54 +413,58 @@ class ZyraDraftCompatibilityPresentation extends StatelessWidget {
     ),
   );
 
-  Widget _locked(
-    BuildContext context,
-    BoxConstraints constraints,
-  ) => ZyraShadowScrollView(
-    key: const ValueKey('draft_compatibility_viewport'),
-    child: _CompatibilityLockedColumn(
-      key: const ValueKey('draft_compatibility_presentation'),
-      viewportHeight: constraints.hasBoundedHeight ? constraints.maxHeight : 0,
-      children: [
-        Padding(
-          padding: const EdgeInsets.only(bottom: 14),
-          child: ConstrainedBox(
-            constraints: const BoxConstraints(minHeight: 44),
-            child: Align(
-              alignment: Alignment.topLeft,
-              child: ZyraDeveloperTitle(
-                child: Text('Compatibility score', style: ZyraText.pageTitle()),
+  Widget _locked(BuildContext context, BoxConstraints constraints) =>
+      ZyraShadowScrollView(
+        key: const ValueKey('draft_compatibility_viewport'),
+        child: _CompatibilityLockedColumn(
+          key: const ValueKey('draft_compatibility_presentation'),
+          viewportHeight: constraints.hasBoundedHeight
+              ? constraints.maxHeight
+              : 0,
+          children: [
+            Padding(
+              padding: const EdgeInsets.only(bottom: 14),
+              child: ConstrainedBox(
+                constraints: const BoxConstraints(minHeight: 44),
+                child: Align(
+                  alignment: Alignment.topLeft,
+                  child: ZyraDeveloperTitle(
+                    child: ZyraAppText(
+                      ZyraPlannedCopy.k501f6ef42d73,
+                      style: ZyraText.pageTitle(),
+                    ),
+                  ),
+                ),
               ),
             ),
-          ),
-        ),
-        _pair(constraints.maxWidth),
-        Padding(
-          padding: const EdgeInsets.symmetric(vertical: 14),
-          child: Column(
-            children: [
-              Text(
-                'You and $_visibleName',
-                textAlign: TextAlign.center,
-                style: ZyraText.bigLine().copyWith(height: 1.2),
+            _pair(constraints.maxWidth),
+            Padding(
+              padding: const EdgeInsets.symmetric(vertical: 14),
+              child: Column(
+                children: [
+                  ZyraAppText(
+                    ZyraPlannedCopy.k347e12983789,
+                    arguments: {"0": zyraAppArgument(context, _visibleName)},
+                    textAlign: TextAlign.center,
+                    style: ZyraText.bigLine().copyWith(height: 1.2),
+                  ),
+                  const SizedBox(height: 5),
+                  ZyraAppText(
+                    ZyraPlannedCopy.k8b99e8a44282,
+                    textAlign: TextAlign.center,
+                    style: ZyraText.label(color: ZyraColors.goldText),
+                  ),
+                ],
               ),
-              const SizedBox(height: 5),
-              Text(
-                'READY TO REVEAL',
-                textAlign: TextAlign.center,
-                style: ZyraText.label(color: ZyraColors.goldText),
-              ),
-            ],
-          ),
+            ),
+            _facts(context),
+            const SizedBox(height: 12),
+            _lockedAreas(context),
+            _lockedActions(),
+            const SizedBox(height: 16),
+          ],
         ),
-        _facts(),
-        const SizedBox(height: 12),
-        _lockedAreas(),
-        _lockedActions(),
-        const SizedBox(height: 16),
-      ],
-    ),
-  );
+      );
 
   @override
   Widget build(BuildContext context) => LayoutBuilder(
@@ -445,7 +477,10 @@ class ZyraDraftCompatibilityPresentation extends StatelessWidget {
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
             ZyraDeveloperTitle(
-              child: Text('Compatibility score', style: titleStyle),
+              child: ZyraAppText(
+                ZyraPlannedCopy.k501f6ef42d73,
+                style: titleStyle,
+              ),
             ),
             const SizedBox(height: 16),
           ],

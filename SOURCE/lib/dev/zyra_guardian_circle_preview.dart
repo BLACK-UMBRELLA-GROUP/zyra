@@ -266,6 +266,7 @@ class ZyraCircleTopicsPreview {
     this.onMuteChanged,
     this.mainUnreadOnEntry,
     this.introductionAttachment,
+    this.senderRoleCopyKey,
     Set<ZyraCirclePreviewMuteKey>? mutedChats,
     Map<String, ZyraCircleDiscussionTopic> messageTopics = const {},
   }) : mutedChats = mutedChats ?? {},
@@ -290,6 +291,9 @@ class ZyraCircleTopicsPreview {
   final Widget? Function(BuildContext context, String id)?
   introductionAttachment;
   final ZyraCircleMainUnreadHint? mainUnreadOnEntry;
+
+  /// Optional explicit source-creator metadata; absent for caller/member roles.
+  final String? Function(ZyraFamilyMessage message)? senderRoleCopyKey;
   final Set<ZyraCirclePreviewMuteKey> mutedChats;
 
   /// Labels already carried by this admitted transcript. These never add a

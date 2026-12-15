@@ -1,3 +1,13 @@
+import 'zyra_language_routes.dart';
+import 'zyra_focus_copy_keys.dart';
+import 'zyra_focus_copy_projection.dart';
+import 'zyra_focus_extra_copy_keys.dart';
+import 'zyra_named_journey_copy_keys.dart';
+import 'zyra_named_copy_keys.dart';
+import 'zyra_reference_copy.dart';
+import 'zyra_nav_semantic_copy.dart';
+import 'zyra_app_copy.dart';
+import 'zyra_planned_copy_keys.dart';
 import '../widgets/zyra_profile_content_sheet.dart';
 import 'zyra_guardian_history_presentation.dart';
 import '../widgets/zyra_floating_surface.dart';
@@ -153,6 +163,8 @@ import '../widgets/zyra_membership_choices.dart';
 import '../widgets/zyra_seeker_avatar.dart';
 import '../widgets/zyra_profile_details_page.dart';
 import 'zyra_one_journey_settings_details.dart';
+import 'zyra_language_controller.dart';
+import 'zyra_language_page.dart';
 import 'zyra_one_journey_phone_access.dart';
 import 'zyra_founder_launch_review.dart';
 import 'zyra_one_journey_journey_presentation.dart';
@@ -587,11 +599,14 @@ class _ZyraOneJourneyConceptShellState
           !_model.ownMainGuardianPresent &&
           _conceptGuardianPeople.any((p) => p.id == target.id);
       final approved = await _confirmConceptAction(
-        title: 'Make ${target.firstName} your Main Guardian?',
-        body:
-            'Your Main Guardian always sees your Journeys and your Journey requests. Your Journey with ${person.firstName} continues as soon as you confirm.',
-        primaryLabel: 'Make Main',
-        secondaryLabel: 'Cancel',
+        sourceCopy: true,
+        titleArguments: {'0': target.firstName},
+        bodyArguments: {'0': person.firstName},
+
+        title: ZyraPlannedCopy.k37888915b253,
+        body: ZyraPlannedCopy.k0fd7387d14bf,
+        primaryLabel: ZyraPlannedCopy.k874d0af6f840,
+        secondaryLabel: ZyraPlannedCopy.k19766ed6ccb2,
         destructive: false,
         sheetKey: const ValueKey('inside_make_main_confirm'),
         peerIds: [person.id],
@@ -1255,10 +1270,9 @@ class _ZyraOneJourneyConceptShellState
   ZyraFocusItem _signupFocus(VoidCallback onResume) => ZyraFocusItem(
     id: 'signup-setup',
     icon: Icons.tune,
-    title: 'Finish setting up',
-    detail:
-        "You can't start a Journey until your profile is complete. It only takes a few minutes.",
-    actionLabel: 'Continue setting up',
+    title: zyraAppCopy(context, ZyraPlannedCopy.k51eb40d78f0a),
+    detail: zyraAppCopy(context, ZyraFocusExtraCopy.kf251bf9d8062),
+    actionLabel: zyraAppCopy(context, ZyraPlannedCopy.kebbfab94ea00),
     actionKey: 'signup_continue_setup',
     onAction: onResume,
   );
@@ -1273,7 +1287,8 @@ class _ZyraOneJourneyConceptShellState
         identical(bridge, _developerBridge) &&
         bridge!.canPresent &&
         bridge.verifiedLifetime == lifetime;
-    route = MaterialPageRoute<void>(
+    route = zyraLanguageMaterialRoute<void>(
+      sourceContext: context,
       builder: (_) => ListenableBuilder(
         listenable: bridge!,
         builder: (context, _) => !current()
@@ -1659,7 +1674,8 @@ class _ZyraOneJourneyConceptShellState
         identical(bridge, _developerBridge) &&
         bridge!.canPresent &&
         bridge.verifiedLifetime == lifetime;
-    route = MaterialPageRoute<void>(
+    route = zyraLanguageMaterialRoute<void>(
+      sourceContext: context,
       builder: (_) => InitialIdentityCheckScreen(
         devPreview: true,
         developerPanelAccess: access,
@@ -1705,7 +1721,11 @@ class _ZyraOneJourneyConceptShellState
     if (!_hasDeveloperPreview || _guardianRole) return null;
     final preset = _developerSamples.preset;
     if (preset != null) {
-      return zyraDeveloperFocusPreset(preset, now: _previewNow)
+      return zyraDeveloperFocusPreset(
+            preset,
+            now: _previewNow,
+            displayCopy: (id) => zyraPresetFocusDisplayCopy(context, id),
+          )
           .where(
             (event) =>
                 includeConsumed ||
@@ -1854,6 +1874,11 @@ class _ZyraOneJourneyConceptShellState
     'draft-hana': '18 Nov',
     'draft-safiya': '2 Nov',
   };
+  final _privacyDateParts = <String, ({int month, int day})>{
+    'draft-zainab': (month: 11, day: 12),
+    'draft-hana': (month: 11, day: 18),
+    'draft-safiya': (month: 11, day: 2),
+  };
   bool _journeyOptionsOpen = false;
   String? _expandedJourneyOptionsId;
   String? _sampleEndedArchiveAttemptId;
@@ -1868,18 +1893,36 @@ class _ZyraOneJourneyConceptShellState
   String _heldTitle = '';
   String _heldDetail = '';
   String? _noticeValue;
+  ZyraSourceCopy? _noticeCopy;
   Timer? _noticeTimer;
   String? get _notice => _noticeValue;
   set _notice(String? value) {
     _noticeTimer?.cancel();
+    _noticeCopy = null;
     _noticeValue = value;
     if (value != null) {
       _noticeTimer = Timer(const Duration(seconds: 3), () {
         if (_allowed && _noticeValue == value) {
-          setState(() => _noticeValue = null);
+          setState(() {
+            _noticeValue = null;
+            _noticeCopy = null;
+          });
         }
       });
     }
+  }
+
+  String _setAppNotice(
+    String key, {
+    Map<String, Object?> arguments = const {},
+  }) {
+    final copy = ZyraSourceCopy.capture(key, arguments: arguments);
+    final original = copy.original;
+    // Retain the original setter, three-second lifetime, action guards and
+    // original English values used by the model/checkpoint/logic.
+    _notice = original;
+    _noticeCopy = copy;
+    return original;
   }
 
   bool _guardianRole = false;
@@ -2848,6 +2891,11 @@ class _ZyraOneJourneyConceptShellState
       }
       // LOCK46 supersedes the old post-change Continue page.
       if (page == 'guardian_main_notice') break;
+      if (page == 'language') {
+        if (_pages.lastOrNull != 'settings') break;
+        _pages.add(page);
+        continue;
+      }
       if (page == 'account_action') {
         if (_pages.lastOrNull != 'settings' ||
             !_canRestoreSettingsOverview(accountDestination)) {
@@ -3550,11 +3598,14 @@ class _ZyraOneJourneyConceptShellState
     if (_ownedConfirmRoute != null || !samePerson()) return;
     setState(() => _browseOptionsOpen = false);
     if (await _confirmConceptAction(
-      title: 'Hide $name?',
-      body:
-          '$name won’t appear in your Profiles again. You can show her again from Settings → Hidden and blocked.',
-      primaryLabel: 'Hide profile',
-      secondaryLabel: 'Keep profile',
+      sourceCopy: true,
+      titleArguments: {'0': name},
+      bodyArguments: {'0': name},
+
+      title: ZyraPlannedCopy.k5a901eb70568,
+      body: ZyraPlannedCopy.kb2d3e014b673,
+      primaryLabel: ZyraPlannedCopy.k9e6772b99cca,
+      secondaryLabel: ZyraPlannedCopy.k8e76f0627b3b,
       personName: name,
       peerIds: [person.id],
       sheetKey: const ValueKey('concept_browse_hide_confirmation'),
@@ -3584,6 +3635,7 @@ class _ZyraOneJourneyConceptShellState
         id == _browseOptionsPersonId &&
         _canOpenBrowseOptions(id);
     final navigation = ZyraShellNavigation(
+      semanticValueFor: (item) => zyraNavSemanticValue(context, item),
       key: const ValueKey('concept_browse_options_navigation'),
       commitOnRelease: true,
       contentEdgeInset: 20,
@@ -3593,7 +3645,7 @@ class _ZyraOneJourneyConceptShellState
         for (final action in ZyraBrowseAction.profileOptions)
           FloatingNavItem(
             icon: action.icon,
-            label: action.label,
+            label: zyraAppCopy(context, action.label),
             dimmed:
                 id == null &&
                 action != ZyraBrowseAction.scan &&
@@ -3641,7 +3693,7 @@ class _ZyraOneJourneyConceptShellState
   void _result(bool success) {
     // The changed page/card is the confirmation. Keep only a genuine refusal
     // visible; ordinary successful actions must not cover the next screen.
-    _notice = success ? null : 'This is no longer available. Nothing changed.';
+    (success ? (_notice = null) : _setAppNotice(ZyraPlannedCopy.kf353604fa80f));
   }
 
   void _journey(String id) {
@@ -3949,6 +4001,7 @@ class _ZyraOneJourneyConceptShellState
           'filters',
           'filter_preferences',
           'settings',
+          'language',
           'phone_access',
           'edit_profile',
           'manage_photos',
@@ -4215,6 +4268,8 @@ class _ZyraOneJourneyConceptShellState
                             KeyedSubtree(
                               key: const ValueKey('concept_tour_navigation'),
                               child: ZyraShellNavigation(
+                                semanticValueFor: (item) =>
+                                    zyraNavSemanticValue(context, item),
                                 key: ValueKey((
                                   'concept_root_navigation',
                                   _guardianRole,
@@ -4227,7 +4282,7 @@ class _ZyraOneJourneyConceptShellState
                                   for (var i = 0; i < names.length; i++)
                                     FloatingNavItem(
                                       icon: icons[i],
-                                      label: names[i],
+                                      label: zyraAppCopy(context, names[i]),
                                       useJourneyGlyph: i == 1,
                                       dot:
                                           i == 2 &&
@@ -4269,7 +4324,10 @@ class _ZyraOneJourneyConceptShellState
                                 borderRadius: BorderRadius.circular(14),
                                 child: Padding(
                                   padding: const EdgeInsets.all(12),
-                                  child: _body(_notice!, small: true),
+                                  child: _body(
+                                    _noticeCopy?.display(context) ?? _notice!,
+                                    small: true,
+                                  ),
                                 ),
                               ),
                             ),
@@ -4366,6 +4424,7 @@ class _ZyraOneJourneyConceptShellState
     'guardian_linked_profile' => _guardianLinkedProfile(),
     'guardian_network_profile' => _guardianNetworkProfile(),
     'settings' => _settings(),
+    'language' => _languagePage(),
     'phone_access' => _phoneAccess(),
     'edit_profile' ||
     'manage_photos' ||
@@ -4579,6 +4638,52 @@ class _ZyraOneJourneyConceptShellState
     };
   }
 
+  String _invitationDisplayLabel(BuildContext context, String id) {
+    if (ZyraLanguageScope.maybeOf(context) == null) return _invitationLabel(id);
+    String copy(String key) => zyraAppCopy(context, key);
+    String cooldownLabel(DateTime date) => zyraAppCopy(
+      context,
+      'Ask again from {0}',
+      arguments: {
+        '0':
+            ZyraLanguageScope.previewOf(
+              context,
+            )?.region?.monthDay(date.month, date.day) ??
+            _requestDate(date),
+      },
+    );
+    if (_signupUnverified) return copy('Verify to request a Journey');
+    if (_hasDeveloperPreview) {
+      if (_hasSentInvitation(id)) return copy('Request sent');
+      final cooldown = _developerSamples.previewRequestCooldown(id);
+      if (cooldown != null && cooldown.isAfter(_previewNow)) {
+        return cooldownLabel(cooldown);
+      }
+      final state = _model.stateFor(id);
+      return state == null || state == DraftJourneyState.sent
+          ? copy('Request a Journey')
+          : copy(_stateLabel(state));
+    }
+    final state = _model.stateFor(id);
+    final cooldown =
+        state == null &&
+            !_guardianRole &&
+            !_model.isHidden(id) &&
+            !_model.isBlocked(id)
+        ? _model.requestCooldownUntil(id)
+        : null;
+    return switch (state) {
+      null =>
+        cooldown == null ? copy('Request a Journey') : cooldownLabel(cooldown),
+      DraftJourneyState.sent => copy('Request sent'),
+      DraftJourneyState.acceptedWaiting => copy(
+        'Accepted · waiting for confirmation',
+      ),
+      DraftJourneyState.ended => copy('Journey archived'),
+      final state => copy(_stateLabel(state)),
+    };
+  }
+
   bool get _basicRequestPlan => _seekerMembership == 'Seeker Basic';
 
   ZyraSeekerPlanLimits get _requestPlanLimits =>
@@ -4635,7 +4740,7 @@ class _ZyraOneJourneyConceptShellState
         isScrollControlled: true,
         backgroundColor: Colors.transparent,
         barrierColor: const Color(0x611E1610),
-        builder: (sheet) {
+        builder: zyraLanguageRouteBuilder(context, (sheet) {
           _waitingRequestsSheetRoute = ModalRoute.of(sheet);
           bool current() =>
               sheet.mounted &&
@@ -4657,7 +4762,7 @@ class _ZyraOneJourneyConceptShellState
               onDismiss: () => select(null),
             ),
           );
-        },
+        }),
       );
       if (choice == null ||
           !origin.mounted ||
@@ -4692,17 +4797,13 @@ class _ZyraOneJourneyConceptShellState
       return;
     }
     if (_signupIncomplete && !_hasSentInvitation(id)) {
-      setState(
-        () => _notice = 'Finish setting up your profile to start a Journey.',
-      );
+      setState(() => _setAppNotice(ZyraPlannedCopy.k1629f663bfba));
       return;
     }
     if (!_hasSentInvitation(id) && !_admitWaitingRequest(_tapContext)) return;
     if (_hasDeveloperPreview) {
       if (_developerSamples.setupUnfinished && !_hasSentInvitation(id)) {
-        setState(
-          () => _notice = 'Finish setting up your profile to start a Journey.',
-        );
+        setState(() => _setAppNotice(ZyraPlannedCopy.k1629f663bfba));
       } else {
         _seenBrowseProfileIds.add(id);
         _developerSamples.togglePreviewRequest(id);
@@ -4802,7 +4903,7 @@ class _ZyraOneJourneyConceptShellState
                 MediaQuery.accessibleNavigationOf(context)
             ? AnimationStyle.noAnimation
             : null,
-        builder: (sheetContext) {
+        builder: zyraLanguageRouteBuilder(context, (sheetContext) {
           bool current() =>
               sheetContext.mounted &&
               !consumed &&
@@ -4825,7 +4926,7 @@ class _ZyraOneJourneyConceptShellState
               onDismiss: () => choose(false),
             ),
           );
-        },
+        }),
       );
       expectedStamp = _routeStamp;
       if (await pending == true && fresh() && basicBrowse()) {
@@ -4841,7 +4942,7 @@ class _ZyraOneJourneyConceptShellState
     if (_profilePrivacy.paused) {
       final current = _bound(() {
         if (_profilePrivacy.showProfile()) {
-          _act(() => _notice = 'Your profile is visible again.');
+          _act(() => _setAppNotice(ZyraPlannedCopy.ke72ccd08ad22));
         }
       });
       return SafeArea(
@@ -4882,8 +4983,8 @@ class _ZyraOneJourneyConceptShellState
               _mainHeading('Profiles'),
               _title(
                 _model.capacity == 1
-                    ? 'Your Journey has your focus.'
-                    : 'Your Journey places are full.',
+                    ? const ZyraSourceCopy("Your Journey has your focus.")
+                    : const ZyraSourceCopy("Your Journey places are full."),
                 style: _model.capacity == 1
                     ? ZyraText.bigLine()
                     : ZyraText.title(),
@@ -4891,8 +4992,13 @@ class _ZyraOneJourneyConceptShellState
               const SizedBox(height: 12),
               _body(
                 _model.capacity == 1
-                    ? 'You are out of search while your Journey place is reserved or active.'
-                    : 'You are out of search while all ${_model.capacity} Journey places are reserved or active.',
+                    ? const ZyraSourceCopy(
+                        "You are out of search while your Journey place is reserved or active.",
+                      )
+                    : ZyraSourceCopy.capture(
+                        "You are out of search while all {0} Journey places are reserved or active.",
+                        arguments: {"0": _model.capacity},
+                      ),
                 small: true,
               ),
               if (_focus != null) ...[
@@ -4900,8 +5006,8 @@ class _ZyraOneJourneyConceptShellState
                 _button(
                   'draft_focus_journey',
                   _model.capacity == 1
-                      ? 'Continue your Journey'
-                      : 'View your Journeys',
+                      ? const ZyraSourceCopy("Continue your Journey")
+                      : const ZyraSourceCopy("View your Journeys"),
                   () => _currentJourneys.length == 1
                       ? _journey(_focus!.id)
                       : _tabTo(1),
@@ -4926,6 +5032,7 @@ class _ZyraOneJourneyConceptShellState
             key: const ValueKey('lock48_profiles_count'),
             count: viewed,
             refillTime: refillTime,
+            refillAt: refillAt,
           )
         : null;
     if (seekerBasic && ZyraSeekerBasicPolicy.swipeLimitReached(viewed)) {
@@ -4939,7 +5046,9 @@ class _ZyraOneJourneyConceptShellState
               Row(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  const Expanded(child: ZyraTabTitle('Profiles')),
+                  const Expanded(
+                    child: ZyraTabTitle('Profiles', localizeCopy: true),
+                  ),
                   ZyraBrowseOptionsButton(
                     profile: null,
                     alignToContentEdge: true,
@@ -4954,6 +5063,7 @@ class _ZyraOneJourneyConceptShellState
                 child: ZyraProfilesLimitCard(
                   key: const ValueKey('lock48_profiles_refill'),
                   refillTime: refillTime,
+                  refillAt: refillAt,
                   onUpgrade: _bound(() => _open('one_upgrade')),
                 ),
               ),
@@ -4985,16 +5095,17 @@ class _ZyraOneJourneyConceptShellState
                         crossAxisAlignment: CrossAxisAlignment.stretch,
                         children: [
                           ZyraEmptyState(
+                            sourceCopy: true,
                             icon: Icons.search,
-                            title: 'No profiles in this view.',
+                            title: ZyraPlannedCopy.k9b1ffbf5924d,
                             message: _activeBrowseFilter.isValid
-                                ? 'Try widening your filters. Occupied profiles stay out of this view.'
-                                : 'The selected distance origin is unavailable. Clear the radius or reset your filters.',
+                                ? ZyraPlannedCopy.k955fd5e9aabf
+                                : ZyraPlannedCopy.ke4b31350c568,
                           ),
                           const SizedBox(height: 20),
                           _button(
                             'concept_clear_filters',
-                            'Clear filters',
+                            const ZyraSourceCopy("Clear filters"),
                             () => _act(() {
                               _browseFilter = _keepingSavedOneFilters(
                                 const ZyraBrowseFilter(),
@@ -5008,7 +5119,7 @@ class _ZyraOneJourneyConceptShellState
                           const SizedBox(height: 12),
                           _button(
                             'concept_edit_filters',
-                            'Adjust filters',
+                            const ZyraSourceCopy("Adjust filters"),
                             () => _open('filters'),
                           ),
                         ],
@@ -5125,10 +5236,10 @@ class _ZyraOneJourneyConceptShellState
                 }),
               ),
         canRequest: (profile) => _canToggleInvitation(profile.id),
-        requestLabel: (profile) => _invitationLabel(profile.id),
+        requestLabel: (profile) => _invitationDisplayLabel(context, profile.id),
         requestSemanticLabel: (profile) => _hasSentInvitation(profile.id)
-            ? 'Request sent. Tap to cancel request'
-            : _invitationLabel(profile.id),
+            ? zyraAppCopy(context, 'Request sent. Tap to cancel request')
+            : _invitationDisplayLabel(context, profile.id),
         invitationSent: (profile) => _hasSentInvitation(profile.id),
         // Photo browsing stays inside the approved bounded card.
         onProfile: null,
@@ -5259,9 +5370,9 @@ class _ZyraOneJourneyConceptShellState
           }
           _markPrivacyDate(p.id);
           if (_pages.isNotEmpty) _pages.removeLast();
-          _notice = hide
-              ? 'Hidden. You can show them again in Settings → Hidden and blocked.'
-              : 'Blocked. They can no longer see you or contact you.';
+          (hide
+              ? _setAppNotice(ZyraPlannedCopy.k9bc870ef7bac)
+              : _setAppNotice(ZyraPlannedCopy.k6dc29b8555c9));
         });
       },
     );
@@ -5285,12 +5396,12 @@ class _ZyraOneJourneyConceptShellState
     bool current() => fresh() && _isCurrentHiddenInspection(person.id);
     final first = _button(
       'concept_hidden_inspection_unhide',
-      'Unhide profile',
+      const ZyraSourceCopy("Unhide profile"),
       () {
         if (!current()) return;
         _move(() {
           if (_model.unhide(person.id)) {
-            _privacyDates.remove(person.id);
+            _clearPrivacyDate(person.id);
             _pages.removeLast();
           }
         });
@@ -5299,7 +5410,7 @@ class _ZyraOneJourneyConceptShellState
     );
     final second = _button(
       'concept_hidden_inspection_block',
-      'Block profile',
+      const ZyraSourceCopy("Block profile"),
       () async {
         if (!current() ||
             _warnBeforePersonSafety(person, hide: false, canAct: current)) {
@@ -5308,11 +5419,14 @@ class _ZyraOneJourneyConceptShellState
         final safetyRevision = _model.personSafetyRevision;
         final attempt = _model.attemptRevisionFor(person.id);
         if (await _confirmConceptAction(
-          title: 'Block ${person.firstName}?',
-          body: 'You won’t see each other again. They won’t be told.',
+          sourceCopy: true,
+          titleArguments: {'0': person.firstName},
+
+          title: ZyraPlannedCopy.k18687b51fe41,
+          body: ZyraPlannedCopy.kb0ba3da74184,
           personName: person.firstName,
-          primaryLabel: 'Block profile',
-          secondaryLabel: 'Keep profile',
+          primaryLabel: ZyraPlannedCopy.kfe810d74e7db,
+          secondaryLabel: ZyraPlannedCopy.k8e76f0627b3b,
           peerIds: [person.id],
           sheetKey: const ValueKey('concept_hidden_inspection_block_prompt'),
           primaryKey: const ValueKey('concept_hidden_inspection_confirm_block'),
@@ -5408,68 +5522,77 @@ class _ZyraOneJourneyConceptShellState
     });
 
   String _journeyNextStep(DraftProfile person) {
+    // This is a display-only producer. Original names and Journey state stay
+    // untouched; only explicit source words cross the catalog boundary.
+    String display(String key, [Map<String, Object?> arguments = const {}]) =>
+        ZyraSourceCopy.capture(key, arguments: arguments).display(context);
+    ZyraSourceCopy stageWords(String key) => ZyraSourceCopy(key);
     final id = person.id;
     final inside = _existingInside(id);
     if (inside != null && inside.active) {
       if (inside.onHold) {
         return inside.ownMainPresent
-            ? 'Waiting for ${person.firstName}’s Main Guardian'
-            : 'Add your Main Guardian';
+            ? display('Waiting for {0}’s Main Guardian', {
+                '0': person.firstName,
+              })
+            : display('Add your Main Guardian');
       }
       if (inside.isQuestionStage &&
           inside.questionMode == ZyraJourneyQuestionMode.familyReview) {
         return inside.familyPaused
-            ? 'Family Review paused'
+            ? display('Family Review paused')
             : inside.reviewComplete
-            ? '${ZyraInsideContent.nextStageName(inside.stage)} is next'
+            ? display('{0} is next', {
+                '0': stageWords(ZyraInsideContent.nextStageName(inside.stage)),
+              })
             : _conceptLinkedSeeker.isMain
-            ? 'Family Review · continue or pause'
-            : 'Family Review · ${inside.hoursLeft} hours left';
+            ? display('Family Review · continue or pause')
+            : display('Family Review · {0} hours left', {
+                '0': inside.hoursLeft,
+              });
       }
       if (inside.isQuestionStage) {
         return inside.sealed && !inside.answersOpened
             ? inside.stage == 7
-                  ? 'Waiting for everyone'
-                  : 'Waiting for ${person.firstName}'
+                  ? display('Waiting for everyone')
+                  : display('Waiting for {0}', {'0': person.firstName})
             : inside.answersOpened
-            ? 'Read your answers together'
-            : 'Your turn: answer ${inside.title}';
+            ? display('Read your answers together')
+            : display('Your turn: answer {0}', {'0': stageWords(inside.title)});
       }
-      if (inside.stage == 8) return 'Your turn: open the conversation';
+      if (inside.stage == 8) return display('Your turn: open the conversation');
       if (inside.stage == 3) {
         return inside.guardianWaitComplete
-            ? 'Faith & Values is next'
+            ? display('Faith & Values is next')
             : inside.guardianSalamSent
-            ? 'Guardians’ Salam · up to 48 hours'
-            : 'Send Salam to ${person.firstName}’s Guardians';
+            ? display('Guardians’ Salam · up to {0} hours', {'0': 48})
+            : display('Send Salam to {0}’s Guardians', {'0': person.firstName});
       }
     }
-    if (_model.isBlocked(id)) return 'User not found';
+    if (_model.isBlocked(id)) return display('User not found');
     if (!_model.ownMainGuardianPresent) {
-      return 'Your turn: add your Main Guardian';
+      return display('Your turn: add your Main Guardian');
     }
     if (!_model.peerMainGuardianPresentFor(id)) {
-      return 'Waiting for ${person.firstName}';
+      return display('Waiting for {0}', {'0': person.firstName});
     }
     if (_model.stateFor(id) == DraftJourneyState.preparing) {
       if (_model.isReady(id) && _model.peerIsReady(id)) {
-        return 'Your turn: begin Journey';
+        return display('Your turn: begin Journey');
       }
       return _model.isReady(id)
-          ? 'Waiting for ${person.firstName}'
-          : 'Your turn: I’m ready to begin';
+          ? display('Waiting for {0}', {'0': person.firstName})
+          : display('Your turn: I’m ready to begin');
     }
     final stage = _model.stageFor(id);
-    // The existing Seeker model has no Family Review deadline. Do not copy the
-    // separate Guardian fixture's timer or the master's illustrative 41 hours.
     if (_model.isBioStepOpen(id)) {
       if (_model.canChooseBioContinue(id) || _model.canCompleteBioStep(id)) {
-        return 'Your turn: continue';
+        return display('Your turn: continue');
       }
     } else if (_model.canAdvanceStage(id) ||
         (stage?.kind == ZyraStageKind.threshold &&
             _model.canChooseStageContinue(id))) {
-      return 'Your turn: continue';
+      return display('Your turn: continue');
     }
     final waiting = switch (stage?.value) {
       'salam_exchange' => _model.hasSentSalam(id),
@@ -5480,18 +5603,17 @@ class _ZyraOneJourneyConceptShellState
       'conversation' => false,
       _ => _model.hasChosenStageContinue(id),
     };
-    if (waiting) {
-      return 'Waiting for ${person.firstName}';
-    }
-    final action = switch (stage?.value) {
-      'salam_exchange' => 'send Salam',
-      'compatibility_reveal' => 'choose to reveal',
-      'wali_gate' => 'continue',
-      'family_stage' => 'answer Family Compatibility',
-      'conversation' => 'open the conversation',
-      _ => 'answer ${stage?.label ?? ''}',
+    if (waiting) return display('Waiting for {0}', {'0': person.firstName});
+    return switch (stage?.value) {
+      'salam_exchange' => display('Your turn: send Salam'),
+      'compatibility_reveal' => display('Your turn: choose to reveal'),
+      'wali_gate' => display('Your turn: continue'),
+      'family_stage' => display('Your turn: answer Family Compatibility'),
+      'conversation' => display('Your turn: open the conversation'),
+      _ => display('Your turn: answer {0}', {
+        '0': stageWords(stage?.label ?? ''),
+      }),
     };
-    return 'Your turn: $action';
   }
 
   Widget _connections() {
@@ -5536,11 +5658,15 @@ class _ZyraOneJourneyConceptShellState
             nextStep: _journeyNextStep(p),
             actionLabel: _model.stateFor(p.id) == DraftJourneyState.preparing
                 ? !_model.ownMainGuardianPresent
-                      ? 'Add your Main Guardian'
+                      ? zyraAppCopy(context, 'Add your Main Guardian')
                       : _model.isReady(p.id) && !_model.peerIsReady(p.id)
-                      ? 'Waiting for ${p.firstName} to begin Journey'
-                      : 'Begin Journey'
-                : 'Continue Journey',
+                      ? zyraAppCopy(
+                          context,
+                          'Waiting for {0} to begin Journey',
+                          arguments: {'0': p.firstName},
+                        )
+                      : zyraAppCopy(context, 'Begin Journey')
+                : zyraAppCopy(context, 'Continue Journey'),
             actionEnabled:
                 !_model.ownMainGuardianPresent ||
                 _model.stateFor(p.id) != DraftJourneyState.preparing ||
@@ -5843,14 +5969,15 @@ class _ZyraOneJourneyConceptShellState
 
   ZyraOneJourneyConnectionsAction _connectionAction(
     String key,
-    String label,
+    Object label,
     IconData? icon,
     VoidCallback? action, {
     bool fitLabel = false,
     bool dangerLabel = false,
   }) => ZyraOneJourneyConnectionsAction(
     key: ValueKey(key),
-    label: label,
+    label: label is ZyraSourceCopy ? label.original : label as String,
+    labelCopy: label is ZyraSourceCopy ? label : null,
     icon: icon,
     fitLabel: fitLabel,
     dangerLabel: dangerLabel,
@@ -5872,7 +5999,10 @@ class _ZyraOneJourneyConceptShellState
       'Nov',
       'Dec',
     ];
-    return '${date.day} ${months[date.month - 1]}';
+    return ZyraLanguageScope.previewOf(
+          context,
+        )?.region?.monthDay(date.month, date.day) ??
+        '${date.day} ${months[date.month - 1]}';
   }
 
   String _pastRequestStatus(DraftPastRequest entry) => switch (entry.outcome) {
@@ -5934,6 +6064,10 @@ class _ZyraOneJourneyConceptShellState
       return ZyraPastRequestActivityCard(
         profile: profile,
         subtitle: '${latest.incoming ? 'Received' : 'Sent'} $date',
+        subtitleCopy: latest.incoming
+            ? ZyraSourceCopy.capture("Received {0}", arguments: {"0": date})
+            : ZyraSourceCopy.capture("Sent {0}", arguments: {"0": date}),
+        statusCopy: ZyraSourceCopy(_pastRequestStatus(latest)),
         status: status,
         cardId: 'past_request_${latest.id}',
       );
@@ -5945,6 +6079,32 @@ class _ZyraOneJourneyConceptShellState
       key: ValueKey(cardId),
       profile: profile,
       subtitle: 'Last $direction $date · ${group.length} requests',
+      subtitleCopy: latest.incoming
+          ? ZyraSourceCopy.capture(
+              "Last received {0} · {1} requests",
+              arguments: {"0": date, "1": group.length},
+            )
+          : ZyraSourceCopy.capture(
+              "Last sent {0} · {1} requests",
+              arguments: {"0": date, "1": group.length},
+            ),
+      statusCopy: ZyraSourceCopy(_pastRequestStatus(latest)),
+      historyCopies: [
+        for (final entry in group)
+          (
+            date: ZyraSourceCopy.capture(
+              "Sent {0}",
+              arguments: {"0": _requestDate(entry.requestedAt)},
+            ),
+            status: ZyraSourceCopy(_pastRequestStatus(entry)),
+          ),
+      ],
+      askAgainCopy: askAgain == null
+          ? null
+          : ZyraSourceCopy.capture(
+              "You can ask {0} again from {1}.",
+              arguments: {"0": person.firstName, "1": _requestDate(askAgain)},
+            ),
       status: status,
       cardId: cardId,
       controller: _expansion,
@@ -5969,6 +6129,7 @@ class _ZyraOneJourneyConceptShellState
           controller: _expansion,
           profile: _displayProfile(p),
           subtitle: 'Waiting for a response',
+          subtitleCopy: const ZyraSourceCopy("Waiting for a response"),
           cardId: 'lock48_restart_${p.id}',
           canInteract: current,
           onToggle: _bound(() {
@@ -5982,7 +6143,7 @@ class _ZyraOneJourneyConceptShellState
           }),
           primary: _connectionAction(
             'lock48_restart_profile_${p.id}',
-            'View profile',
+            const ZyraSourceCopy("View profile"),
             Icons.visibility_outlined,
             _bound(() {
               if (current() && _model.restartExpiresAt(p.id) != null) {
@@ -5993,6 +6154,7 @@ class _ZyraOneJourneyConceptShellState
           actions: [
             ZyraOneJourneyConnectionsAction(
               label: 'Cancel request',
+              labelCopy: const ZyraSourceCopy("Cancel request"),
               icon: Icons.close,
               onTap: _bound(() {
                 if (current()) _act(() => _model.cancelRestart(p.id));
@@ -6075,6 +6237,19 @@ class _ZyraOneJourneyConceptShellState
           detail: _model.isAcceptedWaiting(p.id) && tab == 0
               ? _waitingRequestDetail(p)
               : null,
+          subtitleCopy: _model.isAcceptedWaiting(p.id)
+              ? tab == 0
+                    ? ZyraSourceCopy.capture(
+                        "You accepted · waiting for {0}",
+                        arguments: {"0": p.firstName},
+                      )
+                    : const ZyraSourceCopy("Accepted · choose a place")
+              : tab == 0
+              ? const ZyraSourceCopy("Journey request")
+              : const ZyraSourceCopy("Waiting for a response"),
+          detailCopy: _model.isAcceptedWaiting(p.id) && tab == 0
+              ? _waitingRequestDetailCopy(p)
+              : null,
           cardId: 'request_${p.id}',
           controller: _expansion,
           headerKey: ValueKey('concept_request_${p.id}_header'),
@@ -6089,7 +6264,7 @@ class _ZyraOneJourneyConceptShellState
           onReport: requestAction(p, () => _open('safety', person: p.id)),
           primary: _connectionAction(
             'concept_request_profile_${p.id}',
-            'View profile',
+            const ZyraSourceCopy("View profile"),
             Icons.visibility_outlined,
             requestAction(p, () => _open('profile', person: p.id)),
           ),
@@ -6097,7 +6272,7 @@ class _ZyraOneJourneyConceptShellState
               ? (
                   _connectionAction(
                     'draft_decline_${p.id}',
-                    'Decline',
+                    const ZyraSourceCopy("Decline"),
                     null,
                     requestAction(
                       p,
@@ -6106,7 +6281,7 @@ class _ZyraOneJourneyConceptShellState
                   ),
                   _connectionAction(
                     'draft_accept_${p.id}',
-                    'Accept request',
+                    const ZyraSourceCopy("Accept request"),
                     null,
                     _model.canAttemptAccept(p.id)
                         ? requestAction(p, () => _accept(p, true))
@@ -6136,13 +6311,13 @@ class _ZyraOneJourneyConceptShellState
                     : [
                         _connectionAction(
                           'draft_choose_place_${p.id}',
-                          'Choose a place',
+                          const ZyraSourceCopy("Choose a place"),
                           Icons.check,
                           requestAction(p, () => _openAcceptedCapacity(p.id)),
                         ),
                         _connectionAction(
                           'draft_let_go_${p.id}',
-                          'Let it go',
+                          const ZyraSourceCopy("Let it go"),
                           Icons.close,
                           requestAction(
                             p,
@@ -6163,7 +6338,7 @@ class _ZyraOneJourneyConceptShellState
                   ),
                   _connectionAction(
                     'draft_cancel_${p.id}',
-                    'Cancel request',
+                    const ZyraSourceCopy("Cancel request"),
                     Icons.close,
                     requestAction(
                       p,
@@ -6215,6 +6390,20 @@ class _ZyraOneJourneyConceptShellState
     return chosen == null
         ? 'Waiting for ${p.firstName} to confirm. Nothing changes for you until then.'
         : 'Waiting for ${p.firstName} to confirm. Your Journey with ${chosen.firstName} ends only when she confirms.';
+  }
+
+  ZyraSourceCopy _waitingRequestDetailCopy(DraftProfile p) {
+    final held = _model.heldEndingId(p.id);
+    final chosen = draftProfiles.where((p) => p.id == held).firstOrNull;
+    return chosen == null
+        ? ZyraSourceCopy.capture(
+            "Waiting for {0} to confirm. Nothing changes for you until then.",
+            arguments: {"0": p.firstName},
+          )
+        : ZyraSourceCopy.capture(
+            "Waiting for {0} to confirm. Your Journey with {1} ends only when she confirms.",
+            arguments: {"0": p.firstName, "1": chosen.firstName},
+          );
   }
 
   void _completeWaitingRequest(DraftProfile p) {
@@ -6307,6 +6496,15 @@ class _ZyraOneJourneyConceptShellState
         for (final choice in choices)
           ZyraRequestCapacityItem(
             id: choice.id,
+            nameCopy: _model.isBlocked(choice.id)
+                ? const ZyraSourceCopy("User not found")
+                : null,
+            subtitleCopy: _model.isBlocked(choice.id)
+                ? null
+                : ZyraSourceCopy.capture(
+                    "{0} · {1}",
+                    arguments: {"0": choice.age, "1": choice.city},
+                  ),
             name: _model.isBlocked(choice.id)
                 ? 'User not found'
                 : '${choice.firstName} ${choice.surname}'.trim(),
@@ -6396,23 +6594,26 @@ class _ZyraOneJourneyConceptShellState
         );
     if (!_allowed || _capacityConfirmOpen || !sameSelection()) return;
     final target = _person!;
-    final endingName = _model.isBlocked(ending.id)
-        ? 'the unavailable Journey'
-        : 'your Journey with ${ending.firstName}';
     _capacityConfirmOpen = true;
 
     try {
       if (!await _confirmConceptAction(
-        title: 'End Journey & accept request?',
-        body:
-            'This permanently ends $endingName. Your history stays. '
-            'You and ${target.firstName} can then prepare to begin together.',
+        sourceCopy: true,
+        bodyArguments: _model.isBlocked(ending.id)
+            ? {'0': target.firstName}
+            : {'0': ending.firstName, '1': target.firstName},
+        primaryArguments: {'0': target.firstName},
+
+        title: ZyraPlannedCopy.keb9bab845e2d,
+        body: _model.isBlocked(ending.id)
+            ? ZyraPlannedCopy.k8e7dc030d4c6
+            : ZyraPlannedCopy.k8f36669d2c35,
         personName: _model.isBlocked(ending.id) ? null : ending.firstName,
         icon: Icons.route_outlined,
         primaryLabel: request.incoming
-            ? 'End & accept request'
-            : 'End & begin with ${target.firstName}',
-        secondaryLabel: 'Keep my Journeys',
+            ? ZyraPlannedCopy.kc14e03b568ba
+            : ZyraPlannedCopy.k4dda9fece83e,
+        secondaryLabel: ZyraPlannedCopy.k22581075c32d,
         peerIds: [ending.id, target.id],
         primaryKey: const ValueKey('request_capacity_confirm'),
         secondaryKey: const ValueKey('request_capacity_keep'),
@@ -6508,6 +6709,8 @@ class _ZyraOneJourneyConceptShellState
     final canViewCompatibility = _canViewJourneyCompatibility(person.id);
     _journeyOptionsOpen = true;
     _journeyOptionsPersonId = person.id;
+    final languageScope = ZyraLanguageScope.previewOf(context);
+    final sourceDirection = Directionality.of(context);
     try {
       final pending = showModalBottomSheet<ZyraConceptJourneyOption>(
         context: _tapContext,
@@ -6528,27 +6731,31 @@ class _ZyraOneJourneyConceptShellState
               account ==
                   (ZyraAccountState.userId, ZyraAccountState.generation) &&
               (widget.canActInOwnedDialog?.call() ?? _allowed);
-          return ConstrainedBox(
-            constraints: BoxConstraints(
-              maxHeight: MediaQuery.sizeOf(sheetContext).height * .85,
-            ),
-            child: ZyraTapFeedback(
-              level: () => _accountSession.hapticLevel,
-              canAct: ownsSheet,
-              child: ZyraConceptJourneyOptions(
-                id: person.id,
-                firstName: person.firstName,
-                canViewBio: canViewBio,
-                canViewCompatibility: canViewCompatibility,
-                canEnd: state != DraftJourneyState.ended,
-                onSelected: (value) {
-                  if (!ownsSheet()) return;
-                  Navigator.pop(sheetContext, value);
-                  expectedStamp = _routeStamp;
-                },
-                onCancel: () {
-                  if (ownsSheet()) Navigator.pop(sheetContext);
-                },
+          return zyraCarryLanguage(
+            languageScope,
+            sourceDirection,
+            ConstrainedBox(
+              constraints: BoxConstraints(
+                maxHeight: MediaQuery.sizeOf(sheetContext).height * .85,
+              ),
+              child: ZyraTapFeedback(
+                level: () => _accountSession.hapticLevel,
+                canAct: ownsSheet,
+                child: ZyraConceptJourneyOptions(
+                  id: person.id,
+                  firstName: person.firstName,
+                  canViewBio: canViewBio,
+                  canViewCompatibility: canViewCompatibility,
+                  canEnd: state != DraftJourneyState.ended,
+                  onSelected: (value) {
+                    if (!ownsSheet()) return;
+                    Navigator.pop(sheetContext, value);
+                    expectedStamp = _routeStamp;
+                  },
+                  onCancel: () {
+                    if (ownsSheet()) Navigator.pop(sheetContext);
+                  },
+                ),
               ),
             ),
           );
@@ -6583,14 +6790,17 @@ class _ZyraOneJourneyConceptShellState
         _model.attemptRevisionFor(id) == attempt &&
         _model.isBlocked(id) == blocked;
     if (!await _confirmConceptAction(
-      title: blocked ? 'End this Journey?' : 'End with ${person.firstName}?',
-      body:
-          'This Journey ends for both of you and cannot be reopened. '
-          'Your Timeline stays.',
+      sourceCopy: true,
+      titleArguments: {'0': person.firstName},
+
+      title: blocked
+          ? ZyraPlannedCopy.k403e6b252d0e
+          : ZyraPlannedCopy.k2f6a4ea0648e,
+      body: ZyraPlannedCopy.kfb2838283d19,
       personName: blocked ? null : person.firstName,
       icon: Icons.route_outlined,
-      primaryLabel: 'End Journey',
-      secondaryLabel: 'Keep this Journey',
+      primaryLabel: ZyraPlannedCopy.k6d284de37f22,
+      secondaryLabel: ZyraPlannedCopy.k031ffacad0d4,
       peerIds: [id],
       sheetKey: ValueKey('draft_journey_action_$id'),
       primaryKey: ValueKey('draft_confirm_end_$id'),
@@ -6619,12 +6829,14 @@ class _ZyraOneJourneyConceptShellState
         _seekerMembership == 'Seeker One' &&
         !_insideCompatibilityOpen(person.id)) {
       return _pageScroll([
-        _heading('Compatibility score', ''),
+        _heading(const ZyraSourceCopy("Compatibility score"), ''),
         _card([
-          _eyebrow('COMPATIBILITY REVEAL COMPLETE'),
-          _title('Your result'),
+          _eyebrow(const ZyraSourceCopy("COMPATIBILITY REVEAL COMPLETE")),
+          _title(const ZyraSourceCopy("Your result")),
           _body(
-            'You both chose to reveal. Your result is not available yet.',
+            const ZyraSourceCopy(
+              "You both chose to reveal. Your result is not available yet.",
+            ),
             small: true,
           ),
         ]),
@@ -6686,7 +6898,10 @@ class _ZyraOneJourneyConceptShellState
         if (!current() || _compatibilityAccess.balance == 0) return;
         _act(() {
           if (_compatibilityAccess.unlock(person.id)) {
-            _notice = 'Every area is now open for ${person.firstName}.';
+            _setAppNotice(
+              ZyraPlannedCopy.k47119ef19399,
+              arguments: {"0": (person.firstName)},
+            );
           }
         });
       },
@@ -6731,8 +6946,15 @@ class _ZyraOneJourneyConceptShellState
                 crossAxisAlignment: CrossAxisAlignment.stretch,
                 children: [
                   _heading(
-                    bio ? 'Journey Bio' : 'Compatibility score',
-                    bio ? 'You and ${person.firstName}' : '',
+                    bio
+                        ? const ZyraSourceCopy("Journey Bio")
+                        : const ZyraSourceCopy("Compatibility score"),
+                    bio
+                        ? ZyraSourceCopy.capture(
+                            "You and {0}",
+                            arguments: {"0": person.firstName},
+                          )
+                        : '',
                   ),
                   Expanded(
                     child: Center(
@@ -6745,7 +6967,7 @@ class _ZyraOneJourneyConceptShellState
                             color: ZyraColors.journeyGold,
                           ),
                           const SizedBox(height: 20),
-                          Text(
+                          ZyraAppText(
                             bio
                                 ? 'A little further together'
                                 : 'Your result stays private',
@@ -6757,7 +6979,7 @@ class _ZyraOneJourneyConceptShellState
                             // Keep the completion explanation clear of the
                             // member navigation at the screen edge.
                             padding: const EdgeInsets.symmetric(horizontal: 20),
-                            child: Text(
+                            child: ZyraAppText(
                               message,
                               style: ZyraText.helper(),
                               textAlign: TextAlign.center,
@@ -6769,7 +6991,7 @@ class _ZyraOneJourneyConceptShellState
                   ),
                   _button(
                     'draft_disclosure_continue_${person.id}',
-                    'Continue Journey',
+                    const ZyraSourceCopy("Continue Journey"),
                     () {
                       if (fresh() &&
                           revision == _uiRevision &&
@@ -6878,6 +7100,7 @@ class _ZyraOneJourneyConceptShellState
     return ZyraRequestActivityCard(
       profile: _displayProfile(person),
       subtitle: 'Journey ended · Timeline kept',
+      subtitleCopy: const ZyraSourceCopy("Journey ended · Timeline kept"),
       cardId: 'ended_$id',
       controller: _expansion,
       headerKey: ValueKey('draft_journey_${id}_header'),
@@ -6892,7 +7115,7 @@ class _ZyraOneJourneyConceptShellState
       },
       primary: _connectionAction(
         'draft_ended_view_$id',
-        'View Timeline',
+        const ZyraSourceCopy("View Timeline"),
         Icons.history_outlined,
         () {
           if (current()) {
@@ -6904,7 +7127,7 @@ class _ZyraOneJourneyConceptShellState
       actions: [
         _connectionAction(
           'draft_ended_restart_$id',
-          'Request a new Journey',
+          const ZyraSourceCopy("Request a new Journey"),
           Icons.people_outline,
           _canRequestEndedRestart(id)
               ? () {
@@ -6914,7 +7137,7 @@ class _ZyraOneJourneyConceptShellState
         ),
         _connectionAction(
           'draft_ended_remove_$id',
-          'Remove from my Journeys',
+          const ZyraSourceCopy("Remove from my Journeys"),
           Icons.close,
           () {
             if (current()) _removeEndedJourney(person);
@@ -6942,12 +7165,13 @@ class _ZyraOneJourneyConceptShellState
         _model.hasVisibleEndedJourney(id) &&
         _model.currentEndedAttemptFor(id)?.id == attempt.id;
     final confirmed = await _confirmConceptAction(
-      title: 'Remove this Journey?',
-      body:
-          'It disappears from your Ended Journeys for good, with its '
-          'Timeline and messages. You can’t undo this. ${person.firstName} still sees her copy.',
-      primaryLabel: 'Remove Journey',
-      secondaryLabel: 'Keep Journey',
+      sourceCopy: true,
+      bodyArguments: {'0': person.firstName},
+
+      title: ZyraPlannedCopy.kadb88971df27,
+      body: ZyraPlannedCopy.kd208874be58e,
+      primaryLabel: ZyraPlannedCopy.k87b4e97ef71e,
+      secondaryLabel: ZyraPlannedCopy.k5e1229b96fde,
       personName: person.firstName,
       peerIds: [id],
       icon: Icons.info_outline,
@@ -6957,7 +7181,7 @@ class _ZyraOneJourneyConceptShellState
     _act(() {
       if (_model.removeEndedJourney(id, attempt.id)) {
         _expansion.collapseAll();
-        _notice = 'Removed from your Journeys.';
+        _setAppNotice(ZyraPlannedCopy.kae171c1de41c);
       }
     });
   }
@@ -7027,6 +7251,7 @@ class _ZyraOneJourneyConceptShellState
         child: ZyraDraftJourneyBioPresentation(
           subjectId: person.id,
           firstName: person.firstName,
+          canTranslate: _bioTranslationGuard(person.id, ended: true),
           projection: ZyraDraftJourneyBioProjection.fixtureFor(
             person.id,
             useLegacyFixture: true,
@@ -7037,17 +7262,26 @@ class _ZyraOneJourneyConceptShellState
       );
     }
     return _pageScroll([
-      _heading(bio ? 'Journey Bio' : 'Guardians', ''),
+      _heading(
+        bio
+            ? const ZyraSourceCopy("Journey Bio")
+            : const ZyraSourceCopy("Guardians"),
+        '',
+      ),
       _card([
         _title(
-          bio ? 'Not shared in this Journey' : 'No saved Guardian details',
+          bio
+              ? const ZyraSourceCopy("Not shared in this Journey")
+              : const ZyraSourceCopy("No saved Guardian details"),
         ),
         _body(
           bio
-              ? 'Journey Bio was not shared before this Journey ended. '
-                    'Opening its archive does not unlock private details.'
-              : 'No Guardian details were saved in this archive. '
-                    'Today’s Guardian list is not a record of this past Journey.',
+              ? const ZyraSourceCopy(
+                  "Journey Bio was not shared before this Journey ended. Opening its archive does not unlock private details.",
+                )
+              : const ZyraSourceCopy(
+                  "No Guardian details were saved in this archive. Today’s Guardian list is not a record of this past Journey.",
+                ),
           small: true,
         ),
       ]),
@@ -7070,6 +7304,16 @@ class _ZyraOneJourneyConceptShellState
       name: person.firstName,
       subjectId: person.id,
       sent: expiresAt != null,
+      unavailableReasonCopy: expiresAt != null || canSend
+          ? null
+          : eligible
+          ? const ZyraSourceCopy(
+              'You can ask {0} hours after the Journey ends. The request lasts {1} days.',
+              arguments: {'0': 24, '1': 30},
+            )
+          : const ZyraSourceCopy(
+              'Restart requests are not available in this preview.',
+            ),
       unavailableReason: expiresAt != null || canSend
           ? null
           : eligible
@@ -7088,17 +7332,18 @@ class _ZyraOneJourneyConceptShellState
           return;
         }
         if (_signupIncomplete) {
-          _act(
-            () =>
-                _notice = 'Finish setting up your profile to start a Journey.',
-          );
+          _act(() => _setAppNotice(ZyraPlannedCopy.k1629f663bfba));
           return;
         }
         if (!_admitWaitingRequest(_tapContext)) return;
         _act(() {
           if (_model.requestEndedJourney(person.id)) {
-            _notice =
-                'Request sent. ${person.firstName} will see it in ${_displayProfile(person).gender.toLowerCase() == 'female' ? 'her' : 'his'} requests.';
+            _setAppNotice(
+              _displayProfile(person).gender.toLowerCase() == 'female'
+                  ? ZyraPlannedCopy.k9d8be57b3788
+                  : ZyraPlannedCopy.k5a2d3d37394e,
+              arguments: {'0': person.firstName},
+            );
           }
         });
       },
@@ -7114,10 +7359,13 @@ class _ZyraOneJourneyConceptShellState
       final askAgain = _model.pastRequestAskAgainAfter(close);
       return _pageScroll([
         _card([
-          _title('Not taken up'),
+          _title(const ZyraSourceCopy("Not taken up")),
           if (askAgain != null)
             _body(
-              'You can ask again after ${askAgain.difference(close.movedAt).inDays} days.',
+              ZyraSourceCopy.capture(
+                "You can ask again after {0} days.",
+                arguments: {"0": askAgain.difference(close.movedAt).inDays},
+              ),
               small: true,
             ),
         ]),
@@ -7150,8 +7398,9 @@ class _ZyraOneJourneyConceptShellState
               children: [
                 Expanded(
                   child: ZyraDeveloperTitle(
-                    child: Text(
-                      'Journey with ${p.firstName}',
+                    child: ZyraAppText(
+                      ZyraPlannedCopy.kce04fa00d643,
+                      arguments: {"0": zyraAppArgument(context, p.firstName)},
                       textAlign: TextAlign.center,
                       style: ZyraText.title(),
                     ),
@@ -7159,12 +7408,12 @@ class _ZyraOneJourneyConceptShellState
                 ),
                 IconButton(
                   key: const ValueKey('concept_journey_timeline'),
-                  tooltip: 'Timeline',
+                  tooltip: zyraAppCopy(context, "Timeline"),
                   onPressed: _tap(_bound(() => _open('timeline'))),
                   icon: const Icon(Icons.history_outlined),
                 ),
                 IconButton(
-                  tooltip: 'Journey options',
+                  tooltip: zyraAppCopy(context, "Journey options"),
                   onPressed: _tap(_bound(() => _openJourneyOptions(p))),
                   icon: const Icon(Icons.more_horiz),
                 ),
@@ -7186,7 +7435,7 @@ class _ZyraOneJourneyConceptShellState
       onBio: _bound(() => _open('bio')),
       options: IconButton(
         key: const ValueKey('concept_journey_menu'),
-        tooltip: 'Journey options',
+        tooltip: zyraAppCopy(context, "Journey options"),
         onPressed: _tap(_bound(() => _openJourneyOptions(p))),
         icon: Icon(Icons.more_horiz, color: ZyraColors.foregroundMuted),
       ),
@@ -7201,8 +7450,9 @@ class _ZyraOneJourneyConceptShellState
           children: [
             Expanded(
               child: ZyraDeveloperTitle(
-                child: Text(
-                  'Journey with ${person.firstName}',
+                child: ZyraAppText(
+                  ZyraPlannedCopy.kce04fa00d643,
+                  arguments: {"0": zyraAppArgument(context, person.firstName)},
                   textAlign: TextAlign.center,
                   style: ZyraText.title(),
                 ),
@@ -7218,29 +7468,50 @@ class _ZyraOneJourneyConceptShellState
               crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
                 _title(
-                  'A chapter kept, not reopened.',
+                  const ZyraSourceCopy("A chapter kept, not reopened."),
                   style: ZyraText.bigLine(),
                 ),
                 _body(
-                  'This ended Journey is read-only. No messages or new request can reopen this attempt.',
+                  const ZyraSourceCopy(
+                    "This ended Journey is read-only. No messages or new request can reopen this attempt.",
+                  ),
                   small: true,
                 ),
                 const SizedBox(height: 16),
                 _timeline(person.id),
                 const SizedBox(height: 16),
-                _title('Messages'),
-                _body('No real conversation is loaded.', small: true),
+                _title(const ZyraSourceCopy("Messages")),
+                _body(
+                  const ZyraSourceCopy("No real conversation is loaded."),
+                  small: true,
+                ),
                 if ((_insideMessages[_insideKey(person.id)] ?? const [])
                     .isNotEmpty)
                   for (final message in _insideMessages[_insideKey(person.id)]!)
                     _body(
-                      '${message.mine ? 'You' : person.firstName} · ${message.text}',
+                      ZyraSourceCopy.capture(
+                        "{0} · {1}",
+                        arguments: {
+                          "0": message.mine
+                              ? const ZyraSourceCopy('You')
+                              : person.firstName,
+                          "1": message.text,
+                        },
+                      ),
                     )
                 else ...[
                   for (final message in _messages[person.id] ?? <String>[])
-                    _body('You · $message'),
+                    _body(
+                      ZyraSourceCopy.capture(
+                        "You · {0}",
+                        arguments: {"0": message},
+                      ),
+                    ),
                   if ((_messages[person.id] ?? <String>[]).isEmpty)
-                    _body('No messages in this archive.', small: true),
+                    _body(
+                      const ZyraSourceCopy("No messages in this archive."),
+                      small: true,
+                    ),
                 ],
               ],
             ),
@@ -7256,10 +7527,11 @@ class _ZyraOneJourneyConceptShellState
       children: [
         const Expanded(
           child: ZyraEmptyState(
+            sourceCopy: true,
             key: ValueKey('concept_user_not_found'),
             icon: Icons.person_off_outlined,
-            title: 'User not found',
-            message: 'This profile and conversation are unavailable.',
+            title: ZyraPlannedCopy.k4a1793e9900c,
+            message: ZyraPlannedCopy.kc4bb0c843b73,
           ),
         ),
       ],
@@ -7288,25 +7560,44 @@ class _ZyraOneJourneyConceptShellState
       children: [
         if (state == DraftJourneyState.preparing)
           _card([
-            _title('Choose to begin, together.', style: ZyraText.bigLine()),
+            _title(
+              const ZyraSourceCopy("Choose to begin, together."),
+              style: ZyraText.bigLine(),
+            ),
             _body(
-              'You both accepted the invitation. Each person still chooses '
-              'to begin. Until then, no conversation or private compatibility result opens.',
+              const ZyraSourceCopy(
+                "You both accepted the invitation. Each person still chooses to begin. Until then, no conversation or private compatibility result opens.",
+              ),
               small: true,
             ),
             _body(
-              'You: ${_model.isReady(id) ? 'ready' : 'not yet confirmed'}',
+              _model.isReady(id)
+                  ? const ZyraSourceCopy("You: ready")
+                  : const ZyraSourceCopy("You: not yet confirmed"),
               gold: true,
             ),
             _body(
               _model.isReady(id) &&
                       _model.readyReminderAt(id, forPeer: true) != null
-                  ? 'Waiting for ${p.firstName}'
-                  : '${p.firstName}: ${_model.peerIsReady(id) ? 'ready' : 'waiting'}',
+                  ? ZyraSourceCopy.capture(
+                      "Waiting for {0}",
+                      arguments: {"0": p.firstName},
+                    )
+                  : _model.peerIsReady(id)
+                  ? ZyraSourceCopy.capture(
+                      "{0}: ready",
+                      arguments: {"0": p.firstName},
+                    )
+                  : ZyraSourceCopy.capture(
+                      "{0}: waiting",
+                      arguments: {"0": p.firstName},
+                    ),
             ),
             _button(
               'draft_ready_$id',
-              _model.isReady(id) ? 'You are ready' : 'I’m ready to begin',
+              _model.isReady(id)
+                  ? const ZyraSourceCopy("You are ready")
+                  : const ZyraSourceCopy("I’m ready to begin"),
               _model.isReady(id)
                   ? null
                   : () => _act(() => _model.markReady(id)),
@@ -7323,7 +7614,7 @@ class _ZyraOneJourneyConceptShellState
             ),
             _button(
               'draft_begin_$id',
-              'Begin your Journey',
+              const ZyraSourceCopy("Begin your Journey"),
               _model.isReady(id) && _model.peerIsReady(id) ? begin : null,
               primary: true,
               inCard: true,
@@ -7331,10 +7622,14 @@ class _ZyraOneJourneyConceptShellState
           ])
         else if (state == DraftJourneyState.ended)
           _card([
-            _title('A chapter kept, not reopened.', style: ZyraText.bigLine()),
+            _title(
+              const ZyraSourceCopy("A chapter kept, not reopened."),
+              style: ZyraText.bigLine(),
+            ),
             _body(
-              'This attempt has ended. Its Timeline remains read-only. '
-              'No messages or new request can reopen this attempt.',
+              const ZyraSourceCopy(
+                "This attempt has ended. Its Timeline remains read-only. No messages or new request can reopen this attempt.",
+              ),
               small: true,
             ),
           ])
@@ -7345,7 +7640,11 @@ class _ZyraOneJourneyConceptShellState
         if (state == DraftJourneyState.preparing ||
             state == DraftJourneyState.active) ...[
           const SizedBox(height: 10),
-          _button('draft_end_$id', 'End Journey', () => _confirmJourneyEnd(p)),
+          _button(
+            'draft_end_$id',
+            const ZyraSourceCopy("End Journey"),
+            () => _confirmJourneyEnd(p),
+          ),
         ],
       ],
     );
@@ -7371,7 +7670,7 @@ class _ZyraOneJourneyConceptShellState
               color: ZyraColors.journeyGold,
             ),
             const SizedBox(height: 18),
-            Text(
+            ZyraAppText(
               waitingOnOther
                   ? 'This Journey is waiting'
                   : 'Choose a Main Guardian',
@@ -7379,10 +7678,11 @@ class _ZyraOneJourneyConceptShellState
               textAlign: TextAlign.center,
             ),
             const SizedBox(height: 10),
-            Text(
+            ZyraAppText(
               waitingOnOther
-                  ? '${p.firstName} needs to choose a Main Guardian before this Journey can continue.'
+                  ? '{0} needs to choose a Main Guardian before this Journey can continue.'
                   : 'This Journey is held until you choose the Guardian who leads.',
+              arguments: {'0': p.firstName},
               style: ZyraText.helper(),
               textAlign: TextAlign.center,
             ),
@@ -7390,7 +7690,7 @@ class _ZyraOneJourneyConceptShellState
               const SizedBox(height: 24),
               _button(
                 'concept_missing_main',
-                'Go to Guardian',
+                const ZyraSourceCopy("Go to Guardian"),
                 () => _tabTo(3),
               ),
             ],
@@ -7406,6 +7706,24 @@ class _ZyraOneJourneyConceptShellState
         selfPhoto: _accountData.photoAsset,
         selfAvatarAlignment: _accountData.avatarAlignment,
         otherPhoto: _displayProfile(p).photoUrl,
+        headlineCopy: mine && theirs
+            ? ZyraSourceCopy(stage.completionHeading)
+            : theirs
+            ? ZyraSourceCopy.capture(
+                '{0} sent Salam',
+                arguments: {'0': p.firstName},
+              )
+            : ZyraSourceCopy(mine ? 'Salam sent' : 'Assalamu alaikum'),
+        bodyCopy: mine && theirs
+            ? ZyraSourceCopy(stage.completionLine)
+            : theirs
+            ? const ZyraSourceCopy('Wa alaikum assalam.')
+            : ZyraSourceCopy.capture(
+                mine
+                    ? "We'll let you know when {0} returns it."
+                    : 'Send Salam to {0} to begin.',
+                arguments: {'0': p.firstName},
+              ),
         headline: mine && theirs
             ? stage.completionHeading
             : theirs
@@ -7421,6 +7739,9 @@ class _ZyraOneJourneyConceptShellState
             ? "We'll let you know when ${p.firstName} returns it."
             : 'Send Salam to ${p.firstName} to begin.',
         actionKey: ValueKey('draft_salam_$id'),
+        actionLabelCopy: mine
+            ? null
+            : ZyraSourceCopy(theirs ? 'Return Salam' : 'Send Salam'),
         actionLabel: mine
             ? null
             : theirs
@@ -7436,13 +7757,13 @@ class _ZyraOneJourneyConceptShellState
               padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 36),
               child: Column(
                 children: [
-                  Text(
+                  ZyraAppText(
                     stage.completionHeading,
                     style: ZyraText.bigLine(),
                     textAlign: TextAlign.center,
                   ),
                   const SizedBox(height: 4),
-                  Text(
+                  ZyraAppText(
                     'You both chose to reveal.',
                     style: ZyraText.helper(),
                     textAlign: TextAlign.center,
@@ -7456,7 +7777,7 @@ class _ZyraOneJourneyConceptShellState
                     ),
                   ),
                   const SizedBox(height: 10),
-                  Text(
+                  ZyraAppText(
                     'There is not enough between you yet to work out a figure. '
                     'It appears here once you have both covered more ground.',
                     style: ZyraText.helper(),
@@ -7473,12 +7794,26 @@ class _ZyraOneJourneyConceptShellState
               selfPhoto: _accountData.photoAsset,
               selfAvatarAlignment: _accountData.avatarAlignment,
               otherPhoto: _displayProfile(p).photoUrl,
+              headlineCopy: ZyraSourceCopy(
+                revealMine ? 'Reveal chosen' : stage.label,
+              ),
+              bodyCopy: revealMine
+                  ? ZyraSourceCopy.capture(
+                      'Waiting for {0}. You open the result together.',
+                      arguments: {'0': p.firstName},
+                    )
+                  : const ZyraSourceCopy(
+                      'Neither of you sees the result until you both choose to reveal.',
+                    ),
               headline: revealMine ? 'Reveal chosen' : stage.label,
               body: revealMine
                   ? 'Waiting for ${p.firstName}. You open the result together.'
                   : 'Neither of you sees the result until you both choose to reveal.',
               actionKey: ValueKey('draft_reveal_$id'),
               actionLabel: revealMine ? null : 'Reveal Compatibility',
+              actionLabelCopy: revealMine
+                  ? null
+                  : const ZyraSourceCopy('Reveal Compatibility'),
               actionIcon: Icons.visibility_outlined,
               onAction: active && !revealMine
                   ? _bound(
@@ -7491,13 +7826,13 @@ class _ZyraOneJourneyConceptShellState
         padding: const EdgeInsets.symmetric(horizontal: 12, vertical: 42),
         child: Column(
           children: [
-            Text(
+            ZyraAppText(
               stage.completionHeading,
               style: ZyraText.bigLine(),
               textAlign: TextAlign.center,
             ),
             const SizedBox(height: 6),
-            Text(
+            ZyraAppText(
               stage.completionLine,
               style: ZyraText.helper(),
               textAlign: TextAlign.center,
@@ -7505,7 +7840,7 @@ class _ZyraOneJourneyConceptShellState
             const SizedBox(height: 24),
             _button(
               'concept_stage_guardians',
-              'Go to Guardian',
+              const ZyraSourceCopy("Go to Guardian"),
               () => _tabTo(3),
             ),
           ],
@@ -7522,22 +7857,24 @@ class _ZyraOneJourneyConceptShellState
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            Text(stage.label, style: ZyraText.smallTitle()),
+            ZyraAppText(stage.label, style: ZyraText.smallTitle()),
             const SizedBox(height: 6),
-            Text(
+            ZyraAppText(
               'Your families meet your Journey here. '
-              "${p.firstName}'s Guardian asks you their questions; "
+              "{0}'s Guardian asks you their questions; "
               'yours asks theirs. Answer as if they were sitting across from you — they are.',
+              arguments: {'0': p.firstName},
               style: ZyraText.helper(),
             ),
             const SizedBox(height: 18),
-            Text(
-              "${p.firstName}'s family asks:",
+            ZyraAppText(
+              "{0}'s family asks:",
+              arguments: {'0': p.firstName},
               style: ZyraText.helper(color: ZyraColors.ink(0.70)),
             ),
             const SizedBox(height: 10),
             for (final q in JourneyQuestions.waliToSeeker) ...[
-              Text(q.text, style: ZyraText.mainText()),
+              ZyraAppText(q.text, style: ZyraText.mainText()),
               const SizedBox(height: 6),
               TextField(
                 key: ValueKey('concept_family_display_${q.id}'),
@@ -7553,7 +7890,7 @@ class _ZyraOneJourneyConceptShellState
                     ),
                     borderSide: BorderSide.none,
                   ),
-                  hintText: 'Your answer…',
+                  hintText: zyraAppCopy(context, 'Your answer…'),
                   hintStyle: ZyraText.subheading(
                     color: ZyraColors.secondaryText,
                   ),
@@ -7569,21 +7906,25 @@ class _ZyraOneJourneyConceptShellState
         padding: const EdgeInsets.symmetric(horizontal: 8, vertical: 20),
         child: Column(
           children: [
-            Text(
+            ZyraAppText(
               stage.completionHeading,
               style: ZyraText.bigLine(),
               textAlign: TextAlign.center,
             ),
             const SizedBox(height: 10),
-            Text(
-              '${stage.completionLine} Your Timeline keeps going, and your Guardians remain part of it.',
+            ZyraAppText(
+              '{0} Your Timeline keeps going, and your Guardians remain part of it.',
+              arguments: {'0': zyraAppCopy(context, stage.completionLine)},
               style: ZyraText.helper(),
               textAlign: TextAlign.center,
             ),
             const SizedBox(height: 20),
             TextButton(
               onPressed: _tap(_bound(() => _open('timeline'))),
-              child: Text('Read your story so far', style: ZyraText.detail()),
+              child: ZyraAppText(
+                'Read your story so far',
+                style: ZyraText.detail(),
+              ),
             ),
           ],
         ),
@@ -7595,14 +7936,18 @@ class _ZyraOneJourneyConceptShellState
         ordinary,
         if (stage.value == 'conversation') ...[
           for (final message in _messages[id] ?? <String>[])
-            _body('You · $message'),
+            _body(
+              ZyraSourceCopy.capture("You · {0}", arguments: {"0": message}),
+            ),
           TextField(
             key: const ValueKey('concept_message'),
             controller: _message,
             style: ZyraText.mainText(),
             maxLength: 280,
             enabled: _model.conversationOpen(id),
-            decoration: const InputDecoration(labelText: 'Sample message'),
+            decoration: InputDecoration(
+              labelText: zyraAppCopy(context, 'Sample message'),
+            ),
           ),
           _button(
             'concept_send_message',
@@ -7623,15 +7968,15 @@ class _ZyraOneJourneyConceptShellState
           _button(
             'draft_stage_ready_$id',
             _model.hasChosenStageContinue(id)
-                ? 'You chose to continue'
-                : 'I’m ready for the next step',
+                ? const ZyraSourceCopy("You chose to continue")
+                : const ZyraSourceCopy("I’m ready for the next step"),
             _model.canChooseStageContinue(id)
                 ? () => _act(() => _result(_model.chooseStageContinue(id)))
                 : null,
           ),
           _button(
             'draft_stage_next_$id',
-            'Continue together',
+            const ZyraSourceCopy("Continue together"),
             _model.canAdvanceStage(id)
                 ? () => _act(
                     () => _result(
@@ -7829,25 +8174,31 @@ class _ZyraOneJourneyConceptShellState
     if (!current()) return _unavailable();
     final agreed = agreement!;
     return _pageScroll([
-      _heading('Guardian access', ''),
+      _heading(const ZyraSourceCopy("Guardian access"), ''),
       _card([
-        _title('For this new Journey'),
+        _title(const ZyraSourceCopy("For this new Journey")),
         _body(
-          'These paid Additional Guardians will be able to view this Journey '
-          'and join its conversation when Chat becomes available:',
+          const ZyraSourceCopy(
+            "These paid Additional Guardians will be able to view this Journey and join its conversation when Chat becomes available:",
+          ),
           small: true,
         ),
         for (final guardian in _conceptGuardianPeople)
           if (agreed.paidIds.contains(guardian.id))
             _body(guardian.firstName, gold: true),
         _body(
-          'View and Chat will stay on while they are linked and eligible. '
-          'Existing Journeys and old conversations are not changed.',
+          const ZyraSourceCopy(
+            "View and Chat will stay on while they are linked and eligible. Existing Journeys and old conversations are not changed.",
+          ),
         ),
-        _body('Begin only if you agree to this access for the new Journey.'),
+        _body(
+          const ZyraSourceCopy(
+            "Begin only if you agree to this access for the new Journey.",
+          ),
+        ),
         _button(
           'draft_agree_guardian_access_${agreed.personId}',
-          'Agree and begin',
+          const ZyraSourceCopy("Agree and begin"),
           () {
             if (!current()) return;
             _act(() {
@@ -7858,7 +8209,7 @@ class _ZyraOneJourneyConceptShellState
                 agreedPaidAdditionalGuardianIds: agreed.paidIds,
               );
               if (!begun) {
-                _notice = 'Nothing changed. Review this Journey again.';
+                _setAppNotice(ZyraPlannedCopy.k84c94b41afcb);
                 return;
               }
               _paidGuardianAgreement = null;
@@ -7922,10 +8273,13 @@ class _ZyraOneJourneyConceptShellState
         ZyraFocusEvent(
           tokens: ['welcome-back:${at.microsecondsSinceEpoch}'],
           target: 'welcome_back',
-          title: 'Welcome back, ${_accountSession.ownProfile(false).firstName}',
-          detail:
-              'You were away for a while. Your Ended Journeys are kept — nothing was removed.',
-          action: 'View Ended Journeys',
+          title: zyraAppCopy(
+            context,
+            ZyraPlannedCopy.k9dc02ef6254b,
+            arguments: {'0': _accountSession.ownProfile(false).firstName},
+          ),
+          detail: zyraAppCopy(context, ZyraPlannedCopy.k21b8afe7d169),
+          action: zyraAppCopy(context, ZyraFocusCopy.k6e9357c28424),
           icon: Icons.history_outlined,
           occurredAt: at,
         ),
@@ -7933,10 +8287,9 @@ class _ZyraOneJourneyConceptShellState
         ZyraFocusEvent(
           tokens: ['departure:${notice.key}'],
           target: 'journey_tab',
-          title: 'One of your Journeys has ended',
-          detail:
-              'This profile is no longer active. Your place is free for a new Journey.',
-          action: 'Open Journey',
+          title: zyraAppCopy(context, ZyraPlannedCopy.kd2f2959f87f7),
+          detail: zyraAppCopy(context, ZyraPlannedCopy.k322c4e63df89),
+          action: zyraAppCopy(context, ZyraPlannedCopy.k410819c1106a),
           icon: Icons.history_outlined,
           occurredAt: notice.value,
           order: notice.key,
@@ -7976,11 +8329,24 @@ class _ZyraOneJourneyConceptShellState
           tokens: incoming.map((p) => _receivedFocusToken(p.id)).toList(),
           target: 'requests',
           title: incoming.length == 1
-              ? 'Journey request from ${names.first}'
-              : '${incoming.length} Journey requests',
-          detail:
-              '${zyraFocusRequestNames(names)} would like to begin a Journey with you.',
-          action: incoming.length == 1 ? 'View request' : 'View requests',
+              ? zyraAppCopy(
+                  context,
+                  ZyraPlannedCopy.k9e94d62beea0,
+                  arguments: {'0': names.first},
+                )
+              : zyraAppCopy(
+                  context,
+                  ZyraPlannedCopy.k63fd9fdd4700,
+                  arguments: {'0': zyraAppArgument(context, incoming.length)},
+                ),
+          detail: zyraAppCopy(
+            context,
+            ZyraPlannedCopy.k8f192c4202b0,
+            arguments: {'0': zyraLocalizedFocusRequestNames(context, names)},
+          ),
+          action: incoming.length == 1
+              ? zyraAppCopy(context, ZyraPlannedCopy.k9c9c3275d4f0)
+              : zyraAppCopy(context, ZyraPlannedCopy.k47b9133042ef),
           icon: Icons.mail_outline,
           occurredAt: requested[incoming.first.id] ?? DateTime.utc(1970),
           order: _model.receivedRequestRevision(incoming.first.id) ?? 0,
@@ -7999,9 +8365,13 @@ class _ZyraOneJourneyConceptShellState
             target: 'ready',
             personId: person.id,
             occurredAt: at,
-            title: 'Your Journey with ${person.firstName} is waiting',
-            detail: "Tap I'm ready to begin within 24 hours to start.",
-            action: "I'm ready to begin",
+            title: zyraAppCopy(
+              context,
+              ZyraFocusCopy.kfdedc9b60499,
+              arguments: {'0': person.firstName},
+            ),
+            detail: zyraAppCopy(context, ZyraFocusCopy.k3897b8e1662b),
+            action: zyraAppCopy(context, ZyraFocusCopy.k9ff25ea84abe),
             icon: Icons.schedule,
           ),
         );
@@ -8014,10 +8384,13 @@ class _ZyraOneJourneyConceptShellState
             ZyraFocusEvent(
               tokens: ['circle:${_circleMessageKey(circle, message)}'],
               target: 'guardian_circle',
-              title: 'New message in Guardian Circle',
-              detail:
-                  '${message.senderFirstName} has added to your Circle conversation.',
-              action: 'Open Circle',
+              title: zyraAppCopy(context, ZyraPlannedCopy.kb2304282eb01),
+              detail: zyraAppCopy(
+                context,
+                ZyraPlannedCopy.k7ed020c3e7b8,
+                arguments: {'0': '${message.senderFirstName}'},
+              ),
+              action: zyraAppCopy(context, ZyraPlannedCopy.k044ba1b647d9),
               icon: Icons.forum_outlined,
               occurredAt: message.createdAt,
             ),
@@ -8042,12 +8415,22 @@ class _ZyraOneJourneyConceptShellState
               occurredAt: at,
               order: _model.outgoingRequestAcceptedRevision(p.id) ?? 0,
               title: waiting
-                  ? '${p.firstName} accepted your request'
-                  : '${p.firstName} accepted your Journey request',
+                  ? zyraAppCopy(
+                      context,
+                      ZyraFocusCopy.kb29975406108,
+                      arguments: {'0': p.firstName},
+                    )
+                  : zyraAppCopy(
+                      context,
+                      ZyraPlannedCopy.kec837babcb03,
+                      arguments: {'0': p.firstName},
+                    ),
               detail: waiting
-                  ? 'Your Journey places are full. Choose a Journey to end, or let the request go.'
-                  : 'Review the next step before beginning together.',
-              action: waiting ? 'Choose a place' : 'View Journey',
+                  ? zyraAppCopy(context, ZyraFocusCopy.k665a7d460d63)
+                  : zyraAppCopy(context, ZyraPlannedCopy.k904a082b4abc),
+              action: waiting
+                  ? zyraAppCopy(context, ZyraFocusCopy.k69f5ed2fcadd)
+                  : zyraAppCopy(context, ZyraPlannedCopy.k00013e1aae2d),
               icon: Icons.check,
             ),
           );
@@ -8064,9 +8447,13 @@ class _ZyraOneJourneyConceptShellState
             target: 'ended',
             personId: person.id,
             occurredAt: at,
-            title: 'Your Journey with ${person.firstName} has ended',
-            detail: 'It stays in your read-only Ended Journeys.',
-            action: 'View Ended Journeys',
+            title: zyraAppCopy(
+              context,
+              ZyraPlannedCopy.keffd45424f79,
+              arguments: {'0': person.firstName},
+            ),
+            detail: zyraAppCopy(context, ZyraPlannedCopy.k0878e8fb57cf),
+            action: zyraAppCopy(context, ZyraFocusCopy.k6e9357c28424),
             icon: Icons.history_outlined,
           ),
         );
@@ -8088,11 +8475,24 @@ class _ZyraOneJourneyConceptShellState
             target: 'requests',
             occurredAt: DateTime.utc(1970),
             title: names.length == 1
-                ? 'Journey request from ${names.first}'
-                : '${names.length} Journey requests',
-            detail:
-                '${zyraFocusRequestNames(names)} would like to begin a Journey with you.',
-            action: names.length == 1 ? 'View request' : 'View requests',
+                ? zyraAppCopy(
+                    context,
+                    ZyraPlannedCopy.k9e94d62beea0,
+                    arguments: {'0': names.first},
+                  )
+                : zyraAppCopy(
+                    context,
+                    ZyraPlannedCopy.k63fd9fdd4700,
+                    arguments: {'0': zyraAppArgument(context, names.length)},
+                  ),
+            detail: zyraAppCopy(
+              context,
+              ZyraPlannedCopy.k8f192c4202b0,
+              arguments: {'0': zyraLocalizedFocusRequestNames(context, names)},
+            ),
+            action: names.length == 1
+                ? zyraAppCopy(context, ZyraPlannedCopy.k9c9c3275d4f0)
+                : zyraAppCopy(context, ZyraPlannedCopy.k47b9133042ef),
             icon: Icons.mail_outline,
           ),
         );
@@ -8124,19 +8524,26 @@ class _ZyraOneJourneyConceptShellState
               _conceptGuardianPeople.isEmpty) {
             continue;
           }
+          final projectedCopy = zyraActivityFocusDisplayCopy(
+            context,
+            example,
+            personName: id == null
+                ? null
+                : draftProfiles.firstWhere((p) => p.id == id).firstName,
+          );
           events.add(
             ZyraFocusEvent(
               tokens: ['fixture:$_activityFixtureRevision:${item.id}'],
               target: target,
               personId: id,
               occurredAt: DateTime.utc(1970),
-              title: item.title,
+              title: projectedCopy.title,
               detail: target == 'ended'
-                  ? 'It stays in your read-only Ended Journeys.'
-                  : item.detail,
+                  ? zyraAppCopy(context, ZyraPlannedCopy.k0878e8fb57cf)
+                  : projectedCopy.detail,
               action: target == 'ended'
-                  ? 'View Ended Journeys'
-                  : item.actionLabel,
+                  ? zyraAppCopy(context, ZyraFocusCopy.k6e9357c28424)
+                  : projectedCopy.action,
               icon: switch (target) {
                 'requests_past' => Icons.close,
                 'introductions' => Icons.groups_outlined,
@@ -8289,8 +8696,12 @@ class _ZyraOneJourneyConceptShellState
           final set = preferences.preferenceAnswerCount,
               total = preferences.preferenceOptionCount;
           return ZyraFocusDashboard(
-            greeting:
-                'Assalamu alaikum, ${_accountSession.ownProfile(false).firstName}.',
+            localizeCopy: true,
+            greeting: zyraAppCopy(
+              context,
+              ZyraPlannedCopy.ka2f56c45abf9,
+              arguments: {'0': _accountSession.ownProfile(false).firstName},
+            ),
             tileColumns: 2,
             canInteract: current,
             initialIndex: _myZyraFocusIndex,
@@ -8324,7 +8735,7 @@ class _ZyraOneJourneyConceptShellState
               if (_signupIncomplete || (developerPreset == null && !setup))
                 ZyraFocusChip(
                   id: 'focus-setup',
-                  label: 'Finish setup',
+                  label: zyraAppCopy(context, ZyraPlannedCopy.kbc01ae77f37c),
                   icon: Icons.person_outline,
                   onTap: action(() {
                     if (_signupIncomplete) {
@@ -8339,7 +8750,7 @@ class _ZyraOneJourneyConceptShellState
                   (developerPreset == null && _conceptGuardianPeople.isEmpty))
                 ZyraFocusChip(
                   id: 'focus-guardian',
-                  label: 'No Guardian yet',
+                  label: zyraAppCopy(context, ZyraPlannedCopy.kda2bfcf69582),
                   icon: Icons.verified_user_outlined,
                   onTap: action(() => _tabTo(3)),
                 ),
@@ -8347,8 +8758,23 @@ class _ZyraOneJourneyConceptShellState
                   (developerPreset != null || setup))
                 ZyraFocusChip(
                   id: 'focus-places',
-                  label:
-                      '${_model.occupiedCount} of ${_model.capacity} ${_model.capacity == 1 ? 'place' : 'places'} in use',
+                  label: _model.capacity == 1
+                      ? zyraAppCopy(
+                          context,
+                          ZyraNamedCopy.ke01fdf06f735,
+                          arguments: {
+                            '0': zyraAppArgument(context, _model.occupiedCount),
+                            '1': zyraAppArgument(context, _model.capacity),
+                          },
+                        )
+                      : zyraAppCopy(
+                          context,
+                          ZyraNamedCopy.k70c55b2d4db2,
+                          arguments: {
+                            '0': zyraAppArgument(context, _model.occupiedCount),
+                            '1': zyraAppArgument(context, _model.capacity),
+                          },
+                        ),
                   icon: Icons.people_outline,
                   onTap: action(() => _tabTo(1)),
                 ),
@@ -8358,7 +8784,7 @@ class _ZyraOneJourneyConceptShellState
                   developerPreset == ZyraDeveloperPreset.everything)
                 ZyraFocusChip(
                   id: 'focus-notifications-off',
-                  label: 'Notifications off',
+                  label: zyraAppCopy(context, ZyraPlannedCopy.k44a372873865),
                   icon: Icons.notifications_none,
                   onTap: action(() {
                     _open('settings');
@@ -8370,7 +8796,14 @@ class _ZyraOneJourneyConceptShellState
                   (developerPreset == null && set < total))
                 ZyraFocusChip(
                   id: 'focus-preferences',
-                  label: 'Preferences $set/$total',
+                  label: zyraAppCopy(
+                    context,
+                    ZyraPlannedCopy.kb61cfa85fb01,
+                    arguments: {
+                      '0': zyraAppArgument(context, set),
+                      '1': zyraAppArgument(context, total),
+                    },
+                  ),
                   icon: Icons.tune,
                   onTap: action(() => _open('filter_preferences')),
                 ),
@@ -8378,20 +8811,36 @@ class _ZyraOneJourneyConceptShellState
             tiles: [
               ZyraFocusTile(
                 id: 'concept-my-requests',
-                label: 'Journey\nrequests',
+                label: zyraAppCopy(context, ZyraNamedCopy.k28f0f46a7eb2),
                 status: incoming > 0
-                    ? '$incoming new'
+                    ? zyraAppCopy(
+                        context,
+                        ZyraPlannedCopy.k459f58cba5ed,
+                        arguments: {'0': zyraAppArgument(context, incoming)},
+                      )
                     : sent > 0
-                    ? '$sent sent'
-                    : 'None',
+                    ? zyraAppCopy(
+                        context,
+                        ZyraPlannedCopy.kea954b431d99,
+                        arguments: {'0': zyraAppArgument(context, sent)},
+                      )
+                    : zyraAppCopy(context, ZyraPlannedCopy.kdc937b598926),
                 isNew: incoming > 0,
                 icon: Icons.inbox_outlined,
                 onTap: action(() => _activity('requests', quickAccess: true)),
               ),
               ZyraFocusTile(
                 id: 'concept-my-introductions',
-                label: 'Introductions',
-                status: introductions > 0 ? '$introductions new' : 'None yet',
+                label: zyraAppCopy(context, ZyraPlannedCopy.k0d654bf97be0),
+                status: introductions > 0
+                    ? zyraAppCopy(
+                        context,
+                        ZyraPlannedCopy.k459f58cba5ed,
+                        arguments: {
+                          '0': zyraAppArgument(context, introductions),
+                        },
+                      )
+                    : zyraAppCopy(context, ZyraPlannedCopy.kadb85cf22bfc),
                 isNew: introductions > 0,
                 icon: Icons.groups_outlined,
                 onTap: action(
@@ -8400,17 +8849,29 @@ class _ZyraOneJourneyConceptShellState
               ),
               ZyraFocusTile(
                 id: 'concept-my-ended',
-                label: 'Ended\nJourneys',
-                status: ended > 0 ? '$ended ended' : 'None',
+                label: zyraAppCopy(context, ZyraNamedCopy.k8c726c879e89),
+                status: ended > 0
+                    ? zyraAppCopy(
+                        context,
+                        ZyraPlannedCopy.kc6879f52d40d,
+                        arguments: {'0': zyraAppArgument(context, ended)},
+                      )
+                    : zyraAppCopy(context, ZyraPlannedCopy.kdc937b598926),
                 icon: Icons.history_outlined,
                 onTap: action(() => _activity('ended', quickAccess: true)),
               ),
               ZyraFocusTile(
                 id: 'focus-notifications',
-                label: 'Notifications',
+                label: zyraAppCopy(context, ZyraPlannedCopy.k788011833a5a),
                 status: events.isNotEmpty
-                    ? '${events.length} new'
-                    : 'Nothing new',
+                    ? zyraAppCopy(
+                        context,
+                        ZyraPlannedCopy.k459f58cba5ed,
+                        arguments: {
+                          '0': zyraAppArgument(context, events.length),
+                        },
+                      )
+                    : zyraAppCopy(context, ZyraPlannedCopy.kcb239d61e307),
                 isNew: events.isNotEmpty,
                 icon: Icons.notifications_none,
                 onTap: action(() => _openMyZyraQuickPage('notifications')),
@@ -8435,7 +8896,7 @@ class _ZyraOneJourneyConceptShellState
     return ZyraGuardianInfoPresentation(
       mainGuardian: main == null
           ? 'You have no Main Guardian yet'
-          : '${main.firstName} · ${main.relationshipLabel}',
+          : '${main.firstName} · ${zyraReferenceCopy(context, ZyraReferenceCopyKind.relationship, main.relationshipLabel ?? '')}',
       canAct: _accountFreshGuard(),
       onMove: () {},
       onManage: _bound(() => _tabTo(3)),
@@ -8549,7 +9010,7 @@ class _ZyraOneJourneyConceptShellState
     return _circlePastSummaryLabel(names[index], start, end);
   }
 
-  String _circlePastSummaryLabel(String name, DateTime start, DateTime end) {
+  (String, String) _circlePastSummaryDateParts(DateTime start, DateTime end) {
     const months = [
       'Jan',
       'Feb',
@@ -8569,7 +9030,37 @@ class _ZyraOneJourneyConceptShellState
         : start.year == end.year
         ? '${start.day} ${months[start.month - 1]}'
         : '${start.day} ${months[start.month - 1]} ${start.year}';
-    return 'Adam & $name · $startLabel–${end.day} ${months[end.month - 1]} ${end.year}';
+    return (startLabel, '${end.day} ${months[end.month - 1]} ${end.year}');
+  }
+
+  String _circlePastSummaryLabel(String name, DateTime start, DateTime end) {
+    final parts = _circlePastSummaryDateParts(start, end);
+    return 'Adam & $name · ${parts.$1}–${parts.$2}';
+  }
+
+  ZyraSourceCopy _circlePastSummaryCopy(
+    String name,
+    DateTime start,
+    DateTime end,
+  ) {
+    final parts = _circlePastSummaryDateParts(start, end);
+    return ZyraSourceCopy.capture(
+      '{0} & {1} · {2}–{3}',
+      arguments: {
+        '0': 'Adam',
+        '1': name,
+        '2': ZyraDateArgument(
+          start,
+          original: parts.$1,
+          style: start.month == end.month && start.year == end.year
+              ? ZyraDateArgumentStyle.day
+              : start.year == end.year
+              ? ZyraDateArgumentStyle.monthDay
+              : ZyraDateArgumentStyle.date,
+        ),
+        '3': ZyraDateArgument(end, original: parts.$2),
+      },
+    );
   }
 
   Map<
@@ -8612,6 +9103,13 @@ class _ZyraOneJourneyConceptShellState
           firstName: example.name,
           kind: ZyraCircleTopicKind.past,
           sharedSummaryLabel: guardian ? _sharedPastJourneyLabel(index) : null,
+          sharedSummaryCopy: guardian
+              ? _circlePastSummaryCopy(
+                  example.name,
+                  end.subtract(const Duration(days: 21)),
+                  end,
+                )
+              : null,
           endedOn: end,
         ),
         startedAt: end.subtract(const Duration(days: 21)),
@@ -8635,6 +9133,9 @@ class _ZyraOneJourneyConceptShellState
             kind: ZyraCircleTopicKind.past,
             sharedSummaryLabel: guardian
                 ? _circlePastSummaryLabel(person.firstName, start, end)
+                : null,
+            sharedSummaryCopy: guardian
+                ? _circlePastSummaryCopy(person.firstName, start, end)
                 : null,
             endedOn: end,
           ),
@@ -9091,6 +9592,7 @@ class _ZyraOneJourneyConceptShellState
           topicId: entry.topic.id,
           firstName: entry.topic.firstName,
           sharedSummaryLabel: entry.topic.sharedSummaryLabel,
+          sharedSummaryCopy: entry.topic.sharedSummaryCopy,
           startedOn: entry.startedAt,
           endedOn: entry.topic.endedOn!,
         ),
@@ -9210,10 +9712,13 @@ class _ZyraOneJourneyConceptShellState
           }
           ScaffoldMessenger.maybeOf(context)?.showSnackBar(
             SnackBar(
-              content: Text(
+              content: ZyraAppText(
                 yes
-                    ? 'Request sent to ${person.firstName}. It’s in Journey requests → Sent.'
-                    : 'Declined. ${share.guardianName} sees “Not taken forward”.',
+                    ? 'Request sent to {0}. It’s in Journey requests → Sent.'
+                    : 'Declined. {0} sees “Not taken forward”.',
+                arguments: {
+                  '0': yes ? person.firstName : '${share.guardianName}',
+                },
               ),
             ),
           );
@@ -9254,10 +9759,11 @@ class _ZyraOneJourneyConceptShellState
                   '${person.firstName} ${person.surname}',
                   style: ZyraText.mainText(),
                 ),
-                Text(
+                ZyraAppText(
                   share.guardianName == null
                       ? 'Family introduction'
-                      : 'Introduction · put forward by ${share.guardianName}',
+                      : 'Introduction · put forward by {0}',
+                  arguments: {'0': '${share.guardianName}'},
                   style: ZyraText.helper(),
                 ),
               ],
@@ -9273,7 +9779,7 @@ class _ZyraOneJourneyConceptShellState
           minimumSize: const Size(48, 40),
           padding: const EdgeInsets.symmetric(horizontal: 8),
         ),
-        child: const Text('View'),
+        child: const ZyraAppText(ZyraPlannedCopy.kdcc839a4015c),
       );
       return Column(
         crossAxisAlignment: CrossAxisAlignment.start,
@@ -9284,6 +9790,10 @@ class _ZyraOneJourneyConceptShellState
               firstName: person.firstName,
               kind: ZyraCircleTopicKind.current,
               sharedSummaryLabel: 'About ${person.firstName}',
+              sharedSummaryCopy: ZyraSourceCopy.capture(
+                'About {0}',
+                arguments: {'0': person.firstName},
+              ),
             ),
           ),
           const SizedBox(height: 8),
@@ -9317,6 +9827,56 @@ class _ZyraOneJourneyConceptShellState
       pastShared: pastShared,
       arrivals: _circleArrivals,
       introductionAttachment: introductionAttachment,
+      senderRoleCopyKey: (message) {
+        // Bind metadata to these exact app-owned source creator cases. An
+        // arbitrary arrival's role stays original even if it resembles copy.
+        String? sourceKey;
+        final responseSender = data.participants
+            .where((person) => person.memberRole == 'guardian')
+            .firstOrNull;
+        if (message.id == 'draft-circle-welcome' &&
+            message.senderId == data.seekerId) {
+          sourceKey = 'Seeker';
+        } else if (message.id == 'draft-circle-response' &&
+            responseSender != null &&
+            message.senderId == responseSender.userId) {
+          sourceKey = responseSender.isMainGuardian
+              ? 'Main Guardian'
+              : 'Additional Guardian';
+        } else if (message.senderId == data.seekerId &&
+            !circleYusuf &&
+            _canPreviewFamilyIntroductions &&
+            _developerSamples.introductionShares.any(
+              (share) =>
+                  share.id == message.id && share.postedAt == message.createdAt,
+            )) {
+          sourceKey = 'Seeker';
+        } else {
+          for (final chatId in [
+            data.mainChatId,
+            ...data.currentChatIds.values,
+            ...pastTopicsById.keys,
+          ]) {
+            final original =
+                (_circleSentMessages[data.muteKey(chatId)] ??
+                        const <ZyraFamilyMessage>[])
+                    .where(
+                      (candidate) =>
+                          candidate.id == message.id &&
+                          candidate.senderId == message.senderId &&
+                          candidate.createdAt == message.createdAt,
+                    )
+                    .firstOrNull;
+            if (original != null) {
+              sourceKey = original.senderRoleLabel;
+              break;
+            }
+          }
+        }
+        return sourceKey != null && sourceKey == message.senderRoleLabel
+            ? sourceKey
+            : null;
+      },
       mutedChats: _circleMuteKeys,
       nextSentId: () => 'draft-circle-sent-${++_circleSentSequence}',
       onSent: (chatId, message) {
@@ -9364,6 +9924,16 @@ class _ZyraOneJourneyConceptShellState
                 journeyReferenceId: context.referenceId,
                 stage:
                     'Stage ${_model.stageFor(person.id)?.order ?? 1} of 8 · ${_model.stageFor(person.id)?.label ?? 'Salam Exchange'}',
+                stageCopy: ZyraSourceCopy.capture(
+                  'Stage {0} of {1} · {2}',
+                  arguments: {
+                    '0': _model.stageFor(person.id)?.order ?? 1,
+                    '1': 8,
+                    '2': ZyraSourceCopy(
+                      _model.stageFor(person.id)?.label ?? 'Salam Exchange',
+                    ),
+                  },
+                ),
                 photo: _photos
                     ?.forIndex(draftProfiles.indexOf(person))
                     .firstOrNull,
@@ -9406,7 +9976,8 @@ class _ZyraOneJourneyConceptShellState
       child: Navigator(
         observers: [ZyraPreviewRouteObserver()],
         key: navigator,
-        onGenerateRoute: (_) => MaterialPageRoute<void>(
+        onGenerateRoute: (_) => zyraLanguageMaterialRoute<void>(
+          sourceContext: context,
           builder: (_) => ZyraGuardianCircleScreen(
             key: ValueKey(('request-guardian-circle', revision, senderId)),
             seekerId: data.seekerId,
@@ -9534,11 +10105,14 @@ class _ZyraOneJourneyConceptShellState
         return;
       }
       final confirmed = await _confirmConceptAction(
-        title: 'Cancel Omar’s invitation?',
-        body:
-            'Omar won’t be able to accept it. You can invite him again at any time.',
-        primaryLabel: 'Cancel invitation',
-        secondaryLabel: 'Keep invitation',
+        sourceCopy: true,
+        titleArguments: {'0': 'Omar'},
+        bodyArguments: {'0': 'Omar'},
+
+        title: ZyraPlannedCopy.k154f6f605e8e,
+        body: ZyraPlannedCopy.k3a3fff16db67,
+        primaryLabel: ZyraPlannedCopy.k11c9c977f31c,
+        secondaryLabel: ZyraPlannedCopy.k1de10d002022,
         personName: 'Omar',
         primaryKey: const ValueKey('guardian-card-confirm-cancel-invitation'),
         canCommit: () => current(ownedMenu: true) && invitationWaiting(),
@@ -9546,7 +10120,7 @@ class _ZyraOneJourneyConceptShellState
       if (confirmed) {
         _act(() {
           _guardianInvitationCancelled = true;
-          _notice = 'Invitation cancelled.';
+          _setAppNotice(ZyraPlannedCopy.k134517d2e8c8);
         });
       } else if (current()) {
         setState(() {});
@@ -9586,6 +10160,9 @@ class _ZyraOneJourneyConceptShellState
             name: p.firstName,
             stageNumber: _model.stageFor(p.id)?.order ?? 1,
             stageName: _model.stageFor(p.id)?.label ?? 'Salam Exchange',
+            stageNameCopy: ZyraSourceCopy(
+              _model.stageFor(p.id)?.label ?? 'Salam Exchange',
+            ),
             photo: _photos?.forIndex(draftProfiles.indexOf(p)).firstOrNull,
             view: _conceptAccessFor(id, p.id).view,
             chat: _conceptAccessFor(id, p.id).chat,
@@ -9728,7 +10305,10 @@ class _ZyraOneJourneyConceptShellState
           _conceptMainGuardianId = id;
           _model.setOwnMainGuardianPresent(true);
           _guardianPage = 0;
-          _notice = '${guardian.firstName} is now your Main Guardian.';
+          _setAppNotice(
+            ZyraPlannedCopy.kcedf90d5755c,
+            arguments: {"0": (guardian.firstName)},
+          );
         });
         return true;
       },
@@ -10202,7 +10782,9 @@ class _ZyraOneJourneyConceptShellState
   Widget _guardianNetworkProfile() {
     if (!_conceptHassanLinked) return _conceptUnavailableGuardianProfile();
     final person = _person;
-    if (person == null) return Center(child: _body('Profile unavailable'));
+    if (person == null) {
+      return Center(child: _body(const ZyraSourceCopy("Profile unavailable")));
+    }
     if (_model.isBlocked(person.id)) return _userNotFoundView();
     // Same bounded display identity/photos as the current Network card.
     // No surname, exact place, private answer, history or Journey data.
@@ -10243,9 +10825,10 @@ class _ZyraOneJourneyConceptShellState
 
   Widget _conceptUnavailableGuardianProfile() => const SafeArea(
     child: ZyraEmptyState(
+      sourceCopy: true,
       key: ValueKey('concept_guardian_profile_unavailable'),
       icon: Icons.people_outline_rounded,
-      message: 'This Seeker is not available in your linked roster.',
+      message: ZyraPlannedCopy.k768cbc4cf4b5,
     ),
   );
 
@@ -10487,10 +11070,21 @@ class _ZyraOneJourneyConceptShellState
       ZyraFocusItem(
         id: 'guardian-salam-${person.id}-${key.$3}',
         icon: Icons.mail_outline,
-        title: '${person.firstName} sent Salam to your family',
-        detail:
-            'Adam and ${person.firstName} have reached Meet the Guardians. You can send Salam back in the next 48 hours, if you wish.',
-        actionLabel: 'Send Salam back',
+        title: zyraAppCopy(
+          context,
+          "{0} sent Salam to your family",
+          arguments: {"0": zyraAppArgument(context, person.firstName)},
+        ),
+        detail: zyraAppCopy(
+          context,
+          "{0} and {1} have reached Meet the Guardians. You can send Salam back in the next {2} hours, if you wish.",
+          arguments: {
+            "0": zyraAppArgument(context, 'Adam'),
+            "1": zyraAppArgument(context, person.firstName),
+            "2": zyraAppArgument(context, 48),
+          },
+        ),
+        actionLabel: zyraAppCopy(context, "Send Salam back"),
         actionKey: 'guardian_salam_back_${person.id}',
         onAction: () {
           if (!fresh() ||
@@ -10503,7 +11097,12 @@ class _ZyraOneJourneyConceptShellState
             return;
           }
           if (inside.sendSalamBack()) {
-            _act(() => _notice = 'Salam sent to ${person.firstName}.');
+            _act(
+              () => _setAppNotice(
+                ZyraPlannedCopy.k50963ae6b640,
+                arguments: {"0": (person.firstName)},
+              ),
+            );
           }
         },
       ),
@@ -10535,10 +11134,17 @@ class _ZyraOneJourneyConceptShellState
       );
       return ZyraFocusItem(
         id: 'circle:$key',
-        title: "New message in ${seeker.firstName}'s Guardian Circle",
-        detail:
-            "${message.senderFirstName} has added to the families' conversation.",
-        actionLabel: 'Open Circle',
+        title: zyraAppCopy(
+          context,
+          "New message in {0}'s Guardian Circle",
+          arguments: {"0": zyraAppArgument(context, seeker.firstName)},
+        ),
+        detail: zyraAppCopy(
+          context,
+          "{0} has added to the families' conversation.",
+          arguments: {"0": zyraAppArgument(context, message.senderFirstName)},
+        ),
+        actionLabel: zyraAppCopy(context, "Open Circle"),
         icon: Icons.forum_outlined,
         onAction: () {
           if (!fresh() || !_guardianRole || _tab != 2 || _page != null) return;
@@ -10584,6 +11190,9 @@ class _ZyraOneJourneyConceptShellState
             name: person.firstName,
             stageNumber: _model.stageFor(person.id)?.order ?? 1,
             stageName: _model.stageFor(person.id)?.label ?? 'Salam Exchange',
+            stageNameCopy: ZyraSourceCopy(
+              _model.stageFor(person.id)?.label ?? 'Salam Exchange',
+            ),
             photo: _photos?.forIndex(draftProfiles.indexOf(person)).firstOrNull,
             view: _conceptAccessFor('draft-guardian-hassan', person.id).view,
             chat: _conceptAccessFor('draft-guardian-hassan', person.id).chat,
@@ -10630,6 +11239,20 @@ class _ZyraOneJourneyConceptShellState
           ? () => false
           : _guardianFamilyGuard('guardian_family_offer', offer),
       currentSeekerJourneyId: current?.id,
+      currentSeekerJourneyCopy: current == null
+          ? null
+          : ZyraSourceCopy.capture(
+              'With {0} · {1}',
+              arguments: {
+                '0': current.firstName,
+                '1': ZyraSourceCopy(
+                  current.id == 'draft-sara'
+                      ? _guardianTabs.stage
+                      : _model.stageFor(current.id)?.label ??
+                            _stateLabel(_model.stateFor(current.id)!),
+                ),
+              },
+            ),
       currentSeekerJourney: current == null
           ? null
           : 'With ${current.firstName} · ${current.id == 'draft-sara' ? _guardianTabs.stage : _model.stageFor(current.id)?.label ?? _stateLabel(_model.stateFor(current.id)!)}',
@@ -10697,17 +11320,42 @@ class _ZyraOneJourneyConceptShellState
                       ? 'Paused by family'
                       : 'Family Review'
                 : stage?.label ?? _stateLabel(_model.stateFor(person.id)!)}',
+      stageLineCopy: ZyraSourceCopy.capture(
+        'Stage {0} of {1} · {2}',
+        arguments: {
+          '0': !shared ? 0 : stage?.order ?? 1,
+          '1': 8,
+          '2': !shared
+              ? const ZyraSourceCopy(
+                  'Shared with {0}’s Main Guardian',
+                  arguments: {'0': 'Adam'},
+                )
+              : ZyraSourceCopy(
+                  inside?.familyReviewStarted == true && !inside!.reviewComplete
+                      ? inside.familyPaused
+                            ? 'Paused by family'
+                            : 'Family Review'
+                      : stage?.label ??
+                            _stateLabel(_model.stateFor(person.id)!),
+                ),
+        },
+      ),
       photo: _preparedGuardianJourneyPhoto(person),
-      fullName: '${person.firstName} ${person.surname}, ${person.age}',
+      fullName:
+          '${person.firstName} ${person.surname}, ${zyraAppArgument(context, person.age)}',
       location: person.city,
       accessLabel: !shared
-          ? 'Guardian · Not shared'
-          : '$role · ${chat ? 'View and Chat' : 'View only'}',
+          ? zyraAppCopy(context, ZyraPlannedCopy.k94feeae0acd6)
+          : '${zyraAppCopy(context, role)} · ${chat ? zyraAppCopy(context, ZyraPlannedCopy.kdaf1d0fe5803) : zyraAppCopy(context, ZyraNamedJourneyCopy.k9b4c6c8590e9)}',
       seekerOne: person.seekerOne,
       unavailable: _model.isBlocked(person.id),
       shared: shared,
       nextStep: !shared
-          ? 'Adam has not shared this Journey with you'
+          ? zyraAppCopy(
+              context,
+              ZyraNamedJourneyCopy.k01f83c83069a,
+              arguments: {'0': 'Adam'},
+            )
           : _guardianInsideNext(person, inside),
     );
   }
@@ -10720,56 +11368,113 @@ class _ZyraOneJourneyConceptShellState
     final stage = inside?.stage ?? _model.stageFor(person.id)?.order ?? 1;
     if (stage == 1) {
       return inside?.stageReady == true
-          ? 'Compatibility is next'
+          ? zyraAppCopy(context, ZyraPlannedCopy.k578dc2eae636)
           : (inside?.sentSalam ?? _model.hasSentSalam(person.id))
-          ? 'Waiting for $n’s Salam'
-          : 'Adam and $n send Salam';
+          ? zyraAppCopy(
+              context,
+              ZyraPlannedCopy.k2a81086a8bfa,
+              arguments: {'0': n},
+            )
+          : zyraAppCopy(
+              context,
+              ZyraNamedJourneyCopy.k10703f68633b,
+              arguments: {'0': 'Adam', '1': n},
+            );
     }
     if (stage == 2) {
       if (inside?.bio ?? _model.isBioStepOpen(person.id)) {
         return inside?.bioShared == true && inside?.peerBioShared == true
-            ? 'Meet the Guardians is next'
-            : 'Adam and $n share their Bios';
+            ? zyraAppCopy(context, ZyraPlannedCopy.kdf4c48e83ac2)
+            : zyraAppCopy(
+                context,
+                ZyraNamedJourneyCopy.kb9b82f99f903,
+                arguments: {'0': 'Adam', '1': n},
+              );
       }
       return _model.compatibilityRevealed(person.id)
-          ? 'Compatibility revealed'
+          ? zyraAppCopy(context, ZyraNamedJourneyCopy.k79cf035578e3)
           : (inside?.compatibilityChosen ??
                 _model.hasChosenCompatibilityReveal(person.id))
-          ? 'Waiting for $n'
-          : 'Adam and $n choose to reveal';
+          ? zyraAppCopy(
+              context,
+              ZyraPlannedCopy.k758c485c3d2c,
+              arguments: {'0': n},
+            )
+          : zyraAppCopy(
+              context,
+              ZyraNamedJourneyCopy.k5a9f35520c4e,
+              arguments: {'0': 'Adam', '1': n},
+            );
     }
     if (stage == 3) {
       return inside?.guardianExchangeComplete == true
-          ? 'Faith & Values is next'
+          ? zyraAppCopy(context, ZyraPlannedCopy.kbb37cb886593)
           : inside?.guardianSalamBackSent == true
-          ? 'Your Salam is with $n'
-          : '$n sent Salam · reply if you wish';
+          ? zyraAppCopy(
+              context,
+              ZyraPlannedCopy.k6770283f951f,
+              arguments: {'0': n},
+            )
+          : zyraAppCopy(
+              context,
+              ZyraPlannedCopy.kb66db20f83be,
+              arguments: {'0': n},
+            );
     }
     if (stage == 8) {
       return _guardianMembership == 'Guardian One' &&
               _conceptAccessFor('draft-guardian-hassan', person.id).chat
-          ? 'Read and write in the conversation'
-          : 'Read the conversation';
+          ? zyraAppCopy(context, ZyraPlannedCopy.k679d55acf576)
+          : zyraAppCopy(context, ZyraPlannedCopy.kb59710867c44);
     }
     if (inside?.familyReviewStarted == true) {
       return inside!.familyPaused
-          ? 'Paused by the family'
+          ? zyraAppCopy(context, ZyraPlannedCopy.ke58940b7369f)
           : inside.reviewComplete
-          ? '${ZyraInsideContent.nextStageName(stage)} is next'
-          : 'Family Review · ${inside.hoursLeft} hours left';
+          ? zyraAppCopy(
+              context,
+              ZyraNamedJourneyCopy.k35d6c7178951,
+              arguments: {
+                '0': zyraAppCopy(
+                  context,
+                  ZyraInsideContent.nextStageName(stage),
+                ),
+              },
+            )
+          : zyraAppCopy(
+              context,
+              ZyraPlannedCopy.k8fa89c5adf12,
+              arguments: {'0': zyraAppArgument(context, inside.hoursLeft)},
+            );
     }
     if (stage == 7 &&
         inside?.answersOpened != true &&
         inside?.ownMainSealed != true) {
       return _conceptLinkedSeeker.isMain
-          ? 'Answer $n’s 4 questions'
-          : 'Hassan is answering';
+          ? zyraAppCopy(
+              context,
+              ZyraNamedJourneyCopy.k82254f2ec67d,
+              arguments: {'0': n, '1': zyraAppArgument(context, 4)},
+            )
+          : zyraAppCopy(
+              context,
+              ZyraNamedJourneyCopy.kca2808eee0ec,
+              arguments: {'0': 'Hassan'},
+            );
     }
     return inside?.answersOpened == true
-        ? 'Answers open · read them'
+        ? zyraAppCopy(context, ZyraPlannedCopy.kc2fbe89218c5)
         : inside?.ownSealed == true || inside?.ownMainSealed == true
-        ? 'Waiting for $n'
-        : 'Adam and $n are answering';
+        ? zyraAppCopy(
+            context,
+            ZyraPlannedCopy.k758c485c3d2c,
+            arguments: {'0': n},
+          )
+        : zyraAppCopy(
+            context,
+            ZyraNamedJourneyCopy.kf643141dae8d,
+            arguments: {'0': 'Adam', '1': n},
+          );
   }
 
   ImageProvider? _preparedGuardianJourneyPhoto(DraftProfile person) {
@@ -10858,7 +11563,10 @@ class _ZyraOneJourneyConceptShellState
         } else if (_guardianFamily.decline(offer, _previewNow)) {
           _move(() {
             _pages.clear();
-            _notice = 'Declined. The place stays free for ${offer.seekerName}.';
+            _setAppNotice(
+              ZyraPlannedCopy.kc08a6aeb2178,
+              arguments: {"0": (offer.seekerName)},
+            );
           });
         }
       }
@@ -11062,11 +11770,17 @@ class _ZyraOneJourneyConceptShellState
         if (action == 'pause' || action == 'reopen') state.reviewRevision++;
         state.focusIndex = 0;
         state.consumedFocus.remove(state.reviewFocusId);
-        _notice = action == 'continue'
-            ? 'The Journey continues to Building a Life.'
-            : action == 'pause'
-            ? 'Paused. Adam and Sara are told their families are taking more time.'
-            : 'Review reopened. 48 hours from now.';
+        (action == 'continue'
+            ? _setAppNotice(ZyraPlannedCopy.k56115242a817)
+            : (action == 'pause'
+                  ? _setAppNotice(
+                      ZyraPlannedCopy.k19e07603ad47,
+                      arguments: {"0": ('Adam'), "1": ('Sara')},
+                    )
+                  : _setAppNotice(
+                      ZyraPlannedCopy.k2ca74a18c1a7,
+                      arguments: {"0": (48)},
+                    )));
       });
       return;
     }
@@ -11078,7 +11792,7 @@ class _ZyraOneJourneyConceptShellState
         state.connection = action == 'accept'
             ? ZyraGuardianConnection.accepted
             : ZyraGuardianConnection.dismissed;
-        if (action == 'dismiss') _notice = 'Not taken up';
+        if (action == 'dismiss') _setAppNotice(ZyraPlannedCopy.k65fd70e68cc1);
       });
       return;
     }
@@ -11180,9 +11894,12 @@ class _ZyraOneJourneyConceptShellState
         }
         _move(() {
           _pages.removeLast();
-          _notice = main
-              ? 'Request sent.'
-              : 'Sent to ${state.seekerName}’s Main Guardian to approve.';
+          (main
+              ? _setAppNotice(ZyraPlannedCopy.k7ab7a20abed1)
+              : _setAppNotice(
+                  ZyraPlannedCopy.k8de56e21d330,
+                  arguments: {"0": (state.seekerName)},
+                ));
         });
         return;
       }
@@ -11270,7 +11987,7 @@ class _ZyraOneJourneyConceptShellState
       return;
     }
     final verb = parts[1];
-    String? notice;
+    ZyraSourceCopy? notice;
     if (verb == 'approve' || verb == 'reject') {
       if (received && row.id != 'received-approval') return;
       if (!received && verb == 'reject') return;
@@ -11278,8 +11995,14 @@ class _ZyraOneJourneyConceptShellState
       if (!_developerSamples.approveFamilyIntroduction(row, yes: yes)) return;
       if (received) {
         notice = yes
-            ? 'Approved. Sent to Maryam’s Main Guardian.'
-            : 'Not approved. Bilal is told.';
+            ? ZyraSourceCopy(
+                ZyraPlannedCopy.k14e39273de08,
+                arguments: {'0': 'Maryam'},
+              )
+            : ZyraSourceCopy(
+                ZyraPlannedCopy.ke25e2bbf9316,
+                arguments: {'0': 'Bilal'},
+              );
       }
     } else if (verb == 'both_yes') {
       if (row.phase != ZyraFamilyIntroductionPhase.bothFamiliesOpen) return;
@@ -11312,10 +12035,17 @@ class _ZyraOneJourneyConceptShellState
         return;
       }
       if (!_developerSamples.answerFamilyIntroduction(row, reply)) return;
-      if (received) notice = 'Reply sent: “${reply.label}”.';
+      if (received) {
+        notice = ZyraSourceCopy(
+          ZyraPlannedCopy.kfddb40d2318a,
+          arguments: {'0': ZyraSourceCopy(reply.label)},
+        );
+      }
     }
     _act(() {
-      if (notice != null) _notice = notice;
+      if (notice != null) {
+        _setAppNotice(notice.key, arguments: notice.arguments);
+      }
     });
   }
 
@@ -11380,7 +12110,7 @@ class _ZyraOneJourneyConceptShellState
       isScrollControlled: true,
       backgroundColor: Colors.transparent,
       barrierColor: Colors.black38,
-      builder: (sheetContext) {
+      builder: zyraLanguageRouteBuilder(context, (sheetContext) {
         bool admitted() =>
             sheetContext.mounted &&
             !consumed &&
@@ -11408,7 +12138,7 @@ class _ZyraOneJourneyConceptShellState
             ),
           ),
         );
-      },
+      }),
     );
     sheetStamp = _routeStamp;
     expectedStamp = sheetStamp;
@@ -11499,7 +12229,23 @@ class _ZyraOneJourneyConceptShellState
       localPreview: ZyraCodeLocalPreview(
         canAct: current,
         canInteract: () => _allowed && current(),
-        confirmRotation: _confirmConceptAction,
+        confirmRotation:
+            ({
+              required String title,
+              required String body,
+              required String primaryLabel,
+              required String secondaryLabel,
+              required IconData icon,
+              required bool Function() canCommit,
+            }) => _confirmConceptAction(
+              title: title,
+              body: body,
+              primaryLabel: primaryLabel,
+              secondaryLabel: secondaryLabel,
+              icon: icon,
+              canCommit: canCommit,
+              sourceCopy: true,
+            ),
         interactionEpoch: () => _routeStamp,
         personalCode: ZyraDevPersonalCodeFixtures.forPersona(
           asGuardian: false,
@@ -11794,7 +12540,7 @@ class _ZyraOneJourneyConceptShellState
     if (rows.isNotEmpty) {
       return _pageScroll(
         [
-          _heading('Ended Journeys', ''),
+          _heading(const ZyraSourceCopy("Ended Journeys"), ''),
           for (final row in rows) ...[
             const SizedBox(height: ZyraPreviewSpacing.cardToCard),
             ZyraGuardianEndedHistoryRow(row),
@@ -11812,12 +12558,13 @@ class _ZyraOneJourneyConceptShellState
           key: const ValueKey('concept_held_action'),
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
-            _heading('Ended Journeys', ''),
+            _heading(const ZyraSourceCopy("Ended Journeys"), ''),
             const Expanded(
               child: ZyraEmptyState(
+                sourceCopy: true,
                 icon: Icons.history,
-                title: 'No ended Journeys to show.',
-                message: 'When a Journey ends, it appears here.',
+                title: ZyraPlannedCopy.ke93abdf83752,
+                message: ZyraPlannedCopy.k745eb4fb2f37,
               ),
             ),
           ],
@@ -11934,7 +12681,7 @@ class _ZyraOneJourneyConceptShellState
 
   String _privacyDate(String id) => _privacyDates[id] ?? _todayPrivacyDate();
 
-  String _todayPrivacyDate() {
+  String _todayPrivacyDate([DateTime? value]) {
     const months = [
       'Jan',
       'Feb',
@@ -11949,11 +12696,39 @@ class _ZyraOneJourneyConceptShellState
       'Nov',
       'Dec',
     ];
-    final now = DateTime.now();
+    final now = value ?? DateTime.now();
     return '${now.day} ${months[now.month - 1]}';
   }
 
-  void _markPrivacyDate(String id) => _privacyDates[id] = _todayPrivacyDate();
+  void _markPrivacyDate(String id) {
+    final now = DateTime.now();
+    _privacyDates[id] = _todayPrivacyDate(now);
+    _privacyDateParts[id] = (month: now.month, day: now.day);
+  }
+
+  void _clearPrivacyDate(String id) {
+    _privacyDates.remove(id);
+    _privacyDateParts.remove(id);
+  }
+
+  ZyraPrivacyPerson _privacyPerson(String id, String firstName) {
+    final parts = _privacyDateParts[id];
+    if (parts != null) {
+      return ZyraPrivacyPerson(
+        id: id,
+        firstName: firstName,
+        date: _privacyDate(id),
+        dateParts: parts,
+      );
+    }
+    final now = DateTime.now();
+    return ZyraPrivacyPerson(
+      id: id,
+      firstName: firstName,
+      date: _todayPrivacyDate(now),
+      dateParts: (month: now.month, day: now.day),
+    );
+  }
 
   Widget _privacySecurityView(ZyraConceptAccountAction action) {
     final fresh = _accountFreshGuard();
@@ -11984,11 +12759,7 @@ class _ZyraOneJourneyConceptShellState
                       )) &&
                   !_model.blockedPeers.contains(person.id) &&
                   !_developerSamples.sampleBlockedPeers.contains(person.id))
-          ZyraPrivacyPerson(
-            id: person.id,
-            firstName: person.firstName,
-            date: _privacyDate(person.id),
-          ),
+          _privacyPerson(person.id, person.firstName),
     ];
     return ZyraPrivacySecurityPreview(
       page: page,
@@ -12005,8 +12776,11 @@ class _ZyraOneJourneyConceptShellState
           final ordinary = _model.unblock(id);
           final sample = _developerSamples.unblockSampleProfile(id);
           if (ordinary || sample) {
-            _privacyDates.remove(id);
-            _notice = 'Unblocked $name. They were not told.';
+            _clearPrivacyDate(id);
+            _setAppNotice(
+              ZyraPlannedCopy.kf85846b4da16,
+              arguments: {"0": (name)},
+            );
           }
         });
       },
@@ -12021,8 +12795,11 @@ class _ZyraOneJourneyConceptShellState
           final ordinary = _model.unhide(id);
           final sample = _developerSamples.unhideSampleProfile(id);
           if (ordinary || sample) {
-            _privacyDates.remove(id);
-            _notice = '$name can appear in your Profiles again.';
+            _clearPrivacyDate(id);
+            _setAppNotice(
+              ZyraPlannedCopy.k051232ccc9ed,
+              arguments: {"0": (name)},
+            );
           }
         });
       },
@@ -12063,7 +12840,10 @@ class _ZyraOneJourneyConceptShellState
         }
         final backup = primaryProvider == 'Google' ? 'Apple' : 'Google';
         _act(() {
-          _notice = '$backup added. You can now sign in with Apple or Google.';
+          _setAppNotice(
+            ZyraPlannedCopy.kf2683ffcd57b,
+            arguments: {"0": (backup)},
+          );
         });
       },
       otherDevicesPresent: _otherSampleDevicesPresent,
@@ -12072,7 +12852,7 @@ class _ZyraOneJourneyConceptShellState
         if (!await _confirmSensitiveAction() || !fresh()) return;
         _act(() {
           _otherSampleDevicesPresent = false;
-          _notice = 'All other devices are signed out.';
+          _setAppNotice(ZyraPlannedCopy.k5956e08e1948);
         });
       },
     );
@@ -12091,6 +12871,11 @@ class _ZyraOneJourneyConceptShellState
     Key? sheetKey,
     Key? primaryKey,
     Key? secondaryKey,
+    bool sourceCopy = false,
+    Map<String, String> titleArguments = const {},
+    Map<String, String> bodyArguments = const {},
+    Map<String, String> primaryArguments = const {},
+    Map<String, String> secondaryArguments = const {},
   }) async {
     if (!_allowed || _ownedConfirmRoute != null || !canCommit()) return false;
     var expectedStamp = _routeStamp;
@@ -12107,6 +12892,11 @@ class _ZyraOneJourneyConceptShellState
     try {
       final pending = showZyraConfirm(
         context: _tapContext,
+        sourceCopy: sourceCopy,
+        titleArguments: titleArguments,
+        bodyArguments: bodyArguments,
+        primaryArguments: primaryArguments,
+        secondaryArguments: secondaryArguments,
         title: title,
         body: body,
         primaryLabel: primaryLabel,
@@ -12372,11 +13162,29 @@ class _ZyraOneJourneyConceptShellState
               icon: Icons.person_outline,
               title: linked.firstName,
               subtitle: adamAccess,
+              subtitleCopy: !linked.isMain
+                  ? ZyraSourceCopy.capture(
+                      'Additional Guardian · as {0} allows',
+                      arguments: {'0': 'Adam'},
+                    )
+                  : ZyraSourceCopy(
+                      journey == null ||
+                              _conceptAccessFor(
+                                'draft-guardian-hassan',
+                                journey.partner.id,
+                              ).chat
+                          ? 'Main Guardian · View and Chat'
+                          : 'Main Guardian · View',
+                    ),
             ),
             const ZyraProfileSmallPageRow(
               icon: Icons.person_outline,
               title: 'Yusuf',
               subtitle: 'Additional Guardian · as Yusuf allows',
+              subtitleCopy: ZyraSourceCopy(
+                'Additional Guardian · as {0} allows',
+                arguments: {'0': 'Yusuf'},
+              ),
             ),
           ],
         ],
@@ -12392,10 +13200,23 @@ class _ZyraOneJourneyConceptShellState
             icon: Icons.people_outline,
             title:
                 '${person.firstName} · Stage ${_model.stageFor(person.id)?.order ?? 1} of 8',
+            titleCopy: ZyraSourceCopy.capture(
+              '{0} · Stage {1} of {2}',
+              arguments: {
+                '0': person.firstName,
+                '1': _model.stageFor(person.id)?.order ?? 1,
+                '2': ZyraJourneyStages.count,
+              },
+            ),
             subtitle: 'In use',
+            subtitleCopy: const ZyraSourceCopy('In use'),
           ),
         for (var i = journeys.length; i < (one ? 3 : 1); i++)
-          const ZyraProfileSmallPageRow(icon: Icons.add, title: 'Free place'),
+          const ZyraProfileSmallPageRow(
+            icon: Icons.add,
+            title: 'Free place',
+            titleCopy: ZyraSourceCopy('Free place'),
+          ),
       ],
       familyPlaces: !_hasPreviewFamily
           ? null
@@ -12403,20 +13224,39 @@ class _ZyraOneJourneyConceptShellState
               ZyraProfileSmallPageRow(
                 icon: Icons.person_outline,
                 title: 'You · $_seekerMembership',
+                titleCopy: ZyraSourceCopy.capture(
+                  'You · {0}',
+                  arguments: {'0': ZyraSourceCopy(_seekerMembership)},
+                ),
                 subtitle: 'Your own place',
+                subtitleCopy: const ZyraSourceCopy('Your own place'),
               ),
               for (final invite in _guardianFamily.invites)
                 if (invite.status == ZyraGuardianFamilyInviteStatus.accepted)
                   ZyraProfileSmallPageRow(
                     icon: Icons.security,
                     title: '${invite.guardianName} · Guardian One',
+                    titleCopy: ZyraSourceCopy.capture(
+                      '{0} · Guardian One',
+                      arguments: {'0': invite.guardianName},
+                    ),
                     subtitle: 'Family place',
+                    subtitleCopy: const ZyraSourceCopy('Family place'),
                   ),
               if (_guardianFamily.freePlaces > 0)
                 ZyraProfileSmallPageRow(
                   icon: Icons.add,
                   title:
                       '${_guardianFamily.freePlaces} ${_guardianFamily.freePlaces == 1 ? 'place' : 'places'} free',
+                  titleCopy: ZyraSourceCopy.capture(
+                    _guardianFamily.freePlaces == 1
+                        ? '{0} place free'
+                        : '{0} places free',
+                    arguments: {'0': _guardianFamily.freePlaces},
+                  ),
+                  subtitleCopy: const ZyraSourceCopy(
+                    'Give it to a Guardian from their card in the Guardian tab',
+                  ),
                   subtitle:
                       'Give it to a Guardian from their card in the Guardian tab',
                 ),
@@ -12433,7 +13273,7 @@ class _ZyraOneJourneyConceptShellState
       onCopy: () async {
         if (!fresh()) return;
         await Clipboard.setData(ClipboardData(text: link));
-        if (fresh()) _act(() => _notice = 'Link copied.');
+        if (fresh()) _act(() => _setAppNotice(ZyraPlannedCopy.k71af38a2d56b));
       },
       onShare: () {
         if (!fresh()) return;
@@ -12516,7 +13356,9 @@ class _ZyraOneJourneyConceptShellState
             return;
           }
           _walletSwitch(targetRole);
-          if (_walletRole == targetRole) _act(() => _notice = 'Switched.');
+          if (_walletRole == targetRole) {
+            _act(() => _setAppNotice(ZyraPlannedCopy.k94ad468cddd0));
+          }
         },
       );
     }
@@ -12612,14 +13454,28 @@ class _ZyraOneJourneyConceptShellState
     return gift;
   }
 
+  ZyraEidGiftCopy? get _eidGiftCopy {
+    final record = _currentOfferMembership;
+    return ZyraEidGiftCopy.fromInputs(
+      eid: _offerChoices.eid,
+      guardian: _guardianRole,
+      one: _accountData.isOne,
+      paid:
+          _accountData.familyPlacePayer == null &&
+          record != null &&
+          !record.trial &&
+          record.paidMonths > 0,
+    );
+  }
+
   List<ZyraFocusItem> _seasonalOfferFocus(bool Function() fresh) => [
     if (_eidGift != null)
       ZyraFocusItem(
         id: 'preview-eid-gift',
         icon: Icons.check,
-        title: 'Eid Mubarak —\na gift from ZYRA',
-        detail: 'Open to see your Eid gift.',
-        actionLabel: 'See my gift',
+        title: zyraAppCopy(context, ZyraFocusExtraCopy.k61c165cb7fab),
+        detail: zyraAppCopy(context, ZyraPlannedCopy.k914b122c57c9),
+        actionLabel: zyraAppCopy(context, ZyraPlannedCopy.kde2d39e00033),
         actionKey: 'preview_open_eid_gift',
         onAction: () {
           if (fresh() && _eidGift != null) _open('eid_gift_preview');
@@ -12629,10 +13485,13 @@ class _ZyraOneJourneyConceptShellState
       ZyraFocusItem(
         id: 'preview-ramadan-draw',
         icon: Icons.card_giftcard_outlined,
-        title: 'Ramadan gift draw',
-        detail:
-            'Enter once for a chance to win 6 months of ZYRA One. Free to enter.',
-        actionLabel: 'Enter',
+        title: zyraAppCopy(context, ZyraPlannedCopy.k6cc342ca7c0f),
+        detail: zyraAppCopy(
+          context,
+          ZyraFocusExtraCopy.k3618041170d7,
+          arguments: {'0': zyraAppArgument(context, 6)},
+        ),
+        actionLabel: zyraAppCopy(context, ZyraPlannedCopy.kdc8659db6d41),
         actionKey: 'preview_open_ramadan_draw',
         onAction: () {
           if (fresh() && _ramadanDrawAvailable) _open('ramadan_draw_preview');
@@ -12648,6 +13507,7 @@ class _ZyraOneJourneyConceptShellState
       return ZyraEidGiftPreviewPage(
         firstName: _accountData.name.trim().split(' ').first,
         gift: gift,
+        copy: _eidGiftCopy,
         onThanks: () {
           if (current()) _back();
         },
@@ -12760,8 +13620,7 @@ class _ZyraOneJourneyConceptShellState
             accepted: _previewNow,
             mode: offer.mode,
           );
-          _notice =
-              'Thank you for staying. Your offer starts at your next renewal.';
+          _setAppNotice(ZyraPlannedCopy.k79650adfd0fe);
         });
       }
     } finally {
@@ -12777,8 +13636,10 @@ class _ZyraOneJourneyConceptShellState
       final data = _accountData;
       final payer = data.familyPlacePayer;
       final offer = _guardianFamily.inviteFor('draft-guardian-hassan');
-      void toast(String message) {
-        if (allowed()) _act(() => _notice = message);
+      void toast(ZyraSourceCopy copy) {
+        if (allowed()) {
+          _act(() => _setAppNotice(copy.key, arguments: copy.arguments));
+        }
       }
 
       return ZyraMembershipPreview(
@@ -12789,17 +13650,23 @@ class _ZyraOneJourneyConceptShellState
         onUnlocks: () {
           if (allowed()) _open('compatibility_store');
         },
-        onFamily: () => toast('Opens ZYRA Family.'),
+        onFamily: () =>
+            toast(const ZyraSourceCopy(ZyraPlannedCopy.k0b901ede59cf)),
         onCovered: () => toast(
           payer == null
-              ? 'A Seeker can cover you with a place in their ZYRA Family. You pay nothing.'
-              : '$payer covers you with a place in ${offer?.seekerGender.toLowerCase() == 'female' ? 'her' : 'his'} ZYRA Family. You pay nothing.',
+              ? const ZyraSourceCopy(ZyraPlannedCopy.k21267bc0484e)
+              : ZyraSourceCopy(
+                  offer?.seekerGender.toLowerCase() == 'female'
+                      ? ZyraPlannedCopy.k8859b3ba1eea
+                      : ZyraPlannedCopy.kf77fd7a6defa,
+                  arguments: {'0': payer},
+                ),
         ),
         onCompare: () {
           if (allowed()) _open('one_upgrade');
         },
         onRestore: () =>
-            toast('ZYRA checks your Apple ID for earlier purchases.'),
+            toast(const ZyraSourceCopy(ZyraPlannedCopy.k8a02cafd4c70)),
         onCancel: () {
           if (allowed() && payer == null) {
             unawaited(_cancelMembershipWithOffer(allowed));
@@ -12814,6 +13681,9 @@ class _ZyraOneJourneyConceptShellState
       currentDetail: _subscriptionWallet
           .forRole(_walletRole)
           .coverageLabel(_walletRole),
+      currentDetailCopy: ZyraSourceCopy(
+        _subscriptionWallet.forRole(_walletRole).coverageLabel(_walletRole),
+      ),
       canAct: allowed,
       showBackButton: false,
       onAction: (action) {
@@ -12886,10 +13756,54 @@ class _ZyraOneJourneyConceptShellState
     );
   }
 
+  Widget _languagePage() {
+    final scope = ZyraLanguageScope.previewOf(context);
+    final translation = scope?.translation, region = scope?.region;
+    if (scope == null || translation == null || region == null) {
+      return _unavailable();
+    }
+    final fresh = _accountFreshGuard();
+    return ZyraLanguagePage(
+      controller: scope.controller,
+      translation: translation,
+      region: region,
+      canAct: () => fresh() && _page == 'language',
+      confirmRemoval: (request) async {
+        final confirmed = await _confirmConceptAction(
+          title: request.title,
+          body: request.body,
+          primaryLabel: request.primaryLabel,
+          secondaryLabel: request.secondaryLabel,
+          personName: request.personName,
+          canCommit: request.canCommit,
+          sheetKey: ZyraLanguageRemoval.sheetKey,
+          primaryKey: ZyraLanguageRemoval.primaryKey,
+          secondaryKey: ZyraLanguageRemoval.secondaryKey,
+        );
+        if (!confirmed) return null;
+        final current = _accountFreshGuard();
+        return ZyraLanguageRemovalLease(
+          canAct: current,
+          onFailure: () {
+            if (current()) _showDeveloperError(ZyraErrorKind.page);
+          },
+        );
+      },
+      onFailure: () {
+        if (fresh()) _showDeveloperError(ZyraErrorKind.page);
+      },
+    );
+  }
+
   Widget _settings() {
     final fresh = _accountFreshGuard();
     return ZyraConceptSettingsPresentation(
       data: _accountData,
+      onLanguage: ZyraLanguageScope.previewOf(context)?.translation == null
+          ? null
+          : () {
+              if (fresh()) _open('language');
+            },
       hapticLevel: _accountSession.hapticLevel,
       hapticOwner: (_uiRevision, _routeStamp, _guardianRole),
       readHapticLevel: () => _accountSession.hapticLevel,
@@ -13001,7 +13915,8 @@ class _ZyraOneJourneyConceptShellState
       }
       editor.setStep(step);
       await navigator.currentState!.push<void>(
-        MaterialPageRoute(
+        zyraLanguageMaterialRoute(
+          sourceContext: context,
           builder: (editorContext) {
             bool active() =>
                 current() && (ModalRoute.of(editorContext)?.isCurrent ?? false);
@@ -13051,7 +13966,8 @@ class _ZyraOneJourneyConceptShellState
     ) async {
       if (!hubCurrent() || navigator.currentState == null) return;
       await navigator.currentState!.push<void>(
-        MaterialPageRoute(
+        zyraLanguageMaterialRoute(
+          sourceContext: context,
           builder: (editorContext) {
             bool active() =>
                 current() && (ModalRoute.of(editorContext)?.isCurrent ?? false);
@@ -13102,7 +14018,8 @@ class _ZyraOneJourneyConceptShellState
       child: Navigator(
         observers: [ZyraPreviewRouteObserver()],
         key: navigator,
-        onGenerateRoute: (_) => MaterialPageRoute<void>(
+        onGenerateRoute: (_) => zyraLanguageMaterialRoute<void>(
+          sourceContext: context,
           builder: (_) => ZyraPullDownBackScope(
             key: const ValueKey('concept_pull_down_back_scope'),
             // This shell already paints the full-viewport local palette and
@@ -13290,18 +14207,18 @@ class _ZyraOneJourneyConceptShellState
         onPause: () {
           if (!fresh()) return;
           if (_profilePrivacy.pause()) {
-            _act(() => _notice = 'Paused. You are hidden from Profiles.');
+            _act(() => _setAppNotice(ZyraPlannedCopy.k96799e10fe0b));
           }
         },
         onShowProfile: () {
           if (fresh() && _profilePrivacy.showProfile()) {
-            _act(() => _notice = 'Your profile is visible again.');
+            _act(() => _setAppNotice(ZyraPlannedCopy.ke72ccd08ad22));
           }
         },
         onPrivateChanged: (enabled) {
           if (!fresh()) return;
           if (!_profilePrivacy.setPrivateMode(enabled)) {
-            _act(() => _notice = 'Private mode comes with Seeker One.');
+            _act(() => _setAppNotice(ZyraPlannedCopy.k4f8b099ec7ce));
           }
         },
         onUpgrade: () {
@@ -13404,7 +14321,7 @@ class _ZyraOneJourneyConceptShellState
               child: Row(
                 children: [
                   Expanded(
-                    child: Text(
+                    child: ZyraAppText(
                       action == null
                           ? 'Unavailable'
                           : _accountActionLabel(action),
@@ -13420,7 +14337,7 @@ class _ZyraOneJourneyConceptShellState
                 key: const ValueKey('concept_account_action_scroll'),
                 padding: const EdgeInsets.fromLTRB(24, 26, 24, 100),
                 children: [
-                  Text(
+                  ZyraAppText(
                     'This action is not available here. It does not open your live account, edit member records, change security or device preferences, send invitations or feedback, or manage billing.',
                     style: ZyraText.mainText(color: ZyraColors.secondaryText),
                   ),
@@ -13554,7 +14471,7 @@ class _ZyraOneJourneyConceptShellState
             ),
             canAct: () => _canOpenBioGallery(id, page, revision),
           ),
-          child: Text(video == null ? 'Photos ›' : 'Photos & video ›'),
+          child: ZyraAppText(video == null ? 'Photos ›' : 'Photos & video ›'),
         ),
       ),
     );
@@ -13581,6 +14498,27 @@ class _ZyraOneJourneyConceptShellState
     );
   }
 
+  bool Function() _bioTranslationGuard(String id, {bool ended = false}) {
+    final fresh = _accountFreshGuard(), model = _model;
+    final page = _page, revision = _uiRevision, route = _routeStamp;
+    final attempt = _model.attemptRevisionFor(id);
+    return () =>
+        fresh() &&
+        mounted &&
+        identical(_model, model) &&
+        _page == page &&
+        _uiRevision == revision &&
+        _routeStamp == route &&
+        _personId == id &&
+        _model.attemptRevisionFor(id) == attempt &&
+        (ended
+            ? _canViewEndedBio(id)
+            : _canViewJourneyBio(id) &&
+                  (_model.canViewJourneyBio(id) ||
+                      _insideBioOpen(id) ||
+                      _model.bioRevealed(id)));
+  }
+
   Widget _bio() {
     final person = _person;
     if (person == null || !_canAddressJourneyDisclosure(person.id)) {
@@ -13593,13 +14531,23 @@ class _ZyraOneJourneyConceptShellState
       // Earlier paid/profile access opens the destination, never another
       // person's private Bio or the independent mutual-sharing choice.
       return _pageScroll([
-        _heading('Journey Bio', 'You and ${person.firstName}'),
+        _heading(
+          const ZyraSourceCopy("Journey Bio"),
+          ZyraSourceCopy.capture(
+            "You and {0}",
+            arguments: {"0": person.firstName},
+          ),
+        ),
         _card([
-          _eyebrow('ACCESS ALREADY UNLOCKED'),
-          _title('Ready when you both are', style: ZyraText.bigLine()),
+          _eyebrow(const ZyraSourceCopy("ACCESS ALREADY UNLOCKED")),
+          _title(
+            const ZyraSourceCopy("Ready when you both are"),
+            style: ZyraText.bigLine(),
+          ),
           _body(
-            'Your earlier Compatibility Unlock is still active. '
-            'Biography details will appear when you both choose to share.',
+            const ZyraSourceCopy(
+              "Your earlier Compatibility Unlock is still active. Biography details will appear when you both choose to share.",
+            ),
             small: true,
           ),
         ]),
@@ -13610,6 +14558,7 @@ class _ZyraOneJourneyConceptShellState
     return ZyraDraftJourneyBioPresentation(
       key: ValueKey('draft_journey_bio_${person.id}'),
       subjectId: person.id,
+      canTranslate: _bioTranslationGuard(person.id),
       firstName: person.firstName,
       projection: ZyraDraftJourneyBioProjection.fixtureFor(
         person.id,
@@ -13655,10 +14604,17 @@ class _ZyraOneJourneyConceptShellState
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
-            _heading('Journey Bio', 'You and ${person.firstName}'),
+            _heading(
+              const ZyraSourceCopy("Journey Bio"),
+              ZyraSourceCopy.capture(
+                "You and {0}",
+                arguments: {"0": person.firstName},
+              ),
+            ),
             if (revealed)
               ZyraDraftJourneyBioPresentation(
                 subjectId: id,
+                canTranslate: _bioTranslationGuard(id),
                 firstName: person.firstName,
                 projection: ZyraDraftJourneyBioProjection.fixtureFor(
                   id,
@@ -13679,20 +14635,27 @@ class _ZyraOneJourneyConceptShellState
                 const SizedBox(height: 16),
                 _title(
                   mine
-                      ? 'Your choice is shared'
-                      : 'Meet the person behind the profile',
+                      ? const ZyraSourceCopy("Your choice is shared")
+                      : const ZyraSourceCopy(
+                          "Meet the person behind the profile",
+                        ),
                   style: ZyraText.bigLine(),
                 ),
                 _body(
                   mine
-                      ? 'Waiting for ${person.firstName} to share. Your stories open together.'
-                      : 'Your biographies open only when you both choose to share. Only selected details are included.',
+                      ? ZyraSourceCopy.capture(
+                          "Waiting for {0} to share. Your stories open together.",
+                          arguments: {"0": person.firstName},
+                        )
+                      : const ZyraSourceCopy(
+                          "Your biographies open only when you both choose to share. Only selected details are included.",
+                        ),
                   small: true,
                 ),
                 if (!mine)
                   _button(
                     'draft_bio_reveal_$id',
-                    'Share Journey Bio',
+                    const ZyraSourceCopy("Share Journey Bio"),
                     _bioStepAction(person, () => _model.chooseBioReveal(id)),
                     primary: true,
                     inCard: true,
@@ -13703,8 +14666,9 @@ class _ZyraOneJourneyConceptShellState
               if (ready && !peerReady)
                 Padding(
                   padding: const EdgeInsets.only(bottom: 12),
-                  child: Text(
-                    'Waiting for ${person.firstName} to continue.',
+                  child: ZyraAppText(
+                    'Waiting for {0} to continue.',
+                    arguments: {'0': person.firstName},
                     style: ZyraText.helper(),
                     textAlign: TextAlign.center,
                   ),
@@ -13712,8 +14676,11 @@ class _ZyraOneJourneyConceptShellState
               _button(
                 'draft_bio_continue_$id',
                 ready && !peerReady
-                    ? 'Waiting for ${person.firstName}'
-                    : 'Continue Journey',
+                    ? ZyraSourceCopy.capture(
+                        "Waiting for {0}",
+                        arguments: {"0": person.firstName},
+                      )
+                    : const ZyraSourceCopy("Continue Journey"),
                 !ready || _model.canCompleteBioStep(id)
                     ? _bioStepAction(person, () {
                         final changed = !ready && _model.chooseBioContinue(id);
@@ -13744,11 +14711,13 @@ class _ZyraOneJourneyConceptShellState
     }
     if (!_canViewEndedCompatibility(person.id, attemptId: attemptId)) {
       return _pageScroll([
-        _heading('Compatibility score', ''),
+        _heading(const ZyraSourceCopy("Compatibility score"), ''),
         _card([
-          _title('Compatibility score is private'),
+          _title(const ZyraSourceCopy("Compatibility score is private")),
           _body(
-            'You can view the result you revealed together or used a profile Unlock to open.',
+            const ZyraSourceCopy(
+              "You can view the result you revealed together or used a profile Unlock to open.",
+            ),
             small: true,
           ),
         ]),
@@ -13874,6 +14843,11 @@ class _ZyraOneJourneyConceptShellState
           onPurchaseNotice: (message) {
             if (current()) _act(() => _notice = message);
           },
+          onSourceNotice: (copy) {
+            if (current()) {
+              _act(() => _setAppNotice(copy.key, arguments: copy.arguments));
+            }
+          },
           onTerms: _bound(() {
             if (!current()) return;
             _move(() {
@@ -13891,27 +14865,47 @@ class _ZyraOneJourneyConceptShellState
     key: const ValueKey('concept_notifications_end_card'),
     child: _card([
       ZyraDeveloperTitle(
-        child: _title('Only what matters to you.', style: ZyraText.bigLine()),
+        child: _title(
+          const ZyraSourceCopy("Only what matters to you."),
+          style: ZyraText.bigLine(),
+        ),
       ),
       _body(
         _currentJourneys.length > 1
-            ? '${_currentJourneys.length} Journeys are in progress. Open Journey to choose one.'
+            ? ZyraSourceCopy.capture(
+                "{0} Journeys are in progress. Open Journey to choose one.",
+                arguments: {"0": _currentJourneys.length},
+              )
             : _focus == null
             ? _visibleRequests(DraftJourneyState.received).isNotEmpty
-                  ? 'A Journey invitation is waiting in My ZYRA.'
-                  : 'No Journey requests need your attention right now.'
+                  ? const ZyraSourceCopy(
+                      "A Journey invitation is waiting in My ZYRA.",
+                    )
+                  : const ZyraSourceCopy(
+                      "No Journey requests need your attention right now.",
+                    )
             : _model.isBlocked(_focus!.id)
-            ? 'This Journey is unavailable. Its place is retained until you end it.'
-            : 'Your Journey with ${_focus!.firstName} is ${_stateLabel(_model.stateFor(_focus!.id)!)}.',
+            ? const ZyraSourceCopy(
+                "This Journey is unavailable. Its place is retained until you end it.",
+              )
+            : ZyraSourceCopy.capture(
+                "Your Journey with {0} is {1}.",
+                arguments: {
+                  "0": _focus!.firstName,
+                  "1": ZyraSourceCopy(
+                    _stateLabel(_model.stateFor(_focus!.id)!),
+                  ),
+                },
+              ),
         small: true,
       ),
       _button(
         'concept_updates_connections',
         _focus == null
-            ? 'View requests'
+            ? const ZyraSourceCopy("View requests")
             : _currentJourneys.length > 1
-            ? 'View your Journeys'
-            : 'Open your Journey',
+            ? const ZyraSourceCopy("View your Journeys")
+            : const ZyraSourceCopy("Open your Journey"),
         () {
           if (_focus == null) {
             if (_guardianRole) {
@@ -13928,7 +14922,9 @@ class _ZyraOneJourneyConceptShellState
         inCard: true,
       ),
       _body(
-        'No real notifications are fetched, marked read or sent.',
+        const ZyraSourceCopy(
+          "No real notifications are fetched, marked read or sent.",
+        ),
         small: true,
       ),
     ]),
@@ -13937,9 +14933,14 @@ class _ZyraOneJourneyConceptShellState
     if (!_allowed || _page != 'filters') return;
     final revision = _uiRevision;
     final guardian = _guardianRole;
-    final result = await showSingleSearchPicker(context, [
-      for (final c in zyraCountries) c.name,
-    ], current: zyraBrowseCountryLabel(_editingBrowseFilter.countryCode));
+    final result = await showSingleSearchPicker(
+      context,
+      [for (final c in zyraCountries) c.name],
+      current: zyraBrowseCountryLabel(_editingBrowseFilter.countryCode),
+      displayLabel: (original) =>
+          zyraReferenceCopy(context, ZyraReferenceCopyKind.country, original),
+      copyText: (key) => zyraAppCopy(context, key),
+    );
     if (!_allowed ||
         revision != _uiRevision ||
         guardian != _guardianRole ||
@@ -14112,7 +15113,7 @@ class _ZyraOneJourneyConceptShellState
     if (!current()) return;
     setState(() {
       _syncLocationOrigins();
-      if (!allowed && !settings) _notice = zyraLocationFallback;
+      if (!allowed && !settings) _setAppNotice(zyraLocationFallback);
     });
   }
 
@@ -14175,12 +15176,20 @@ class _ZyraOneJourneyConceptShellState
     final name = person.firstName;
     try {
       if (!await _confirmConceptAction(
-        title: '${hide ? 'Hide' : 'Block'} $name and end your Journey?',
+        sourceCopy: true,
+        titleArguments: {'0': name},
+        bodyArguments: {'0': name},
+
+        title: hide
+            ? ZyraPlannedCopy.ka0412017f565
+            : ZyraPlannedCopy.kb9ca1d3210df,
         body: hide
-            ? 'Hiding ends this Journey permanently first. Your Timeline stays. $name won’t appear again. You can undo this in Settings → Hidden and blocked.'
-            : 'Blocking ends this Journey permanently first. Your Timeline stays. $name can’t see or contact you and won’t be told you blocked them.',
-        primaryLabel: hide ? 'End Journey and hide' : 'End Journey and block',
-        secondaryLabel: 'Keep this Journey',
+            ? ZyraPlannedCopy.k1b4ff838a9ca
+            : ZyraPlannedCopy.k08337705d1c4,
+        primaryLabel: hide
+            ? ZyraPlannedCopy.k40cf15cb28ba
+            : ZyraPlannedCopy.k704dd9ffff4d,
+        secondaryLabel: ZyraPlannedCopy.k031ffacad0d4,
         personName: name,
         peerIds: [person.id],
         primaryKey: const ValueKey('journey_person_safety_confirm'),
@@ -14221,9 +15230,15 @@ class _ZyraOneJourneyConceptShellState
         _personId = null;
         _tab = 1;
         _journeyTabIndex = 0;
-        _notice = hide
-            ? "Your Journey with ${person.firstName} has ended. ${person.firstName} won't appear again."
-            : 'Your Journey with ${person.firstName} has ended and ${person.firstName} is blocked.';
+        (hide
+            ? _setAppNotice(
+                ZyraPlannedCopy.k0fb5f7d5a35d,
+                arguments: {"0": (person.firstName), "1": (person.firstName)},
+              )
+            : _setAppNotice(
+                ZyraPlannedCopy.k1c07cc82106e,
+                arguments: {"0": (person.firstName), "1": (person.firstName)},
+              ));
       });
     } finally {
       _personSafetyConfirmationOpen = false;
@@ -14405,15 +15420,15 @@ class _ZyraOneJourneyConceptShellState
       opened = false;
     }
     if (current() && !opened) {
-      _act(() => _notice = 'App Store subscriptions could not be opened.');
+      _act(() => _setAppNotice(ZyraPlannedCopy.ke44450c5dfca));
     }
   }
 
   Widget _unavailable() => _card([
-    _title('Nothing to open here.'),
+    _title(const ZyraSourceCopy("Nothing to open here.")),
     _button(
       'concept_return_connections',
-      'Go to Journey',
+      const ZyraSourceCopy("Go to Journey"),
       () => _tabTo(1),
       inCard: true,
     ),
@@ -14421,44 +15436,54 @@ class _ZyraOneJourneyConceptShellState
   Widget _mainHeading(String title) => Padding(
     padding: const EdgeInsets.only(bottom: 12),
     child: Align(
-      alignment: Alignment.topLeft,
+      alignment: AlignmentDirectional.topStart,
       child: ZyraTabTitle(
         title,
+        localizeCopy: true,
         textKey: ValueKey('concept_main_title_$title'),
       ),
     ),
   );
-  Widget _heading(String title, String description) => Padding(
+  String _copyDisplay(Object value) =>
+      value is ZyraSourceCopy ? value.display(context) : value as String;
+
+  Widget _copyText(Object value, TextStyle style) {
+    final shown = _copyDisplay(value);
+    return Text(shown, style: zyraAppReadingStyle(context, style, text: shown));
+  }
+
+  Widget _heading(Object title, Object description) => Padding(
     padding: const EdgeInsets.only(bottom: 12),
     child: Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        ZyraDeveloperTitle(child: Text(title, style: ZyraText.pageTitle())),
-        if (description.isNotEmpty) ...[
+        ZyraDeveloperTitle(child: _copyText(title, ZyraText.pageTitle())),
+        if (_copyDisplay(description).isNotEmpty) ...[
           const SizedBox(height: 8),
           _body(description, small: true),
         ],
       ],
     ),
   );
-  Widget _eyebrow(String label) => Text(
+  Widget _eyebrow(Object label) => _copyText(
     label,
-    style: ZyraText.chapterLabel(
+    ZyraText.chapterLabel(
       color: ZyraColors.foregroundMuted.withValues(alpha: .7),
     ),
   );
-  Widget _title(String text, {TextStyle? style}) =>
-      Text(text, style: style ?? ZyraText.smallTitle());
-  Widget _body(String text, {bool small = false, bool gold = false}) => Text(
-    text,
-    style: small
-        ? ZyraText.helper(
-            color: gold ? ZyraColors.goldText : ZyraColors.foregroundMuted,
-          )
-        : ZyraText.mainText(
-            color: gold ? ZyraColors.goldText : ZyraColors.foregroundMuted,
-          ),
-  );
+  Widget _title(Object text, {TextStyle? style}) =>
+      _copyText(text, style ?? ZyraText.smallTitle());
+  Widget _body(Object text, {bool small = false, bool gold = false}) =>
+      _copyText(
+        text,
+        small
+            ? ZyraText.helper(
+                color: gold ? ZyraColors.goldText : ZyraColors.foregroundMuted,
+              )
+            : ZyraText.mainText(
+                color: gold ? ZyraColors.goldText : ZyraColors.foregroundMuted,
+              ),
+      );
   Widget _pageScroll(
     List<Widget> children, {
     Key? key,
@@ -14500,85 +15525,111 @@ class _ZyraOneJourneyConceptShellState
   );
   Widget _button(
     String id,
-    String label,
+    Object label,
     VoidCallback? action, {
     bool primary = false,
     bool inCard = false,
     IconData? icon,
     bool alignStart = false,
     bool fitLabel = false,
-  }) => ZyraFloatingSurface(
-    radius: 999,
-    circle: false,
-    gold: true,
-    child: OutlinedButton(
-      key: ValueKey(id),
-      onPressed: _tap(action == null ? null : _bound(action)),
-      style: (inCard ? ZyraButtonStyle.inCard : ZyraButtonStyle.main)(
-        OutlinedButton.styleFrom(
-          padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 10),
-          shape: const StadiumBorder(),
+  }) {
+    final shown = _copyDisplay(label);
+    final languageScope = ZyraLanguageScope.previewOf(context);
+    return ZyraFloatingSurface(
+      radius: 999,
+      circle: false,
+      gold: true,
+      child: OutlinedButton(
+        key: ValueKey(id),
+        onPressed: _tap(action == null ? null : _bound(action)),
+        style: (inCard ? ZyraButtonStyle.inCard : ZyraButtonStyle.main)(
+          OutlinedButton.styleFrom(
+            padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 10),
+            shape: const StadiumBorder(),
+          ),
         ),
-      ),
-      child: Row(
-        mainAxisSize: alignStart ? MainAxisSize.max : MainAxisSize.min,
-        mainAxisAlignment: alignStart
-            ? MainAxisAlignment.start
-            : MainAxisAlignment.center,
-        children: [
-          if (icon != null) ...[
-            Icon(icon, size: 22),
-            const SizedBox(width: 12),
-          ],
-          Flexible(
-            child: fitLabel && MediaQuery.textScalerOf(context).scale(1) <= 1
-                ? FittedBox(
-                    fit: BoxFit.scaleDown,
-                    child: Text(
-                      label,
-                      maxLines: 1,
-                      softWrap: false,
-                      style: ZyraText.button(
-                        size: inCard ? 13 : 14,
-                        color: ZyraColors.espresso,
-                      ),
-                    ),
-                  )
-                : label.contains('\n')
-                ? Column(
-                    crossAxisAlignment: CrossAxisAlignment.start,
-                    children: [
-                      Text(
-                        label.split('\n').first,
-                        style: ZyraText.button(
-                          size: inCard ? 13 : 14,
-                          color: ZyraColors.foreground,
+        child: Row(
+          mainAxisSize: alignStart ? MainAxisSize.max : MainAxisSize.min,
+          mainAxisAlignment: alignStart
+              ? MainAxisAlignment.start
+              : MainAxisAlignment.center,
+          children: [
+            if (icon != null) ...[
+              Icon(icon, size: 22),
+              const SizedBox(width: 12),
+            ],
+            Flexible(
+              child:
+                  fitLabel &&
+                      languageScope == null &&
+                      MediaQuery.textScalerOf(context).scale(1) <= 1
+                  ? FittedBox(
+                      fit: BoxFit.scaleDown,
+                      child: Text(
+                        shown,
+                        maxLines: 1,
+                        softWrap: false,
+                        style: zyraAppReadingStyle(
+                          context,
+                          ZyraText.button(
+                            size: inCard ? 13 : 14,
+                            color: ZyraColors.espresso,
+                          ),
+                          text: shown,
                         ),
                       ),
-                      const SizedBox(height: 5),
-                      Text(
-                        label.substring(label.indexOf('\n') + 1),
-                        style: ZyraText.subtext(size: 12),
+                    )
+                  : shown.contains('\n')
+                  ? Column(
+                      crossAxisAlignment: CrossAxisAlignment.start,
+                      children: [
+                        Text(
+                          shown.split('\n').first,
+                          style: zyraAppReadingStyle(
+                            context,
+                            ZyraText.button(
+                              size: inCard ? 13 : 14,
+                              color: ZyraColors.foreground,
+                            ),
+                            text: shown.split('\n').first,
+                          ),
+                        ),
+                        const SizedBox(height: 5),
+                        Text(
+                          shown.substring(shown.indexOf('\n') + 1),
+                          style: zyraAppReadingStyle(
+                            context,
+                            ZyraText.subtext(size: 12),
+                            text: shown.substring(shown.indexOf('\n') + 1),
+                          ),
+                        ),
+                      ],
+                    )
+                  : Text(
+                      shown,
+                      textAlign: alignStart
+                          ? TextAlign.start
+                          : TextAlign.center,
+                      style: zyraAppReadingStyle(
+                        context,
+                        ZyraText.button(
+                          size: inCard ? 13 : 14,
+                          color: ZyraColors.espresso,
+                        ),
+                        text: shown,
                       ),
-                    ],
-                  )
-                : Text(
-                    label,
-                    textAlign: alignStart ? TextAlign.start : TextAlign.center,
-                    style: ZyraText.button(
-                      size: inCard ? 13 : 14,
-                      color: ZyraColors.espresso,
                     ),
-                  ),
-          ),
-          if (alignStart) ...[
-            const SizedBox(width: 8),
-            const Icon(Icons.chevron_right, size: 18),
+            ),
+            if (alignStart) ...[
+              const SizedBox(width: 8),
+              const Icon(Icons.chevron_right, size: 18),
+            ],
           ],
-        ],
+        ),
       ),
-    ),
-  );
+    );
+  }
+
   String _stateLabel(DraftJourneyState state) => switch (state) {
     DraftJourneyState.received => 'Received request',
     DraftJourneyState.sent => 'Request sent',

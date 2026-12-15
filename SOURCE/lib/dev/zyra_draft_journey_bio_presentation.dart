@@ -1,3 +1,5 @@
+import 'zyra_app_copy.dart';
+import 'zyra_planned_copy_keys.dart';
 import '../widgets/zyra_developer_title.dart';
 import '../widgets/zyra_floating_surface.dart';
 import 'package:flutter/material.dart';
@@ -9,6 +11,7 @@ import '../theme/zyra_colors.dart';
 import '../theme/zyra_text.dart';
 import '../widgets/zyra_state_widgets.dart';
 import 'zyra_view_request_draft_model.dart' show draftProfiles;
+import 'zyra_translatable_text.dart';
 
 /// A single owner-selected, canonical Journey Bio fact.
 class ZyraDraftJourneyBioField {
@@ -17,12 +20,14 @@ class ZyraDraftJourneyBioField {
     required this.section,
     required this.label,
     required this.value,
+    this.valueCopyKey,
   });
 
   final String id;
   final String section;
   final String label;
   final String value;
+  final String? valueCopyKey;
 }
 
 /// Only the information already admitted for one exact Journey subject.
@@ -62,6 +67,12 @@ class ZyraDraftJourneyBioProjection {
               section: definition.section,
               label: definition.label,
               value: bio.fieldValues[definition.id]!.trim(),
+              valueCopyKey:
+                  definition.options.contains(
+                    bio.fieldValues[definition.id]!.trim(),
+                  )
+                  ? bio.fieldValues[definition.id]!.trim()
+                  : null,
             ),
       ],
     );
@@ -130,6 +141,7 @@ class ZyraDraftJourneyBioPresentation extends StatelessWidget {
     this.ownedViewport = true,
     this.showTitle = true,
     this.showProfileHeader = true,
+    this.canTranslate,
   });
 
   final String subjectId;
@@ -140,6 +152,7 @@ class ZyraDraftJourneyBioPresentation extends StatelessWidget {
   final bool ownedViewport;
   final bool showTitle;
   final bool showProfileHeader;
+  final bool Function()? canTranslate;
 
   @override
   Widget build(BuildContext context) {
@@ -158,8 +171,8 @@ class ZyraDraftJourneyBioPresentation extends StatelessWidget {
       children: [
         if (showTitle) ...[
           ZyraDeveloperTitle(
-            child: Text(
-              'Journey Bio',
+            child: ZyraAppText(
+              ZyraPlannedCopy.k89513625eb08,
               key: const ValueKey('draft_journey_bio_title'),
               style: ZyraText.pageTitle(),
               textAlign: TextAlign.left,
@@ -187,9 +200,11 @@ class ZyraDraftJourneyBioPresentation extends StatelessWidget {
             const _SectionHeading(label: 'About me'),
             const SizedBox(height: 10),
             _BioSurface(
-              child: Text(
-                admitted.aboutMe!,
-                key: const ValueKey('draft_journey_bio_about'),
+              child: ZyraMemberText(
+                original: admitted.aboutMe!,
+                textKey: const ValueKey('draft_journey_bio_about'),
+                identity: (subjectId, 'about'),
+                canTranslate: canTranslate,
                 style: ZyraText.body(size: 14).copyWith(height: 1.65),
               ),
             ),
@@ -212,7 +227,11 @@ class ZyraDraftJourneyBioPresentation extends StatelessWidget {
                           color: ZyraColors.surfaceBorder,
                         ),
                       ),
-                    _BioField(field: entry.value[index]),
+                    _BioField(
+                      field: entry.value[index],
+                      subjectId: subjectId,
+                      canTranslate: canTranslate,
+                    ),
                   ],
                 ],
               ),
@@ -287,7 +306,7 @@ class _ProfileHeader extends StatelessWidget {
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
               Text(
-                name.isEmpty ? 'Journey profile' : name,
+                name.isEmpty ? zyraAppCopy(context, "Journey profile") : name,
                 key: const ValueKey('draft_journey_bio_name'),
                 style: ZyraText.bigLine(),
               ),
@@ -319,7 +338,7 @@ class _SectionHeading extends StatelessWidget {
   final String label;
 
   @override
-  Widget build(BuildContext context) => Text(
+  Widget build(BuildContext context) => ZyraAppText(
     label,
     style: ZyraText.subtext(size: 13, color: ZyraColors.goldText),
   );
@@ -347,7 +366,13 @@ class _BioSurface extends StatelessWidget {
 }
 
 class _BioField extends StatelessWidget {
-  const _BioField({required this.field});
+  const _BioField({
+    required this.field,
+    required this.subjectId,
+    required this.canTranslate,
+  });
+  final String subjectId;
+  final bool Function()? canTranslate;
   final ZyraDraftJourneyBioField field;
 
   @override
@@ -356,9 +381,29 @@ class _BioField extends StatelessWidget {
     mainAxisSize: MainAxisSize.min,
     crossAxisAlignment: CrossAxisAlignment.stretch,
     children: [
-      Text(field.label, style: ZyraText.subtext(size: 12)),
+      ZyraAppText(field.label, style: ZyraText.subtext(size: 12)),
       const SizedBox(height: 5),
-      Text(field.value, style: ZyraText.mainText().copyWith(height: 1.4)),
+      if (journeyBioFieldDefinitions
+              .where((d) => d.id == field.id)
+              .firstOrNull
+              ?.usesFreeText ==
+          true)
+        ZyraMemberText(
+          original: field.value,
+          style: ZyraText.mainText().copyWith(height: 1.4),
+          identity: (subjectId, field.id),
+          canTranslate: canTranslate,
+        )
+      else
+        field.valueCopyKey == null
+            ? Text(
+                field.value,
+                style: ZyraText.mainText().copyWith(height: 1.4),
+              )
+            : ZyraAppText(
+                field.valueCopyKey!,
+                style: ZyraText.mainText().copyWith(height: 1.4),
+              ),
     ],
   );
 }
@@ -370,10 +415,11 @@ class _BioStatus extends StatelessWidget {
   @override
   Widget build(BuildContext context) => !unavailable
       ? const ZyraEmptyState(
+          sourceCopy: true,
           key: ValueKey('draft_journey_bio_empty'),
           icon: Icons.notes_outlined,
-          title: 'No details shared yet.',
-          message: '',
+          title: ZyraPlannedCopy.k0f8e83c0ad59,
+          message: "",
         )
       : _BioSurface(
           child: Padding(
@@ -389,8 +435,8 @@ class _BioStatus extends StatelessWidget {
                   ),
                 ),
                 const SizedBox(height: 16),
-                Text(
-                  'Journey Bio is unavailable.',
+                ZyraAppText(
+                  "Journey Bio is unavailable.",
                   key: const ValueKey('draft_journey_bio_unavailable'),
                   textAlign: TextAlign.center,
                   style: ZyraText.mainText(),

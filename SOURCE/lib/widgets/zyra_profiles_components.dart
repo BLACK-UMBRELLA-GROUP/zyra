@@ -1,3 +1,4 @@
+import '../dev/zyra_app_copy.dart';
 import 'zyra_floating_surface.dart';
 import '../theme/zyra_button_style.dart';
 // Shared current Profiles presentation. No account, permission or navigation authority.
@@ -71,7 +72,13 @@ Widget zyraProfilesPill({
     enabled: onTap != null,
     label:
         semanticLabel ??
-        (invitationSent == true ? '$label. Tap to cancel invitation' : label),
+        (invitationSent == true
+            ? zyraAppCopy(
+                context,
+                "{0}. Tap to cancel invitation",
+                arguments: {'0': label},
+              )
+            : label),
     onTap: ZyraTapFeedback.onTap(context, onTap),
     excludeSemantics: true,
     child: ZyraPressFeedback(
@@ -450,7 +457,16 @@ class ZyraProfilesDots extends StatelessWidget {
       return Semantics(
         button: select != null,
         selected: i == index,
-        label: itemLabel?.call(i) ?? 'Page ${i + 1} of $count',
+        label:
+            itemLabel?.call(i) ??
+            zyraAppCopy(
+              context,
+              "Page {0} of {1}",
+              arguments: {
+                '0': zyraAppArgument(context, i + 1),
+                '1': zyraAppArgument(context, count),
+              },
+            ),
         excludeSemantics: true,
         onTap: exposeSemanticAction && feedbackAction != null ? action : null,
         child: FocusableActionDetector(

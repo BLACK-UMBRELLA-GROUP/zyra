@@ -22,6 +22,7 @@ import 'package:zyra/widgets/floating_nav_bar.dart';
 import 'package:zyra/widgets/zyra_shell_navigation.dart';
 
 import 'support/zyra_hidden_dev_controls_driver.dart';
+import 'support/zyra_preview_ready.dart';
 
 const _occupied = ['draft-sara', 'draft-aisha', 'draft-maryam'];
 const _incoming = 'draft-amira';
@@ -72,22 +73,7 @@ Future<void> _mount(
       ),
     ),
   );
-  await tester.pumpAndSettle();
-  await tester.runAsync(() async {
-    final deadline = DateTime.now().add(const Duration(seconds: 5));
-    while (DateTime.now().isBefore(deadline)) {
-      final deck = tester.widget<ZyraOneJourneyBrowseDesigns>(
-        find.byType(ZyraOneJourneyBrowseDesigns),
-      );
-      if (deck.profiles.isNotEmpty &&
-          deck.profiles.every((profile) => profile.photos.isNotEmpty)) {
-        return;
-      }
-      await Future<void>.delayed(const Duration(milliseconds: 5));
-      await tester.pump();
-    }
-    fail('The offline photo deck did not finish preparing.');
-  });
+  await waitForZyraPreviewShell(tester, photos: ZyraPreviewPhotos.all);
   await tester.pumpAndSettle();
   expect(tester.takeException(), isNull);
 }

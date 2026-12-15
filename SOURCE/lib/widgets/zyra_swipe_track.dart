@@ -145,6 +145,19 @@ class _ZyraSwipeTrackState extends State<ZyraSwipeTrack>
   bool Function()? _admission, _dragLease;
   double _distance = 0, _width = 0;
   bool _settling = false;
+  TextDirection? _direction;
+  int _directionEpoch = 0;
+  double get _logicalSign => _direction == TextDirection.rtl ? -1 : 1;
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    final direction = Directionality.of(context);
+    if (_direction != null && _direction != direction) {
+      _directionEpoch++;
+      _cancel();
+    }
+    _direction = direction;
+  }
 
   ZyraSwipeController get _controller =>
       widget.controller ?? _internalController;
@@ -212,7 +225,7 @@ class _ZyraSwipeTrackState extends State<ZyraSwipeTrack>
     if (_dragLease?.call() != true || !_allowed()) return;
     _distance += dx;
     if (ZyraMotion.reduceMotion(context)) return;
-    final neighbour = widget.index + (_distance < 0 ? 1 : -1);
+    final neighbour = widget.index + (_distance * _logicalSign < 0 ? 1 : -1);
     final displacement = _canMoveTo(neighbour)
         ? _distance
         : _distance * ZyraMotion.endResistance;
@@ -225,7 +238,7 @@ class _ZyraSwipeTrackState extends State<ZyraSwipeTrack>
     _dragLease = null;
     if (lease == null) return;
     final direction = _distance == 0 ? velocity : _distance;
-    final previous = direction > 0;
+    final previous = direction * _logicalSign > 0;
     final next = widget.index + (previous ? -1 : 1);
     final current = !cancel && lease() && _allowed();
     final canMove = _canMoveTo(next);
@@ -255,7 +268,7 @@ class _ZyraSwipeTrackState extends State<ZyraSwipeTrack>
       lease,
       releaseSpeed: velocity,
       velocity: paintedVelocity,
-      after: current && previous && _distance >= 18 && !canMove
+      after: current && previous && _distance * _logicalSign >= 18 && !canMove
           ? onBlockedPrevious
           : null,
     );
@@ -281,7 +294,8 @@ class _ZyraSwipeTrackState extends State<ZyraSwipeTrack>
   }) async {
     _settling = true;
     final initialIndex = widget.index;
-    final destination = (initialIndex - next) * _stride;
+    final directionEpoch = _directionEpoch;
+    final destination = (initialIndex - next) * _stride * _logicalSign;
     try {
       final start = _offset.value;
       if (!ZyraMotion.reduceMotion(context) && start != destination) {
@@ -301,7 +315,7 @@ class _ZyraSwipeTrackState extends State<ZyraSwipeTrack>
     } on TickerCanceled {
       return;
     }
-    if (!mounted) return;
+    if (!mounted || directionEpoch != _directionEpoch) return;
     _settling = false;
     _offset.value = 0;
     if (!lease() || !_allowed()) return;
@@ -328,13 +342,16 @@ class _ZyraSwipeTrackState extends State<ZyraSwipeTrack>
           animation: _offset,
           builder: (context, _) {
             final offset = _offset.value;
-            final page = current - offset / _stride;
+            final page = current - offset / _stride * _logicalSign;
             final start = math.max(0, page.floor());
             final end = math.min(widget.itemCount - 1, page.ceil());
             Widget card(int index) {
               final active = index == current;
               return Transform.translate(
-                offset: Offset((index - current) * _stride + offset, 0),
+                offset: Offset(
+                  (index - current) * _stride * _logicalSign + offset,
+                  0,
+                ),
                 child: IgnorePointer(
                   ignoring: !active || _isMoving,
                   child: ExcludeFocus(

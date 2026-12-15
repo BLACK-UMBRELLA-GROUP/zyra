@@ -1,3 +1,9 @@
+import '../dev/zyra_reference_copy.dart';
+import '../dev/zyra_original_text_direction.dart';
+import '../dev/zyra_language_controller.dart';
+import '../dev/zyra_named_journey_copy_keys.dart';
+import '../dev/zyra_app_copy.dart';
+import '../dev/zyra_planned_copy_keys.dart';
 // Public identity and caller-rendered photo presentation only.
 import 'dart:math' as math;
 
@@ -86,7 +92,7 @@ class ZyraProfileDetailsPage extends StatelessWidget {
     return ZyraProfileImageFallback(fallback: fallback, child: rendered);
   }
 
-  Widget _avatar(double size) {
+  Widget _avatar(BuildContext context, double size) {
     final plan = profile.seekerPlan;
     final showRing = _hasRing(plan, showUnverifiedRing);
     final basic = plan == ZyraPlan.basic;
@@ -132,8 +138,14 @@ class ZyraProfileDetailsPage extends StatelessWidget {
       image: true,
       excludeSemantics: true,
       label: plan == ZyraPlan.one
-          ? 'Profile photo, ${ZyraMembershipCatalog.seekerOneTitle}'
-          : 'Profile photo',
+          ? zyraAppCopy(
+              context,
+              "Profile photo, {0}",
+              arguments: {
+                '0': zyraAppCopy(context, ZyraMembershipCatalog.seekerOneTitle),
+              },
+            )
+          : zyraAppCopy(context, "Profile photo"),
       child: basic && firstPhoto == null
           ? ZyraFloatingSurface(circle: true, child: avatar)
           : avatar,
@@ -147,9 +159,22 @@ class ZyraProfileDetailsPage extends StatelessWidget {
       if (profile.city.trim().isNotEmpty && profile.city != '—')
         (locationLabel, profile.city.trim()),
       if (profile.publicNationality?.trim().isNotEmpty == true)
-        ('NATIONALITY', profile.publicNationality!.trim()),
+        (
+          'NATIONALITY',
+          zyraReferenceCopy(
+            context,
+            ZyraReferenceCopyKind.nationality,
+            profile.publicNationality!.trim(),
+          ),
+        ),
       if (profile.publicEthnicity?.trim().isNotEmpty == true)
-        ('ETHNICITY', profile.publicEthnicity!.trim()),
+        (
+          'ETHNICITY',
+          zyraReferenceEthnicitiesCopy(
+            context,
+            profile.publicEthnicity!.trim(),
+          ),
+        ),
     ];
     return DecoratedBox(
       key: ValueKey('concept_browse_details_${profile.id}'),
@@ -191,13 +216,28 @@ class ZyraProfileDetailsPage extends StatelessWidget {
               .trim();
           final nameStyle = ZyraText.title();
           final byline = familyIntroduction
-              ? 'Both families agree to introduce you'
+              ? zyraAppCopy(context, ZyraPlannedCopy.k2aa4b4fadc40)
               : introductionByline == null
               ? null
-              : 'Put forward by $introductionByline';
-          final bylineStyle = ZyraText.helper(color: ZyraColors.goldText);
+              : zyraAppCopy(
+                  context,
+                  ZyraNamedJourneyCopy.kd02b3cd681a9,
+                  arguments: {'0': introductionByline!},
+                );
+          final bylineStyle = ZyraLanguageScope.maybeOf(context) == null
+              ? ZyraText.helper(color: ZyraColors.goldText)
+              : familyIntroduction
+              ? ZyraText.body(size: 12, color: ZyraColors.goldText)
+              : ZyraText.body(size: 14, color: ZyraColors.journeyGold);
           final textHeight =
-              zyraCardTextHeight(context, name, nameStyle, fullWidth) +
+              zyraCardTextHeight(
+                context,
+                name,
+                nameStyle,
+                fullWidth,
+                textDirection: zyraOriginalTextDirection(context, name),
+                preserveWholeWords: ZyraLanguageScope.maybeOf(context) != null,
+              ) +
               (profile.seekerPlan == ZyraPlan.one
                   ? 7 + zyraCardOneHeight(context)
                   : 0) +
@@ -229,9 +269,23 @@ class ZyraProfileDetailsPage extends StatelessWidget {
                 _InfoRow.heightFor(
                   context,
                   fullWidth,
-                  'Main Guardian · $relation',
+                  zyraAppCopy(
+                    context,
+                    ZyraNamedJourneyCopy.k3c3cb01c0e9c,
+                    arguments: {
+                      '0': zyraReferenceCopy(
+                        context,
+                        ZyraReferenceCopyKind.relationship,
+                        relation,
+                      ),
+                    },
+                  ),
                   mainGuardianDetail
-                      ? 'Walks every Journey with ${profile.firstName}'
+                      ? zyraAppCopy(
+                          context,
+                          ZyraPlannedCopy.kced16d4ae9eb,
+                          arguments: {'0': profile.firstName},
+                        )
                       : null,
                   informationOnly: true,
                 );
@@ -242,8 +296,8 @@ class ZyraProfileDetailsPage extends StatelessWidget {
                 _InfoRow.heightFor(
                   context,
                   fullWidth,
-                  'Compatibility score',
-                  'See how your answers match',
+                  zyraAppCopy(context, ZyraPlannedCopy.k501f6ef42d73),
+                  zyraAppCopy(context, ZyraPlannedCopy.ka7fb31712526),
                 );
           }
           if (requestAction != null) bodyHeight += 12 + requestActionHeight;
@@ -270,7 +324,7 @@ class ZyraProfileDetailsPage extends StatelessWidget {
                             width: fullWidth,
                             portraitSize: avatarSize,
                             largeTextHeight: textHeight,
-                            portraitBuilder: _avatar,
+                            portraitBuilder: (size) => _avatar(context, size),
                             textBuilder: (textWidth, compact) => Column(
                               mainAxisSize: MainAxisSize.min,
                               crossAxisAlignment: compact
@@ -282,6 +336,13 @@ class ZyraProfileDetailsPage extends StatelessWidget {
                                   name,
                                   ZyraText.title(),
                                   textWidth,
+                                  textDirection: zyraOriginalTextDirection(
+                                    context,
+                                    name,
+                                  ),
+                                  preserveWholeWords:
+                                      ZyraLanguageScope.maybeOf(context) !=
+                                      null,
                                   align: compact
                                       ? TextAlign.start
                                       : TextAlign.center,
@@ -302,8 +363,8 @@ class ZyraProfileDetailsPage extends StatelessWidget {
                                       ),
                                       const SizedBox(width: 6),
                                       Flexible(
-                                        child: Text(
-                                          'Both families agree to introduce you',
+                                        child: ZyraAppText(
+                                          ZyraPlannedCopy.k2aa4b4fadc40,
                                           style: ZyraText.body(
                                             size: 12,
                                             color: ZyraColors.goldText,
@@ -315,8 +376,9 @@ class ZyraProfileDetailsPage extends StatelessWidget {
                                 ] else if (introductionByline
                                     case final byline?) ...[
                                   const SizedBox(height: 8),
-                                  Text(
-                                    'Put forward by $byline',
+                                  ZyraAppText(
+                                    ZyraNamedJourneyCopy.kd02b3cd681a9,
+                                    arguments: {'0': byline},
                                     textAlign: compact
                                         ? TextAlign.start
                                         : TextAlign.center,
@@ -369,9 +431,23 @@ class ZyraProfileDetailsPage extends StatelessWidget {
                           ),
                           icon: Icons.groups_outlined,
                           informationOnly: true,
-                          title: 'Main Guardian · $relation',
+                          title: zyraAppCopy(
+                            context,
+                            ZyraNamedJourneyCopy.k3c3cb01c0e9c,
+                            arguments: {
+                              '0': zyraReferenceCopy(
+                                context,
+                                ZyraReferenceCopyKind.relationship,
+                                relation,
+                              ),
+                            },
+                          ),
                           subtitle: mainGuardianDetail
-                              ? 'Walks every Journey with ${profile.firstName}'
+                              ? zyraAppCopy(
+                                  context,
+                                  ZyraPlannedCopy.kced16d4ae9eb,
+                                  arguments: {'0': profile.firstName},
+                                )
                               : null,
                         ),
                       ],
@@ -382,8 +458,14 @@ class ZyraProfileDetailsPage extends StatelessWidget {
                             'profile-detail-compatibility-row',
                           ),
                           icon: Icons.auto_graph_outlined,
-                          title: 'Compatibility score',
-                          subtitle: 'See how your answers match',
+                          title: zyraAppCopy(
+                            context,
+                            ZyraPlannedCopy.k501f6ef42d73,
+                          ),
+                          subtitle: zyraAppCopy(
+                            context,
+                            ZyraPlannedCopy.ka7fb31712526,
+                          ),
                           onTap: onCompatibility,
                         ),
                       ],
@@ -422,7 +504,7 @@ class ZyraProfileDetailsAvatar extends StatelessWidget {
     profile: profile,
     firstPhoto: firstPhoto,
     showUnverifiedRing: showUnverifiedRing,
-  )._avatar(size);
+  )._avatar(context, size);
 }
 
 class ZyraProfileFactTile extends StatelessWidget {
@@ -462,7 +544,7 @@ class ZyraProfileFactTile extends StatelessWidget {
       (guardianLayout ? 3 : _gap) +
       zyraCardTextHeight(
         context,
-        fact.$1,
+        zyraAppCopy(context, fact.$1),
         _labelStyle,
         _textWidth(width, guardianLayout),
       ) +
@@ -473,6 +555,7 @@ class ZyraProfileFactTile extends StatelessWidget {
             ? ZyraText.mainText().copyWith(letterSpacing: 0, height: 1.45)
             : _valueStyle,
         _textWidth(width, guardianLayout),
+        textDirection: zyraOriginalTextDirection(context, fact.$2),
       );
 
   static double _textWidth(double tileWidth, [bool guardianLayout = false]) =>
@@ -481,17 +564,26 @@ class ZyraProfileFactTile extends StatelessWidget {
         tileWidth - (guardianLayout ? 32 : _padding.horizontal) - 2,
       );
 
-  static TextStyle _resolvedStyle(BuildContext context, TextStyle style) {
-    final effective = DefaultTextStyle.of(context).style.merge(style);
+  static TextStyle _resolvedStyle(
+    BuildContext context,
+    TextStyle style,
+    String text,
+  ) {
+    final effective = DefaultTextStyle.of(
+      context,
+    ).style.merge(zyraAppReadingStyle(context, style, text: text));
     return MediaQuery.boldTextOf(context)
         ? effective.merge(const TextStyle(fontWeight: FontWeight.bold))
         : effective;
   }
 
-  static TextPainter _painter(BuildContext context) {
+  static TextPainter _painter(
+    BuildContext context, {
+    TextDirection? textDirection,
+  }) {
     final inherited = DefaultTextStyle.of(context);
     return TextPainter(
-      textDirection: Directionality.of(context),
+      textDirection: textDirection ?? Directionality.of(context),
       textScaler: MediaQuery.textScalerOf(context),
       textHeightBehavior: inherited.textHeightBehavior,
       textWidthBasis: inherited.textWidthBasis,
@@ -506,14 +598,18 @@ class ZyraProfileFactTile extends StatelessWidget {
   }) {
     final painter = _painter(context);
     try {
-      for (final (text, style) in [
-        (fact.$1, _labelStyle),
-        (fact.$2, guardianLayout ? ZyraText.mainText() : _valueStyle),
+      for (final (text, style, original) in [
+        (zyraAppCopy(context, fact.$1), _labelStyle, false),
+        (fact.$2, guardianLayout ? ZyraText.mainText() : _valueStyle, true),
       ]) {
+        painter.textDirection = original
+            ? zyraOriginalTextDirection(context, text) ??
+                  Directionality.of(context)
+            : Directionality.of(context);
         for (final word in text.split(RegExp(r'\s+'))) {
           painter.text = TextSpan(
             text: word,
-            style: _resolvedStyle(context, style),
+            style: _resolvedStyle(context, style, text),
           );
           painter.layout();
           if (painter.width > _textWidth(tileWidth, guardianLayout)) {
@@ -535,10 +631,14 @@ class ZyraProfileFactTile extends StatelessWidget {
     TextStyle style,
     double tileWidth, {
     bool guardianLayout = false,
+    bool original = false,
   }) {
     final width = _textWidth(tileWidth, guardianLayout);
-    final effective = _resolvedStyle(context, style);
-    final painter = _painter(context);
+    final effective = _resolvedStyle(context, style, text);
+    final painter = _painter(
+      context,
+      textDirection: original ? zyraOriginalTextDirection(context, text) : null,
+    );
     try {
       painter.text = TextSpan(text: text, style: effective);
       painter.layout(maxWidth: width);
@@ -572,20 +672,36 @@ class ZyraProfileFactTile extends StatelessWidget {
     }
   }
 
-  Text _text(BuildContext context, String value, TextStyle style) {
+  Text _text(
+    BuildContext context,
+    String value,
+    TextStyle style, {
+    bool original = false,
+  }) {
     final wrapped = _wholeWords(
       context,
       value,
       style,
       tileWidth,
       guardianLayout: guardianLayout,
+      original: original,
     );
     return Text(
       wrapped.text,
+      textDirection: original
+          ? zyraOriginalTextDirection(context, value)
+          : null,
+      textAlign: original
+          ? zyraOriginalTextAlign(
+              context,
+              TextAlign.start,
+              inheritWhenUnscoped: true,
+            )
+          : null,
       semanticsLabel: wrapped.explicitLines ? value : null,
       softWrap: wrapped.explicitLines ? false : null,
       overflow: wrapped.explicitLines ? TextOverflow.visible : null,
-      style: style,
+      style: zyraAppReadingStyle(context, style, text: value),
     );
   }
 
@@ -603,9 +719,9 @@ class ZyraProfileFactTile extends StatelessWidget {
         mainAxisAlignment: MainAxisAlignment.center,
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          _text(context, fact.$1, _labelStyle),
+          _text(context, zyraAppCopy(context, fact.$1), _labelStyle),
           SizedBox(height: _tileGap),
-          _text(context, fact.$2, _tileValueStyle),
+          _text(context, fact.$2, _tileValueStyle, original: true),
         ],
       ),
     ),
@@ -690,7 +806,11 @@ class _InfoRow extends StatelessWidget {
                             child: Text(
                               title,
                               softWrap: true,
-                              style: ZyraText.mainText(),
+                              style: zyraAppReadingStyle(
+                                context,
+                                ZyraText.mainText(),
+                                text: title,
+                              ),
                             ),
                           ),
                           if (!informationOnly) ...[
@@ -704,7 +824,15 @@ class _InfoRow extends StatelessWidget {
                       ),
                       if (subtitle case final detail?) ...[
                         const SizedBox(height: 3),
-                        Text(detail, softWrap: true, style: ZyraText.helper()),
+                        Text(
+                          detail,
+                          softWrap: true,
+                          style: zyraAppReadingStyle(
+                            context,
+                            ZyraText.helper(),
+                            text: detail,
+                          ),
+                        ),
                       ],
                     ],
                   ),

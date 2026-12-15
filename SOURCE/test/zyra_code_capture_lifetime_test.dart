@@ -12,6 +12,7 @@ import 'package:zyra/dev/zyra_draft_local_code_aliases.dart';
 import 'package:zyra/dev/zyra_draft_local_code_page.dart';
 import 'package:zyra/theme/zyra_text.dart';
 import 'package:zyra/widgets/zyra_known_person_code_content.dart';
+import 'support/zyra_rendered_text.dart';
 
 const _manualKey = ValueKey('known-person-camera-manual-entry');
 const _nativeViewKey = ValueKey('fake-native-code-camera');
@@ -291,8 +292,8 @@ void main() {
         );
         expect(find.byKey(_manualKey), findsNothing);
         expect(find.byKey(_scanLineKey), findsOneWidget);
-        expect(tester.widget<Text>(caption).data, 'Point at their ZYRA Code');
-        expect(tester.widget<Text>(caption).style!.fontSize, 12);
+        expect(renderedText(tester, caption).data, 'Point at their ZYRA Code');
+        expect(renderedText(tester, caption).style!.fontSize, 12);
         expect(
           tester.getTopLeft(caption).dy - tester.getBottomLeft(frame).dy,
           10,

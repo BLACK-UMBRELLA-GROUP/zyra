@@ -1,3 +1,6 @@
+import '../dev/zyra_app_copy.dart';
+import '../dev/zyra_membership_copy.dart';
+import '../dev/zyra_planned_copy_keys.dart';
 import 'zyra_request_tab_pill.dart';
 import 'zyra_developer_title.dart';
 import 'zyra_tap_feedback.dart';
@@ -27,6 +30,8 @@ class ZyraMembershipChoices extends StatefulWidget {
     required this.onReview,
     this.initialDraft,
     this.currentDetail,
+    this.currentSummaryCopy,
+    this.currentDetailCopy,
     this.canAct,
     this.onBack,
     this.showBackButton = true,
@@ -38,6 +43,8 @@ class ZyraMembershipChoices extends StatefulWidget {
   final ZyraMembershipPaymentHistory paymentHistory;
   final String currentSummary;
   final String? currentDetail;
+  final ZyraSourceCopy? currentSummaryCopy;
+  final ZyraSourceCopy? currentDetailCopy;
   final ZyraMembershipDraft? initialDraft;
   final ValueChanged<ZyraMembershipDraft> onDraftChanged;
   final ValueChanged<ZyraMembershipReviewRequest> onReview;
@@ -210,13 +217,16 @@ class _ZyraMembershipChoicesState extends State<ZyraMembershipChoices> {
                   children: [
                     Expanded(
                       child: ZyraDeveloperTitle(
-                        child: Text('Membership', style: ZyraText.pageTitle()),
+                        child: ZyraAppText(
+                          ZyraPlannedCopy.k9feceb9333b5,
+                          style: ZyraText.pageTitle(),
+                        ),
                       ),
                     ),
                     const SizedBox(width: 8),
                     IconButton(
                       key: const ValueKey('membership-terms'),
-                      tooltip: 'Membership terms',
+                      tooltip: zyraAppCopy(context, 'Membership terms'),
                       onPressed: ZyraTapFeedback.onTap(
                         context,
                         enabled && widget.onTerms != null
@@ -272,17 +282,29 @@ class _ZyraMembershipChoicesState extends State<ZyraMembershipChoices> {
                             key: const ValueKey('membership-current'),
                             crossAxisAlignment: CrossAxisAlignment.stretch,
                             children: [
-                              Text(
-                                widget.currentSummary,
-                                style: ZyraText.smallTitle(),
-                              ),
+                              if (widget.currentSummaryCopy case final copy?)
+                                _MembershipSourceText(
+                                  copy,
+                                  style: ZyraText.smallTitle(),
+                                )
+                              else
+                                Text(
+                                  widget.currentSummary,
+                                  style: ZyraText.smallTitle(),
+                                ),
                               if (widget.currentDetail?.isNotEmpty ??
                                   false) ...[
                                 const SizedBox(height: 8),
-                                Text(
-                                  widget.currentDetail!,
-                                  style: ZyraText.subtext(),
-                                ),
+                                if (widget.currentDetailCopy case final copy?)
+                                  _MembershipSourceText(
+                                    copy,
+                                    style: ZyraText.subtext(),
+                                  )
+                                else
+                                  Text(
+                                    widget.currentDetail!,
+                                    style: ZyraText.subtext(),
+                                  ),
                               ],
                             ],
                           ),
@@ -398,7 +420,7 @@ class _ZyraMembershipChoicesState extends State<ZyraMembershipChoices> {
                   ZyraMembershipCatalog.isBasic(product) &&
                   widget.paymentHistory == ZyraMembershipPaymentHistory.unknown;
               return Padding(
-                padding: const EdgeInsets.only(right: 10),
+                padding: const EdgeInsetsDirectional.only(end: 10),
                 child: _PersonalCard(
                   product: product,
                   paymentHistory: widget.paymentHistory,
@@ -428,7 +450,7 @@ class _ZyraMembershipChoicesState extends State<ZyraMembershipChoices> {
           children: [
             IconButton(
               key: const ValueKey('membership-previous'),
-              tooltip: 'Previous membership card',
+              tooltip: zyraAppCopy(context, 'Previous membership card'),
               onPressed: ZyraTapFeedback.onTap(
                 context,
                 enabled && _draft.page > 0
@@ -441,14 +463,15 @@ class _ZyraMembershipChoicesState extends State<ZyraMembershipChoices> {
             Semantics(
               liveRegion: true,
               child: Text(
-                '${_draft.page + 1} / 2',
+                '${zyraAppArgument(context, _draft.page + 1)} / ${zyraAppArgument(context, 2)}',
+                textDirection: TextDirection.ltr,
                 key: const ValueKey('membership-page-count'),
                 style: ZyraText.subtext(size: 13),
               ),
             ),
             IconButton(
               key: const ValueKey('membership-next'),
-              tooltip: 'Next membership card',
+              tooltip: zyraAppCopy(context, 'Next membership card'),
               onPressed: ZyraTapFeedback.onTap(
                 context,
                 enabled && _draft.page < 1
@@ -707,13 +730,7 @@ class _SectionPill extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final action = onPressed;
-    final label = switch (section) {
-      ZyraMembershipSection.current => 'Current',
-      ZyraMembershipSection.seeker => 'Seeker',
-      ZyraMembershipSection.guardian => 'Guardian',
-      ZyraMembershipSection.family => 'ZYRA Family',
-      ZyraMembershipSection.unlocks => 'Compatibility Unlocks',
-    };
+    final label = ZyraMembershipCopy.section(section).key;
     return Semantics(
       enabled: action != null,
       child: ExcludeFocus(
@@ -722,6 +739,7 @@ class _SectionPill extends StatelessWidget {
           ignoring: action == null,
           child: ZyraRequestTabPill(
             label: label,
+            sourceCopy: true,
             selected: selected,
             tapKey: ValueKey('membership-section-${section.name}'),
             onTap: () => action?.call(),
@@ -760,43 +778,13 @@ class _PersonalCard extends StatelessWidget {
       product == ZyraMembershipProduct.seekerOne ||
       product == ZyraMembershipProduct.seekerBasic;
 
-  List<String> get _benefits => switch (product) {
-    ZyraMembershipProduct.seekerOne => [
-      'Up to 3 active Journeys',
-      'One membership for your Seeker role',
-      'Basic has no joining fee after a membership payment',
-    ],
-    ZyraMembershipProduct.seekerBasic => [
-      '1 active Journey',
-      'No monthly subscription',
-      switch (paymentHistory) {
-        ZyraMembershipPaymentHistory.unknown =>
-          'The joining fee needs confirmed membership payment history',
-        ZyraMembershipPaymentHistory.neverPaid =>
-          'A one-time joining fee for your first membership payment',
-        ZyraMembershipPaymentHistory.paidBefore =>
-          'Your previous membership payment covers the joining fee',
-      },
-    ],
-    ZyraMembershipProduct.guardianOne => [
-      'View and Chat in permitted Journeys',
-      'Journey access follows the linked Seeker’s permissions',
-      'Membership does not create a Guardian link',
-    ],
-    ZyraMembershipProduct.guardianBasic => [
-      'View when the Seeker permits',
-      'Chat is not included',
-      'No monthly subscription',
-    ],
-  };
+  List<ZyraSourceCopy> get _benefits =>
+      ZyraMembershipCopy.benefits(product, paymentHistory);
 
   @override
   Widget build(BuildContext context) {
     final basic = ZyraMembershipCatalog.isBasic(product);
-    final price = ZyraMembershipCatalog.membershipPrice(
-      product,
-      history: paymentHistory,
-    );
+    final price = ZyraMembershipCopy.price(product, paymentHistory);
     return _MembershipPanel(
       child: Padding(
         padding: const EdgeInsets.fromLTRB(18, 22, 18, 18),
@@ -809,12 +797,12 @@ class _PersonalCard extends StatelessWidget {
               runSpacing: 4,
               crossAxisAlignment: WrapCrossAlignment.center,
               children: [
-                Text(
-                  ZyraMembershipCatalog.title(product),
+                _MembershipSourceText(
+                  ZyraMembershipCopy.title(product),
                   style: ZyraText.smallTitle(),
                 ),
                 if (current || selected)
-                  Text(
+                  ZyraAppText(
                     current ? 'Current' : 'Selected change',
                     style: ZyraText.helper(color: ZyraColors.goldText),
                   ),
@@ -825,20 +813,35 @@ class _PersonalCard extends StatelessWidget {
               builder: (context, constraints) {
                 final diameter = math.min(196.0, constraints.maxWidth);
                 final stroke = diameter < 185 ? 8.0 : 10.0;
-                final amount = basic
-                    ? 'Basic'
-                    : ZyraMembershipCatalog.pounds(
-                        _seeker
-                            ? ZyraMembershipCatalog.seekerOneMonthlyPence
-                            : ZyraMembershipCatalog.guardianOneMonthlyPence,
-                      );
-                final period = basic ? 'No monthly subscription' : '/ month';
-                final amountStyle = ZyraText.heading(
-                  size: 28,
-                  color: ZyraColors.journeyGold,
-                  exempt: !basic,
+                final amount =
+                    (basic
+                            ? const ZyraSourceCopy('Basic')
+                            : ZyraMembershipCopy.amount(
+                                _seeker
+                                    ? ZyraMembershipCatalog
+                                          .seekerOneMonthlyPence
+                                    : ZyraMembershipCatalog
+                                          .guardianOneMonthlyPence,
+                              ))
+                        .display(context);
+                final period = zyraAppCopy(
+                  context,
+                  basic ? 'No monthly subscription' : '/ month',
                 );
-                final periodStyle = ZyraText.subtext(size: 11);
+                final amountStyle = zyraAppReadingStyle(
+                  context,
+                  ZyraText.heading(
+                    size: 28,
+                    color: ZyraColors.journeyGold,
+                    exempt: !basic,
+                  ),
+                  text: amount,
+                );
+                final periodStyle = zyraAppReadingStyle(
+                  context,
+                  ZyraText.subtext(size: 11),
+                  text: period,
+                );
                 final innerSize = diameter - stroke * 2 - 28;
                 double textHeight(String text, TextStyle style) {
                   final painter = TextPainter(
@@ -923,7 +926,7 @@ class _PersonalCard extends StatelessWidget {
             ),
             if (basic) ...[
               const SizedBox(height: 16),
-              Text(
+              _MembershipSourceText(
                 price,
                 textAlign: TextAlign.center,
                 style: ZyraText.body(color: ZyraColors.goldText),
@@ -943,7 +946,12 @@ class _PersonalCard extends StatelessWidget {
                     ),
                   ),
                   const SizedBox(width: 10),
-                  Expanded(child: Text(benefit, style: ZyraText.body())),
+                  Expanded(
+                    child: _MembershipSourceText(
+                      benefit,
+                      style: ZyraText.body(),
+                    ),
+                  ),
                 ],
               ),
               const SizedBox(height: 14),
@@ -966,7 +974,7 @@ class _PersonalCard extends StatelessWidget {
               TextButton(
                 key: ValueKey('membership-remove-${product.name}'),
                 onPressed: ZyraTapFeedback.onTap(context, onRemove),
-                child: Text(
+                child: ZyraAppText(
                   _seeker ? 'Remove Seeker choice' : 'Remove Guardian choice',
                   textAlign: TextAlign.center,
                   style: ZyraText.button(size: 13, color: ZyraColors.goldText),
@@ -994,15 +1002,15 @@ class _FamilyCard extends StatelessWidget {
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
-            Text('ZYRA Family', style: ZyraText.smallTitle()),
+            ZyraAppText('ZYRA Family', style: ZyraText.smallTitle()),
             const SizedBox(height: 14),
-            Text(
+            ZyraAppText(
               'Choose the paid places your family needs.',
               style: ZyraText.body(),
             ),
             const SizedBox(height: 24),
             _FamilyStepper(
-              role: 'Seeker',
+              guardian: false,
               count: draft.familySeekers,
               pricePence: ZyraMembershipCatalog.seekerOneMonthlyPence,
               onChanged: onChanged == null
@@ -1010,7 +1018,7 @@ class _FamilyCard extends StatelessWidget {
                   : (count) => onChanged!(draft.copyWith(familySeekers: count)),
             ),
             _FamilyStepper(
-              role: 'Guardian',
+              guardian: true,
               count: draft.familyGuardians,
               pricePence: ZyraMembershipCatalog.guardianOneMonthlyPence,
               onChanged: onChanged == null
@@ -1021,21 +1029,21 @@ class _FamilyCard extends StatelessWidget {
             const SizedBox(height: 24),
             Divider(color: ZyraColors.surfaceBorder),
             const SizedBox(height: 20),
-            Text('Monthly total', style: ZyraText.chapterLabel()),
+            ZyraAppText('Monthly total', style: ZyraText.chapterLabel()),
             const SizedBox(height: 8),
             Semantics(
               liveRegion: true,
-              child: Text(
+              child: _MembershipSourceText(
                 quote.hasMembers
-                    ? ZyraMembershipCatalog.pounds(quote.formulaMonthlyPence)
-                    : 'Choose places',
+                    ? ZyraMembershipCopy.amount(quote.formulaMonthlyPence)
+                    : const ZyraSourceCopy('Choose places'),
                 key: const ValueKey('membership-family-total'),
                 style: ZyraText.bigLine(color: ZyraColors.journeyGold),
               ),
             ),
             const SizedBox(height: 8),
-            Text(
-              '${quote.discountPercent}% saving',
+            _MembershipSourceText(
+              ZyraMembershipCopy.saving(quote.discountPercent),
               key: const ValueKey('membership-family-saving'),
               style: ZyraText.body(color: ZyraColors.goldText),
             ),
@@ -1049,13 +1057,14 @@ class _FamilyCard extends StatelessWidget {
 
 class _FamilyStepper extends StatelessWidget {
   const _FamilyStepper({
-    required this.role,
+    required this.guardian,
     required this.count,
     required this.pricePence,
     required this.onChanged,
   });
 
-  final String role;
+  final bool guardian;
+  String get role => guardian ? 'Guardian' : 'Seeker';
   final int count;
   final int pricePence;
   final ValueChanged<int>? onChanged;
@@ -1069,10 +1078,20 @@ class _FamilyStepper extends StatelessWidget {
         final label = Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            Text('$role One', style: ZyraText.mainText()),
+            _MembershipSourceText(
+              ZyraMembershipCopy.title(
+                guardian
+                    ? ZyraMembershipProduct.guardianOne
+                    : ZyraMembershipProduct.seekerOne,
+              ),
+              style: ZyraText.mainText(),
+            ),
             const SizedBox(height: 4),
-            Text(
-              '${ZyraMembershipCatalog.pounds(pricePence)} each / month before savings',
+            _MembershipSourceText(
+              ZyraSourceCopy.capture(
+                '£{0} each / month before savings',
+                arguments: {'0': ZyraPoundsArgument(pricePence)},
+              ),
               style: ZyraText.helper(),
             ),
           ],
@@ -1084,7 +1103,9 @@ class _FamilyStepper extends StatelessWidget {
               controlKey: ValueKey(
                 'membership-family-${role.toLowerCase()}-minus',
               ),
-              label: 'Remove $role One place',
+              label: guardian
+                  ? 'Remove Guardian One place'
+                  : 'Remove Seeker One place',
               icon: Icons.remove_rounded,
               onPressed: onChanged != null && count > 0
                   ? () => onChanged!(count - 1)
@@ -1093,10 +1114,16 @@ class _FamilyStepper extends StatelessWidget {
             Padding(
               padding: const EdgeInsets.symmetric(horizontal: 10),
               child: Semantics(
-                label: '$role One place count',
-                value: '$count',
-                child: Text(
-                  '$count',
+                label: zyraAppCopy(
+                  context,
+                  guardian
+                      ? 'Guardian One place count'
+                      : 'Seeker One place count',
+                ),
+                value: zyraAppArgument(context, count),
+                child: ZyraAppText(
+                  ZyraPlannedCopy.ka00644508de9,
+                  arguments: {"0": zyraAppArgument(context, count)},
                   key: ValueKey(
                     'membership-family-${role.toLowerCase()}-count',
                   ),
@@ -1108,7 +1135,9 @@ class _FamilyStepper extends StatelessWidget {
               controlKey: ValueKey(
                 'membership-family-${role.toLowerCase()}-plus',
               ),
-              label: 'Add $role One place',
+              label: guardian
+                  ? 'Add Guardian One place'
+                  : 'Add Seeker One place',
               icon: Icons.add_rounded,
               onPressed:
                   onChanged != null &&
@@ -1152,7 +1181,7 @@ class _StepButton extends StatelessWidget {
   @override
   Widget build(BuildContext context) => IconButton.outlined(
     key: controlKey,
-    tooltip: label,
+    tooltip: zyraAppCopy(context, label),
     onPressed: ZyraTapFeedback.onTap(context, onPressed),
     color: ZyraColors.journeyGold,
     style: IconButton.styleFrom(
@@ -1187,19 +1216,27 @@ class ZyraMembershipTermsSheet extends StatelessWidget {
           mainAxisSize: MainAxisSize.min,
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
-            Text('Membership terms', style: ZyraText.heading(size: 20)),
+            ZyraAppText('Membership terms', style: ZyraText.heading(size: 20)),
             const SizedBox(height: 16),
-            Text(
-              '${ZyraMembershipCatalog.basicTerms}\n\n'
-              '${ZyraMembershipCatalog.guardianBasicTerms}\n\n'
-              '${ZyraMembershipCatalog.trialTerms}\n\n'
-              '${ZyraMembershipCatalog.availability}\n\n'
-              'Using both experiences does not make you your own Guardian. '
-              'Guardian permissions and romantic exclusions still apply.\n\n'
-              'Blocking, reporting, privacy and account controls do not require '
-              'a subscription. Membership changes do not erase Guardian links '
-              'or Journey history.',
-              style: ZyraText.body(size: 13),
+            Builder(
+              builder: (context) {
+                final terms = [
+                  ZyraMembershipCopy.basicTerms,
+                  ZyraMembershipCopy.guardianBasicTerms,
+                  ZyraMembershipCopy.trialTerms,
+                  ZyraMembershipCopy.availability,
+                  ZyraMembershipCopy.ownGuardianTerms,
+                  ZyraMembershipCopy.retainedAccessTerms,
+                ].map((copy) => copy.display(context)).join('\n\n');
+                return Text(
+                  terms,
+                  style: zyraAppReadingStyle(
+                    context,
+                    ZyraText.body(size: 13),
+                    text: terms,
+                  ),
+                );
+              },
             ),
             const SizedBox(height: 20),
             TextButton(
@@ -1211,8 +1248,8 @@ class ZyraMembershipTermsSheet extends StatelessWidget {
                 minimumSize: const Size(48, 48),
                 foregroundColor: ZyraColors.journeyGold,
               ),
-              child: Text(
-                'Close',
+              child: ZyraAppText(
+                ZyraPlannedCopy.k7d9eb7acb13e,
                 style: ZyraText.button(color: ZyraColors.goldText),
               ),
             ),
@@ -1258,7 +1295,7 @@ class ZyraMembershipReviewPresentation extends StatelessWidget {
             const SizedBox(height: 18),
           ],
           ZyraDeveloperTitle(
-            child: Text('Review selection', style: ZyraText.pageTitle()),
+            child: ZyraAppText('Review selection', style: ZyraText.pageTitle()),
           ),
           const SizedBox(height: 24),
           _MembershipPanel(
@@ -1268,34 +1305,41 @@ class ZyraMembershipReviewPresentation extends StatelessWidget {
                 crossAxisAlignment: CrossAxisAlignment.stretch,
                 children: [
                   if (family != null) ...[
-                    Text('ZYRA Family', style: ZyraText.smallTitle()),
+                    ZyraAppText('ZYRA Family', style: ZyraText.smallTitle()),
                     const SizedBox(height: 18),
                     _ReviewLine(
-                      title:
-                          '${family.seekers} Seeker One ${family.seekers == 1 ? 'place' : 'places'}',
+                      title: ZyraMembershipCopy.places(
+                        guardian: false,
+                        count: family.seekers,
+                      ),
                     ),
                     _ReviewLine(
-                      title:
-                          '${family.guardians} Guardian One ${family.guardians == 1 ? 'place' : 'places'}',
+                      title: ZyraMembershipCopy.places(
+                        guardian: true,
+                        count: family.guardians,
+                      ),
                     ),
                     const SizedBox(height: 20),
-                    Text('Monthly total', style: ZyraText.chapterLabel()),
+                    ZyraAppText(
+                      'Monthly total',
+                      style: ZyraText.chapterLabel(),
+                    ),
                     const SizedBox(height: 8),
-                    Text(
-                      ZyraMembershipCatalog.pounds(family.formulaMonthlyPence),
+                    _MembershipSourceText(
+                      ZyraMembershipCopy.amount(family.formulaMonthlyPence),
                       style: ZyraText.bigLine(color: ZyraColors.journeyGold),
                     ),
-                    Text(
-                      '${family.discountPercent}% saving',
+                    _MembershipSourceText(
+                      ZyraMembershipCopy.saving(family.discountPercent),
                       style: ZyraText.body(color: ZyraColors.goldText),
                     ),
                     const SizedBox(height: 24),
-                    Text(
+                    ZyraAppText(
                       'Include a place for your own role; both roles require two places. Family places provide One access for their assigned role.',
                       style: ZyraText.body(),
                     ),
                     const SizedBox(height: 14),
-                    Text(
+                    ZyraAppText(
                       'Pricing preview. The final store price is confirmed before purchase. Family checkout and allocation are unavailable here; no links or Journey permissions are created.',
                       style: ZyraText.body(),
                     ),
@@ -1303,21 +1347,21 @@ class ZyraMembershipReviewPresentation extends StatelessWidget {
                     for (final product in ZyraMembershipCatalog.products)
                       if (request.products.contains(product))
                         _ReviewLine(
-                          title: ZyraMembershipCatalog.title(product),
-                          detail: ZyraMembershipCatalog.membershipPrice(
+                          title: ZyraMembershipCopy.title(product),
+                          detail: ZyraMembershipCopy.price(
                             product,
-                            history: paymentHistory,
+                            paymentHistory,
                           ),
                         ),
                     const SizedBox(height: 18),
-                    Text(
-                      ZyraMembershipCatalog.basicTerms,
+                    _MembershipSourceText(
+                      ZyraMembershipCopy.basicTerms,
                       style: ZyraText.body(),
                     ),
                   ],
                   const SizedBox(height: 24),
-                  Text(
-                    ZyraMembershipCatalog.availability,
+                  _MembershipSourceText(
+                    ZyraMembershipCopy.availability,
                     key: const ValueKey('membership-review-store-unavailable'),
                     style: ZyraText.body(),
                   ),
@@ -1343,8 +1387,8 @@ class ZyraMembershipReviewPresentation extends StatelessWidget {
 
 class _ReviewLine extends StatelessWidget {
   const _ReviewLine({required this.title, this.detail});
-  final String title;
-  final String? detail;
+  final ZyraSourceCopy title;
+  final ZyraSourceCopy? detail;
 
   @override
   Widget build(BuildContext context) => Padding(
@@ -1352,10 +1396,13 @@ class _ReviewLine extends StatelessWidget {
     child: Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        Text(title, style: ZyraText.heading(size: 20)),
+        _MembershipSourceText(title, style: ZyraText.heading(size: 20)),
         if (detail != null) ...[
           const SizedBox(height: 6),
-          Text(detail!, style: ZyraText.body(color: ZyraColors.goldText)),
+          _MembershipSourceText(
+            detail!,
+            style: ZyraText.body(color: ZyraColors.goldText),
+          ),
         ],
       ],
     ),
@@ -1384,11 +1431,14 @@ class _BackAction extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) => Align(
-    alignment: Alignment.centerLeft,
+    alignment: AlignmentDirectional.centerStart,
     child: TextButton.icon(
       onPressed: ZyraTapFeedback.onTap(context, onPressed),
       icon: const Icon(Icons.arrow_back_rounded, color: ZyraColors.journeyGold),
-      label: Text('Back', style: ZyraText.button(color: ZyraColors.goldText)),
+      label: ZyraAppText(
+        ZyraPlannedCopy.k76900f1bfd16,
+        style: ZyraText.button(color: ZyraColors.goldText),
+      ),
       style: TextButton.styleFrom(
         minimumSize: const Size(48, 48),
         padding: EdgeInsets.zero,
@@ -1423,7 +1473,7 @@ class _GoldButton extends StatelessWidget {
       mainAxisAlignment: MainAxisAlignment.center,
       children: [
         Flexible(
-          child: Text(
+          child: ZyraAppText(
             label,
             textAlign: TextAlign.center,
             style: ZyraText.button(
@@ -1436,4 +1486,30 @@ class _GoldButton extends StatelessWidget {
       ],
     ),
   );
+}
+
+/// Explicit source metadata ends here; translated output is never a lookup key.
+class _MembershipSourceText extends StatelessWidget {
+  const _MembershipSourceText(
+    this.copy, {
+    super.key,
+    this.style,
+    this.textAlign,
+  });
+  final ZyraSourceCopy copy;
+  final TextStyle? style;
+  final TextAlign? textAlign;
+  @override
+  Widget build(BuildContext context) {
+    final shown = copy.display(context);
+    return Text(
+      shown,
+      style: zyraAppReadingStyle(
+        context,
+        style ?? const TextStyle(),
+        text: shown,
+      ),
+      textAlign: textAlign,
+    );
+  }
 }

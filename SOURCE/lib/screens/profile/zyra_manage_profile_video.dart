@@ -1,3 +1,6 @@
+import '../../dev/zyra_language_routes.dart';
+import '../../dev/zyra_app_copy.dart';
+import '../../dev/zyra_planned_copy_keys.dart';
 import 'dart:async';
 import 'dart:io';
 import 'dart:typed_data';
@@ -37,7 +40,24 @@ class ZyraManageProfileVideo extends StatefulWidget {
 
 class _ZyraManageProfileVideoState extends State<ZyraManageProfileVideo> {
   ZyraProfileVideoRecord? _record;
-  String? _error;
+  String? _errorValue;
+  ZyraSourceCopy? _errorCopy;
+  String? get _error => _errorValue;
+  set _error(String? value) {
+    _errorValue = value;
+    _errorCopy = null;
+  }
+
+  void _setVideoRefusal(ZyraProfileVideoRefusal refusal) {
+    _error = refusal.memberMessage;
+    _errorCopy = refusal.reason == 'too_long'
+        ? ZyraSourceCopy(
+            ZyraPlannedCopy.k4d969a972d4b,
+            arguments: {'0': zyraProfileVideoLimit.inSeconds},
+          )
+        : ZyraSourceCopy(refusal.memberMessage);
+  }
+
   bool _busy = false;
   bool _confirming = false;
   bool _loading = true;
@@ -125,11 +145,11 @@ class _ZyraManageProfileVideoState extends State<ZyraManageProfileVideo> {
       final record = await widget.store.submit(clip, duration);
       if (_current) _showRecord(record);
     } on ZyraProfileVideoRefusal catch (refusal) {
-      if (_current) setState(() => _error = refusal.memberMessage);
+      if (_current) setState(() => _setVideoRefusal(refusal));
     } catch (_) {
       if (_current) {
         setState(() {
-          _error = const ZyraProfileVideoRefusal('not_a_video').memberMessage;
+          _setVideoRefusal(const ZyraProfileVideoRefusal('not_a_video'));
         });
       }
     } finally {
@@ -183,7 +203,8 @@ class _ZyraManageProfileVideoState extends State<ZyraManageProfileVideo> {
   Future<bool> _trim(String? path, Duration duration, int videoStartMs) async {
     final navigator = Navigator.of(context);
     late final MaterialPageRoute<bool> route;
-    route = MaterialPageRoute<bool>(
+    route = zyraLanguageMaterialRoute<bool>(
+      sourceContext: context,
       builder: (context) => ZyraProfileVideoTrimScreen(
         load: () async {
           if (path == null) throw StateError('Video unavailable');
@@ -303,7 +324,7 @@ class _ZyraManageProfileVideoState extends State<ZyraManageProfileVideo> {
           ),
           'Add a video',
           'Up to 10 seconds · no sound',
-          reason: _error ?? record?.reason,
+          reason: _errorCopy?.display(context) ?? _error ?? record?.reason,
         ),
       );
     }
@@ -341,7 +362,13 @@ class _ZyraManageProfileVideoState extends State<ZyraManageProfileVideo> {
               left: 10,
               top: 10,
               child: _pill(
-                '${(record.duration.inMilliseconds / 1000).ceil()} s',
+                ZyraPlannedCopy.kdae58fb2bf4b,
+                arguments: {
+                  '0': zyraAppArgument(
+                    context,
+                    (record.duration.inMilliseconds / 1000).ceil(),
+                  ),
+                },
                 video: true,
               ),
             ),
@@ -349,7 +376,7 @@ class _ZyraManageProfileVideoState extends State<ZyraManageProfileVideo> {
               right: 0,
               top: 0,
               child: IconButton(
-                tooltip: 'Remove video',
+                tooltip: zyraAppCopy(context, 'Remove video'),
                 onPressed: _busy
                     ? null
                     : ZyraTapFeedback.onTap(context, _remove),
@@ -384,20 +411,20 @@ class _ZyraManageProfileVideoState extends State<ZyraManageProfileVideo> {
         leading,
         if (title != null) ...[
           const SizedBox(height: 6),
-          Text(
+          ZyraAppText(
             title,
             textAlign: TextAlign.center,
             style: ZyraText.body(size: 14),
           ),
         ],
         const SizedBox(height: 4),
-        Text(
+        ZyraAppText(
           detail,
           textAlign: TextAlign.center,
           style: ZyraText.subtext(size: 11),
         ),
         if (link != null)
-          Text(
+          ZyraAppText(
             link,
             textAlign: TextAlign.center,
             style: ZyraText.body(size: 11, color: ZyraColors.goldText),
@@ -412,7 +439,11 @@ class _ZyraManageProfileVideoState extends State<ZyraManageProfileVideo> {
     ),
   );
 
-  Widget _pill(String text, {bool video = false}) => DecoratedBox(
+  Widget _pill(
+    String text, {
+    bool video = false,
+    Map<String, String> arguments = const {},
+  }) => DecoratedBox(
     decoration: BoxDecoration(
       color: video ? const Color(0x99000000) : ZyraColors.ivoryTop,
       borderRadius: BorderRadius.circular(99),
@@ -432,8 +463,9 @@ class _ZyraManageProfileVideoState extends State<ZyraManageProfileVideo> {
             const SizedBox(width: 4),
           ],
           Flexible(
-            child: Text(
+            child: ZyraAppText(
               text,
+              arguments: arguments,
               textAlign: TextAlign.center,
               style: ZyraText.body(
                 size: 12,

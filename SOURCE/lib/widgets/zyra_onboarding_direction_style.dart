@@ -1,3 +1,4 @@
+import '../dev/zyra_app_copy.dart';
 import '../theme/zyra_button_style.dart';
 // Shared onboarding visual language. Ordinary onboarding uses the selected
 // Luma direction, including protected developer rehearsals.
@@ -152,8 +153,12 @@ class OnboardingPreviewProgress extends StatelessWidget {
     }
     final value = progress!.clamp(0.0, 1.0).toDouble();
     return Semantics(
-      label: semanticValue ?? 'Progress in this section',
-      value: '${(value * 100).round()}%',
+      label: semanticValue ?? zyraAppCopy(context, "Progress in this section"),
+      value: zyraAppCopy(
+        context,
+        "{0}%",
+        arguments: {'0': zyraAppArgument(context, (value * 100).round())},
+      ),
       child: ExcludeSemantics(
         child: ClipRRect(
           borderRadius: BorderRadius.circular(8),
@@ -189,8 +194,15 @@ class OnboardingStageProgress extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) => Semantics(
-    label: 'Sign-up journey stage',
-    value: 'Stage $currentStep of $totalSteps',
+    label: zyraAppCopy(context, "Sign-up journey stage"),
+    value: zyraAppCopy(
+      context,
+      "Stage {0} of {1}",
+      arguments: {
+        '0': zyraAppArgument(context, currentStep),
+        '1': zyraAppArgument(context, totalSteps),
+      },
+    ),
     child: ExcludeSemantics(
       child: SizedBox(
         height: 7,

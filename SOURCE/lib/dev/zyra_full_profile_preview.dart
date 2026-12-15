@@ -1,3 +1,7 @@
+import 'zyra_language_controller.dart';
+import 'zyra_language_routes.dart';
+import 'zyra_app_copy.dart';
+import 'zyra_planned_copy_keys.dart';
 import '../theme/zyra_button_style.dart';
 import 'dart:math' as math;
 
@@ -33,6 +37,7 @@ class ZyraFullProfilePreview extends StatefulWidget {
     required this.canAct,
     this.canPresentBackdrop,
     this.introductionByline,
+    this.introductionBylineCopy,
     this.familyIntroduction = false,
     this.onAction,
     this.onSecondary,
@@ -48,6 +53,7 @@ class ZyraFullProfilePreview extends StatefulWidget {
   final bool Function() canAct;
   final bool Function()? canPresentBackdrop;
   final String? introductionByline;
+  final ZyraSourceCopy? introductionBylineCopy;
   final bool familyIntroduction;
   final VoidCallback? onAction;
   final VoidCallback? onSecondary;
@@ -107,97 +113,117 @@ class _ZyraFullProfilePreviewState extends State<ZyraFullProfilePreview> {
       shape: const RoundedRectangleBorder(
         borderRadius: BorderRadius.vertical(top: Radius.circular(28)),
       ),
-      builder: (sheetContext) {
+      builder: zyraLanguageRouteBuilder(context, (sheetContext) {
         sheetRoute = ModalRoute.of(sheetContext);
         return SafeArea(
           child: Padding(
             padding: const EdgeInsets.fromLTRB(20, 10, 20, 14),
-            child: Column(
-              mainAxisSize: MainAxisSize.min,
-              children: [
-                Container(
-                  width: 40,
-                  height: 4,
-                  decoration: BoxDecoration(
-                    color: ZyraColors.secondaryText.withValues(alpha: .3),
-                    borderRadius: BorderRadius.circular(4),
-                  ),
-                ),
-                const SizedBox(height: 18),
-                for (final (index, option, label, icon) in [
-                  (
-                    0,
-                    ZyraFullProfileOption.hide,
-                    'Hide ${widget.profile.firstName}',
-                    Icons.visibility_off_outlined,
-                  ),
-                  (
-                    1,
-                    ZyraFullProfileOption.report,
-                    'Report ${widget.profile.firstName}',
-                    Icons.flag_outlined,
-                  ),
-                  (
-                    2,
-                    ZyraFullProfileOption.block,
-                    'Block ${widget.profile.firstName}',
-                    Icons.lock_outline,
-                  ),
-                ]) ...[
-                  if (index > 0)
-                    Divider(
-                      height: 1,
-                      color: ZyraColors.secondaryText.withValues(alpha: .15),
+            child: SingleChildScrollView(
+              child: Column(
+                mainAxisSize: MainAxisSize.min,
+                children: [
+                  Container(
+                    width: 40,
+                    height: 4,
+                    decoration: BoxDecoration(
+                      color: ZyraColors.secondaryText.withValues(alpha: .3),
+                      borderRadius: BorderRadius.circular(4),
                     ),
-                  ListTile(
-                    key: ValueKey('full_profile_option_${option.name}'),
-                    contentPadding: const EdgeInsets.symmetric(horizontal: 6),
-                    leading: Icon(
-                      icon,
-                      color: option == ZyraFullProfileOption.block
-                          ? ZyraColors.dangerText
-                          : ZyraColors.journeyGold,
-                    ),
-                    title: Text(
-                      label,
-                      style: ZyraText.body(
-                        size: 16,
-                        color: option == ZyraFullProfileOption.block
-                            ? ZyraColors.dangerText
-                            : ZyraColors.espresso,
+                  ),
+                  const SizedBox(height: 18),
+                  for (final (index, option, label, icon) in [
+                    (
+                      0,
+                      ZyraFullProfileOption.hide,
+                      ZyraSourceCopy.capture(
+                        'Hide {0}',
+                        arguments: {'0': widget.profile.firstName},
                       ),
+                      Icons.visibility_off_outlined,
                     ),
-                    onTap: () => Navigator.of(sheetContext).pop(option),
-                  ),
-                ],
-                const SizedBox(height: 10),
-                SizedBox(
-                  width: double.infinity,
-                  height: 50,
-                  child: OutlinedButton(
-                    key: const ValueKey('full_profile_option_cancel'),
-                    onPressed: () => Navigator.of(sheetContext).pop(),
-                    style: OutlinedButton.styleFrom(
-                      backgroundColor: ZyraColors.ivoryTop,
-                      side: BorderSide(
+                    (
+                      1,
+                      ZyraFullProfileOption.report,
+                      ZyraSourceCopy.capture(
+                        'Report {0}',
+                        arguments: {'0': widget.profile.firstName},
+                      ),
+                      Icons.flag_outlined,
+                    ),
+                    (
+                      2,
+                      ZyraFullProfileOption.block,
+                      ZyraSourceCopy.capture(
+                        'Block {0}',
+                        arguments: {'0': widget.profile.firstName},
+                      ),
+                      Icons.lock_outline,
+                    ),
+                  ]) ...[
+                    if (index > 0)
+                      Divider(
+                        height: 1,
                         color: ZyraColors.secondaryText.withValues(alpha: .15),
                       ),
-                      shape: const StadiumBorder(),
+                    ListTile(
+                      key: ValueKey('full_profile_option_${option.name}'),
+                      contentPadding: const EdgeInsets.symmetric(horizontal: 6),
+                      leading: Icon(
+                        icon,
+                        color: option == ZyraFullProfileOption.block
+                            ? ZyraColors.dangerText
+                            : ZyraColors.journeyGold,
+                      ),
+                      title: Text(
+                        label.display(context),
+                        style: zyraAppReadingStyle(
+                          context,
+                          ZyraText.body(
+                            size: 16,
+                            color: option == ZyraFullProfileOption.block
+                                ? ZyraColors.dangerText
+                                : ZyraColors.espresso,
+                          ),
+                          text: label.display(context),
+                        ),
+                      ),
+                      onTap: () => Navigator.of(sheetContext).pop(option),
                     ),
-                    child: Text(
-                      'Cancel',
-                      style: ZyraText.body(
-                        size: 16,
-                        color: ZyraColors.secondaryText,
+                  ],
+                  const SizedBox(height: 10),
+                  SizedBox(
+                    width: double.infinity,
+                    height: ZyraLanguageScope.maybeOf(sheetContext) == null
+                        ? 50
+                        : null,
+                    child: OutlinedButton(
+                      key: const ValueKey('full_profile_option_cancel'),
+                      onPressed: () => Navigator.of(sheetContext).pop(),
+                      style: OutlinedButton.styleFrom(
+                        minimumSize: const Size.fromHeight(50),
+                        backgroundColor: ZyraColors.ivoryTop,
+                        side: BorderSide(
+                          color: ZyraColors.secondaryText.withValues(
+                            alpha: .15,
+                          ),
+                        ),
+                        shape: const StadiumBorder(),
+                      ),
+                      child: ZyraAppText(
+                        ZyraPlannedCopy.k19766ed6ccb2,
+                        style: ZyraText.body(
+                          size: 16,
+                          color: ZyraColors.secondaryText,
+                        ),
                       ),
                     ),
                   ),
-                ),
-              ],
+                ],
+              ),
             ),
           ),
         );
-      },
+      }),
     );
     await sheetRoute?.completed;
     if (mounted && widget.canAct() && selected != null) {
@@ -241,7 +267,8 @@ class _ZyraFullProfilePreviewState extends State<ZyraFullProfilePreview> {
             familyIntroduction: widget.familyIntroduction,
             introductionByline:
                 widget.situation == ZyraFullProfileSituation.introduction
-                ? widget.introductionByline
+                ? widget.introductionBylineCopy?.display(context) ??
+                      widget.introductionByline
                 : null,
             firstPhoto: first == null
                 ? null
@@ -286,7 +313,7 @@ class _ZyraFullProfilePreviewState extends State<ZyraFullProfilePreview> {
     required double height,
   }) => Expanded(
     child: SizedBox(
-      height: height,
+      height: ZyraLanguageScope.maybeOf(context) == null ? height : null,
       child: OutlinedButton(
         key: ValueKey('full_profile_action_${label.replaceAll(' ', '_')}'),
         onPressed: action == null
@@ -307,7 +334,7 @@ class _ZyraFullProfilePreviewState extends State<ZyraFullProfilePreview> {
           ),
           apply: primary,
         ),
-        child: Text(
+        child: ZyraAppText(
           label,
           textAlign: TextAlign.center,
           softWrap: true,
@@ -315,6 +342,44 @@ class _ZyraFullProfilePreviewState extends State<ZyraFullProfilePreview> {
         ),
       ),
     ),
+  );
+
+  Widget _header(BuildContext context) => LayoutBuilder(
+    builder: (context, bounds) {
+      var height = 44.0;
+      if (ZyraLanguageScope.maybeOf(context) != null) {
+        final shown = zyraAppCopy(context, _title);
+        var style = DefaultTextStyle.of(context).style.merge(
+          zyraAppReadingStyle(context, ZyraText.pageTitle(), text: shown),
+        );
+        if (MediaQuery.boldTextOf(context)) {
+          style = style.copyWith(fontWeight: FontWeight.bold);
+        }
+        final painter = TextPainter(
+          text: TextSpan(text: shown, style: style),
+          textDirection: Directionality.of(context),
+          textScaler: MediaQuery.textScalerOf(context),
+        )..layout(maxWidth: math.max(0, bounds.maxWidth - 44));
+        height = math.max(height, painter.height);
+        painter.dispose();
+      }
+      return SizedBox(
+        height: height,
+        child: Row(
+          children: [
+            Expanded(child: ZyraTabTitle(_title, localizeCopy: true)),
+            IconButton(
+              key: const ValueKey('full_profile_options'),
+              onPressed: widget.onOption == null ? null : _options,
+              tooltip: zyraAppCopy(context, 'Profile options'),
+              padding: EdgeInsets.zero,
+              constraints: const BoxConstraints.tightFor(width: 44, height: 44),
+              icon: const Icon(Icons.more_horiz, color: ZyraColors.journeyGold),
+            ),
+          ],
+        ),
+      );
+    },
   );
 
   @override
@@ -333,34 +398,15 @@ class _ZyraFullProfilePreviewState extends State<ZyraFullProfilePreview> {
         padding: const EdgeInsets.fromLTRB(20, 16, 20, 28),
         child: Column(
           children: [
-            SizedBox(
-              height: 44,
-              child: Row(
-                children: [
-                  Expanded(child: ZyraTabTitle(_title)),
-                  IconButton(
-                    key: const ValueKey('full_profile_options'),
-                    onPressed: widget.onOption == null ? null : _options,
-                    tooltip: 'Profile options',
-                    padding: EdgeInsets.zero,
-                    constraints: const BoxConstraints.tightFor(
-                      width: 44,
-                      height: 44,
-                    ),
-                    icon: const Icon(
-                      Icons.more_horiz,
-                      color: ZyraColors.journeyGold,
-                    ),
-                  ),
-                ],
-              ),
-            ),
+            _header(context),
             _dots(),
             const SizedBox(height: 8),
             Expanded(child: _card()),
             const SizedBox(height: 12),
             SizedBox(
-              height: buttonHeight + 8,
+              height: ZyraLanguageScope.maybeOf(context) == null
+                  ? buttonHeight + 8
+                  : null,
               child: Align(
                 alignment: Alignment.bottomCenter,
                 child: Row(

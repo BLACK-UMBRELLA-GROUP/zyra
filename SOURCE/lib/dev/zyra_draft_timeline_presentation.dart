@@ -1,3 +1,6 @@
+import 'zyra_language_controller.dart';
+import 'zyra_app_copy.dart';
+import 'zyra_planned_copy_keys.dart';
 import '../widgets/zyra_developer_title.dart';
 import '../widgets/zyra_floating_surface.dart';
 // Read-only Timeline presentation. Callers supply admitted values and fresh
@@ -69,9 +72,14 @@ class ZyraDraftTimelinePresentation extends StatelessWidget {
     };
   }
 
-  Widget _chapterHeading(String label, {bool dim = false}) => Padding(
-    padding: const EdgeInsets.only(top: 12, bottom: 14),
-    child: Text(label.toUpperCase(), style: ZyraText.label()),
+  Widget _chapterHeading(String label, {bool dim = false}) => Builder(
+    builder: (context) => Padding(
+      padding: const EdgeInsets.only(top: 12, bottom: 14),
+      child: Text(
+        zyraAppCopy(context, label).toUpperCase(),
+        style: ZyraText.label(),
+      ),
+    ),
   );
 
   Widget _rail({
@@ -158,13 +166,20 @@ class ZyraDraftTimelinePresentation extends StatelessWidget {
             children: [
               Text(
                 entry.invitationAccepted
-                    ? 'Journey invitation accepted'
-                    : ZyraTimelineMilestones.labelFor(entry.type),
+                    ? zyraAppCopy(context, "Journey invitation accepted")
+                    : zyraAppCopy(
+                        context,
+                        ZyraTimelineMilestones.labelFor(entry.type),
+                      ),
                 style: quiet ? ZyraText.subtext(size: 13) : ZyraText.mainText(),
               ),
               if (entry.occurredOn case final date?) ...[
                 const SizedBox(height: 4),
-                Text(dateLabel(date), style: ZyraText.subtext(size: 12)),
+                Text(
+                  ZyraLanguageScope.previewOf(context)?.region?.date(date) ??
+                      dateLabel(date),
+                  style: ZyraText.subtext(size: 12),
+                ),
               ],
               if (entry.type == 'compatibility_revealed' &&
                   (entry.attemptId == null
@@ -191,8 +206,8 @@ class ZyraDraftTimelinePresentation extends StatelessWidget {
                         ? onViewCompatibility
                         : () => onViewAttemptCompatibility!(entry.attemptId!),
                   ),
-                  child: Text(
-                    'View compatibility',
+                  child: ZyraAppText(
+                    "View compatibility",
                     style: ZyraText.button(
                       size: 13,
                       color: ZyraColors.goldText,
@@ -215,8 +230,8 @@ class ZyraDraftTimelinePresentation extends StatelessWidget {
                         borderRadius: BorderRadius.circular(12),
                         border: Border.all(color: ZyraColors.surfaceBorder),
                       ),
-                      child: Text(
-                        'Answers stay private until you both finish.',
+                      child: ZyraAppText(
+                        "Answers stay private until you both finish.",
                         style: ZyraText.subtext(size: 12),
                       ),
                     ),
@@ -239,7 +254,7 @@ class ZyraDraftTimelinePresentation extends StatelessWidget {
     );
   }
 
-  List<Widget> _story() {
+  List<Widget> _story(BuildContext context) {
     final children = <Widget>[];
     String? chapter;
     String? attemptId;
@@ -254,7 +269,11 @@ class ZyraDraftTimelinePresentation extends StatelessWidget {
             key: ValueKey('draft_timeline_attempt_$attemptId'),
             padding: const EdgeInsets.only(top: 12, bottom: 4),
             child: Text(
-              'Journey ${entry.attemptNumber}',
+              zyraAppCopy(
+                context,
+                "Journey {0}",
+                arguments: {"0": zyraAppArgument(context, entry.attemptNumber)},
+              ),
               style: ZyraText.smallTitle(),
             ),
           ),
@@ -284,15 +303,19 @@ class ZyraDraftTimelinePresentation extends StatelessWidget {
           content: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              Text(stage.label, style: ZyraText.mainText()),
+              ZyraAppText(stage.label, style: ZyraText.mainText()),
               const SizedBox(height: 4),
-              Text(
-                view.frozen ? 'Reached this stage' : 'In progress',
+              ZyraAppText(
+                view.frozen ? "Reached this stage" : "In progress",
                 style: ZyraText.subtext(size: 12),
               ),
               const SizedBox(height: 7),
-              Text(
-                'YOU ARE HERE · ${stage.order} OF ${ZyraJourneyStages.count}',
+              ZyraAppText(
+                "YOU ARE HERE · {0} OF {1}",
+                arguments: {
+                  "0": zyraAppArgument(context, stage.order),
+                  "1": zyraAppArgument(context, ZyraJourneyStages.count),
+                },
                 style: ZyraText.label(color: ZyraColors.goldText),
               ),
             ],
@@ -312,7 +335,7 @@ class ZyraDraftTimelinePresentation extends StatelessWidget {
             icon: Icons.circle_outlined,
             ahead: true,
             last: i == ahead.length - 1,
-            content: Text(next.label, style: ZyraText.subtext(size: 13)),
+            content: ZyraAppText(next.label, style: ZyraText.subtext(size: 13)),
           ),
         ),
       );
@@ -344,13 +367,32 @@ class ZyraDraftTimelinePresentation extends StatelessWidget {
             children: [
               Text(
                 waiting
-                    ? 'Waiting for $firstName to confirm'
-                    : '$firstName would like to record this milestone',
+                    ? zyraAppCopy(
+                        context,
+                        "Waiting for {0} to confirm",
+                        arguments: {"0": zyraAppArgument(context, firstName)},
+                      )
+                    : zyraAppCopy(
+                        context,
+                        "{0} would like to record this milestone",
+                        arguments: {"0": zyraAppArgument(context, firstName)},
+                      ),
                 style: ZyraText.body(size: 14),
               ),
               const SizedBox(height: 6),
               Text(
-                '$label · ${dateLabel(pending.occurredOn)}',
+                zyraAppCopy(
+                  context,
+                  '{0} · {1}',
+                  arguments: {
+                    '0': zyraAppCopy(context, label),
+                    '1':
+                        ZyraLanguageScope.previewOf(
+                          context,
+                        )?.region?.date(pending.occurredOn) ??
+                        dateLabel(pending.occurredOn),
+                  },
+                ),
                 style: ZyraText.helper(),
               ),
               if (!waiting) ...[
@@ -365,7 +407,10 @@ class ZyraDraftTimelinePresentation extends StatelessWidget {
                         context,
                         busy ? null : onNotYet,
                       ),
-                      child: Text('Not yet', style: ZyraText.button(size: 13)),
+                      child: ZyraAppText(
+                        ZyraPlannedCopy.ka9549d7d0636,
+                        style: ZyraText.button(size: 13),
+                      ),
                     ),
                     ZyraFloatingSurface(
                       radius: 999,
@@ -380,8 +425,8 @@ class ZyraDraftTimelinePresentation extends StatelessWidget {
                         style: OutlinedButton.styleFrom(
                           side: BorderSide(color: ZyraColors.journeyGold),
                         ),
-                        child: Text(
-                          busy ? 'Confirming…' : 'Confirm',
+                        child: ZyraAppText(
+                          busy ? "Confirming…" : "Confirm",
                           style: ZyraText.button(
                             size: 13,
                             color: ZyraColors.goldText,
@@ -406,7 +451,7 @@ class ZyraDraftTimelinePresentation extends StatelessWidget {
           padding: const EdgeInsets.symmetric(vertical: 80),
           child: Center(
             child: Semantics(
-              label: 'Loading timeline',
+              label: zyraAppCopy(context, "Loading timeline"),
               liveRegion: true,
               child: const SizedBox(
                 width: 26,
@@ -434,8 +479,8 @@ class ZyraDraftTimelinePresentation extends StatelessWidget {
             const SizedBox(height: 16),
             Text(
               failed
-                  ? 'Couldn’t load your timeline'
-                  : 'Your story starts here.',
+                  ? zyraAppCopy(context, "Couldn’t load your timeline")
+                  : zyraAppCopy(context, "Your story starts here."),
               key: ValueKey(
                 failed ? 'draft_timeline_unavailable' : 'draft_timeline_empty',
               ),
@@ -447,8 +492,8 @@ class ZyraDraftTimelinePresentation extends StatelessWidget {
               TextButton(
                 key: const ValueKey('draft_timeline_retry'),
                 onPressed: ZyraTapFeedback.onTap(context, onRetry),
-                child: Text(
-                  'Try again',
+                child: ZyraAppText(
+                  ZyraPlannedCopy.kd8b8392e2c54,
                   style: ZyraText.button(size: 13, color: ZyraColors.goldText),
                 ),
               ),
@@ -478,8 +523,8 @@ class ZyraDraftTimelinePresentation extends StatelessWidget {
         children: [
           Expanded(
             child: ZyraDeveloperTitle(
-              child: Text(
-                'Timeline',
+              child: ZyraAppText(
+                ZyraPlannedCopy.k9dcff98e275f,
                 key: const ValueKey('draft_timeline_title'),
                 style: ZyraText.pageTitle(),
                 textAlign: TextAlign.left,
@@ -489,27 +534,36 @@ class ZyraDraftTimelinePresentation extends StatelessWidget {
           if (canPropose && available.isNotEmpty)
             PopupMenuButton<String>(
               key: const ValueKey('draft_timeline_propose'),
-              tooltip: 'Record a milestone',
+              tooltip: zyraAppCopy(context, 'Record a milestone'),
               onOpened: ZyraTapFeedback.onTap(context, () {}),
               onSelected: ZyraTapFeedback.onChanged(context, onPropose),
               icon: Icon(Icons.add, color: ZyraColors.journeyGold),
-              itemBuilder: (_) => [
-                for (final type in available)
-                  PopupMenuItem(
-                    value: type,
-                    child: Text(
-                      ZyraTimelineMilestones.labelFor(type),
-                      style: ZyraText.body(size: 14),
+              itemBuilder: (menuContext) {
+                final language = ZyraLanguageScope.previewOf(menuContext);
+                final direction = Directionality.of(menuContext);
+                return [
+                  for (final type in available)
+                    PopupMenuItem(
+                      value: type,
+                      child: zyraCarryLanguage(
+                        language,
+                        direction,
+                        ZyraAppText(
+                          ZyraTimelineMilestones.labelFor(type),
+                          style: ZyraText.body(size: 14),
+                        ),
+                      ),
                     ),
-                  ),
-              ],
+                ];
+              },
             ),
         ],
       ),
       if (showContext) ...[
         const SizedBox(height: 7),
-        Text(
-          'Journey with $firstName',
+        ZyraAppText(
+          ZyraPlannedCopy.kce04fa00d643,
+          arguments: {"0": zyraAppArgument(context, firstName)},
           key: const ValueKey('draft_timeline_context'),
           style: ZyraText.subtext(size: 13),
         ),
@@ -540,10 +594,11 @@ class ZyraDraftTimelinePresentation extends StatelessWidget {
                         minHeight: constraints.maxHeight,
                       ),
                       child: const ZyraEmptyState(
+                        sourceCopy: true,
                         key: ValueKey('draft_timeline_empty'),
                         icon: Icons.timeline_outlined,
-                        title: 'Your story starts here.',
-                        message: '',
+                        title: ZyraPlannedCopy.kb86f1fa0927e,
+                        message: "",
                       ),
                     ),
                   ),
@@ -567,7 +622,7 @@ class ZyraDraftTimelinePresentation extends StatelessWidget {
           if (view.entries.isEmpty && view.currentStageValue == null)
             _status()
           else
-            ..._story(),
+            ..._story(context),
         ],
       ],
     );
@@ -644,10 +699,15 @@ class _TimelineAnswerState extends State<_TimelineAnswer> {
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
                       Expanded(
-                        child: Text(
-                          widget.pair.question,
-                          style: ZyraText.body(size: 13),
-                        ),
+                        child: widget.pair.questionCopyKey == null
+                            ? Text(
+                                widget.pair.question,
+                                style: ZyraText.body(size: 13),
+                              )
+                            : ZyraAppText(
+                                widget.pair.questionCopyKey!,
+                                style: ZyraText.body(size: 13),
+                              ),
                       ),
                       const SizedBox(width: 6),
                       ExcludeSemantics(
@@ -661,7 +721,10 @@ class _TimelineAnswerState extends State<_TimelineAnswer> {
                   ),
                   if (open) ...[
                     const SizedBox(height: 12),
-                    Text('YOU', style: ZyraText.label()),
+                    ZyraAppText(
+                      ZyraPlannedCopy.ka0d4a6737a54,
+                      style: ZyraText.label(),
+                    ),
                     const SizedBox(height: 3),
                     Text(widget.pair.mine, style: ZyraText.body(size: 13)),
                     const SizedBox(height: 12),

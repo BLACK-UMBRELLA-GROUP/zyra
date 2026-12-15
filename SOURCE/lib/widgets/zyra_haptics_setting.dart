@@ -1,3 +1,5 @@
+import '../dev/zyra_app_copy.dart';
+import '../dev/zyra_language_controller.dart';
 // LOCK 21 V2: shared, owner-guarded Settings control.
 import 'dart:async';
 
@@ -37,6 +39,17 @@ class _HapticPointer {
 
 class _ZyraHapticsSettingState extends State<ZyraHapticsSetting>
     with WidgetsBindingObserver {
+  Widget _levelCaption(BuildContext context, ZyraHapticLevel level) =>
+      ZyraAppText(
+        level.label,
+        textAlign: TextAlign.center,
+        style: ZyraText.subtext(
+          size: 11,
+          color: level == widget.level
+              ? ZyraColors.goldText
+              : ZyraColors.foregroundMuted,
+        ).copyWith(fontWeight: level == widget.level ? FontWeight.w500 : null),
+      );
   static const _levels = ZyraHapticLevel.values;
   bool _expanded = false;
   int _expandEpoch = 0;
@@ -243,23 +256,12 @@ class _ZyraHapticsSettingState extends State<ZyraHapticsSetting>
                     children: [
                       for (final level in _levels)
                         Expanded(
-                          child: FittedBox(
-                            fit: BoxFit.scaleDown,
-                            child: Text(
-                              level.label,
-                              style:
-                                  ZyraText.subtext(
-                                    size: 11,
-                                    color: level == widget.level
-                                        ? ZyraColors.goldText
-                                        : ZyraColors.foregroundMuted,
-                                  ).copyWith(
-                                    fontWeight: level == widget.level
-                                        ? FontWeight.w500
-                                        : null,
-                                  ),
-                            ),
-                          ),
+                          child: ZyraLanguageScope.maybeOf(context) == null
+                              ? FittedBox(
+                                  fit: BoxFit.scaleDown,
+                                  child: _levelCaption(context, level),
+                                )
+                              : _levelCaption(context, level),
                         ),
                     ],
                   ),

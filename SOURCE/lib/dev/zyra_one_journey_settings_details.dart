@@ -1,3 +1,5 @@
+import 'zyra_app_copy.dart';
+import 'zyra_planned_copy_keys.dart';
 import '../widgets/zyra_developer_title.dart';
 import '../theme/zyra_card_metrics.dart';
 import '../theme/zyra_colors.dart';
@@ -67,17 +69,23 @@ class ZyraConceptSettingsOverview extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final view = _overview(action, data);
+    final sourceCopy = action == ZyraConceptAccountAction.feedback;
     final localHidden = action == ZyraConceptAccountAction.hiddenProfiles
         ? hiddenProfiles
         : null;
     final fixedHelp = action == ZyraConceptAccountAction.hiddenProfiles;
     return _SettingsPage(
       id: 'overview_${action.name}',
+      sourceCopy: sourceCopy,
       title: view.title,
       lead: view.lead,
       previewNote: view.previewNote,
       footer: fixedHelp
-          ? _HelpAction(id: 'overview_${action.name}', onHelp: onHelp)
+          ? _HelpAction(
+              id: 'overview_${action.name}',
+              onHelp: onHelp,
+              sourceCopy: sourceCopy,
+            )
           : null,
       children: [
         if (localHidden != null) ...[
@@ -95,7 +103,7 @@ class ZyraConceptSettingsOverview extends StatelessWidget {
           ],
         ],
         for (final block in view.blocks) ...[
-          _InformationBlock(block),
+          _InformationBlock(block, sourceCopy: sourceCopy),
           const SizedBox(height: 14),
         ],
         for (final item in view.items) ...[
@@ -105,13 +113,18 @@ class ZyraConceptSettingsOverview extends StatelessWidget {
             ),
             title: item.title,
             body: item.body,
+            sourceCopy: sourceCopy,
             icon: item.icon,
             onTap: () => onOpenDetail(item.detail),
           ),
           const SizedBox(height: 12),
         ],
         if (!fixedHelp)
-          _HelpAction(id: 'overview_${action.name}', onHelp: onHelp),
+          _HelpAction(
+            id: 'overview_${action.name}',
+            onHelp: onHelp,
+            sourceCopy: sourceCopy,
+          ),
       ],
     );
   }
@@ -273,8 +286,8 @@ class _HiddenProfileCard extends StatelessWidget {
                             ),
                             const SizedBox(width: 12),
                             Expanded(
-                              child: Text(
-                                'View profile',
+                              child: ZyraAppText(
+                                ZyraPlannedCopy.kd4788f256f73,
                                 style: ZyraText.button(
                                   size: 14,
                                   color: viewInk,
@@ -332,8 +345,8 @@ class _HiddenProfileCard extends StatelessWidget {
                         foregroundColor: secondary,
                       ),
                       onPressed: ZyraTapFeedback.onTap(context, onCancel),
-                      child: Text(
-                        'Cancel',
+                      child: ZyraAppText(
+                        ZyraPlannedCopy.k19766ed6ccb2,
                         style: ZyraText.button(size: 14, color: secondary),
                       ),
                     ),
@@ -364,17 +377,25 @@ class ZyraConceptSettingsDetailPresentation extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final view = _detail(detail, guardian, overviewAction);
+    final sourceCopy =
+        detail == ZyraConceptSettingsDetail.feedback ||
+        detail == ZyraConceptSettingsDetail.privacyPolicy;
     return _SettingsPage(
       id: 'detail_${detail.name}',
+      sourceCopy: sourceCopy,
       title: view.title,
       lead: view.lead,
       previewNote: view.previewNote,
       children: [
         for (final block in view.blocks) ...[
-          _InformationBlock(block),
+          _InformationBlock(block, sourceCopy: sourceCopy),
           const SizedBox(height: 14),
         ],
-        _HelpAction(id: 'detail_${detail.name}', onHelp: onHelp),
+        _HelpAction(
+          id: 'detail_${detail.name}',
+          onHelp: onHelp,
+          sourceCopy: sourceCopy,
+        ),
       ],
     );
   }
@@ -795,8 +816,10 @@ class _SettingsPage extends StatelessWidget {
     this.previewNote,
     this.footer,
     required this.children,
+    this.sourceCopy = false,
   });
 
+  final bool sourceCopy;
   final String id, title;
   final String? lead, previewNote;
   final Widget? footer;
@@ -816,7 +839,7 @@ class _SettingsPage extends StatelessWidget {
             padding: const EdgeInsets.fromLTRB(20, 16, 20, 0),
             child: ZyraDeveloperTitle(
               child: Text(
-                title,
+                sourceCopy ? zyraAppCopy(context, title) : title,
                 key: ValueKey('concept_settings_title_$id'),
                 style: ZyraText.pageTitle().copyWith(
                   color: ZyraFounderLaunchPageStyle.inkOf(context),
@@ -840,7 +863,7 @@ class _SettingsPage extends StatelessWidget {
                   ],
                   if (lead case final text?) ...[
                     Text(
-                      text,
+                      sourceCopy ? zyraAppCopy(context, text) : text,
                       style: ZyraText.bigLine(
                         color: ZyraFounderLaunchPageStyle.inkOf(context),
                       ),
@@ -922,8 +945,9 @@ class _FounderLaunchNote extends StatelessWidget {
 }
 
 class _InformationBlock extends StatelessWidget {
-  const _InformationBlock(this.information);
+  const _InformationBlock(this.information, {this.sourceCopy = false});
   final _Information information;
+  final bool sourceCopy;
 
   @override
   Widget build(BuildContext context) => Padding(
@@ -932,14 +956,18 @@ class _InformationBlock extends StatelessWidget {
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
         Text(
-          information.title,
+          sourceCopy
+              ? zyraAppCopy(context, information.title)
+              : information.title,
           style: ZyraText.subheading(
             color: ZyraFounderLaunchPageStyle.inkOf(context),
           ),
         ),
         const SizedBox(height: 7),
         Text(
-          information.body,
+          sourceCopy
+              ? zyraAppCopy(context, information.body)
+              : information.body,
           style: ZyraText.mainText(
             color: ZyraFounderLaunchPageStyle.bodyOf(context),
           ),
@@ -956,8 +984,10 @@ class _SettingsDestination extends StatelessWidget {
     required this.body,
     required this.icon,
     required this.onTap,
+    this.sourceCopy = false,
   });
 
+  final bool sourceCopy;
   final String title, body;
   final IconData icon;
   final VoidCallback onTap;
@@ -994,14 +1024,14 @@ class _SettingsDestination extends StatelessWidget {
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
                       Text(
-                        title,
+                        sourceCopy ? zyraAppCopy(context, title) : title,
                         style: ZyraText.mainText(
                           color: ZyraFounderLaunchPageStyle.bodyOf(context),
                         ),
                       ),
                       const SizedBox(height: 5),
                       Text(
-                        body,
+                        sourceCopy ? zyraAppCopy(context, body) : body,
                         style: ZyraText.helper(
                           color: ZyraFounderLaunchPageStyle.secondaryOf(
                             context,
@@ -1029,7 +1059,12 @@ class _SettingsDestination extends StatelessWidget {
 }
 
 class _HelpAction extends StatelessWidget {
-  const _HelpAction({required this.id, required this.onHelp});
+  const _HelpAction({
+    required this.id,
+    required this.onHelp,
+    this.sourceCopy = false,
+  });
+  final bool sourceCopy;
   final String id;
   final VoidCallback onHelp;
 
@@ -1048,7 +1083,9 @@ class _HelpAction extends StatelessWidget {
       ),
       icon: const ExcludeSemantics(child: Icon(Icons.help_outline_rounded)),
       label: Text(
-        'Open Help & support',
+        sourceCopy
+            ? zyraAppCopy(context, 'Open Help & support')
+            : 'Open Help & support',
         style: ZyraText.button(
           size: 14,
           color: ZyraFounderLaunchPageStyle.inkOf(context),

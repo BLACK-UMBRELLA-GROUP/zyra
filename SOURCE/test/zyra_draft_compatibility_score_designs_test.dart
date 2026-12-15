@@ -15,6 +15,7 @@ import 'package:zyra/theme/zyra_colors.dart';
 import 'package:zyra/theme/zyra_text.dart';
 import 'package:zyra/widgets/zyra_compatibility_area_row.dart';
 import 'package:zyra/theme/zyra_interaction_style.dart';
+import 'support/zyra_rendered_text.dart';
 
 const _font = 'PoppinsCompatibilityReaderFixture';
 const _names = ['Overall', 'Every area'];
@@ -103,11 +104,11 @@ void _expectPage(WidgetTester tester, int index) {
   expect(find.byKey(_next), findsNothing);
   final title = find.byKey(ValueKey('draft_compatibility_score_title_$index'));
   expect(
-    tester.widget<Text>(title).data,
+    renderedText(tester, title).data,
     index == 0 ? 'OVERALL COMPATIBILITY' : _names[index],
   );
   if (index == 0) {
-    expect(tester.widget<Text>(title).style, ZyraText.label());
+    expect(renderedText(tester, title).style, ZyraText.label());
   }
   final dots = compatibilityPageDots(tester);
   expect(dots.count, 2);

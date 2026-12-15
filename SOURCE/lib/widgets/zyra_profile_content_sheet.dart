@@ -1,3 +1,4 @@
+import '../dev/zyra_app_copy.dart';
 // LOCK52 §1: short Profile routes retain the shell's existing route ownership.
 import 'package:flutter/material.dart';
 import '../theme/zyra_colors.dart';
@@ -18,7 +19,9 @@ class ZyraProfileSheetBody extends StatelessWidget {
     required this.title,
     required this.children,
     this.scrollKey,
+    this.sourceCopy = false,
   });
+  final bool sourceCopy;
   final String title;
   final List<Widget> children;
   final Key? scrollKey;
@@ -33,7 +36,9 @@ class ZyraProfileSheetBody extends StatelessWidget {
         children: [
           Semantics(
             header: true,
-            child: Text(title, style: ZyraText.heading(size: 20)),
+            child: sourceCopy
+                ? ZyraAppText(title, style: ZyraText.heading(size: 20))
+                : Text(title, style: ZyraText.heading(size: 20)),
           ),
           const SizedBox(height: 16),
           ...children,

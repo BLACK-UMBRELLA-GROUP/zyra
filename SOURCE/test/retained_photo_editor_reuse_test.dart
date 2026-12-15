@@ -25,6 +25,8 @@ import 'package:zyra/state/zyra_developer_samples.dart';
 import 'package:zyra/widgets/zyra_developer_panel.dart';
 import 'package:zyra/widgets/zyra_pull_down_back_scope.dart';
 
+import 'support/zyra_rendered_text.dart';
+
 const _editorKey = ValueKey('retained-photo-editor-owner');
 const _asset = 'assets/dev/one_journey_photos/seeker_self.jpg';
 const _presentationMethods = <String>{
@@ -259,7 +261,8 @@ void main() {
         findsOneWidget,
       );
       expect(find.byIcon(Icons.arrow_back_ios_new), findsNothing);
-      final title = tester.widget<Text>(
+      final title = renderedText(
+        tester,
         find.byKey(const ValueKey('photos-title')),
       );
       expect(title.style!.fontSize, 28);

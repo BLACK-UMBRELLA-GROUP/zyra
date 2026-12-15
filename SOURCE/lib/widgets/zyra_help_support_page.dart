@@ -1,3 +1,8 @@
+import '../dev/zyra_original_text_direction.dart';
+import '../dev/zyra_input_reading_metrics.dart';
+import '../dev/zyra_preview_context_menu.dart';
+import '../dev/zyra_app_copy.dart';
+import '../dev/zyra_planned_copy_keys.dart';
 import 'package:flutter/material.dart';
 
 import '../data/help_content.dart';
@@ -66,7 +71,17 @@ class _ZyraHelpSupportPageState extends State<ZyraHelpSupportPage> {
         if (_topic == 'All' || _topic == category.title)
           ZyraHelpCategory(category.title, [
             for (final entry in category.entries)
-              if (entry.matches(widget.query)) entry,
+              if (entry.matches(widget.query) ||
+                  [
+                    zyraAppCopy(context, category.title),
+                    zyraAppCopy(context, entry.question),
+                    zyraAppCopy(context, entry.answer),
+                  ].any(
+                    (value) => value.toLowerCase().contains(
+                      widget.query.trim().toLowerCase(),
+                    ),
+                  ))
+                entry,
           ]),
     ].where((category) => category.entries.isNotEmpty).toList();
     return Material(
@@ -82,8 +97,8 @@ class _ZyraHelpSupportPageState extends State<ZyraHelpSupportPage> {
                 child: ConstrainedBox(
                   constraints: const BoxConstraints(minHeight: 44),
                   child: ZyraDeveloperTitle(
-                    child: Text(
-                      'Help & support',
+                    child: ZyraAppText(
+                      ZyraPlannedCopy.k7a34ff85344e,
                       key: const ValueKey('help-support-preview-title'),
                       style: ZyraText.pageTitle(),
                     ),
@@ -107,7 +122,11 @@ class _ZyraHelpSupportPageState extends State<ZyraHelpSupportPage> {
                             Padding(
                               padding: const EdgeInsets.symmetric(vertical: 28),
                               child: Text(
-                                'No answers for “${widget.query}”. Try other words, or contact us below.',
+                                zyraAppCopy(
+                                  context,
+                                  'No answers for “{0}”. Try other words, or contact us below.',
+                                  arguments: {'0': widget.query},
+                                ),
                                 textAlign: TextAlign.center,
                                 style: ZyraText.body(
                                   size: 14,
@@ -125,7 +144,10 @@ class _ZyraHelpSupportPageState extends State<ZyraHelpSupportPage> {
                                   10,
                                 ),
                                 child: Text(
-                                  category.title.toUpperCase(),
+                                  zyraAppCopy(
+                                    context,
+                                    category.title,
+                                  ).toUpperCase(),
                                   style: ZyraText.label(),
                                 ),
                               ),
@@ -192,13 +214,25 @@ class _ZyraHelpSupportPageState extends State<ZyraHelpSupportPage> {
         const SizedBox(width: 10),
         Expanded(
           child: TextField(
+            contextMenuBuilder: zyraPreviewTextFieldContextMenu(context),
             controller: widget.search,
             onChanged: widget.onQuery,
             minLines: 1,
             maxLines: null,
-            style: ZyraText.subheading(),
+            style: zyraAppReadingStyle(
+              context,
+              ZyraText.subheading(),
+              text: widget.search.text,
+            ),
+            strutStyle: zyraInputStrut(context, widget.search.text),
+            textDirection: widget.search.text.isEmpty
+                ? null
+                : zyraOriginalTextDirection(context, widget.search.text),
+            textAlign:
+                zyraOriginalTextAlign(context, TextAlign.start) ??
+                TextAlign.start,
             decoration: InputDecoration(
-              hintText: 'What do you need help with?',
+              hintText: zyraAppCopy(context, "What do you need help with?"),
               hintMaxLines: 3,
               hintStyle: ZyraText.subheading(color: ZyraColors.secondaryText),
               isDense: true,
@@ -222,8 +256,9 @@ class _ZyraHelpSupportPageState extends State<ZyraHelpSupportPage> {
       children: [
         for (final topic in ['All', ...widget.categories.map((c) => c.title)])
           Padding(
-            padding: const EdgeInsets.only(right: 8),
+            padding: const EdgeInsetsDirectional.only(end: 8),
             child: ZyraRequestTabPill(
+              sourceCopy: true,
               label: topic,
               selected: _topic == topic,
               tapKey: ValueKey('help-topic:$topic'),
@@ -254,7 +289,10 @@ class _ZyraHelpSupportPageState extends State<ZyraHelpSupportPage> {
               child: Row(
                 children: [
                   Expanded(
-                    child: Text(entry.question, style: ZyraText.mainText()),
+                    child: ZyraAppText(
+                      entry.question,
+                      style: ZyraText.mainText(),
+                    ),
                   ),
                   const SizedBox(width: 10),
                   Icon(
@@ -270,7 +308,7 @@ class _ZyraHelpSupportPageState extends State<ZyraHelpSupportPage> {
         if (open)
           Padding(
             padding: const EdgeInsets.only(bottom: 14),
-            child: Text(
+            child: ZyraAppText(
               entry.answer,
               style: ZyraText.body(
                 size: 14,
@@ -285,8 +323,8 @@ class _ZyraHelpSupportPageState extends State<ZyraHelpSupportPage> {
   Widget _contact() => _card(
     Builder(
       builder: (context) {
-        final label = Text(
-          'Contact us',
+        final label = ZyraAppText(
+          ZyraPlannedCopy.k47aaf31b83d6,
           style: ZyraText.body(size: 13, color: ZyraColors.goldTextStrong),
         );
         final button = OutlinedButton(
@@ -307,17 +345,32 @@ class _ZyraHelpSupportPageState extends State<ZyraHelpSupportPage> {
         final text = Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            Text('Still need help?', style: ZyraText.mainText()),
+            ZyraAppText(
+              ZyraPlannedCopy.k5ff7d19e7579,
+              style: ZyraText.mainText(),
+            ),
             const SizedBox(height: 2),
-            Text(
-              'We reply by email within 2 working days.',
+            ZyraAppText(
+              'We reply by email within {0} working days.',
+              arguments: {'0': zyraAppArgument(context, 2)},
               style: ZyraText.helper(),
             ),
           ],
         );
         double textWidth(String value, TextStyle style) {
+          final shown = zyraAppCopy(context, value);
+          final measuredStyle = zyraAppReadingStyle(
+            context,
+            style,
+            text: shown,
+          );
           final painter = TextPainter(
-            text: TextSpan(text: value, style: style),
+            text: TextSpan(
+              text: shown,
+              style: MediaQuery.boldTextOf(context)
+                  ? measuredStyle.copyWith(fontWeight: FontWeight.bold)
+                  : measuredStyle,
+            ),
             textDirection: Directionality.of(context),
             textScaler: MediaQuery.textScalerOf(context),
           )..layout();
@@ -351,7 +404,7 @@ class _ZyraHelpSupportPageState extends State<ZyraHelpSupportPage> {
             ),
             if (stacked) ...[
               const SizedBox(height: 12),
-              Align(alignment: Alignment.centerRight, child: button),
+              Align(alignment: AlignmentDirectional.centerEnd, child: button),
             ],
           ],
         );

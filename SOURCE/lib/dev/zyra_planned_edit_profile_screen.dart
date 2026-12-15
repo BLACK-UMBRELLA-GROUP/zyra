@@ -1,3 +1,6 @@
+import 'zyra_language_routes.dart';
+import 'zyra_app_copy.dart';
+import 'zyra_planned_copy_keys.dart';
 import '../widgets/zyra_edit_profile_presentation.dart';
 import '../widgets/zyra_developer_title.dart';
 // LOCK 45 Edit profile hub; retained Partner preferences owns its existing drafts.
@@ -544,7 +547,8 @@ class _EditProfileScreenState extends State<EditProfileScreen> {
       }
     }
     final updated = await Navigator.of(context).push<ZyraCompatibilityDraft>(
-      MaterialPageRoute(
+      zyraLanguageMaterialRoute(
+        sourceContext: context,
         builder: (_) => _explicitPreview
             ? CompatibilityEditorScreen.preview(
                 kind: kind,
@@ -656,7 +660,10 @@ class _EditProfileScreenState extends State<EditProfileScreen> {
               )
             : null,
         title: ZyraDeveloperTitle(
-          child: Text('Edit profile', style: ZyraText.heading(size: 28)),
+          child: ZyraAppText(
+            ZyraPlannedCopy.k15c4aa13037e,
+            style: ZyraText.heading(size: 28),
+          ),
         ),
         centerTitle: false,
         iconTheme: IconThemeData(color: ZyraColors.ink(0.70)),
@@ -669,6 +676,11 @@ class _EditProfileScreenState extends State<EditProfileScreen> {
       ),
     );
   }
+
+  Widget _loadErrorText(String original, {Key? key, TextStyle? style}) =>
+      _explicitPreview
+      ? ZyraAppText(original, key: key, style: style)
+      : Text(original, key: key, style: style);
 
   Widget _content() {
     final draft = _draft;
@@ -716,7 +728,7 @@ class _EditProfileScreenState extends State<EditProfileScreen> {
           ? null
           : Column(
               children: [
-                Text(
+                _loadErrorText(
                   _loadError!,
                   key: const ValueKey('edit_profile_load_error'),
                   style: ZyraText.body(size: 14),
@@ -730,7 +742,10 @@ class _EditProfileScreenState extends State<EditProfileScreen> {
                         _load();
                       }
                     }),
-                    child: Text('Try again', style: ZyraText.button(size: 14)),
+                    child: ZyraAppText(
+                      ZyraPlannedCopy.kd8b8392e2c54,
+                      style: ZyraText.button(size: 14),
+                    ),
                   ),
               ],
             ),

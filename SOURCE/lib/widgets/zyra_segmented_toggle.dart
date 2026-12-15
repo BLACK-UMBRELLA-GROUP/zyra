@@ -1,3 +1,4 @@
+import '../dev/zyra_app_copy.dart';
 import 'zyra_floating_surface.dart';
 // The app's top segmented pill — frosted glass, a single sliding fill,
 // labels that brighten and dim continuously with the gesture.
@@ -193,8 +194,20 @@ class ZyraSegmentedToggle extends StatelessWidget {
   ) {
     return Builder(
       builder: (context) => Semantics(
-        label: locked ? '$text, locked, upgrade available' : text,
-        value: badge > 0 ? (badge == 1 ? '1 unseen' : '$badge unseen') : null,
+        label: locked
+            ? zyraAppCopy(
+                context,
+                "{0}, locked, upgrade available",
+                arguments: {'0': text},
+              )
+            : text,
+        value: badge > 0
+            ? zyraAppCopy(
+                context,
+                "{0} unseen",
+                arguments: {'0': zyraAppArgument(context, badge)},
+              )
+            : null,
         button: true,
         child: GestureDetector(
           key: key,

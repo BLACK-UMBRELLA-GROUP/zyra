@@ -1,3 +1,10 @@
+import 'zyra_original_text_direction.dart';
+import 'zyra_input_reading_metrics.dart';
+import 'zyra_preview_context_menu.dart';
+import 'zyra_language_routes.dart';
+import 'zyra_app_copy.dart';
+import 'zyra_language_controller.dart';
+import 'zyra_planned_copy_keys.dart';
 import '../widgets/zyra_confirm_sheet.dart';
 import '../widgets/zyra_profile_content_sheet.dart';
 import '../theme/zyra_button_style.dart';
@@ -101,6 +108,7 @@ class _ZyraHelpSafetyPreviewState extends State<ZyraHelpSafetyPreview> {
         (screen == ZyraHelpSafetyScreen.privacy ||
             screen == ZyraHelpSafetyScreen.data)) {
       return ZyraProfileSheetBody(
+        sourceCopy: true,
         key: ValueKey('help_safety_${screen.name}'),
         title: title,
         children: [
@@ -122,7 +130,7 @@ class _ZyraHelpSafetyPreviewState extends State<ZyraHelpSafetyPreview> {
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
               if (title.isNotEmpty) ...[
-                Text(
+                ZyraAppText(
                   title,
                   style: ZyraText.pageTitle(),
                   key: ValueKey('help_safety_title_${screen.name}'),
@@ -169,7 +177,7 @@ class _ZyraHelpSafetyPreviewState extends State<ZyraHelpSafetyPreview> {
         for (final topic in _topics)
           ChoiceChip(
             key: ValueKey('help_topic_$topic'),
-            label: Text(topic),
+            label: ZyraAppText(topic),
             labelPadding: const EdgeInsets.symmetric(horizontal: 4),
             materialTapTargetSize: MaterialTapTargetSize.shrinkWrap,
             selected: _topic == topic,
@@ -195,16 +203,31 @@ class _ZyraHelpSafetyPreviewState extends State<ZyraHelpSafetyPreview> {
     const SizedBox(height: 34),
     _section('YOUR MESSAGE'),
     TextField(
+      contextMenuBuilder: zyraPreviewTextFieldContextMenu(context),
+      buildCounter: zyraPreviewPhoneRegionCounter(context),
       key: const ValueKey('help_contact_message'),
       controller: _message,
       maxLength: 1000,
       maxLengthEnforcement: MaxLengthEnforcement.enforced,
       minLines: 5,
       maxLines: 5,
-      style: ZyraText.body(size: 16, color: ZyraColors.espresso),
+      style: zyraAppReadingStyle(
+        context,
+        ZyraText.body(size: 16, color: ZyraColors.espresso),
+        text: _message.text,
+      ),
+      strutStyle: zyraInputStrut(context, _message.text),
+      textDirection: _message.text.isEmpty
+          ? null
+          : zyraOriginalTextDirection(context, _message.text),
+      textAlign:
+          zyraOriginalTextAlign(context, TextAlign.start) ?? TextAlign.start,
       onChanged: (_) => setState(() {}),
       decoration: InputDecoration(
-        hintText: 'Tell us what happened and what you expected.',
+        hintText: zyraAppCopy(
+          context,
+          "Tell us what happened and what you expected.",
+        ),
         hintStyle: ZyraText.body(size: 16, color: ZyraColors.secondaryText),
         filled: true,
         fillColor: ZyraColors.ivoryTop,
@@ -258,8 +281,11 @@ class _ZyraHelpSafetyPreviewState extends State<ZyraHelpSafetyPreview> {
       ),
       const SizedBox(height: 2),
       _center(
-        'Your report about $name has been sent.',
+        widget.reportedName == null
+            ? ZyraPlannedCopy.k5541e4865650
+            : ZyraPlannedCopy.k2cef272dec90,
         ZyraText.helper(color: ZyraColors.secondaryText),
+        arguments: {'0': name},
       ),
       const SizedBox(height: 14),
       _section('WHAT HAPPENS NEXT'),
@@ -271,8 +297,11 @@ class _ZyraHelpSafetyPreviewState extends State<ZyraHelpSafetyPreview> {
         ),
         _fact(
           Icons.visibility_off_outlined,
-          '$name is not told who reported',
+          widget.reportedName == null
+              ? ZyraPlannedCopy.k4e1bb415b048
+              : ZyraPlannedCopy.ka2097a0c1345,
           'Your name is never shared.',
+          {'0': name},
         ),
         _fact(
           Icons.gavel_outlined,
@@ -304,10 +333,7 @@ class _ZyraHelpSafetyPreviewState extends State<ZyraHelpSafetyPreview> {
     ]),
     if (!widget.guardian) ...[
       const SizedBox(height: 8),
-      _copyRoute(
-        'Want a break instead? Pause My Profile in Settings ',
-        ' Privacy. Your Journeys and Guardians stay as they are.',
-      ),
+      _copyRoute(ZyraPlannedCopy.kfc7b71251dc3),
     ],
     const SizedBox(height: 36),
     _section("IF YOU'RE AWAY"),
@@ -327,8 +353,8 @@ class _ZyraHelpSafetyPreviewState extends State<ZyraHelpSafetyPreview> {
   ];
 
   List<Widget> _data() => [
-    Text(
-      'A copy of everything ZYRA keeps about you, in one file.',
+    ZyraAppText(
+      ZyraPlannedCopy.k353bdab49fb9,
       maxLines: 1,
       style: ZyraText.body(size: 13, color: ZyraColors.secondaryText),
     ),
@@ -409,6 +435,13 @@ class _ZyraHelpSafetyPreviewState extends State<ZyraHelpSafetyPreview> {
     final until = date == null
         ? '30 days'
         : '${date.day} ${_months[date.month - 1]}';
+    final displayUntil = date == null
+        ? zyraAppCopy(
+            context,
+            ZyraPlannedCopy.kaf78beb0f18b,
+            arguments: {'0': zyraAppArgument(context, 30)},
+          )
+        : _displayDate(date, until);
     return [
       const SizedBox(height: 220),
       _symbol(Icons.check, ZyraColors.goldTextStrong),
@@ -419,8 +452,9 @@ class _ZyraHelpSafetyPreviewState extends State<ZyraHelpSafetyPreview> {
       ),
       const SizedBox(height: 12),
       _center(
-        'Thank you for being part of ZYRA, ${widget.firstName}. If you change your mind, sign in again before $until and everything comes back.',
+        ZyraPlannedCopy.ka7189ec92657,
         ZyraText.helper(color: ZyraColors.secondaryText),
+        arguments: {'0': widget.firstName, '1': displayUntil},
       ),
     ];
   }
@@ -442,7 +476,7 @@ class _ZyraHelpSafetyPreviewState extends State<ZyraHelpSafetyPreview> {
       ),
     ]),
     const SizedBox(height: 8),
-    _copyRoute('To delete your account, go to Settings ', ' Advanced.'),
+    _copyRoute(ZyraPlannedCopy.k1fac3bd58066),
   ];
 
   Widget _footer(ZyraHelpSafetyScreen screen) => switch (screen) {
@@ -458,8 +492,14 @@ class _ZyraHelpSafetyPreviewState extends State<ZyraHelpSafetyPreview> {
         TextButton(
           key: const ValueKey('help_report_block_too'),
           onPressed: ZyraTapFeedback.onTap(context, widget.onBlockReported),
-          child: Text(
-            'Block ${widget.reportedName ?? 'this member'} too',
+          child: ZyraAppText(
+            ZyraPlannedCopy.k76454276cd62,
+            arguments: {
+              "0": zyraAppArgument(
+                context,
+                widget.reportedName ?? 'this member',
+              ),
+            },
             style: ZyraText.body(size: 14, color: ZyraColors.dangerTextStrong),
           ),
         ),
@@ -478,8 +518,16 @@ class _ZyraHelpSafetyPreviewState extends State<ZyraHelpSafetyPreview> {
                 borderRadius: BorderRadius.circular(20),
                 color: ZyraColors.positiveGreen.withValues(alpha: .07),
               ),
-              child: Text(
-                'Requested on ${widget.dataRequestedAt!.day} ${_months[widget.dataRequestedAt!.month - 1]}. We’ll email you a download link, usually within 2 days. The link works for 7 days.',
+              child: ZyraAppText(
+                ZyraPlannedCopy.k4207bd49f44e,
+                arguments: {
+                  '0': _displayDate(
+                    widget.dataRequestedAt!,
+                    '${widget.dataRequestedAt!.day} ${_months[widget.dataRequestedAt!.month - 1]}',
+                  ),
+                  '1': zyraAppArgument(context, 2),
+                  '2': zyraAppArgument(context, 7),
+                },
                 style: ZyraText.body(size: 14),
               ),
             ),
@@ -492,7 +540,7 @@ class _ZyraHelpSafetyPreviewState extends State<ZyraHelpSafetyPreview> {
         side: const BorderSide(color: ZyraColors.dangerTextStrong),
         shape: const StadiumBorder(),
       ),
-      child: const Text('Delete my account'),
+      child: const ZyraAppText(ZyraPlannedCopy.k21d5294717e2),
     ),
     ZyraHelpSafetyScreen.closed => _mainButton('Close', widget.onClose),
     _ => const SizedBox.shrink(),
@@ -506,44 +554,48 @@ class _ZyraHelpSafetyPreviewState extends State<ZyraHelpSafetyPreview> {
       shape: const RoundedRectangleBorder(
         borderRadius: BorderRadius.vertical(top: Radius.circular(26)),
       ),
-      builder: (sheetContext) => SafeArea(
-        child: Padding(
-          padding: const EdgeInsets.all(20),
-          child: Column(
-            mainAxisSize: MainAxisSize.min,
-            children: [
-              const SizedBox(height: 12),
-              _symbol(
-                widget.firstName.isNotEmpty ? null : Icons.person_outline,
-                ZyraColors.goldTextStrong,
-                initial: widget.firstName.isEmpty
-                    ? null
-                    : widget.firstName[0].toUpperCase(),
-              ),
-              const SizedBox(height: 16),
-              _center(
-                'Delete your account?',
-                ZyraText.smallTitle(color: ZyraColors.espresso),
-              ),
-              const SizedBox(height: 12),
-              _center(
-                'Your profile disappears now. Sign in within 30 days to change your mind.',
-                ZyraText.mainText(color: ZyraColors.secondaryText),
-              ),
-              const SizedBox(height: 22),
-              ZyraConfirmActions(
-                primaryLabel: 'Delete my account',
-                secondaryLabel: 'Keep my account',
-                destructive: true,
-                primaryKey: const ValueKey('help_delete_confirm'),
-                secondaryKey: const ValueKey('help_delete_keep'),
-                onConfirm: () {
-                  Navigator.of(sheetContext).pop();
-                  widget.onDelete();
-                },
-                onKeep: () => Navigator.of(sheetContext).pop(),
-              ),
-            ],
+      builder: zyraLanguageRouteBuilder(
+        context,
+        (sheetContext) => SafeArea(
+          child: Padding(
+            padding: const EdgeInsets.all(20),
+            child: Column(
+              mainAxisSize: MainAxisSize.min,
+              children: [
+                const SizedBox(height: 12),
+                _symbol(
+                  widget.firstName.isNotEmpty ? null : Icons.person_outline,
+                  ZyraColors.goldTextStrong,
+                  initial: widget.firstName.isEmpty
+                      ? null
+                      : widget.firstName[0].toUpperCase(),
+                ),
+                const SizedBox(height: 16),
+                _center(
+                  'Delete your account?',
+                  ZyraText.smallTitle(color: ZyraColors.espresso),
+                ),
+                const SizedBox(height: 12),
+                _center(
+                  'Your profile disappears now. Sign in within 30 days to change your mind.',
+                  ZyraText.mainText(color: ZyraColors.secondaryText),
+                ),
+                const SizedBox(height: 22),
+                ZyraConfirmActions(
+                  sourceCopy: true,
+                  primaryLabel: ZyraPlannedCopy.k21d5294717e2,
+                  secondaryLabel: ZyraPlannedCopy.kd62ce03448ec,
+                  destructive: true,
+                  primaryKey: const ValueKey('help_delete_confirm'),
+                  secondaryKey: const ValueKey('help_delete_keep'),
+                  onConfirm: () {
+                    Navigator.of(sheetContext).pop();
+                    widget.onDelete();
+                  },
+                  onKeep: () => Navigator.of(sheetContext).pop(),
+                ),
+              ],
+            ),
           ),
         ),
       ),
@@ -552,37 +604,64 @@ class _ZyraHelpSafetyPreviewState extends State<ZyraHelpSafetyPreview> {
 
   Widget _section(String label) => Padding(
     padding: const EdgeInsets.only(bottom: 12),
-    child: Text(
+    child: ZyraAppText(
       label,
       style: ZyraText.chapterLabel(color: ZyraColors.secondaryText),
     ),
   );
 
-  Widget _copy(String text) => Text(
+  Widget _copy(String text) => ZyraAppText(
     text,
     style: ZyraText.body(size: 14, color: ZyraColors.secondaryText),
   );
 
-  Widget _copyRoute(String before, String after) => Text.rich(
-    TextSpan(
-      children: [
-        TextSpan(text: before),
-        WidgetSpan(
-          alignment: PlaceholderAlignment.middle,
-          child: Icon(
-            Icons.arrow_forward,
-            size: 14,
-            color: ZyraColors.secondaryText,
+  Widget _copyRoute(String sourceKey) {
+    final language = ZyraLanguageScope.maybeOf(context);
+    final template = language == null
+        ? sourceKey
+        : language.catalog.messages[sourceKey] ??
+              (throw StateError('Uncatalogued app route sentence'));
+    final parts = template.split('{arrow}');
+    if (parts.length != 2) {
+      throw StateError('App route sentence requires one arrow marker');
+    }
+    return Text.rich(
+      TextSpan(
+        children: [
+          TextSpan(text: parts[0]),
+          WidgetSpan(
+            alignment: PlaceholderAlignment.middle,
+            child: Icon(
+              Icons.arrow_forward,
+              size: 14,
+              color: ZyraColors.secondaryText,
+            ),
           ),
-        ),
-        TextSpan(text: after),
-      ],
-    ),
-    style: ZyraText.body(size: 14, color: ZyraColors.secondaryText),
-  );
+          TextSpan(text: parts[1]),
+        ],
+      ),
+      style: zyraAppReadingStyle(
+        context,
+        ZyraText.body(size: 14, color: ZyraColors.secondaryText),
+        text: parts.join(),
+      ),
+    );
+  }
 
-  Widget _center(String text, TextStyle style) =>
-      Text(text, textAlign: TextAlign.center, style: style);
+  String _displayDate(DateTime value, String originalString) =>
+      ZyraLanguageScope.previewOf(context)?.region?.date(value) ??
+      originalString;
+
+  Widget _center(
+    String text,
+    TextStyle style, {
+    Map<String, String> arguments = const {},
+  }) => ZyraAppText(
+    text,
+    arguments: arguments,
+    textAlign: TextAlign.center,
+    style: style,
+  );
 
   Widget _referenceChip(String code) => Container(
     padding: const EdgeInsets.symmetric(horizontal: 15, vertical: 10),
@@ -591,7 +670,8 @@ class _ZyraHelpSafetyPreviewState extends State<ZyraHelpSafetyPreview> {
       borderRadius: BorderRadius.circular(20),
     ),
     child: ZyraReferenceLabel(
-      prefix: 'Reference',
+      sourceCopy: true,
+      prefix: ZyraPlannedCopy.k71bf90935fc2,
       code: code,
       style: ZyraText.body(size: 14),
     ),
@@ -649,7 +729,7 @@ class _ZyraHelpSafetyPreviewState extends State<ZyraHelpSafetyPreview> {
       child: Row(
         children: [
           Expanded(
-            child: Text(
+            child: ZyraAppText(
               title,
               style: ZyraText.body(
                 size: 14,
@@ -660,7 +740,7 @@ class _ZyraHelpSafetyPreviewState extends State<ZyraHelpSafetyPreview> {
             ),
           ),
           if (value != null)
-            Text(
+            ZyraAppText(
               value,
               style: ZyraText.body(size: 13, color: ZyraColors.secondaryText),
             ),
@@ -676,7 +756,12 @@ class _ZyraHelpSafetyPreviewState extends State<ZyraHelpSafetyPreview> {
     ),
   );
 
-  Widget _fact(IconData icon, String title, [String? detail]) => Padding(
+  Widget _fact(
+    IconData icon,
+    String title, [
+    String? detail,
+    Map<String, String> titleArguments = const {},
+  ]) => Padding(
     padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 13),
     child: Row(
       crossAxisAlignment: CrossAxisAlignment.start,
@@ -687,13 +772,14 @@ class _ZyraHelpSafetyPreviewState extends State<ZyraHelpSafetyPreview> {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              Text(
+              ZyraAppText(
                 title,
+                arguments: titleArguments,
                 style: ZyraText.body(size: 14, color: ZyraColors.espresso),
               ),
               if (detail != null) ...[
                 const SizedBox(height: 3),
-                Text(
+                ZyraAppText(
                   detail,
                   style: ZyraText.body(
                     size: 12,
@@ -727,7 +813,7 @@ class _ZyraHelpSafetyPreviewState extends State<ZyraHelpSafetyPreview> {
         shape: const StadiumBorder(),
       ),
     ),
-    child: Text(
+    child: ZyraAppText(
       text,
       style: ZyraText.button(size: 14, color: ZyraColors.espresso),
     ),

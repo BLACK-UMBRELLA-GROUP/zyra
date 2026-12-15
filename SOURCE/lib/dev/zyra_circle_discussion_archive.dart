@@ -1,3 +1,4 @@
+import 'zyra_app_copy.dart';
 import '../widgets/zyra_tap_feedback.dart';
 import 'package:flutter/material.dart';
 
@@ -15,6 +16,7 @@ class ZyraCircleDiscussionArchive {
     required this.startedOn,
     required this.endedOn,
     this.sharedSummaryLabel,
+    this.sharedSummaryCopy,
   });
 
   final String topicId;
@@ -24,6 +26,7 @@ class ZyraCircleDiscussionArchive {
 
   /// Caller-supplied first names and dates; adds no history capability.
   final String? sharedSummaryLabel;
+  final ZyraSourceCopy? sharedSummaryCopy;
 }
 
 /// Read-only child of the same Circle, with no lookup, composer or restart.
@@ -101,10 +104,11 @@ class _ZyraCircleDiscussionArchiveViewState
                       Row(
                         children: [
                           Expanded(
-                            child: Text(
+                            child: ZyraAppText(
                               _archive.sharedSummaryLabel == null
-                                  ? 'Journey with ${_archive.firstName}'
+                                  ? 'Journey with {0}'
                                   : 'Past Journey',
+                              arguments: {'0': _archive.firstName},
                               style: ZyraText.pageTitle(),
                             ),
                           ),
@@ -112,7 +116,7 @@ class _ZyraCircleDiscussionArchiveViewState
                             key: const ValueKey(
                               'circle_discussion_archive_close',
                             ),
-                            tooltip: 'Close Journey',
+                            tooltip: zyraAppCopy(context, "Close Journey"),
                             onPressed: ZyraTapFeedback.onTap(context, _return),
                             icon: Icon(
                               Icons.close_rounded,
@@ -139,23 +143,34 @@ class _ZyraCircleDiscussionArchiveViewState
                               children: [
                                 if (_archive.sharedSummaryLabel != null)
                                   Text(
-                                    _archive.sharedSummaryLabel!,
-                                    style: ZyraText.body(
-                                      size: 14,
-                                      color: ZyraColors.goldText,
+                                    _archive.sharedSummaryCopy?.display(
+                                          context,
+                                        ) ??
+                                        _archive.sharedSummaryLabel!,
+                                    style: zyraAppReadingStyle(
+                                      context,
+                                      ZyraText.body(
+                                        size: 14,
+                                        color: ZyraColors.goldText,
+                                      ),
+                                      text:
+                                          _archive.sharedSummaryCopy?.display(
+                                            context,
+                                          ) ??
+                                          _archive.sharedSummaryLabel!,
                                     ),
                                   )
                                 else ...[
-                                  Text(
-                                    'Past Journey',
+                                  ZyraAppText(
+                                    "Past Journey",
                                     style: ZyraText.body(
                                       size: 14,
                                       color: ZyraColors.goldText,
                                     ),
                                   ),
                                   const SizedBox(height: 7),
-                                  Text(
-                                    'This Journey is archived.',
+                                  ZyraAppText(
+                                    "This Journey is archived.",
                                     style: ZyraText.subtext(size: 13),
                                   ),
                                   const SizedBox(height: 26),
@@ -200,7 +215,7 @@ class _ZyraCircleDiscussionArchiveViewState
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
-            Text(label, style: ZyraText.body(size: 14)),
+            ZyraAppText(label, style: ZyraText.body(size: 14)),
             const SizedBox(height: 4),
             Text(
               MaterialLocalizations.of(context).formatShortDate(date),

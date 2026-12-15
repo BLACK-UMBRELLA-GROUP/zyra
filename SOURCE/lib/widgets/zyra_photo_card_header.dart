@@ -1,3 +1,4 @@
+import '../dev/zyra_app_copy.dart';
 // PF-22–24 compact-card rule. Presentation only; callers own photos and actions.
 import 'dart:math' as math;
 import 'package:flutter/material.dart';
@@ -12,15 +13,22 @@ double zyraCardOneHeight(BuildContext context) =>
       100,
     );
 
-TextPainter _painter(BuildContext context, TextStyle style, String text) {
+TextPainter _painter(
+  BuildContext context,
+  TextStyle style,
+  String text, {
+  TextDirection? textDirection,
+}) {
   final inherited = DefaultTextStyle.of(context);
-  var effective = inherited.style.merge(style);
+  var effective = inherited.style.merge(
+    zyraAppReadingStyle(context, style, text: text),
+  );
   if (MediaQuery.boldTextOf(context)) {
     effective = effective.merge(const TextStyle(fontWeight: FontWeight.bold));
   }
   return TextPainter(
     text: TextSpan(text: text, style: effective),
-    textDirection: Directionality.of(context),
+    textDirection: textDirection ?? Directionality.of(context),
     textScaler: MediaQuery.textScalerOf(context),
     textHeightBehavior: inherited.textHeightBehavior,
     textWidthBasis: inherited.textWidthBasis,
@@ -31,9 +39,11 @@ String _words(
   BuildContext context,
   String text,
   TextStyle style,
-  double width,
-) {
-  final painter = _painter(context, style, text);
+  double width, {
+  TextDirection? textDirection,
+  bool preserveWholeWords = false,
+}) {
+  final painter = _painter(context, style, text, textDirection: textDirection);
   try {
     painter.layout(maxWidth: math.max(1, width - 2));
     final split = RegExp(r'\S+').allMatches(text).any((word) {
@@ -43,7 +53,7 @@ String _words(
       return boxes.isNotEmpty &&
           boxes.any((box) => (box.top - boxes.first.top).abs() > .01);
     });
-    if (!split) return text;
+    if (!preserveWholeWords && !split) return text;
     final lines = <String>[];
     for (final paragraph in text.split('\n')) {
       var line = '';
@@ -71,9 +81,23 @@ double zyraCardTextHeight(
   BuildContext context,
   String text,
   TextStyle style,
-  double width,
-) {
-  final painter = _painter(context, style, _words(context, text, style, width));
+  double width, {
+  TextDirection? textDirection,
+  bool preserveWholeWords = false,
+}) {
+  final painter = _painter(
+    context,
+    style,
+    _words(
+      context,
+      text,
+      style,
+      width,
+      textDirection: textDirection,
+      preserveWholeWords: preserveWholeWords,
+    ),
+    textDirection: textDirection,
+  );
   try {
     painter.layout(maxWidth: math.max(1, width));
     return painter.height;
@@ -89,17 +113,28 @@ Text zyraCardWords(
   double width, {
   TextAlign align = TextAlign.start,
   Key? key,
+  TextDirection? textDirection,
+  bool preserveWholeWords = false,
+  String? semanticsLabel,
 }) {
-  final rendered = _words(context, text, style, width);
+  final rendered = _words(
+    context,
+    text,
+    style,
+    width,
+    textDirection: textDirection,
+    preserveWholeWords: preserveWholeWords,
+  );
   final explicitLines = rendered != text;
   return Text(
     rendered,
     key: key,
-    semanticsLabel: text,
-    softWrap: !explicitLines,
-    overflow: explicitLines ? TextOverflow.visible : null,
+    textDirection: textDirection,
+    semanticsLabel: semanticsLabel ?? text,
+    softWrap: preserveWholeWords ? false : !explicitLines,
+    overflow: preserveWholeWords || explicitLines ? TextOverflow.visible : null,
     textAlign: align,
-    style: style,
+    style: zyraAppReadingStyle(context, style, text: text),
   );
 }
 

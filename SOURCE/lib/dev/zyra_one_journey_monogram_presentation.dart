@@ -1,3 +1,4 @@
+import 'zyra_app_copy.dart';
 import '../widgets/zyra_developer_title.dart';
 // Shared LOCK19 monogram; LOCK8 V7 head/card presentation. No action authority.
 import 'package:flutter/material.dart';
@@ -102,7 +103,11 @@ class ZyraGoldRingMonogram extends StatelessWidget {
           );
     return hasGuardianRing
         ? Semantics(
-            label: '$name, Guardian One',
+            label: zyraAppCopy(
+              context,
+              "{0}, Guardian One",
+              arguments: {"0": zyraAppArgument(context, name)},
+            ),
             image: true,
             excludeSemantics: true,
             child: content,
@@ -117,10 +122,13 @@ class ZyraMonogramHead extends StatelessWidget {
     required this.name,
     required this.title,
     required this.eyebrow,
+    this.titleCopy,
+    this.eyebrowCopy,
     this.monogramKey,
     this.portrait,
   });
   final String name, title, eyebrow;
+  final ZyraSourceCopy? titleCopy, eyebrowCopy;
   final Key? monogramKey;
   final Widget? portrait;
   @override
@@ -139,18 +147,26 @@ class ZyraMonogramHead extends StatelessWidget {
       const SizedBox(height: 14),
       ZyraDeveloperTitle(
         child: Text(
-          title,
+          titleCopy?.display(context) ?? title,
           textAlign: TextAlign.center,
-          style: ZyraText.heading(
-            size: 24,
-          ).copyWith(fontWeight: FontWeight.w300, height: 1.2),
+          style: zyraAppReadingStyle(
+            context,
+            ZyraText.heading(
+              size: 24,
+            ).copyWith(fontWeight: FontWeight.w300, height: 1.2),
+            text: titleCopy?.display(context) ?? title,
+          ),
         ),
       ),
       const SizedBox(height: 8),
       Text(
-        eyebrow,
+        eyebrowCopy?.display(context) ?? eyebrow,
         textAlign: TextAlign.center,
-        style: ZyraText.label().copyWith(height: 1.45),
+        style: zyraAppReadingStyle(
+          context,
+          ZyraText.label().copyWith(height: 1.45),
+          text: eyebrowCopy?.display(context) ?? eyebrow,
+        ),
       ),
     ],
   );

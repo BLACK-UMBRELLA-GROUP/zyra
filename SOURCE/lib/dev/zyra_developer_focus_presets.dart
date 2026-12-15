@@ -11,6 +11,8 @@ import 'zyra_my_zyra_focus.dart';
 List<ZyraFocusEvent> zyraDeveloperFocusPreset(
   ZyraDeveloperPreset preset, {
   required DateTime now,
+  ({String title, String detail, String action}) Function(String id)?
+  displayCopy,
 }) {
   final keys = switch (preset) {
     ZyraDeveloperPreset.allCaughtUp ||
@@ -33,19 +35,24 @@ List<ZyraFocusEvent> zyraDeveloperFocusPreset(
       'ended',
     ],
   };
-  return List.unmodifiable([
-    for (final (index, key) in keys.indexed)
+  final events = <ZyraFocusEvent>[];
+  for (final (index, key) in keys.indexed) {
+    final item = _items[key]!;
+    final shown = displayCopy?.call(key);
+    events.add(
       ZyraFocusEvent(
         tokens: ['developer-preset:${preset.name}:$key'],
-        target: _items[key]!.target,
-        title: _items[key]!.title,
-        detail: _items[key]!.detail,
-        action: _items[key]!.action,
-        icon: _items[key]!.icon,
+        target: item.target,
+        title: shown?.title ?? item.title,
+        detail: shown?.detail ?? item.detail,
+        action: shown?.action ?? item.action,
+        icon: item.icon,
         occurredAt: now.toUtc(),
         order: keys.length - index,
       ),
-  ]);
+    );
+  }
+  return List.unmodifiable(events);
 }
 
 typedef _PresetItem = ({

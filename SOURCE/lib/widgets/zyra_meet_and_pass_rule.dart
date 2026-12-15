@@ -1,3 +1,4 @@
+import '../dev/zyra_app_copy.dart';
 // ZYRA loading — Founder-approved "Meet and Pass" loop.
 //
 // Loading has different semantics from the one-shot splash because it may
@@ -24,7 +25,7 @@ class ZyraMeetAndPassRule extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     return Semantics(
-      label: 'Loading',
+      label: zyraAppCopy(context, "Loading"),
       child: RepaintBoundary(
         child: ClipRect(
           child: SizedBox(

@@ -1,3 +1,6 @@
+import 'zyra_nav_semantic_copy.dart';
+import 'zyra_app_copy.dart';
+import 'zyra_planned_copy_keys.dart';
 import 'dart:async';
 
 import 'package:flutter/foundation.dart' show listEquals;
@@ -353,20 +356,30 @@ class _MyProfilePreviewScreenState extends State<MyProfilePreviewScreen> {
 
   Widget _browsePreview(SeekerProfile profile) {
     final navigation = FloatingNavBar(
+      semanticValueFor: (item) => zyraNavSemanticValue(context, item),
       items: [
-        const FloatingNavItem(icon: Icons.search, label: 'Profiles'),
-        const FloatingNavItem(
+        FloatingNavItem(
+          icon: Icons.search,
+          label: zyraAppCopy(context, ZyraPlannedCopy.k535e52e4a261),
+        ),
+        FloatingNavItem(
           icon: Icons.route_outlined,
-          label: 'Journey',
+          label: zyraAppCopy(context, ZyraPlannedCopy.kfe50ed105fe4),
           useJourneyGlyph: true,
         ),
         FloatingNavItem(
           icon: Icons.dashboard_outlined,
-          label: 'My ZYRA',
+          label: zyraAppCopy(context, ZyraPlannedCopy.k305e7e957459),
           dot: widget._showMyZyraActivity,
         ),
-        const FloatingNavItem(icon: Icons.gpp_good_outlined, label: 'Guardian'),
-        const FloatingNavItem(icon: Icons.person_outline, label: 'Profile'),
+        FloatingNavItem(
+          icon: Icons.gpp_good_outlined,
+          label: zyraAppCopy(context, ZyraPlannedCopy.k1d228f258f49),
+        ),
+        FloatingNavItem(
+          icon: Icons.person_outline,
+          label: zyraAppCopy(context, ZyraPlannedCopy.kd696a35bdd18),
+        ),
       ],
       currentIndex: 4,
       lockedTabBar: true,
@@ -405,12 +418,15 @@ class _MyProfilePreviewScreenState extends State<MyProfilePreviewScreen> {
                     constraints: const BoxConstraints(minHeight: 44),
                     alignment: AlignmentDirectional.centerStart,
                     child: ZyraDeveloperTitle(
-                      child: Text('Preview', style: ZyraText.pageTitle()),
+                      child: ZyraAppText(
+                        ZyraPlannedCopy.k324b134f57c7,
+                        style: ZyraText.pageTitle(),
+                      ),
                     ),
                   ),
                   const SizedBox(height: 8),
-                  Text(
-                    'This is how others see your profile.',
+                  ZyraAppText(
+                    ZyraPlannedCopy.kbb39798a802b,
                     style: ZyraText.body(
                       size: 13,
                       color: ZyraColors.secondaryText,
@@ -481,8 +497,8 @@ class _MyProfilePreviewScreenState extends State<MyProfilePreviewScreen> {
                         horizontal: 14,
                         vertical: 10,
                       ),
-                      child: Text(
-                        'Others tap here to request a Journey with you.',
+                      child: ZyraAppText(
+                        ZyraPlannedCopy.kf30aa878f75f,
                         textAlign: TextAlign.center,
                         style: ZyraText.body(size: 13, color: Colors.white),
                       ),

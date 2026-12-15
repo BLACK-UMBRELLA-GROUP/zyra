@@ -1,3 +1,6 @@
+import 'zyra_language_routes.dart';
+import 'zyra_app_copy.dart';
+import 'zyra_planned_copy_keys.dart';
 import '../widgets/zyra_developer_title.dart';
 // Mandatory identity-verification step — DR-ZYRA-220/221, OA-ZYRA-266.
 //
@@ -234,7 +237,8 @@ class _InitialIdentityCheckScreenState
         privacyGeneration == ZyraAccountState.generation &&
         _hasOriginalPrincipal;
     Navigator.of(context).push(
-      MaterialPageRoute<void>(
+      zyraLanguageMaterialRoute<void>(
+        sourceContext: context,
         builder: (_) => IdentityVerificationPrivacyScreen(
           devPreview: _isDevPreview,
           developerPanelAccess: _previewAuthority.panelAccess,
@@ -575,9 +579,9 @@ class _InitialIdentityCheckScreenState
               ),
               const SizedBox(width: 12),
               Expanded(
-                child: Text(
+                child: ZyraAppText(
                   'IDENTITY CHECK',
-                  textAlign: TextAlign.right,
+                  textAlign: TextAlign.end,
                   style: ZyraText.chapterLabel(color: ZyraColors.ink(0.46)),
                 ),
               ),
@@ -593,13 +597,13 @@ class _InitialIdentityCheckScreenState
                 const _IconMark(icon: Icons.verified_user_outlined),
                 const SizedBox(height: 22),
                 ZyraDeveloperTitle(
-                  child: Text(
+                  child: ZyraAppText(
                     kIdentityVerificationConsentTitle,
                     style: ZyraText.heading(size: 28),
                   ),
                 ),
                 const SizedBox(height: 14),
-                Text(
+                ZyraAppText(
                   kIdentityVerificationConsentBody,
                   style: ZyraText.mainText().copyWith(height: 1.55),
                 ),
@@ -611,8 +615,8 @@ class _InitialIdentityCheckScreenState
                     padding: EdgeInsets.zero,
                     foregroundColor: ZyraColors.unlockText,
                   ),
-                  child: Text(
-                    'Privacy policy',
+                  child: ZyraAppText(
+                    ZyraPlannedCopy.kba445cff3898,
                     style: ZyraText.body(size: 13, color: ZyraColors.goldText),
                   ),
                 ),
@@ -634,7 +638,7 @@ class _InitialIdentityCheckScreenState
           child: TextButton(
             key: const ValueKey('identity-consent-decline'),
             onPressed: _busy ? null : () => _recordConsent(false),
-            child: Text(
+            child: ZyraAppText(
               "I don't consent",
               style: ZyraText.button(size: 14, color: ZyraColors.ink(0.70)),
             ),
@@ -683,13 +687,13 @@ class _InitialIdentityCheckScreenState
                 _IconMark(icon: presentation.icon),
                 const SizedBox(height: 22),
                 ZyraDeveloperTitle(
-                  child: Text(
+                  child: ZyraAppText(
                     presentation.title,
                     style: ZyraText.heading(size: 28),
                   ),
                 ),
                 const SizedBox(height: 12),
-                Text(
+                ZyraAppText(
                   presentation.body,
                   style: ZyraText.mainText().copyWith(height: 1.5),
                 ),
@@ -749,7 +753,7 @@ class _InitialIdentityCheckScreenState
                 child: TextButton(
                   key: const ValueKey('identity-refresh'),
                   onPressed: _busy || _isDevPreview ? null : _refresh,
-                  child: const Text('Check for a result'),
+                  child: const ZyraAppText('Check for a result'),
                 ),
               ),
             ],
@@ -777,13 +781,13 @@ class _InitialIdentityCheckScreenState
         const _IconMark(icon: Icons.lock_outline),
         const SizedBox(height: 22),
         ZyraDeveloperTitle(
-          child: Text(
+          child: ZyraAppText(
             'Verification is required.',
             style: ZyraText.heading(size: 28),
           ),
         ),
         const SizedBox(height: 12),
-        Text(
+        ZyraAppText(
           'Without identity verification, a ZYRA account cannot be created '
           'and the app cannot open. You can return and consent, or delete '
           'this verification attempt.',
@@ -809,7 +813,7 @@ class _InitialIdentityCheckScreenState
             onPressed: _busy
                 ? null
                 : () => _leave(deleteAttempt: !_attemptDeleted),
-            child: Text(
+            child: ZyraAppText(
               _attemptDeleted
                   ? 'Use a different account'
                   : 'Delete verification attempt',
@@ -1011,7 +1015,7 @@ class _PrimaryButton extends StatelessWidget {
                 height: 18,
                 child: CircularProgressIndicator(strokeWidth: 2),
               )
-            : Text(label, textAlign: TextAlign.center),
+            : ZyraAppText(label, textAlign: TextAlign.center),
       ),
     );
   }
@@ -1116,7 +1120,8 @@ class _IdentityVerificationPrivacyScreenState
     if (!_available || !(ModalRoute.of(context)?.isCurrent ?? false)) return;
     bool ownerCurrent() => _available;
     Navigator.of(context).push(
-      MaterialPageRoute<void>(
+      zyraLanguageMaterialRoute<void>(
+        sourceContext: context,
         builder: (_) {
           if (!_available) return const SizedBox.shrink();
           return _preview
@@ -1158,7 +1163,7 @@ class _IdentityVerificationPrivacyScreenState
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
                 IconButton(
-                  tooltip: 'Back',
+                  tooltip: zyraAppCopy(context, "Back"),
                   key: const ValueKey('identity_privacy_back'),
                   onPressed: _back,
                   icon: Icon(Icons.chevron_left, color: ZyraColors.ink(0.70)),
@@ -1173,13 +1178,13 @@ class _IdentityVerificationPrivacyScreenState
                   const SizedBox(height: 12),
                 ],
                 ZyraDeveloperTitle(
-                  child: Text(
+                  child: ZyraAppText(
                     'Identity verification privacy',
                     style: ZyraText.pageTitle(),
                   ),
                 ),
                 const SizedBox(height: 12),
-                Text(
+                ZyraAppText(
                   'The full Privacy Policy is being prepared. In this flow, '
                   'Sumsub processes the ID document, selfie and face data on '
                   'its systems. ZYRA is designed to retain only the consent '
@@ -1191,7 +1196,7 @@ class _IdentityVerificationPrivacyScreenState
                 OutlinedButton(
                   key: const ValueKey('identity_privacy_summary'),
                   onPressed: _openSummary,
-                  child: Text(
+                  child: ZyraAppText(
                     _preview
                         ? 'Privacy Policy availability'
                         : 'Read current privacy & data summary',
@@ -1290,7 +1295,8 @@ class _IdentityPrivacyPreviewDestinationState
     if (!_canNavigate || _help || _contactScreen != null) return;
     bool ownerCurrent() => _available;
     Navigator.of(context).push(
-      MaterialPageRoute<void>(
+      zyraLanguageMaterialRoute<void>(
+        sourceContext: context,
         builder: (_) => _IdentityPrivacyPreviewDestination(
           canAct: ownerCurrent,
           help: true,
@@ -1310,7 +1316,8 @@ class _IdentityPrivacyPreviewDestinationState
     }
 
     navigator.push(
-      MaterialPageRoute<void>(
+      zyraLanguageMaterialRoute<void>(
+        sourceContext: context,
         builder: (_) => _IdentityPrivacyPreviewDestination(
           canAct: ownerCurrent,
           contactScreen: ZyraHelpSafetyScreen.contact,
@@ -1325,7 +1332,8 @@ class _IdentityPrivacyPreviewDestinationState
     if (!_canNavigate || _contactScreen != ZyraHelpSafetyScreen.contact) return;
     bool ownerCurrent() => _available;
     Navigator.of(context).push(
-      MaterialPageRoute<void>(
+      zyraLanguageMaterialRoute<void>(
+        sourceContext: context,
         builder: (_) => _IdentityPrivacyPreviewDestination(
           canAct: ownerCurrent,
           contactScreen: ZyraHelpSafetyScreen.contactSent,
@@ -1386,7 +1394,7 @@ class _IdentityPrivacyPreviewDestinationState
                       : SystemUiOverlayStyle.light,
                   leading: IconButton(
                     key: const ValueKey('identity_preview_privacy_back'),
-                    tooltip: 'Back',
+                    tooltip: zyraAppCopy(context, "Back"),
                     onPressed: _back,
                     icon: Icon(
                       Icons.chevron_left,

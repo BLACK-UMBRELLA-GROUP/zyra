@@ -1,3 +1,6 @@
+import 'zyra_language_routes.dart';
+import 'zyra_app_copy.dart';
+import 'zyra_planned_copy_keys.dart';
 import '../screens/wali/accept_wali_invite_screen.dart';
 import '../widgets/zyra_tap_feedback.dart';
 
@@ -663,6 +666,25 @@ class _ZyraCodeScreenState extends State<ZyraCodeScreen>
     context,
   )?.showSnackBar(SnackBar(content: Text(message)));
 
+  void _sourceToast(ZyraSourceCopy copy) =>
+      ScaffoldMessenger.maybeOf(context)?.showSnackBar(
+        SnackBar(
+          content: Builder(
+            builder: (context) {
+              final shown = copy.display(context);
+              return Text(
+                shown,
+                style: zyraAppReadingStyle(
+                  context,
+                  DefaultTextStyle.of(context).style,
+                  text: shown,
+                ),
+              );
+            },
+          ),
+        ),
+      );
+
   Future<void> _rotate() async {
     final origin = ModalRoute.of(context);
     final code = _code;
@@ -763,7 +785,11 @@ class _ZyraCodeScreenState extends State<ZyraCodeScreen>
         _error = null;
       });
       if (origin?.isCurrent == true) {
-        _toast('New code ready. Your old code no longer works.');
+        _sourceToast(
+          const ZyraSourceCopy(
+            'New code ready. Your old code no longer works.',
+          ),
+        );
       }
     } finally {
       if (mounted) setState(() => _rotating = false);
@@ -823,25 +849,31 @@ class _ZyraCodeScreenState extends State<ZyraCodeScreen>
   Future<String?> _chooseRelationship() => showModalBottomSheet<String>(
     context: context,
     backgroundColor: ZyraColors.waliSheetBg,
-    builder: (sheetContext) => SafeArea(
-      child: Padding(
-        padding: const EdgeInsets.fromLTRB(20, 20, 20, 24),
-        child: Column(
-          mainAxisSize: MainAxisSize.min,
-          crossAxisAlignment: CrossAxisAlignment.start,
-          children: [
-            Text('How are you related?', style: ZyraText.smallTitle()),
-            const SizedBox(height: 12),
-            for (final relationship in zyraGuardianRelationships)
-              ListTile(
-                contentPadding: EdgeInsets.zero,
-                title: Text(relationship.name, style: ZyraText.body(size: 14)),
-                onTap: ZyraTapFeedback.onTap(
-                  context,
-                  () => Navigator.of(sheetContext).pop(relationship.code),
+    builder: zyraLanguageRouteBuilder(
+      context,
+      (sheetContext) => SafeArea(
+        child: Padding(
+          padding: const EdgeInsets.fromLTRB(20, 20, 20, 24),
+          child: Column(
+            mainAxisSize: MainAxisSize.min,
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Text('How are you related?', style: ZyraText.smallTitle()),
+              const SizedBox(height: 12),
+              for (final relationship in zyraGuardianRelationships)
+                ListTile(
+                  contentPadding: EdgeInsets.zero,
+                  title: Text(
+                    relationship.name,
+                    style: ZyraText.body(size: 14),
+                  ),
+                  onTap: ZyraTapFeedback.onTap(
+                    context,
+                    () => Navigator.of(sheetContext).pop(relationship.code),
+                  ),
                 ),
-              ),
-          ],
+            ],
+          ),
         ),
       ),
     ),
@@ -1287,7 +1319,7 @@ class _RequestCard extends StatelessWidget {
                 Expanded(
                   child: TextButton(
                     onPressed: ZyraTapFeedback.onTap(context, onDecline),
-                    child: const Text('Decline'),
+                    child: const ZyraAppText(ZyraPlannedCopy.ka2d285b35287),
                   ),
                 ),
                 Expanded(
@@ -1300,10 +1332,10 @@ class _RequestCard extends StatelessWidget {
             )
           else
             Align(
-              alignment: Alignment.centerRight,
+              alignment: AlignmentDirectional.centerEnd,
               child: TextButton(
                 onPressed: ZyraTapFeedback.onTap(context, onCancel),
-                child: const Text('Cancel request'),
+                child: const ZyraAppText(ZyraPlannedCopy.k56196683592d),
               ),
             ),
         ],

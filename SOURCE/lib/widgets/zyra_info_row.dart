@@ -1,3 +1,4 @@
+import '../dev/zyra_app_copy.dart';
 import 'package:flutter/material.dart';
 
 import '../theme/zyra_colors.dart';
@@ -12,6 +13,9 @@ class ZyraInfoRow extends StatelessWidget {
     this.onTap,
     this.iconGap = 14,
     this.copySize = 13,
+    this.sourceCopy = false,
+    this.titleArguments = const {},
+    this.copyArguments = const {},
   });
   final IconData icon;
   final String title;
@@ -19,6 +23,8 @@ class ZyraInfoRow extends StatelessWidget {
   final VoidCallback? onTap;
   final double iconGap;
   final double copySize;
+  final bool sourceCopy;
+  final Map<String, String> titleArguments, copyArguments;
 
   @override
   Widget build(BuildContext context) {
@@ -40,11 +46,18 @@ class ZyraInfoRow extends StatelessWidget {
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                Text(title, style: ZyraText.mainText()),
+                Text(
+                  sourceCopy && title.isNotEmpty
+                      ? zyraAppCopy(context, title, arguments: titleArguments)
+                      : title,
+                  style: ZyraText.mainText(),
+                ),
                 if (copy != null) ...[
                   const SizedBox(height: 3),
                   Text(
-                    copy!,
+                    sourceCopy && copy!.isNotEmpty
+                        ? zyraAppCopy(context, copy!, arguments: copyArguments)
+                        : copy!,
                     style: ZyraText.helper().copyWith(
                       fontSize: copySize,
                       height: 1.4,

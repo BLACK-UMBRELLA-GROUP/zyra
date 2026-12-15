@@ -1,3 +1,5 @@
+import '../../dev/zyra_app_copy.dart';
+import '../../dev/zyra_language_controller.dart';
 import '../../theme/zyra_button_style.dart';
 import 'dart:typed_data';
 
@@ -112,8 +114,9 @@ class _ZyraProfileVideoTrimScreenState
                           widthFactor: 1,
                           child: Semantics(
                             header: true,
-                            child: Text(
-                              'Choose 10 seconds',
+                            child: ZyraAppText(
+                              'Choose {0} seconds',
+                              arguments: {'0': zyraAppArgument(context, 10)},
                               style: ZyraText.heading(size: 28).copyWith(
                                 fontWeight: FontWeight.w300,
                                 letterSpacing: .2,
@@ -157,9 +160,9 @@ class _ZyraProfileVideoTrimScreenState
     return Column(
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        Text(
-          'Slide the gold frame to pick your best 10 seconds. '
-          'It plays without sound.',
+        ZyraAppText(
+          'Slide the gold frame to pick your best {0} seconds. It plays without sound.',
+          arguments: {'0': zyraAppArgument(context, 10)},
           style: ZyraText.subtext(),
         ),
         const SizedBox(height: 12),
@@ -194,14 +197,15 @@ class _ZyraProfileVideoTrimScreenState
           mainAxisAlignment: MainAxisAlignment.spaceBetween,
           children: [
             Flexible(
-              child: Text(
-                '${_timestamp(_start)} – ${_timestamp(end)}',
-                style: timeStyle,
-              ),
+              child: Text(_timeRange(context, _start, end), style: timeStyle),
             ),
             Flexible(
               child: Text(
-                'Video ${_timestamp(media.duration)}',
+                zyraAppCopy(
+                  context,
+                  'Video {0}',
+                  arguments: {'0': _displayTimestamp(context, media.duration)},
+                ),
                 style: timeStyle,
                 textAlign: TextAlign.end,
               ),
@@ -215,7 +219,16 @@ class _ZyraProfileVideoTrimScreenState
           onChanged: (start) => setState(() => _start = start),
         ),
         const SizedBox(height: 14),
-        _GoldButton(label: 'Use these 10 seconds', height: 50, onPressed: _use),
+        _GoldButton(
+          label: zyraAppCopy(
+            context,
+            'Use these {0} seconds',
+            arguments: {'0': zyraAppArgument(context, 10)},
+          ),
+          height: 50,
+          onPressed: _use,
+          localized: true,
+        ),
         const SizedBox(height: 14),
         TextButton(
           style: TextButton.styleFrom(
@@ -224,7 +237,7 @@ class _ZyraProfileVideoTrimScreenState
             textStyle: ZyraText.subtext(size: 13),
           ),
           onPressed: ZyraTapFeedback.onTap(context, widget.onChooseAnother),
-          child: const Text('Choose another video'),
+          child: const ZyraAppText('Choose another video'),
         ),
       ],
     );
@@ -266,7 +279,14 @@ class _FilmstripState extends State<_Filmstrip> {
     if (selected != widget.start) widget.onChanged(selected);
   }
 
-  String _spoken(Duration start) => 'Start ${_timestamp(start)}, 10 seconds';
+  String _spoken(BuildContext context, Duration start) => zyraAppCopy(
+    context,
+    'Start {0}, {1} seconds',
+    arguments: {
+      '0': _displayTimestamp(context, start),
+      '1': zyraAppArgument(context, 10),
+    },
+  );
 
   @override
   Widget build(BuildContext context) {
@@ -274,9 +294,11 @@ class _FilmstripState extends State<_Filmstrip> {
     final later = _clamp(widget.start + _second);
     return Semantics(
       slider: true,
-      value: _spoken(widget.start),
-      increasedValue: later == widget.start ? null : _spoken(later),
-      decreasedValue: earlier == widget.start ? null : _spoken(earlier),
+      value: _spoken(context, widget.start),
+      increasedValue: later == widget.start ? null : _spoken(context, later),
+      decreasedValue: earlier == widget.start
+          ? null
+          : _spoken(context, earlier),
       onIncrease: later == widget.start ? null : () => widget.onChanged(later),
       onDecrease: earlier == widget.start
           ? null
@@ -390,7 +412,7 @@ class _Preparing extends StatelessWidget {
             ),
           ),
           const SizedBox(height: 12),
-          Text('Preparing your video…', style: ZyraText.subtext()),
+          ZyraAppText('Preparing your video…', style: ZyraText.subtext()),
         ],
       ),
     ),
@@ -423,7 +445,7 @@ class _Unavailable extends StatelessWidget {
           ),
         ),
         const SizedBox(height: 12),
-        Text(
+        ZyraAppText(
           'This video couldn’t be opened',
           textAlign: TextAlign.center,
           style: ZyraText.heading(
@@ -431,7 +453,7 @@ class _Unavailable extends StatelessWidget {
           ).copyWith(fontWeight: FontWeight.w300),
         ),
         const SizedBox(height: 6),
-        Text(
+        ZyraAppText(
           'Try another video, or save it to your phone first.',
           textAlign: TextAlign.center,
           style: ZyraText.subtext(),
@@ -452,11 +474,13 @@ class _GoldButton extends StatelessWidget {
     required this.label,
     required this.height,
     required this.onPressed,
+    this.localized = false,
   });
 
   final String label;
   final double height;
   final VoidCallback onPressed;
+  final bool localized;
 
   @override
   Widget build(BuildContext context) => DecoratedBox(
@@ -477,7 +501,25 @@ class _GoldButton extends StatelessWidget {
         ),
       ),
       onPressed: ZyraTapFeedback.onTap(context, onPressed),
-      child: Text(label),
+      child: localized ? Text(label) : ZyraAppText(label),
     ),
   );
+}
+
+// Format structured duration values only; original media timestamps are intact.
+String _displayTimestamp(BuildContext context, Duration duration) {
+  final region = ZyraLanguageScope.previewOf(context)?.region;
+  if (region == null) return _timestamp(duration);
+  final rounded = (duration.inMilliseconds / 1000).round();
+  final minutes = region.number(rounded ~/ 60);
+  final seconds = region.number(rounded % 60).padLeft(2, region.number(0));
+  return '$minutes:$seconds';
+}
+
+String _timeRange(BuildContext context, Duration start, Duration end) {
+  final value =
+      '${_displayTimestamp(context, start)} – ${_displayTimestamp(context, end)}';
+  return ZyraLanguageScope.maybeOf(context)?.language.rtl == true
+      ? '\u2066$value\u2069'
+      : value;
 }

@@ -1,3 +1,5 @@
+import '../../dev/zyra_app_copy.dart';
+import '../../dev/zyra_planned_copy_keys.dart';
 import '../../widgets/zyra_tap_feedback.dart';
 import '../../theme/zyra_interaction_style.dart';
 import 'dart:typed_data';
@@ -47,7 +49,21 @@ class _PhotoCropReviewScreenState extends State<PhotoCropReviewScreen> {
   bool _ready = false;
   bool _cropping = false;
   bool _rotating = false;
-  String? _error;
+  String? _errorValue;
+  ZyraSourceCopy? _errorCopy;
+  String? get _error => _errorValue;
+  set _error(String? value) {
+    _errorValue = value;
+    _errorCopy = null;
+  }
+
+  String _setAppCropError(String key) {
+    final copy = ZyraSourceCopy(key);
+    _error = copy.original;
+    _errorCopy = copy;
+    return copy.original;
+  }
+
   late final bool _preview = widget.preview;
   late final bool Function()? _ownerGuard = widget.canAct;
   final Object _returnIdentity = Object();
@@ -136,7 +152,7 @@ class _PhotoCropReviewScreenState extends State<PhotoCropReviewScreen> {
       case CropFailure():
         setState(() {
           _cropping = false;
-          _error = "That crop couldn't be prepared. Please adjust and retry.";
+          _setAppCropError(ZyraPlannedCopy.k29c8b120bf61);
         });
     }
   }
@@ -161,7 +177,7 @@ class _PhotoCropReviewScreenState extends State<PhotoCropReviewScreen> {
       if (!_checkCurrent()) return;
       setState(() {
         _rotating = false;
-        _error = "That photo couldn't be rotated.";
+        _setAppCropError(ZyraPlannedCopy.kf23bc9e2c99a);
       });
     }
   }
@@ -231,7 +247,7 @@ class _PhotoCropReviewScreenState extends State<PhotoCropReviewScreen> {
                   Padding(
                     padding: const EdgeInsets.fromLTRB(24, 8, 24, 0),
                     child: Text(
-                      _error!,
+                      _errorCopy?.display(context) ?? _error!,
                       textAlign: TextAlign.center,
                       style: ZyraText.subtext(
                         size: 12.5,
@@ -312,7 +328,7 @@ class _PhotoCropReviewScreenState extends State<PhotoCropReviewScreen> {
                   _busy ? null : _rotate,
                 ),
                 icon: const Icon(Icons.rotate_90_degrees_cw_outlined),
-                label: const Text('Rotate'),
+                label: const ZyraAppText('Rotate'),
               ),
             ),
             const SizedBox(width: 10),
@@ -324,7 +340,7 @@ class _PhotoCropReviewScreenState extends State<PhotoCropReviewScreen> {
                   _busy ? null : _resetCrop,
                 ),
                 icon: const Icon(Icons.refresh),
-                label: const Text('Reset'),
+                label: const ZyraAppText('Reset'),
               ),
             ),
           ],
@@ -344,7 +360,7 @@ class _PhotoCropReviewScreenState extends State<PhotoCropReviewScreen> {
                     height: 18,
                     child: CircularProgressIndicator(strokeWidth: 1.5),
                   )
-                : Text(
+                : ZyraAppText(
                     _reviewPhotos.length == 1
                         ? 'Add Photo'
                         : (_last ? 'Finish' : 'Continue'),
@@ -389,7 +405,7 @@ class _Header extends StatelessWidget {
           ),
         if (!preview) const SizedBox(width: 4),
         Expanded(
-          child: Text(
+          child: ZyraAppText(
             'Crop photo',
             style: ZyraText.heading(
               size: preview ? 28 : 20,
@@ -397,8 +413,12 @@ class _Header extends StatelessWidget {
             ),
           ),
         ),
-        Text(
-          '${index + 1} / $total',
+        ZyraAppText(
+          ZyraPlannedCopy.keb91f332fc67,
+          arguments: {
+            '0': zyraAppArgument(context, index + 1),
+            '1': zyraAppArgument(context, total),
+          },
           style: ZyraText.subtext(size: 12.5, color: Colors.white70),
         ),
       ],

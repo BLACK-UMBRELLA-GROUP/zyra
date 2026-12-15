@@ -1,3 +1,6 @@
+import 'zyra_language_routes.dart';
+import 'zyra_app_copy.dart';
+import 'zyra_planned_copy_keys.dart';
 import '../widgets/zyra_developer_title.dart';
 import '../widgets/zyra_floating_surface.dart';
 import '../widgets/zyra_tap_feedback.dart';
@@ -138,20 +141,43 @@ class _EditPhotosScreenState extends State<EditPhotosScreen> {
   bool _loading = true;
   bool _working = false;
   String? _errorMessage;
+  ZyraSourceCopy? _errorCopy;
   String? _errorReference;
 
   String? get _error => _errorMessage;
   set _error(String? message) {
     _errorMessage = message;
+    _errorCopy = null;
     _errorReference = null;
+  }
+
+  String _setAppPhotoError(String key) {
+    final copy = ZyraSourceCopy(key);
+    _error = copy.original;
+    _errorCopy = copy;
+    return copy.original;
   }
 
   void _setPhotoFailure(ZyraPhotoFailureKind kind, String message) {
     _errorMessage = message;
+    // Every caller supplies the controlled enum/batch failureMessage getter.
+    _errorCopy = ZyraSourceCopy(message);
     _errorReference = kind.referenceCode;
   }
 
-  String? _progressLabel;
+  String? _progressValue;
+  ZyraSourceCopy? _progressCopy;
+  String? get _progressLabel => _progressValue;
+  set _progressLabel(String? value) {
+    _progressValue = value;
+    _progressCopy = null;
+  }
+
+  void _setAppPhotoProgress(ZyraSourceCopy? copy) {
+    _progressLabel = copy?.original;
+    _progressCopy = copy;
+  }
+
   late final PageController _pageController = PageController(
     initialPage: _currentPage,
     viewportFraction: 0.98,
@@ -519,9 +545,7 @@ class _EditPhotosScreenState extends State<EditPhotosScreen> {
         (next.isEmpty ||
             next.length > _maximumPhotos ||
             next.any((photo) => !_localPhotoReference(photo)))) {
-      setState(
-        () => _error = 'Those photos could not be added. Please try again.',
-      );
+      setState(() => _setAppPhotoError(ZyraPlannedCopy.kb982cee8ffd8));
       return false;
     }
     final previous = List<String>.of(_photos);
@@ -550,7 +574,7 @@ class _EditPhotosScreenState extends State<EditPhotosScreen> {
           _working = false;
           _progressLabel = null;
           if (!saved) {
-            _error = "Your photo changes weren't saved. Please try again.";
+            _setAppPhotoError(ZyraPlannedCopy.k790f24f0c87f);
           }
         });
       }
@@ -561,7 +585,7 @@ class _EditPhotosScreenState extends State<EditPhotosScreen> {
       setState(() {
         _apply(previous, photoOne: previousPhotoOne);
         _working = false;
-        _error = "Your photo changes weren't saved. Please try again.";
+        _setAppPhotoError(ZyraPlannedCopy.k790f24f0c87f);
       });
       return false;
     }
@@ -581,7 +605,7 @@ class _EditPhotosScreenState extends State<EditPhotosScreen> {
       return;
     }
     if (!_localPreview && !ZyraAuth.isSignedIn) {
-      setState(() => _error = 'Sign in before adding a profile photo.');
+      setState(() => _setAppPhotoError(ZyraPlannedCopy.k2c775f6675d7));
       return;
     }
 
@@ -599,9 +623,11 @@ class _EditPhotosScreenState extends State<EditPhotosScreen> {
     setState(() {
       _working = true;
       _error = null;
-      _progressLabel = widget.photoBatchRunner == null
-          ? _gettingPhotosLabel
-          : null;
+      _setAppPhotoProgress(
+        widget.photoBatchRunner == null
+            ? const ZyraSourceCopy(ZyraPlannedCopy.kacaa9bfea137)
+            : null,
+      );
     });
     void updateProgress(String? value) {
       if (_ownerCanAct) setState(() => _progressLabel = value);
@@ -616,6 +642,9 @@ class _EditPhotosScreenState extends State<EditPhotosScreen> {
             remaining: remaining,
             localPreview: _localPreview,
             onProgress: updateProgress,
+            onSourceProgress: (copy) {
+              if (_ownerCanAct) setState(() => _setAppPhotoProgress(copy));
+            },
             canProceed: () => _ownerCanAct,
             canProceedChanges: _previewMode ? null : _ordinaryOwnerAvailable,
             preview: _previewMode,
@@ -648,7 +677,7 @@ class _EditPhotosScreenState extends State<EditPhotosScreen> {
     setState(() {
       _working = true;
       _error = null;
-      _progressLabel = _gettingPhotosLabel;
+      _setAppPhotoProgress(const ZyraSourceCopy(ZyraPlannedCopy.kacaa9bfea137));
       if (!sameGallery) _apply(request.startingPhotos);
       _alignmentX = request.alignmentX;
       _alignmentY = request.alignmentY;
@@ -683,6 +712,11 @@ class _EditPhotosScreenState extends State<EditPhotosScreen> {
       onProgress: (label) {
         if (_ownerCanAct && imports.isCurrent(request, _importConsumer)) {
           setState(() => _progressLabel = label);
+        }
+      },
+      onSourceProgress: (copy) {
+        if (_ownerCanAct && imports.isCurrent(request, _importConsumer)) {
+          setState(() => _setAppPhotoProgress(copy));
         }
       },
     );
@@ -726,9 +760,7 @@ class _EditPhotosScreenState extends State<EditPhotosScreen> {
     switch (result.outcome) {
       case ZyraPhotoBatchOutcome.added:
         if (result.urls.isEmpty || result.urls.length > remaining) {
-          setState(
-            () => _error = 'Those photos could not be added. Please try again.',
-          );
+          setState(() => _setAppPhotoError(ZyraPlannedCopy.kb982cee8ffd8));
           return;
         }
         final committed = await _commit([..._photos, ...result.urls]);
@@ -757,7 +789,7 @@ class _EditPhotosScreenState extends State<EditPhotosScreen> {
     }
     if (_photos.length == 1) {
       setState(() {
-        _error = 'Add a replacement before removing your only photo.';
+        _setAppPhotoError(ZyraPlannedCopy.kcab46913e6ef);
       });
       return;
     }
@@ -775,14 +807,15 @@ class _EditPhotosScreenState extends State<EditPhotosScreen> {
     bool? confirmed;
     try {
       confirmed = await showZyraConfirm(
+        sourceCopy: true,
         context: _feedbackContext,
         icon: Icons.delete_outline,
-        title: 'Remove this photo?',
+        title: ZyraPlannedCopy.k51cc78de6eef,
         body: index == 0
-            ? 'The next photo will become your main profile photo.'
-            : 'This photo will no longer appear on your profile.',
-        primaryLabel: 'Remove photo',
-        secondaryLabel: 'Keep photo',
+            ? ZyraPlannedCopy.k5cd15a914cec
+            : ZyraPlannedCopy.kb0d92172643e,
+        primaryLabel: ZyraPlannedCopy.kf46512ab2099,
+        secondaryLabel: ZyraPlannedCopy.k18d73dbfd623,
         canConfirm: sameGallery,
       );
     } finally {
@@ -845,7 +878,8 @@ class _EditPhotosScreenState extends State<EditPhotosScreen> {
         _progressLabel = null;
       });
       final reviewed = await Navigator.of(context).push<List<Uint8List>>(
-        MaterialPageRoute(
+        zyraLanguageMaterialRoute(
+          sourceContext: context,
           builder: (_) => InheritedTheme.captureAll(
             _feedbackContext,
             PhotoCropReviewScreen(
@@ -865,7 +899,13 @@ class _EditPhotosScreenState extends State<EditPhotosScreen> {
 
       setState(() {
         _working = true;
-        _progressLabel = _localPreview ? 'Updating photo' : 'Uploading photo';
+        _setAppPhotoProgress(
+          ZyraSourceCopy(
+            _localPreview
+                ? ZyraPlannedCopy.kdbcde0f120ab
+                : ZyraPlannedCopy.k32b54eee4dac,
+          ),
+        );
       });
       final saved = await ZyraPhotoService.saveReviewedPhoto(
         reviewed.single,
@@ -919,7 +959,8 @@ class _EditPhotosScreenState extends State<EditPhotosScreen> {
       return;
     }
     final alignment = await Navigator.of(context).push<Offset>(
-      MaterialPageRoute(
+      zyraLanguageMaterialRoute(
+        sourceContext: context,
         builder: (_) => AvatarAdjustScreen(
           photo: _photos.first,
           initialAlignmentX: _previewMode
@@ -996,8 +1037,8 @@ class _EditPhotosScreenState extends State<EditPhotosScreen> {
                     if (!_previewMode) const SizedBox(width: 4),
                     Expanded(
                       child: ZyraDeveloperTitle(
-                        child: Text(
-                          'Photos',
+                        child: ZyraAppText(
+                          ZyraPlannedCopy.k5e3147ab51e0,
                           key: const ValueKey('photos-title'),
                           style: ZyraText.heading(size: _previewMode ? 28 : 20),
                         ),
@@ -1006,8 +1047,8 @@ class _EditPhotosScreenState extends State<EditPhotosScreen> {
                     IconButton(
                       key: const ValueKey('photos-compact-toggle'),
                       tooltip: _compactView
-                          ? 'Show large photos'
-                          : 'Manage photos',
+                          ? zyraAppCopy(context, "Show large photos")
+                          : zyraAppCopy(context, "Manage photos"),
                       onPressed: ZyraTapFeedback.onTap(
                         context,
                         _working || _photos.isEmpty
@@ -1050,8 +1091,15 @@ class _EditPhotosScreenState extends State<EditPhotosScreen> {
                         : ValueKey('photo-page-dot-$i'),
                     targetKey: (i) => ValueKey('photo-page-dot-target-$i'),
                     itemLabel: (i) => i == _photos.length
-                        ? 'Add photo page'
-                        : 'Photo ${i + 1} of ${_photos.length}',
+                        ? zyraAppCopy(context, 'Add photo page')
+                        : zyraAppCopy(
+                            context,
+                            'Photo {0} of {1}',
+                            arguments: {
+                              '0': zyraAppArgument(context, i + 1),
+                              '1': zyraAppArgument(context, _photos.length),
+                            },
+                          ),
                     canAct: dotsCurrent,
                     onSelected: (i) {
                       if (!dotsCurrent() || !_pageController.hasClients) return;
@@ -1071,7 +1119,8 @@ class _EditPhotosScreenState extends State<EditPhotosScreen> {
                 Padding(
                   padding: const EdgeInsets.fromLTRB(20, 4, 20, 10),
                   child: ZyraErrorBanner(
-                    message: _error!,
+                    message: _errorCopy?.key ?? _error!,
+                    sourceCopy: _errorCopy != null,
                     referenceCode: _errorReference,
                     onDismiss: () {
                       if (_canUse) {
@@ -1163,7 +1212,10 @@ class _EditPhotosScreenState extends State<EditPhotosScreen> {
                         left: 20,
                         right: 20,
                         bottom: 20,
-                        child: _WorkingPill(label: _progressLabel!),
+                        child: _WorkingPill(
+                          label: _progressLabel!,
+                          copy: _progressCopy,
+                        ),
                       ),
                   ],
                 ),
@@ -1212,8 +1264,8 @@ class _EditPhotosScreenState extends State<EditPhotosScreen> {
               Padding(
                 padding: const EdgeInsets.fromLTRB(20, 16, 20, 8),
                 child: ZyraDeveloperTitle(
-                  child: Text(
-                    'Photos',
+                  child: ZyraAppText(
+                    ZyraPlannedCopy.k5e3147ab51e0,
                     key: const ValueKey('photos-title'),
                     style: ZyraText.heading(size: 28),
                   ),
@@ -1222,7 +1274,20 @@ class _EditPhotosScreenState extends State<EditPhotosScreen> {
               Padding(
                 padding: const EdgeInsets.fromLTRB(20, 0, 20, 12),
                 child: Text(
-                  '4 photo spaces available${video.basic ? '' : ' · 1 video space'}',
+                  video.basic
+                      ? zyraAppCopy(
+                          context,
+                          "{0} photo spaces available",
+                          arguments: {"0": zyraAppArgument(context, 4)},
+                        )
+                      : zyraAppCopy(
+                          context,
+                          "{0} photo spaces available · {1} video space",
+                          arguments: {
+                            "0": zyraAppArgument(context, 4),
+                            "1": zyraAppArgument(context, 1),
+                          },
+                        ),
                   style: ZyraText.subtext(),
                 ),
               ),
@@ -1230,7 +1295,8 @@ class _EditPhotosScreenState extends State<EditPhotosScreen> {
                 Padding(
                   padding: const EdgeInsets.fromLTRB(20, 0, 20, 8),
                   child: ZyraErrorBanner(
-                    message: _error!,
+                    message: _errorCopy?.key ?? _error!,
+                    sourceCopy: _errorCopy != null,
                     referenceCode: _errorReference,
                     onDismiss: () {
                       if (_canUse) setState(() => _error = null);
@@ -1306,7 +1372,7 @@ class _EditPhotosScreenState extends State<EditPhotosScreen> {
     }
     final main = index == 0;
     return ZyraPhotoGridTile(
-      label: main ? 'Main photo' : 'Photo ${index + 1}',
+      label: main ? zyraAppCopy(context, 'Main photo') : 'Photo ${index + 1}',
       onTap: _working ? null : () => _openPhotoGallery(index),
       border: main
           ? ZyraPhotoGridTileBorder.mainPhoto
@@ -1341,7 +1407,8 @@ class _EditPhotosScreenState extends State<EditPhotosScreen> {
   void _openPhotoGallery(int index) {
     if (!_canUse) return;
     Navigator.of(context).push<void>(
-      MaterialPageRoute(
+      zyraLanguageMaterialRoute(
+        sourceContext: context,
         builder: (_) => EditPhotosScreen.preview(
           canAct: () => _ownerCanAct,
           initialPhotos: List<String>.of(_photos),
@@ -1445,7 +1512,7 @@ class _AddPhotoPage extends StatelessWidget {
   Widget build(BuildContext context) => Padding(
     padding: const EdgeInsets.fromLTRB(6, 3, 6, 0),
     child: Semantics(
-      label: 'Add a new photo',
+      label: zyraAppCopy(context, 'Add a new photo'),
       button: true,
       enabled: onAdd != null,
       onTap: ZyraTapFeedback.onTap(context, onAdd),
@@ -1486,7 +1553,7 @@ class _AddPhotoPage extends StatelessWidget {
                               color: ZyraColors.journeyGold,
                             ),
                             const SizedBox(height: 20),
-                            Text(
+                            ZyraAppText(
                               'Add a new photo',
                               key: const ValueKey('photos-add-page-title'),
                               textAlign: TextAlign.center,
@@ -1554,8 +1621,15 @@ class _LargePhotoCardState extends State<_LargePhotoCard> {
   @override
   Widget build(BuildContext context) => Semantics(
     label: widget.index == 0
-        ? 'Main photo. Swipe up for photo actions.'
-        : 'Photo ${widget.index + 1} of ${widget.count}. Swipe up for photo actions.',
+        ? zyraAppCopy(context, 'Main photo. Swipe up for photo actions.')
+        : zyraAppCopy(
+            context,
+            "Photo {0} of {1}. Swipe up for photo actions.",
+            arguments: {
+              "0": zyraAppArgument(context, widget.index + 1),
+              "1": zyraAppArgument(context, widget.count),
+            },
+          ),
     child: Padding(
       padding: const EdgeInsets.fromLTRB(6, 3, 6, 0),
       child: SizedBox.expand(
@@ -1687,7 +1761,7 @@ class _RevealedPhotoActions extends StatelessWidget {
               shape: const StadiumBorder(),
             ),
             icon: const Icon(Icons.crop_rounded, size: 19),
-            label: const Text('Adjust'),
+            label: const ZyraAppText('Adjust'),
           ),
         ),
         const SizedBox(width: 10),
@@ -1713,7 +1787,7 @@ class _RevealedPhotoActions extends StatelessWidget {
                   : Icons.star_outline_rounded,
               size: 20,
             ),
-            label: Text(isMainPhoto ? 'Edit avatar' : 'Make main'),
+            label: ZyraAppText(isMainPhoto ? "Edit avatar" : "Make main"),
           ),
         ),
         const SizedBox(width: 10),
@@ -1721,7 +1795,7 @@ class _RevealedPhotoActions extends StatelessWidget {
           width: 52,
           height: 52,
           child: Tooltip(
-            message: 'Delete photo',
+            message: zyraAppCopy(context, 'Delete photo'),
             child: ZyraFloatingSurface(
               radius: 999,
               child: OutlinedButton(
@@ -1772,11 +1846,31 @@ class _CompactPhotoView extends StatelessWidget {
       Padding(
         padding: const EdgeInsets.fromLTRB(22, 12, 22, 2),
         child: Align(
-          alignment: Alignment.centerLeft,
+          alignment: AlignmentDirectional.centerStart,
           child: Text(
             photos.length >= maximumPhotos
-                ? 'All photo spaces used'
-                : '${maximumPhotos - photos.length} photo ${maximumPhotos - photos.length == 1 ? 'space' : 'spaces'} available',
+                ? zyraAppCopy(context, "All photo spaces used")
+                : maximumPhotos - photos.length == 1
+                ? zyraAppCopy(
+                    context,
+                    "{0} photo space available",
+                    arguments: {
+                      "0": zyraAppArgument(
+                        context,
+                        maximumPhotos - photos.length,
+                      ),
+                    },
+                  )
+                : zyraAppCopy(
+                    context,
+                    "{0} photo spaces available",
+                    arguments: {
+                      "0": zyraAppArgument(
+                        context,
+                        maximumPhotos - photos.length,
+                      ),
+                    },
+                  ),
             style: ZyraText.detail(),
           ),
         ),
@@ -1848,7 +1942,7 @@ class _CompactPhotoView extends StatelessWidget {
                           context,
                           working ? null : onMakeMain,
                         ),
-                        child: const Text('Make main photo'),
+                        child: const ZyraAppText('Make main photo'),
                       ),
                     ),
                   ),
@@ -1878,7 +1972,13 @@ class _CompactPhotoTile extends StatelessWidget {
   Widget build(BuildContext context) => Semantics(
     button: true,
     selected: selected,
-    label: index == 0 ? 'Main photo' : 'Select photo ${index + 1}',
+    label: index == 0
+        ? zyraAppCopy(context, 'Main photo')
+        : zyraAppCopy(
+            context,
+            "Select photo {0}",
+            arguments: {"0": zyraAppArgument(context, index + 1)},
+          ),
     child: GestureDetector(
       key: ValueKey('compact-photo-$index'),
       behavior: HitTestBehavior.opaque,
@@ -1998,14 +2098,14 @@ class _PhotoEmptyState extends StatelessWidget {
             size: 30,
           ),
           const SizedBox(height: 14),
-          Text(
-            'No photos yet',
+          ZyraAppText(
+            "No photos yet",
             style: ZyraText.smallTitle(),
             textAlign: TextAlign.center,
           ),
           const SizedBox(height: 6),
-          Text(
-            'Add your first profile photo to begin.',
+          ZyraAppText(
+            "Add your first profile photo to begin.",
             style: ZyraText.helper(),
             textAlign: TextAlign.center,
           ),
@@ -2061,9 +2161,10 @@ class _NineDotGridIcon extends StatelessWidget {
 }
 
 class _WorkingPill extends StatelessWidget {
-  const _WorkingPill({required this.label});
+  const _WorkingPill({required this.label, this.copy});
 
   final String label;
+  final ZyraSourceCopy? copy;
 
   @override
   Widget build(BuildContext context) {
@@ -2092,7 +2193,7 @@ class _WorkingPill extends StatelessWidget {
             ),
             if (hasLabel) ...[
               const SizedBox(width: 10),
-              Text(label, style: ZyraText.helper()),
+              Text(copy?.display(context) ?? label, style: ZyraText.helper()),
             ],
           ],
         ),

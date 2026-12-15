@@ -41,10 +41,12 @@ class ZyraDraftTimelineAnswer {
   const ZyraDraftTimelineAnswer({
     required this.questionId,
     required this.question,
+    this.questionCopyKey,
     required this.mine,
     required this.theirs,
   });
   final String questionId, question, mine, theirs;
+  final String? questionCopyKey;
 }
 
 class ZyraDraftTimelineEntry {
@@ -235,6 +237,7 @@ class ZyraDraftTimelinePreview {
               ZyraDraftTimelineAnswer(
                 questionId: bank.first.id,
                 question: bank.first.text,
+                questionCopyKey: bank.first.text,
                 mine:
                     'I value a thoughtful, honest approach and making decisions together.',
                 theirs:

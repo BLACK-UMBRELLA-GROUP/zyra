@@ -1,3 +1,7 @@
+import 'zyra_app_copy.dart';
+import 'zyra_language_controller.dart';
+import 'zyra_reference_copy.dart';
+import 'zyra_planned_copy_keys.dart';
 // LOCK 35: caller-owned fictional Seekers, using the LOCK 26 swipe track.
 import 'dart:math' as math;
 import 'package:flutter/material.dart';
@@ -121,7 +125,7 @@ class _ZyraGuardianSeekersPagerState extends State<ZyraGuardianSeekersPager> {
         shape: const CircleBorder(),
         child: IconButton(
           key: ValueKey(key),
-          tooltip: label,
+          tooltip: zyraAppCopy(context, label),
           padding: EdgeInsets.zero,
           constraints: const BoxConstraints.tightFor(width: 38, height: 38),
           onPressed: enabled
@@ -150,7 +154,9 @@ class _ZyraGuardianSeekersPagerState extends State<ZyraGuardianSeekersPager> {
             key: const ValueKey('guardian_seekers_title_block'),
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              const Expanded(child: ZyraTabTitle('Seekers')),
+              const Expanded(
+                child: ZyraTabTitle('Seekers', localizeCopy: true),
+              ),
               ZyraConversationUnreadBadge(
                 unreadCount: _index < _people
                     ? widget.circleUnreadFor?.call(_index) ?? 0
@@ -179,7 +185,9 @@ class _ZyraGuardianSeekersPagerState extends State<ZyraGuardianSeekersPager> {
             index: _index,
             dotKey: (i) => ValueKey('guardian_seekers_dot_$i'),
             targetKey: (i) => ValueKey('guardian_seekers_dot_target_$i'),
-            itemLabel: (i) => i == _people ? 'Invite a Seeker' : _name(i),
+            itemLabel: (i) => i == _people
+                ? zyraAppCopy(context, 'Invite a Seeker')
+                : _name(i),
             canAct: widget.canAct,
             canSelect: () => !_track.isMoving,
             onSelected: _track.animateTo,
@@ -236,11 +244,15 @@ class _ZyraGuardianSeekersPagerState extends State<ZyraGuardianSeekersPager> {
     ),
   );
 
-  Text _text(String value, double size, {bool muted = false}) => Text(
-    value,
-    style: ZyraText.body(
-      size: size,
-      color: muted ? ZyraColors.secondaryText : ZyraColors.foreground,
+  Text _text(ZyraSourceCopy copy, double size, {bool muted = false}) => Text(
+    copy.display(context),
+    style: zyraAppReadingStyle(
+      context,
+      ZyraText.body(
+        size: size,
+        color: muted ? ZyraColors.secondaryText : ZyraColors.foreground,
+      ),
+      text: copy.display(context),
     ),
   );
 
@@ -262,8 +274,17 @@ class _ZyraGuardianSeekersPagerState extends State<ZyraGuardianSeekersPager> {
     final rows = i == 0 ? widget.journeys : const <ZyraGuardianCardJourney>[];
     final capacity = one ? 3 : 1;
     final free = (capacity - rows.length).clamp(0, capacity);
-    final relationship = ('RELATIONSHIP', 'Father');
-    final linked = ('LINKED', i == 0 ? '20 Sep 2026' : '02 Oct 2026');
+    final relationship = (
+      'RELATIONSHIP',
+      zyraReferenceCopy(context, ZyraReferenceCopyKind.relationship, 'Father'),
+    );
+    final linked = (
+      'LINKED',
+      ZyraLanguageScope.previewOf(context)?.region?.date(
+            i == 0 ? DateTime(2026, 9, 20) : DateTime(2026, 10, 2),
+          ) ??
+          (i == 0 ? '20 Sep 2026' : '02 Oct 2026'),
+    );
     final half = (width - 10) / 2;
     final stack =
         ZyraProfileFactTile.needsFullWidth(
@@ -278,9 +299,10 @@ class _ZyraGuardianSeekersPagerState extends State<ZyraGuardianSeekersPager> {
           half,
           guardianLayout: true,
         );
-    final role = main
-        ? 'YOU ARE HIS MAIN GUARDIAN'
-        : 'YOU ARE AN ADDITIONAL GUARDIAN';
+    final role = zyraAppCopy(
+      context,
+      main ? 'YOU ARE HIS MAIN GUARDIAN' : 'YOU ARE AN ADDITIONAL GUARDIAN',
+    );
     final roleStyle = ZyraText.label(
       color: main ? ZyraColors.goldText : ZyraColors.secondaryText,
     );
@@ -303,7 +325,12 @@ class _ZyraGuardianSeekersPagerState extends State<ZyraGuardianSeekersPager> {
         10 +
         factHeight(('MEMBERSHIP', membership), width) +
         14 +
-        zyraCardTextHeight(context, 'JOURNEY ACCESS', ZyraText.label(), width) +
+        zyraCardTextHeight(
+          context,
+          zyraAppCopy(context, 'JOURNEY ACCESS'),
+          ZyraText.label(),
+          width,
+        ) +
         6 +
         rows.length * (large ? 110 : 74) +
         (free > 0 ? 56 : 0) +
@@ -379,7 +406,11 @@ class _ZyraGuardianSeekersPagerState extends State<ZyraGuardianSeekersPager> {
                   right: -6,
                   child: IconButton(
                     key: ValueKey('guardian_seekers_menu_$i'),
-                    tooltip: 'Your role with $name',
+                    tooltip: zyraAppCopy(
+                      context,
+                      "Your role with {0}",
+                      arguments: {"0": zyraAppArgument(context, name)},
+                    ),
                     onPressed: ZyraTapFeedback.onTap(
                       context,
                       _action('seeker_$i', card: i),
@@ -411,7 +442,7 @@ class _ZyraGuardianSeekersPagerState extends State<ZyraGuardianSeekersPager> {
           const SizedBox(height: 10),
           _fact(i, ('MEMBERSHIP', membership), width),
           const SizedBox(height: 14),
-          Text('JOURNEY ACCESS', style: ZyraText.label()),
+          ZyraAppText(ZyraPlannedCopy.kf5722edb3a0d, style: ZyraText.label()),
           const SizedBox(height: 6),
           for (final row in rows) _journey(i, row, width),
           if (free > 0) _freePlaces(name, main, free),
@@ -455,7 +486,7 @@ class _ZyraGuardianSeekersPagerState extends State<ZyraGuardianSeekersPager> {
                 ),
                 const SizedBox(width: 4),
               ],
-              Text(
+              ZyraAppText(
                 label,
                 style: ZyraText.helper(
                   color: locked || !enabled
@@ -497,8 +528,15 @@ class _ZyraGuardianSeekersPagerState extends State<ZyraGuardianSeekersPager> {
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
               Text(journey.name, style: ZyraText.mainText()),
-              Text(
-                'Stage ${journey.stageNumber} of 8\n${journey.stageName}',
+              ZyraAppText(
+                'Stage {0} of {1}\n{2}',
+                arguments: {
+                  '0': zyraAppArgument(context, journey.stageNumber),
+                  '1': zyraAppArgument(context, 8),
+                  '2':
+                      journey.stageNameCopy?.display(context) ??
+                      journey.stageName,
+                },
                 style: ZyraText.helper().copyWith(height: 1.2),
               ),
               const SizedBox(height: 6),
@@ -581,14 +619,25 @@ class _ZyraGuardianSeekersPagerState extends State<ZyraGuardianSeekersPager> {
             mainAxisSize: MainAxisSize.min,
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              Text(
-                '$count free Journey place${count == 1 ? '' : 's'}',
+              ZyraAppText(
+                count == 1
+                    ? '{0} free Journey place'
+                    : '{0} free Journey places',
+                arguments: {'0': zyraAppArgument(context, count)},
                 style: ZyraText.mainText(),
               ),
               Text(
                 main
-                    ? 'You are part of every Journey $name begins'
-                    : '$name sets your access when a Journey begins',
+                    ? zyraAppCopy(
+                        context,
+                        "You are part of every Journey {0} begins",
+                        arguments: {"0": zyraAppArgument(context, name)},
+                      )
+                    : zyraAppCopy(
+                        context,
+                        "{0} sets your access when a Journey begins",
+                        arguments: {"0": zyraAppArgument(context, name)},
+                      ),
                 style: ZyraText.helper(),
               ),
             ],
@@ -599,11 +648,11 @@ class _ZyraGuardianSeekersPagerState extends State<ZyraGuardianSeekersPager> {
   );
 
   Widget _summary(int i, bool main, bool large) {
-    final label = Text(
-      'Past Journey summaries',
+    final label = ZyraAppText(
+      ZyraPlannedCopy.kf394ba53a232,
       style: ZyraText.mainText(color: ZyraColors.secondaryText),
     );
-    final value = Text(
+    final value = ZyraAppText(
       main
           ? 'Always shared'
           : i == 0 && widget.pastSummariesShared
@@ -625,7 +674,7 @@ class _ZyraGuardianSeekersPagerState extends State<ZyraGuardianSeekersPager> {
               children: [
                 label,
                 const SizedBox(height: 6),
-                Align(alignment: Alignment.centerRight, child: value),
+                Align(alignment: AlignmentDirectional.centerEnd, child: value),
               ],
             )
           : Row(
@@ -654,10 +703,13 @@ class _ZyraGuardianSeekersPagerState extends State<ZyraGuardianSeekersPager> {
             child: Icon(Icons.add, size: 44, color: ZyraColors.journeyGold),
           ),
           const SizedBox(height: 14),
-          _text('Invite a Seeker', 24),
+          _text(const ZyraSourceCopy('Invite a Seeker'), 24),
           const SizedBox(height: 14),
           _text(
-            'Share your ZYRA Code, or scan theirs. You can support up to 10 Seekers.',
+            const ZyraSourceCopy(
+              'Share your ZYRA Code, or scan theirs. You can support up to {0} Seekers.',
+              arguments: {'0': 10},
+            ),
             13,
             muted: true,
           ),

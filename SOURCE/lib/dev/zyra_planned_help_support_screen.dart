@@ -1,3 +1,8 @@
+import 'zyra_original_text_direction.dart';
+import 'zyra_input_reading_metrics.dart';
+import 'zyra_preview_context_menu.dart';
+import 'zyra_app_copy.dart';
+import 'zyra_planned_copy_keys.dart';
 import '../widgets/zyra_developer_title.dart';
 import '../theme/zyra_card_metrics.dart';
 import '../widgets/zyra_reference_label.dart';
@@ -44,6 +49,7 @@ class HelpSupportScreen extends StatefulWidget {
   final ZyraTelemetrySurface telemetrySurface;
   final String initialQuery;
   final String? errorReference;
+  final bool sourceCopy;
   final bool _preview;
   final bool Function()? _previewCanAct;
   final List<ZyraHelpCategory>? _previewCategories;
@@ -55,6 +61,7 @@ class HelpSupportScreen extends StatefulWidget {
     this.telemetrySurface = ZyraTelemetrySurface.seeker,
     this.initialQuery = '',
     this.errorReference,
+    this.sourceCopy = false,
   }) : _preview = false,
        _previewCanAct = null,
        _previewCategories = null,
@@ -72,6 +79,7 @@ class HelpSupportScreen extends StatefulWidget {
     this.embedded = true,
     this.onContact,
   }) : errorReference = null,
+       sourceCopy = false,
        _preview = true,
        _previewCanAct = canAct,
        _previewCategories = categories,
@@ -93,6 +101,8 @@ class _HelpSupportScreenState extends State<HelpSupportScreen> {
   late final VoidCallback? _onContact;
   bool _previewRevoked = false;
   String _query = '';
+
+  bool get _sourceCopy => !_previewMode && widget.sourceCopy;
 
   @override
   void initState() {
@@ -135,12 +145,31 @@ class _HelpSupportScreenState extends State<HelpSupportScreen> {
   List<ZyraHelpCategory> get _filtered {
     if (_query.trim().isEmpty) return _categories;
     final out = <ZyraHelpCategory>[];
+    final query = _query.trim().toLowerCase();
     for (final category in _categories) {
-      if (category.title.toLowerCase().contains(_query.trim().toLowerCase())) {
+      final shownCategory = _sourceCopy
+          ? zyraAppCopy(context, category.title)
+          : category.title;
+      if (category.title.toLowerCase().contains(query) ||
+          (_sourceCopy && shownCategory.toLowerCase().contains(query))) {
         out.add(category);
         continue;
       }
-      final hits = category.entries.where((e) => e.matches(_query)).toList();
+      final hits = category.entries
+          .where(
+            (entry) =>
+                entry.matches(_query) ||
+                (_sourceCopy &&
+                    (zyraAppCopy(
+                          context,
+                          entry.question,
+                        ).toLowerCase().contains(query) ||
+                        zyraAppCopy(
+                          context,
+                          entry.answer,
+                        ).toLowerCase().contains(query))),
+          )
+          .toList();
       if (hits.isNotEmpty) out.add(ZyraHelpCategory(category.title, hits));
     }
     return out;
@@ -179,13 +208,14 @@ class _HelpSupportScreenState extends State<HelpSupportScreen> {
 
   List<Widget> _faqContent(List<ZyraHelpCategory> results) => [
     if (results.isEmpty)
-      _NoResults(query: _query, contactAvailable: !_previewMode)
+      _NoResults(
+        query: _query,
+        contactAvailable: !_previewMode,
+        sourceCopy: _sourceCopy,
+      )
     else
       for (final category in results) ...[
-        Text(
-          category.title.toUpperCase(),
-          style: ZyraText.chapterLabel(color: ZyraColors.ink(0.54)),
-        ),
+        _categoryHeading(category.title),
         SizedBox(height: 8),
         for (final entry in category.entries)
           _HelpTile(
@@ -195,6 +225,7 @@ class _HelpSupportScreenState extends State<HelpSupportScreen> {
                   )
                 : null,
             entry: entry,
+            sourceCopy: _sourceCopy,
             telemetrySurface: widget.telemetrySurface,
             recordTelemetry: !_previewMode,
             canAct: _previewMode ? () => _previewAvailable : null,
@@ -203,6 +234,19 @@ class _HelpSupportScreenState extends State<HelpSupportScreen> {
         SizedBox(height: 22),
       ],
   ];
+
+  Widget _categoryHeading(String sourceTitle) {
+    final shown =
+        (_sourceCopy ? zyraAppCopy(context, sourceTitle) : sourceTitle)
+            .toUpperCase();
+    final style = ZyraText.chapterLabel(color: ZyraColors.ink(0.54));
+    return Text(
+      shown,
+      style: _sourceCopy
+          ? zyraAppReadingStyle(context, style, text: shown)
+          : style,
+    );
+  }
 
   Widget _previewPage(List<ZyraHelpCategory> results) {
     if (_onContact != null) {
@@ -287,7 +331,12 @@ class _HelpSupportScreenState extends State<HelpSupportScreen> {
         elevation: 0,
         title: ZyraDeveloperTitle(
           enabled: widget.telemetrySurface == ZyraTelemetrySurface.seeker,
-          child: Text('Help & Support', style: ZyraText.pageTitle()),
+          child: _sourceCopy
+              ? ZyraAppText(
+                  ZyraPlannedCopy.k1f8ecc2426e4,
+                  style: ZyraText.pageTitle(),
+                )
+              : Text('Help & Support', style: ZyraText.pageTitle()),
         ),
         iconTheme: IconThemeData(color: ZyraColors.ink(0.70)),
       ),
@@ -302,13 +351,18 @@ class _HelpSupportScreenState extends State<HelpSupportScreen> {
             if (reference != null) ...[
               ZyraReferenceLabel(
                 prefix: 'REFERENCE:',
+                sourceCopy: _sourceCopy,
                 code: reference,
                 textAlign: TextAlign.center,
                 style: ZyraText.chapterLabel(color: ZyraColors.foregroundMuted),
               ),
               const SizedBox(height: 12),
             ],
-            _SearchField(controller: _search, onChanged: _changeQuery),
+            _SearchField(
+              controller: _search,
+              onChanged: _changeQuery,
+              sourceCopy: _sourceCopy,
+            ),
             const SizedBox(height: 12),
             if (reference == null)
               OutlinedButton.icon(
@@ -335,6 +389,7 @@ class _HelpSupportScreenState extends State<HelpSupportScreen> {
             _ContactCard(
               telemetrySurface: widget.telemetrySurface,
               showAccount: reference == null,
+              sourceCopy: _sourceCopy,
             ),
           ],
         ),
@@ -346,21 +401,43 @@ class _HelpSupportScreenState extends State<HelpSupportScreen> {
 class _SearchField extends StatelessWidget {
   final TextEditingController controller;
   final ValueChanged<String> onChanged;
+  final bool sourceCopy;
   const _SearchField({
     super.key,
     required this.controller,
     required this.onChanged,
+    this.sourceCopy = false,
   });
 
   @override
   Widget build(BuildContext context) {
+    final hint = sourceCopy
+        ? zyraAppCopy(context, ZyraPlannedCopy.ke4bb03b399c0)
+        : 'What do you need help with?';
     return TextField(
+      contextMenuBuilder: zyraPreviewTextFieldContextMenu(context),
       controller: controller,
       onChanged: onChanged,
-      style: ZyraText.subheading(color: ZyraColors.foreground),
+      style: zyraAppReadingStyle(
+        context,
+        ZyraText.subheading(color: ZyraColors.foreground),
+        text: controller.text,
+      ),
+      strutStyle: zyraInputStrut(context, controller.text),
+      textDirection: controller.text.isEmpty
+          ? null
+          : zyraOriginalTextDirection(context, controller.text),
+      textAlign:
+          zyraOriginalTextAlign(context, TextAlign.start) ?? TextAlign.start,
       decoration: InputDecoration(
-        hintText: 'What do you need help with?',
-        hintStyle: ZyraText.subtext(size: 14),
+        hintText: hint,
+        hintStyle: sourceCopy
+            ? zyraAppReadingStyle(
+                context,
+                ZyraText.subtext(size: 14),
+                text: hint,
+              )
+            : ZyraText.subtext(size: 14),
         prefixIcon: Icon(Icons.search, color: ZyraColors.ink(0.38), size: 20),
         filled: true,
         fillColor: ZyraColors.iconButtonBg,
@@ -381,6 +458,7 @@ class _HelpTile extends StatefulWidget {
   final ZyraHelpEntry entry;
   final ZyraTelemetrySurface telemetrySurface;
   final bool recordTelemetry;
+  final bool sourceCopy;
   final bool Function()? canAct;
   final VoidCallback? onUnavailable;
 
@@ -389,6 +467,7 @@ class _HelpTile extends StatefulWidget {
     required this.entry,
     required this.telemetrySurface,
     this.recordTelemetry = true,
+    this.sourceCopy = false,
     this.canAct,
     this.onUnavailable,
   });
@@ -402,6 +481,14 @@ class _HelpTileState extends State<_HelpTile> {
 
   @override
   Widget build(BuildContext context) {
+    final question = widget.sourceCopy
+        ? zyraAppCopy(context, widget.entry.question)
+        : widget.entry.question;
+    final answer = widget.sourceCopy
+        ? zyraAppCopy(context, widget.entry.answer)
+        : widget.entry.answer;
+    final questionStyle = ZyraText.body(size: 14, color: ZyraColors.foreground);
+    final answerStyle = ZyraText.mainText();
     return Padding(
       padding: const EdgeInsets.only(bottom: 8),
       // ADDED 2026-08-01 (Fable's review): the collapse state was invisible
@@ -411,7 +498,7 @@ class _HelpTileState extends State<_HelpTile> {
       child: Semantics(
         button: true,
         expanded: _open,
-        label: widget.entry.question,
+        label: question,
         child: GestureDetector(
           onTap: ZyraTapFeedback.onTap(context, () {
             if (!mounted) return;
@@ -448,11 +535,14 @@ class _HelpTileState extends State<_HelpTile> {
                   children: [
                     Expanded(
                       child: Text(
-                        widget.entry.question,
-                        style: ZyraText.body(
-                          size: 14,
-                          color: ZyraColors.foreground,
-                        ),
+                        question,
+                        style: widget.sourceCopy
+                            ? zyraAppReadingStyle(
+                                context,
+                                questionStyle,
+                                text: question,
+                              )
+                            : questionStyle,
                       ),
                     ),
                     SizedBox(width: 10),
@@ -469,7 +559,16 @@ class _HelpTileState extends State<_HelpTile> {
                 ),
                 if (_open) ...[
                   SizedBox(height: 10),
-                  Text(widget.entry.answer, style: ZyraText.mainText()),
+                  Text(
+                    answer,
+                    style: widget.sourceCopy
+                        ? zyraAppReadingStyle(
+                            context,
+                            answerStyle,
+                            text: answer,
+                          )
+                        : answerStyle,
+                  ),
                 ],
               ],
             ),
@@ -483,16 +582,25 @@ class _HelpTileState extends State<_HelpTile> {
 class _NoResults extends StatelessWidget {
   final String query;
   final bool contactAvailable;
-  const _NoResults({required this.query, this.contactAvailable = true});
+  final bool sourceCopy;
+  const _NoResults({
+    required this.query,
+    this.contactAvailable = true,
+    this.sourceCopy = false,
+  });
 
   @override
   Widget build(BuildContext context) => Padding(
     padding: const EdgeInsets.symmetric(vertical: 28),
     child: ZyraEmptyState(
       icon: Icons.search_off_outlined,
-      title: 'Nothing matched "$query"',
+      sourceCopy: sourceCopy,
+      title: sourceCopy
+          ? ZyraPlannedCopy.k85d8e83432d4
+          : 'Nothing matched "$query"',
+      titleArguments: sourceCopy ? {'0': query} : const {},
       message: contactAvailable
-          ? 'Try a different word, or use the support email below.'
+          ? ZyraPlannedCopy.kc3237446956e
           : 'Try a different word.',
     ),
   );
@@ -505,10 +613,12 @@ class _ContactCard extends StatelessWidget {
   final ZyraTelemetrySurface telemetrySurface;
 
   final bool showAccount;
+  final bool sourceCopy;
 
   const _ContactCard({
     required this.telemetrySurface,
     required this.showAccount,
+    this.sourceCopy = false,
   });
 
   Future<void> _emailSupport(BuildContext context) async {
@@ -541,10 +651,15 @@ class _ContactCard extends StatelessWidget {
     );
     if (!context.mounted) return;
     ScaffoldMessenger.of(context).showSnackBar(
-      const SnackBar(
-        content: Text(
-          'No email app opened. Email support@zyraconnect.app directly.',
-        ),
+      SnackBar(
+        content: sourceCopy
+            ? ZyraAppText(
+                ZyraPlannedCopy.kea2278866f9b,
+                arguments: {'0': HelpSupportScreen.supportEmail},
+              )
+            : const Text(
+                'No email app opened. Email support@zyraconnect.app directly.',
+              ),
       ),
     );
   }
@@ -563,16 +678,26 @@ class _ContactCard extends StatelessWidget {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          Text(
-            'Still need us?',
-            style: ZyraText.mainText(color: ZyraColors.foreground),
-          ),
+          sourceCopy
+              ? ZyraAppText(
+                  ZyraPlannedCopy.kf21b7e649936,
+                  style: ZyraText.mainText(color: ZyraColors.foreground),
+                )
+              : Text(
+                  'Still need us?',
+                  style: ZyraText.mainText(color: ZyraColors.foreground),
+                ),
           SizedBox(height: 6),
-          Text(
-            'Contact support by email. This opens your email app; no message '
-            'is sent until you send it there. Support is not an emergency service.',
-            style: ZyraText.subtext(size: 13),
-          ),
+          sourceCopy
+              ? ZyraAppText(
+                  ZyraPlannedCopy.k2d1c966cc685,
+                  style: ZyraText.subtext(size: 13),
+                )
+              : Text(
+                  'Contact support by email. This opens your email app; no message '
+                  'is sent until you send it there. Support is not an emergency service.',
+                  style: ZyraText.subtext(size: 13),
+                ),
           SizedBox(height: 14),
           SizedBox(
             width: double.infinity,
@@ -583,7 +708,7 @@ class _ContactCard extends StatelessWidget {
                 () => _emailSupport(context),
               ),
               style: TextButton.styleFrom(
-                alignment: Alignment.centerLeft,
+                alignment: AlignmentDirectional.centerStart,
                 padding: EdgeInsets.zero,
               ),
               icon: Icon(
@@ -593,6 +718,7 @@ class _ContactCard extends StatelessWidget {
               ),
               label: Text(
                 HelpSupportScreen.supportEmail,
+                textDirection: TextDirection.ltr,
                 maxLines: 1,
                 overflow: TextOverflow.ellipsis,
                 style: ZyraText.body(

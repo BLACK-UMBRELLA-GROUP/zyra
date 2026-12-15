@@ -549,3 +549,15 @@ question pages to `build/line197/screens/` with
 `--dart-define=ZYRA_LINE197_CAPTURE=true`; it checks 430 × 932 and 375 × 667
 at normal and Larger Text sizes. No native build or phone delivery is part
 of this line.
+
+### Languages
+
+Every word change goes into all 24 language files in the same change; run the two language checks:
+
+```sh
+node tooling/no_git_driver.mjs flutter test --no-pub test/zyra_language_source_scan_test.dart test/zyra_language_catalog_test.dart
+```
+
+The hosted Flutter gate runs both checks even when affected-test selection would omit them.
+
+The Founder preview follows the phone language or the saved device choice. Arabic, Urdu, Persian and Pashto use right-to-left layout; numbers and dates follow the phone region. Member text and identity values keep their original content. Translate runs on the phone for supported pairs after a tap. The approved translation libraries require iOS 15.5 or later; Android native integration is held for line 195.

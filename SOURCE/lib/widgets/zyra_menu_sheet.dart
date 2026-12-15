@@ -1,3 +1,4 @@
+import '../dev/zyra_app_copy.dart';
 import 'package:flutter/material.dart';
 
 import '../theme/zyra_colors.dart';
@@ -110,7 +111,11 @@ class ZyraMenuOption extends StatelessWidget {
     final text = Text(
       label,
       textAlign: TextAlign.center,
-      style: ZyraText.mainText(color: color),
+      style: zyraAppReadingStyle(
+        context,
+        ZyraText.mainText(color: color),
+        text: label,
+      ),
     );
     return TextButton(
       style: TextButton.styleFrom(
@@ -151,11 +156,14 @@ class ZyraMenuCancel extends StatelessWidget {
   const ZyraMenuCancel({
     super.key,
     required this.onPressed,
-    this.label = 'Cancel',
-  });
+    String? label,
+    bool? sourceCopy,
+  }) : label = label ?? 'Cancel',
+       sourceCopy = sourceCopy ?? (label == null);
 
   final VoidCallback? onPressed;
   final String label;
+  final bool sourceCopy;
 
   @override
   Widget build(BuildContext context) => DecoratedBox(
@@ -175,9 +183,13 @@ class ZyraMenuCancel extends StatelessWidget {
       ),
       onPressed: onPressed,
       child: Text(
-        label,
+        sourceCopy ? zyraAppCopy(context, label) : label,
         textAlign: TextAlign.center,
-        style: ZyraText.button(size: 14, color: ZyraColors.secondaryText),
+        style: zyraAppReadingStyle(
+          context,
+          ZyraText.button(size: 14, color: ZyraColors.secondaryText),
+          text: sourceCopy ? zyraAppCopy(context, label) : label,
+        ),
       ),
     ),
   );

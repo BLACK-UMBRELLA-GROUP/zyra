@@ -14,6 +14,7 @@ import LocalAuthentication
   private var codeLinks: ZyraCodeLinks?
   private var roughLocation: ZyraRoughLocation?
   private var phoneAccess: ZyraPhoneAccess?
+  private var translationGuard: ZyraTranslationGuard?
 
   private func normaliseProfilePhoto(
     arguments: Any?,
@@ -135,6 +136,7 @@ import LocalAuthentication
       codeLinks = bridge
     }
     GeneratedPluginRegistrant.register(with: engineBridge.pluginRegistry)
+    translationGuard = ZyraTranslationGuard(messenger: engineBridge.applicationRegistrar.messenger())
     roughLocation = ZyraRoughLocation(messenger: engineBridge.applicationRegistrar.messenger())
     phoneAccess = ZyraPhoneAccess(messenger: engineBridge.applicationRegistrar.messenger())
     profileVideoChannel = ProfileVideoChannel.register(

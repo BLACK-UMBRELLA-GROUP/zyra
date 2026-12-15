@@ -11,6 +11,8 @@ import 'package:zyra/theme/zyra_text.dart';
 import 'package:zyra/widgets/zyra_floating_surface.dart';
 import 'package:zyra/widgets/zyra_tap_feedback.dart';
 
+import 'support/zyra_rendered_text.dart';
+
 const _font = 'PoppinsDraftBrowseUtilities';
 
 const _sara = SeekerProfile(
@@ -108,7 +110,7 @@ void _expectFit(WidgetTester tester, String viewportId, String actionId) {
 }
 
 void _expectTitle(WidgetTester tester, String id, String title) {
-  final text = tester.widget<Text>(_key(id));
+  final text = renderedText(tester, _key(id));
   expect(text.data, title);
   expect(text.textAlign, TextAlign.left);
   expect(text.style!.fontSize, 28);

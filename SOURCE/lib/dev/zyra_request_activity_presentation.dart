@@ -1,3 +1,5 @@
+import 'zyra_app_copy.dart';
+import 'zyra_planned_copy_keys.dart';
 import '../widgets/zyra_floating_surface.dart';
 import '../theme/zyra_card_metrics.dart';
 import '../theme/zyra_button_style.dart';
@@ -222,7 +224,7 @@ class _ZyraRequestActivityPresentationState
             child: LayoutBuilder(
               builder: (context, constraints) {
                 final style = ZyraText.pageTitle();
-                final title = Text(
+                final title = ZyraAppText(
                   widget.title,
                   key: const ValueKey('concept_connections_title'),
                   style: style,
@@ -235,6 +237,7 @@ class _ZyraRequestActivityPresentationState
             Padding(
               padding: const EdgeInsets.symmetric(horizontal: 20),
               child: ZyraRequestTabRow(
+                sourceCopy: true,
                 labels: widget.labels,
                 selectedIndex: widget.selectedIndex,
                 segmentKeys: widget.segmentKeys,
@@ -277,6 +280,8 @@ class ZyraRequestActivityCard extends StatelessWidget {
     super.key,
     required this.profile,
     required this.subtitle,
+    this.subtitleCopy,
+    this.detailCopy,
     required this.cardId,
     required this.controller,
     required this.primary,
@@ -294,6 +299,7 @@ class ZyraRequestActivityCard extends StatelessWidget {
 
   final SeekerProfile profile;
   final String subtitle;
+  final ZyraSourceCopy? subtitleCopy, detailCopy;
   final String? detail;
   final String cardId;
   final ZyraConnectionsExpansionController controller;
@@ -310,9 +316,11 @@ class ZyraRequestActivityCard extends StatelessWidget {
 
   Widget _portrait() => _requestActivityPortrait(profile);
 
-  Widget _identity() => _requestIdentity(
+  Widget _identity(BuildContext context) => _requestIdentity(
+    context,
     profile,
     subtitle,
+    subtitleCopy: subtitleCopy,
     nameKey: ValueKey('request_activity_name_$cardId'),
   );
 
@@ -366,7 +374,7 @@ class ZyraRequestActivityCard extends StatelessWidget {
                     children: [_portrait(), chevron],
                   ),
                   const SizedBox(height: 16),
-                  _identity(),
+                  _identity(context),
                 ],
               );
             }
@@ -375,7 +383,7 @@ class ZyraRequestActivityCard extends StatelessWidget {
               children: [
                 _portrait(),
                 const SizedBox(width: 16),
-                Expanded(child: _identity()),
+                Expanded(child: _identity(context)),
                 const SizedBox(width: 5),
                 chevron,
               ],
@@ -410,7 +418,7 @@ class ZyraRequestActivityCard extends StatelessWidget {
       builder: (context) => Semantics(
         button: true,
         enabled: enabled,
-        label: action.label,
+        label: action.labelCopy?.display(context) ?? action.label,
         onTap: ZyraTapFeedback.onTap(context, onTap),
         excludeSemantics: true,
         child: Material(
@@ -435,9 +443,14 @@ class ZyraRequestActivityCard extends StatelessWidget {
                   ],
                   Flexible(
                     child: Text(
-                      action.label,
+                      action.labelCopy?.display(context) ?? action.label,
                       textAlign: TextAlign.center,
-                      style: ZyraText.button(size: 13, color: ink),
+                      style: zyraAppReadingStyle(
+                        context,
+                        ZyraText.button(size: 13, color: ink),
+                        text:
+                            action.labelCopy?.display(context) ?? action.label,
+                      ),
                     ),
                   ),
                 ],
@@ -459,7 +472,16 @@ class ZyraRequestActivityCard extends StatelessWidget {
       final direction = Directionality.of(context);
       bool fits(String label) {
         final painter = TextPainter(
-          text: TextSpan(text: label, style: style),
+          text: TextSpan(
+            text: label,
+            style: zyraAppReadingStyle(
+              context,
+              MediaQuery.boldTextOf(context)
+                  ? style.copyWith(fontWeight: FontWeight.bold)
+                  : style,
+              text: label,
+            ),
+          ),
           textScaler: scaler,
           textDirection: direction,
           maxLines: 1,
@@ -471,7 +493,8 @@ class ZyraRequestActivityCard extends StatelessWidget {
 
       final first = _button(decline);
       final second = _button(accept, affirmative: true);
-      if (!fits(decline.label) || !fits(accept.label)) {
+      if (!fits(decline.labelCopy?.display(context) ?? decline.label) ||
+          !fits(accept.labelCopy?.display(context) ?? accept.label)) {
         return Column(
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [first, const SizedBox(height: 8), second],
@@ -497,7 +520,14 @@ class ZyraRequestActivityCard extends StatelessWidget {
           if (showPrimary) _button(primary),
           if (detail != null) ...[
             const SizedBox(height: 10),
-            Text(detail!, style: ZyraText.detail(color: _helperInk)),
+            Text(
+              detailCopy?.display(context) ?? detail!,
+              style: zyraAppReadingStyle(
+                context,
+                ZyraText.detail(color: _helperInk),
+                text: detailCopy?.display(context) ?? detail!,
+              ),
+            ),
           ],
           if (quietAction case final action?) ...[
             const SizedBox(height: 10),
@@ -516,7 +546,11 @@ class ZyraRequestActivityCard extends StatelessWidget {
             Align(
               alignment: Alignment.centerRight,
               child: IconButton(
-                tooltip: 'Report ${profile.firstName}',
+                tooltip: zyraAppCopy(
+                  context,
+                  "Report {0}",
+                  arguments: {"0": zyraAppArgument(context, profile.firstName)},
+                ),
                 onPressed: ZyraTapFeedback.onTap(context, () {
                   if (controller.value == cardId &&
                       canInteract?.call() != false) {
@@ -592,6 +626,10 @@ class ZyraPastRequestActivityCard extends StatelessWidget {
     super.key,
     required this.profile,
     required this.subtitle,
+    this.subtitleCopy,
+    this.statusCopy,
+    this.askAgainCopy,
+    this.historyCopies,
     required this.status,
     required this.cardId,
     this.controller,
@@ -602,6 +640,8 @@ class ZyraPastRequestActivityCard extends StatelessWidget {
 
   final SeekerProfile profile;
   final String subtitle;
+  final ZyraSourceCopy? subtitleCopy, statusCopy, askAgainCopy;
+  final List<({ZyraSourceCopy date, ZyraSourceCopy status})>? historyCopies;
   final String status;
   final String cardId;
   final ZyraConnectionsExpansionController? controller;
@@ -612,23 +652,34 @@ class ZyraPastRequestActivityCard extends StatelessWidget {
   String get _name =>
       '${profile.firstName} ${profile.surnameLine ?? ''}'.trim();
 
-  Widget _identity() => Column(
+  Widget _identity(BuildContext context) => Column(
     mainAxisSize: MainAxisSize.min,
     crossAxisAlignment: CrossAxisAlignment.start,
     children: [
       Text(
         _name,
         key: ValueKey('past_request_activity_name_$cardId'),
-        style: ZyraText.smallTitle(),
+        style: zyraAppReadingStyle(context, ZyraText.smallTitle(), text: _name),
         semanticsLabel: _name,
       ),
       const SizedBox(height: 5),
-      Text(subtitle, style: ZyraText.helper(color: _helperInk)),
+      Text(
+        subtitleCopy?.display(context) ?? subtitle,
+        style: zyraAppReadingStyle(
+          context,
+          ZyraText.helper(color: _helperInk),
+          text: subtitleCopy?.display(context) ?? subtitle,
+        ),
+      ),
       const SizedBox(height: 10),
       Text(
-        status,
+        statusCopy?.display(context) ?? status,
         key: ValueKey('past_request_activity_status_$cardId'),
-        style: ZyraText.helper(color: _helperInk),
+        style: zyraAppReadingStyle(
+          context,
+          ZyraText.helper(color: _helperInk),
+          text: statusCopy?.display(context) ?? status,
+        ),
       ),
     ],
   );
@@ -651,7 +702,7 @@ class ZyraPastRequestActivityCard extends StatelessWidget {
                 children: [portrait, chevron],
               ),
             const SizedBox(height: 16),
-            _identity(),
+            _identity(context),
           ],
         );
       }
@@ -660,7 +711,7 @@ class ZyraPastRequestActivityCard extends StatelessWidget {
         children: [
           portrait,
           const SizedBox(width: 16),
-          Expanded(child: _identity()),
+          Expanded(child: _identity(context)),
           if (chevron != null) ...[const SizedBox(width: 5), chevron],
         ],
       );
@@ -750,8 +801,16 @@ class ZyraPastRequestActivityCard extends StatelessWidget {
                 ),
                 if (open)
                   _PastRequestHistory(
-                    entries: history,
-                    askAgain: askAgain,
+                    entries: historyCopies == null
+                        ? history
+                        : [
+                            for (final row in historyCopies!)
+                              (
+                                date: row.date.display(context),
+                                status: row.status.display(context),
+                              ),
+                          ],
+                    askAgain: askAgainCopy?.display(context) ?? askAgain,
                     canInteract: () => expansion.value == cardId && isCurrent(),
                   ),
               ],
@@ -801,12 +860,25 @@ class _PastRequestHistoryState extends State<_PastRequestHistory> {
               child: Row(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  Expanded(child: Text(entry.date, style: muted)),
+                  Expanded(
+                    child: Text(
+                      entry.date,
+                      style: zyraAppReadingStyle(
+                        context,
+                        muted,
+                        text: entry.date,
+                      ),
+                    ),
+                  ),
                   const SizedBox(width: 12),
                   Expanded(
                     child: Text(
                       entry.status,
-                      style: muted,
+                      style: zyraAppReadingStyle(
+                        context,
+                        muted,
+                        text: entry.status,
+                      ),
                       textAlign: TextAlign.end,
                     ),
                   ),
@@ -824,8 +896,11 @@ class _PastRequestHistoryState extends State<_PastRequestHistory> {
                   alignment: AlignmentDirectional.centerStart,
                   widthFactor: 1,
                   heightFactor: 1,
-                  child: Text(
-                    'Show all ${widget.entries.length}',
+                  child: ZyraAppText(
+                    "Show all {0}",
+                    arguments: {
+                      "0": zyraAppArgument(context, widget.entries.length),
+                    },
                     style: ZyraText.helper(color: ZyraColors.goldText),
                   ),
                 ),
@@ -834,7 +909,10 @@ class _PastRequestHistoryState extends State<_PastRequestHistory> {
           if (widget.askAgain case final line?)
             Padding(
               padding: const EdgeInsets.only(top: 8),
-              child: Text(line, style: muted),
+              child: Text(
+                line,
+                style: zyraAppReadingStyle(context, muted, text: line),
+              ),
             ),
         ],
       ),
@@ -856,6 +934,7 @@ class ZyraRequestActivityEmpty extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) => ZyraEmptyState(
+    sourceCopy: true,
     key: const ValueKey('request_activity_empty'),
     icon: icon,
     title: title,
@@ -864,9 +943,11 @@ class ZyraRequestActivityEmpty extends StatelessWidget {
 }
 
 Widget _requestIdentity(
+  BuildContext context,
   SeekerProfile profile,
   String subtitle, {
   Key? nameKey,
+  ZyraSourceCopy? subtitleCopy,
   bool mutedSubtitle = false,
 }) => Column(
   crossAxisAlignment: CrossAxisAlignment.start,
@@ -882,7 +963,7 @@ Widget _requestIdentity(
       const SizedBox(height: 5),
       Text(
         [
-          if (profile.age > 0) '${profile.age}',
+          if (profile.age > 0) zyraAppArgument(context, profile.age),
           if (profile.city.isNotEmpty) profile.city,
         ].join(' · '),
         style: ZyraText.helper(color: _helperInk),
@@ -890,8 +971,12 @@ Widget _requestIdentity(
     ],
     const SizedBox(height: 10),
     Text(
-      subtitle,
-      style: ZyraText.helper(color: mutedSubtitle ? _helperInk : _accentInk),
+      subtitleCopy?.display(context) ?? subtitle,
+      style: zyraAppReadingStyle(
+        context,
+        ZyraText.helper(color: mutedSubtitle ? _helperInk : _accentInk),
+        text: subtitleCopy?.display(context) ?? subtitle,
+      ),
     ),
   ],
 );
@@ -902,10 +987,12 @@ class ZyraRequestActivityIdentity extends StatelessWidget {
     super.key,
     required this.profile,
     required this.subtitle,
+    this.subtitleCopy,
     this.mutedSubtitle = false,
   });
   final SeekerProfile profile;
   final String subtitle;
+  final ZyraSourceCopy? subtitleCopy;
   final bool mutedSubtitle;
 
   @override
@@ -925,8 +1012,10 @@ class ZyraRequestActivityIdentity extends StatelessWidget {
           final stacked = MediaQuery.textScalerOf(context).scale(1) > 1.3;
           final portrait = _requestActivityPortrait(profile);
           final identity = _requestIdentity(
+            context,
             profile,
             subtitle,
+            subtitleCopy: subtitleCopy,
             mutedSubtitle: mutedSubtitle,
           );
           return stacked
@@ -970,13 +1059,19 @@ class ZyraEndedJourneyArchivePresentation extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final title = ZyraTabTitle('Journey with ${profile.firstName}');
+    final title = ZyraTabTitle(
+      zyraAppCopy(
+        context,
+        'Journey with {0}',
+        arguments: {'0': zyraAppArgument(context, profile.firstName)},
+      ),
+    );
     Widget row(String id, String label, IconData icon, VoidCallback action) =>
         ListTile(
           key: ValueKey('${keyPrefix}_${id}_${profile.id}'),
           minVerticalPadding: 20,
           leading: Icon(icon, color: _accentInk),
-          title: Text(label, style: ZyraText.mainText()),
+          title: ZyraAppText(label, style: ZyraText.mainText()),
           trailing: Icon(Icons.chevron_right, color: _helperInk),
           onTap: ZyraTapFeedback.onTap(context, () {
             if (canInteract?.call() != false) action();
@@ -1044,12 +1139,13 @@ class ZyraEndedJourneyArchivePresentation extends StatelessWidget {
       ZyraRequestActivityIdentity(
         profile: profile,
         subtitle: 'Journey ended · Timeline kept',
+        subtitleCopy: const ZyraSourceCopy('Journey ended · Timeline kept'),
       ),
       const SizedBox(height: 14),
       doors,
       const SizedBox(height: 16),
-      Text(
-        'Read only · nothing here can be changed',
+      ZyraAppText(
+        ZyraPlannedCopy.k8b2939060901,
         textAlign: TextAlign.center,
         style: ZyraText.detail(color: _helperInk),
       ),

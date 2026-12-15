@@ -1,9 +1,14 @@
+import '../dev/zyra_preview_context_menu.dart';
+import '../dev/zyra_app_copy.dart';
+import '../dev/zyra_input_reading_metrics.dart';
+import '../dev/zyra_original_text_direction.dart';
 // Simple searchable single/multi picker over a static list — stands in
 // for a real country/language/ethnicity search backend (mock_reference_
 // lists.dart). Opens as a bottom sheet; good enough for today's testable
 // build, per the same scope note used elsewhere in this app.
 
 import 'zyra_tap_feedback.dart';
+import '../dev/zyra_language_controller.dart';
 import 'package:flutter/material.dart';
 import '../theme/zyra_colors.dart';
 import '../theme/zyra_text.dart';
@@ -13,7 +18,18 @@ Future<String?> showSingleSearchPicker(
   BuildContext context,
   List<String> items, {
   String? current,
+  String Function(String)? displayLabel,
+  String Function(String)? copyText,
 }) {
+  final language = ZyraLanguageScope.previewOf(context);
+  final direction = Directionality.of(context);
+  final sheet = _PickerSheet(
+    items: items,
+    multi: false,
+    initialSelection: current == null ? const [] : [current],
+    displayLabel: displayLabel,
+    copyText: copyText,
+  );
   return showModalBottomSheet<String>(
     context: context,
     backgroundColor: ZyraColors.modalSheetSurface,
@@ -21,11 +37,9 @@ Future<String?> showSingleSearchPicker(
     shape: const RoundedRectangleBorder(
       borderRadius: BorderRadius.vertical(top: Radius.circular(20)),
     ),
-    builder: (context) => _PickerSheet(
-      items: items,
-      multi: false,
-      initialSelection: current == null ? const [] : [current],
-    ),
+    builder: (context) => language == null
+        ? sheet
+        : zyraCarryLanguage(language, direction, sheet),
   );
 }
 
@@ -50,11 +64,15 @@ class _PickerSheet extends StatefulWidget {
   final List<String> items;
   final bool multi;
   final List<String> initialSelection;
+  final String Function(String)? displayLabel;
+  final String Function(String)? copyText;
 
   const _PickerSheet({
     required this.items,
     required this.multi,
     required this.initialSelection,
+    this.displayLabel,
+    this.copyText,
   });
 
   @override
@@ -69,8 +87,21 @@ class _PickerSheetState extends State<_PickerSheet> {
 
   @override
   Widget build(BuildContext context) {
+    // This sheet owns a display dependency, not its selection identities.
+    if (widget.displayLabel != null || widget.copyText != null) {
+      ZyraLanguageScope.maybeOf(context);
+    }
+    String label(String value) => widget.displayLabel?.call(value) ?? value;
+    String copy(String value) => widget.copyText?.call(value) ?? value;
+    final ownedDisplay = widget.displayLabel != null || widget.copyText != null;
+    TextStyle reading(TextStyle style, String text) =>
+        ownedDisplay ? zyraAppReadingStyle(context, style, text: text) : style;
     final filtered = widget.items
-        .where((i) => i.toLowerCase().contains(_search.text.toLowerCase()))
+        .where(
+          (i) =>
+              i.toLowerCase().contains(_search.text.toLowerCase()) ||
+              label(i).toLowerCase().contains(_search.text.toLowerCase()),
+        )
         .toList();
     return SafeArea(
       child: Padding(
@@ -84,14 +115,28 @@ class _PickerSheetState extends State<_PickerSheet> {
               Padding(
                 padding: const EdgeInsets.fromLTRB(20, 20, 20, 10),
                 child: TextField(
+                  contextMenuBuilder: zyraPreviewTextFieldContextMenu(context),
                   controller: _search,
                   onChanged: (_) => setState(() {}),
-                  style: ZyraText.body(size: 16, color: Colors.white),
+                  style: reading(
+                    ZyraText.body(size: 16, color: Colors.white),
+                    _search.text,
+                  ),
+                  strutStyle: ownedDisplay
+                      ? zyraInputStrut(context, _search.text)
+                      : null,
+                  textDirection: !ownedDisplay || _search.text.isEmpty
+                      ? null
+                      : zyraOriginalTextDirection(context, _search.text),
+                  textAlign: ownedDisplay
+                      ? zyraOriginalTextAlign(context, TextAlign.start) ??
+                            TextAlign.start
+                      : TextAlign.start,
                   decoration: InputDecoration(
-                    hintText: 'Search…',
-                    hintStyle: ZyraText.body(
-                      size: 16,
-                      color: ZyraColors.ink(0.38),
+                    hintText: copy('Search…'),
+                    hintStyle: reading(
+                      ZyraText.body(size: 16, color: ZyraColors.ink(0.38)),
+                      copy('Search…'),
                     ),
                     prefixIcon: Icon(
                       Icons.search,
@@ -111,8 +156,9 @@ class _PickerSheetState extends State<_PickerSheet> {
                 child: filtered.isEmpty
                     ? ZyraEmptyState(
                         icon: Icons.search_off,
-                        message:
-                            "No matches for that — try a different spelling.",
+                        message: copy(
+                          "No matches for that — try a different spelling.",
+                        ),
                       )
                     : ListView.builder(
                         physics: const ScrollPhysics(),
@@ -120,12 +166,13 @@ class _PickerSheetState extends State<_PickerSheet> {
                         itemBuilder: (context, index) {
                           final item = filtered[index];
                           final selected = _selected.contains(item);
+                          final shownLabel = label(item);
                           return ListTile(
                             title: Text(
-                              item,
-                              style: ZyraText.body(
-                                size: 14,
-                                color: Colors.white,
+                              shownLabel,
+                              style: reading(
+                                ZyraText.body(size: 14, color: Colors.white),
+                                shownLabel,
                               ),
                             ),
                             trailing: selected

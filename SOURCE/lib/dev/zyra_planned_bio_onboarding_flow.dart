@@ -1,3 +1,8 @@
+import 'zyra_original_text_direction.dart';
+import 'zyra_input_reading_metrics.dart';
+import 'zyra_preview_context_menu.dart';
+import 'zyra_app_copy.dart';
+import 'zyra_planned_copy_keys.dart';
 import 'package:flutter/material.dart';
 
 import '../models/journey_bio.dart';
@@ -327,8 +332,8 @@ class _BioOnboardingFlowState extends State<BioOnboardingFlow> {
     if (gender == null) {
       ScaffoldMessenger.of(context).showSnackBar(
         const SnackBar(
-          content: Text(
-            'Complete Gender in Essentials before starting Compatibility.',
+          content: ZyraAppText(
+            "Complete Gender in Essentials before starting Compatibility.",
           ),
         ),
       );
@@ -404,6 +409,10 @@ class _BioOnboardingFlowState extends State<BioOnboardingFlow> {
     );
   }
 
+  Widget _bioSaveError(String original, {TextStyle? style}) => _previewEdit
+      ? ZyraAppText(original, style: style)
+      : Text(original, style: style);
+
   Widget _buildFlow(BuildContext context) {
     if (_restoring) {
       return const ZyraLoading.fullScreen(label: 'Restoring your saved Bio…');
@@ -424,11 +433,11 @@ class _BioOnboardingFlowState extends State<BioOnboardingFlow> {
                   ),
                   TextButton(
                     onPressed: _restoreSavedBio,
-                    child: const Text('Try again'),
+                    child: const ZyraAppText(ZyraPlannedCopy.kd8b8392e2c54),
                   ),
                   TextButton(
                     onPressed: () => Navigator.of(context).maybePop(),
-                    child: const Text('Back'),
+                    child: const ZyraAppText(ZyraPlannedCopy.k76900f1bfd16),
                   ),
                 ],
               ),
@@ -459,11 +468,24 @@ class _BioOnboardingFlowState extends State<BioOnboardingFlow> {
                 _showAboutMe = true;
               }
             }),
-            style: ZyraText.subheading(),
+            style: zyraAppReadingStyle(
+              context,
+              ZyraText.subheading(),
+              text: _aboutController.text,
+            ),
+            strutStyle: zyraInputStrut(context, _aboutController.text),
+            textDirection: _aboutController.text.isEmpty
+                ? null
+                : zyraOriginalTextDirection(context, _aboutController.text),
+            textAlign:
+                zyraOriginalTextAlign(context, TextAlign.start) ??
+                TextAlign.start,
             cursorColor: ZyraColors.unlockText,
             decoration: InputDecoration(
-              hintText:
-                  'Your character, the life you hope to build, and what matters to you…',
+              hintText: zyraAppCopy(
+                context,
+                "Your character, the life you hope to build, and what matters to you…",
+              ),
               hintStyle: ZyraText.subtext(color: ZyraColors.ink(0.30)),
               filled: true,
               fillColor: ZyraColors.iconButtonBg,
@@ -543,6 +565,21 @@ class _BioOnboardingFlowState extends State<BioOnboardingFlow> {
 
     return OnboardingScaffold(
       background: _background,
+      sourceCopy: _previewEdit,
+      chapterCopy: _previewEdit
+          ? const ZyraSourceCopy(ZyraPlannedCopy.k89513625eb08)
+          : null,
+      progressCopy: _previewEdit
+          ? ZyraSourceCopy(
+              ZyraPlannedCopy.kab6bae0d808c,
+              arguments: {'0': _step + 1, '1': _totalSteps},
+            )
+          : null,
+      questionCopy: _previewEdit ? ZyraSourceCopy(question) : null,
+      subtextCopy: _previewEdit ? ZyraSourceCopy(subtext) : null,
+      privacyCopy: _previewEdit
+          ? const ZyraSourceCopy(ZyraPlannedCopy.kf871cccabd41)
+          : null,
       chapterName: 'Journey Bio',
       chapterProgress: (_step + 1) / _totalSteps,
       progressLabel: 'STEP ${_step + 1} OF $_totalSteps',
@@ -564,7 +601,7 @@ class _BioOnboardingFlowState extends State<BioOnboardingFlow> {
             if (_saveError != null)
               Padding(
                 padding: const EdgeInsets.only(bottom: 12),
-                child: Text(
+                child: _bioSaveError(
                   _saveError!,
                   style: ZyraText.subtext(color: ZyraColors.destructive),
                 ),
@@ -611,11 +648,23 @@ class _BioFieldEditor extends StatelessWidget {
           SizedBox(height: 10),
           if (definition.usesFreeText)
             TextField(
+              contextMenuBuilder: zyraPreviewTextFieldContextMenu(context),
               controller: controller,
               onChanged: onChanged,
-              style: ZyraText.subheading(),
+              style: zyraAppReadingStyle(
+                context,
+                ZyraText.subheading(),
+                text: value,
+              ),
+              strutStyle: zyraInputStrut(context, value),
+              textDirection: value.isEmpty
+                  ? null
+                  : zyraOriginalTextDirection(context, value),
+              textAlign:
+                  zyraOriginalTextAlign(context, TextAlign.start) ??
+                  TextAlign.start,
               decoration: InputDecoration(
-                hintText: 'Optional answer',
+                hintText: zyraAppCopy(context, "Optional answer"),
                 hintStyle: ZyraText.subtext(color: ZyraColors.ink(0.30)),
                 enabledBorder: UnderlineInputBorder(
                   borderSide: BorderSide(color: ZyraColors.ink(0.24)),
@@ -632,7 +681,7 @@ class _BioFieldEditor extends StatelessWidget {
               dropdownColor: ZyraColors.luxuryDarkPurple,
               style: ZyraText.body(size: 14),
               decoration: InputDecoration(
-                hintText: 'Choose an optional answer',
+                hintText: zyraAppCopy(context, "Choose an optional answer"),
                 hintStyle: ZyraText.subtext(color: ZyraColors.ink(0.30)),
                 enabledBorder: UnderlineInputBorder(
                   borderSide: BorderSide(color: ZyraColors.ink(0.24)),
@@ -725,10 +774,10 @@ class _BioVisibilityReview extends StatelessWidget {
           children: [
             Icon(Icons.notes_rounded, color: ZyraColors.ink(0.54), size: 30),
             SizedBox(height: 10),
-            Text('No Bio added', style: ZyraText.smallTitle()),
+            ZyraAppText('No Bio added', style: ZyraText.smallTitle()),
             SizedBox(height: 6),
-            Text(
-              'That is completely fine. Your Journey will simply explain that you chose not to add one.',
+            ZyraAppText(
+              "That is completely fine. Your Journey will simply explain that you chose not to add one.",
               textAlign: TextAlign.center,
               style: ZyraText.helper(),
             ),
@@ -756,9 +805,23 @@ class _BioVisibilityReview extends StatelessWidget {
           ),
         SizedBox(height: 8),
         Align(
-          alignment: Alignment.centerLeft,
+          alignment: AlignmentDirectional.centerStart,
           child: Text(
-            '${bio.sharedItemCount} item${bio.sharedItemCount == 1 ? '' : 's'} selected for Journey reveal',
+            bio.sharedItemCount == 1
+                ? zyraAppCopy(
+                    context,
+                    "{0} item selected for Journey reveal",
+                    arguments: {
+                      "0": zyraAppArgument(context, bio.sharedItemCount),
+                    },
+                  )
+                : zyraAppCopy(
+                    context,
+                    "{0} items selected for Journey reveal",
+                    arguments: {
+                      "0": zyraAppArgument(context, bio.sharedItemCount),
+                    },
+                  ),
             style: ZyraText.subtext(size: 12, color: ZyraColors.goldText),
           ),
         ),

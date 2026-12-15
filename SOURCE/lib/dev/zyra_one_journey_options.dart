@@ -1,3 +1,4 @@
+import 'zyra_app_copy.dart';
 import '../widgets/zyra_floating_surface.dart';
 import '../widgets/zyra_menu_sheet.dart';
 // Caller-owned Journey options, either in the original opaque sheet or
@@ -23,7 +24,7 @@ typedef _JourneyOptionEntry = (
   ZyraConceptJourneyOption,
   IconData,
   String,
-  String,
+  ZyraSourceCopy,
 );
 
 class ZyraConceptJourneyOptions extends StatelessWidget {
@@ -74,10 +75,14 @@ class ZyraConceptJourneyOptions extends StatelessWidget {
                 labelsFit = _entries.every((entry) {
                   final painter = TextPainter(
                     text: TextSpan(
-                      text: entry.$3,
-                      style: DefaultTextStyle.of(
-                        context,
-                      ).style.merge(ZyraText.mainText()),
+                      text: zyraAppCopy(context, entry.$3),
+                      style: DefaultTextStyle.of(context).style.merge(
+                        zyraAppReadingStyle(
+                          context,
+                          ZyraText.mainText(),
+                          text: zyraAppCopy(context, entry.$3),
+                        ),
+                      ),
                     ),
                     textDirection: Directionality.of(context),
                     textScaler: MediaQuery.textScalerOf(context),
@@ -124,12 +129,20 @@ class ZyraConceptJourneyOptions extends StatelessWidget {
       : Builder(
           builder: (context) => ZyraMenuSheet(
             children: [
-              const ZyraMenuHeader(text: 'Journey options'),
+              ZyraMenuHeader(text: zyraAppCopy(context, 'Journey options')),
               const SizedBox(height: 5),
               ZyraMenuHeader(
                 text: archived
-                    ? 'Review your ended Journey with $firstName.'
-                    : 'Manage your Journey with $firstName.',
+                    ? zyraAppCopy(
+                        context,
+                        'Review your ended Journey with {0}.',
+                        arguments: {'0': zyraAppArgument(context, firstName)},
+                      )
+                    : zyraAppCopy(
+                        context,
+                        'Manage your Journey with {0}.',
+                        arguments: {'0': zyraAppArgument(context, firstName)},
+                      ),
               ),
               const SizedBox(height: 14),
               ..._rows,
@@ -213,47 +226,56 @@ class ZyraConceptJourneyOptions extends StatelessWidget {
       ZyraConceptJourneyOption.profile,
       Icons.person_outline,
       'View Profile',
-      'View $firstName’s profile.',
+      ZyraSourceCopy.capture(
+        'View {0}’s profile.',
+        arguments: {'0': firstName},
+      ),
     ),
     (
       ZyraConceptJourneyOption.timeline,
       Icons.timeline_outlined,
       'Timeline',
-      'Your shared Journey history.',
+      const ZyraSourceCopy('Your shared Journey history.'),
     ),
     (
       ZyraConceptJourneyOption.bio,
       Icons.notes_outlined,
       'Journey Bio',
-      'Beyond a first impression.',
+      const ZyraSourceCopy('Beyond a first impression.'),
     ),
     (
       ZyraConceptJourneyOption.compatibility,
       _compatibilityIcon,
       _compatibilityLabel,
       archived
-          ? 'Your revealed compatibility result for this profile.'
-          : 'Your result opens only through mutual reveal.',
+          ? const ZyraSourceCopy(
+              'Your revealed compatibility result for this profile.',
+            )
+          : const ZyraSourceCopy(
+              'Your result opens only through mutual reveal.',
+            ),
     ),
     (
       ZyraConceptJourneyOption.guardians,
       Icons.people_outline,
       'Guardians',
-      'Your circle of support for this Journey.',
+      const ZyraSourceCopy('Your circle of support for this Journey.'),
     ),
     if (canReport)
       (
         ZyraConceptJourneyOption.report,
         Icons.flag_outlined,
         'Report',
-        'Report a concern about this profile.',
+        const ZyraSourceCopy('Report a concern about this profile.'),
       ),
     if (!archived && canEnd)
       (
         ZyraConceptJourneyOption.end,
         Icons.close_rounded,
         'End Journey',
-        'Close this Journey permanently. Your Timeline stays.',
+        const ZyraSourceCopy(
+          'Close this Journey permanently. Your Timeline stays.',
+        ),
       ),
   ];
 
@@ -261,7 +283,7 @@ class ZyraConceptJourneyOptions extends StatelessWidget {
     ZyraConceptJourneyOption option,
     IconData icon,
     String title,
-    String detail, {
+    ZyraSourceCopy detail, {
     bool first = false,
   }) {
     final locked = switch (option) {
@@ -273,24 +295,33 @@ class ZyraConceptJourneyOptions extends StatelessWidget {
     final explanation = switch (option) {
       ZyraConceptJourneyOption.bio when locked =>
         archived
-            ? 'Journey Bio was not shared before this Journey ended.'
-            : 'Complete Journey Bio together to view it here.',
+            ? const ZyraSourceCopy(
+                'Journey Bio was not shared before this Journey ended.',
+              )
+            : const ZyraSourceCopy(
+                'Complete Journey Bio together to view it here.',
+              ),
       ZyraConceptJourneyOption.compatibility when locked =>
         archived
-            ? 'You can view the result you revealed together or used a profile Unlock to open.'
-            : 'Complete Compatibility Reveal together to view your result.',
-      ZyraConceptJourneyOption.guardians when locked =>
+            ? const ZyraSourceCopy(
+                'You can view the result you revealed together or used a profile Unlock to open.',
+              )
+            : const ZyraSourceCopy(
+                'Complete Compatibility Reveal together to view your result.',
+              ),
+      ZyraConceptJourneyOption.guardians when locked => const ZyraSourceCopy(
         'No Guardian details were saved in this archive.',
+      ),
       _ => detail,
     };
     if (!inline && !lockedPage) {
       return Builder(
         builder: (context) => Tooltip(
-          message: explanation,
-          excludeFromSemantics: explanation == title,
+          message: explanation.display(context),
+          excludeFromSemantics: explanation.original == title,
           child: ZyraMenuOption(
             key: ValueKey('draft_options_${option.name}_$id'),
-            label: title,
+            label: zyraAppCopy(context, title),
             destructive:
                 option == ZyraConceptJourneyOption.end ||
                 option == ZyraConceptJourneyOption.report,
@@ -314,13 +345,26 @@ class ZyraConceptJourneyOptions extends StatelessWidget {
                     : ZyraColors.foreground,
               ),
             ),
-            subtitle: Text(explanation, style: ZyraText.helper()),
+            subtitle: Text(
+              explanation.display(context),
+              style: zyraAppReadingStyle(
+                context,
+                ZyraText.helper(),
+                text: explanation.display(context),
+              ),
+            ),
             trailing: Icon(
               locked ? Icons.lock_outline : Icons.chevron_right,
               key: locked
                   ? ValueKey('draft_options_${option.name}_locked_$id')
                   : null,
-              semanticLabel: locked ? '$title locked' : null,
+              semanticLabel: locked
+                  ? zyraAppCopy(
+                      context,
+                      "{0} locked",
+                      arguments: {"0": zyraAppCopy(context, title)},
+                    )
+                  : null,
               size: 18,
               color: ZyraColors.ink(.4),
             ),
@@ -388,7 +432,7 @@ class ZyraGuardianCompatibilityRow extends StatelessWidget {
           option: ZyraConceptJourneyOption.compatibility,
           icon: _compatibilityIcon,
           title: _compatibilityLabel,
-          explanation: _compatibilityLabel,
+          explanation: const ZyraSourceCopy(_compatibilityLabel),
           locked: false,
           first: true,
           lockedPage: true,
@@ -407,7 +451,7 @@ Widget _journeyOptionRow({
   required ZyraConceptJourneyOption option,
   required IconData icon,
   required String title,
-  required String explanation,
+  required ZyraSourceCopy explanation,
   required bool locked,
   required bool first,
   required bool lockedPage,
@@ -416,8 +460,8 @@ Widget _journeyOptionRow({
   required VoidCallback onTap,
 }) => Builder(
   builder: (context) => Tooltip(
-    message: explanation,
-    excludeFromSemantics: explanation == title,
+    message: explanation.display(context),
+    excludeFromSemantics: explanation.original == title,
     child: InkWell(
       key: key,
       onTap: ZyraTapFeedback.onTap(context, onTap, canAct: canAct),
@@ -487,7 +531,7 @@ Widget _journeyOptionRow({
                 mainAxisSize: MainAxisSize.min,
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  Text(
+                  ZyraAppText(
                     title,
                     style: ZyraText.mainText(
                       color:
@@ -502,7 +546,14 @@ Widget _journeyOptionRow({
                   ),
                   if (!inline) ...[
                     const SizedBox(height: 3),
-                    Text(explanation, style: ZyraText.helper()),
+                    Text(
+                      explanation.display(context),
+                      style: zyraAppReadingStyle(
+                        context,
+                        ZyraText.helper(),
+                        text: explanation.display(context),
+                      ),
+                    ),
                   ],
                 ],
               ),
@@ -512,7 +563,13 @@ Widget _journeyOptionRow({
               Icon(
                 locked ? Icons.lock_outline : Icons.chevron_right,
                 key: locked ? lockKey : null,
-                semanticLabel: locked ? '$title locked' : null,
+                semanticLabel: locked
+                    ? zyraAppCopy(
+                        context,
+                        "{0} locked",
+                        arguments: {"0": zyraAppCopy(context, title)},
+                      )
+                    : null,
                 size: 18,
                 color: ZyraColors.ink(.4),
               ),
@@ -538,12 +595,15 @@ class ZyraConceptJourneyOptionsButton extends StatelessWidget {
   @override
   Widget build(BuildContext context) => Semantics(
     button: true,
-    label: 'Journey options',
+    label: zyraAppCopy(context, 'Journey options'),
     toggled: isExpandable ? expanded : null,
     child: Tooltip(
       message: isExpandable
-          ? '${expanded ? 'Collapse' : 'Expand'} Journey options'
-          : 'Journey options',
+          ? zyraAppCopy(
+              context,
+              expanded ? 'Collapse Journey options' : 'Expand Journey options',
+            )
+          : zyraAppCopy(context, 'Journey options'),
       child: ZyraFloatingSurface(
         radius: 999,
         circle: false,
@@ -594,7 +654,7 @@ class ZyraEndedJourneyMenu extends StatelessWidget {
   Widget build(BuildContext context) => ZyraMenuSheet(
     children: [
       ZyraMenuOption(
-        label: 'Request a new Journey',
+        label: zyraAppCopy(context, 'Request a new Journey'),
         onPressed: restartEnabled
             ? ZyraTapFeedback.onTap(
                 context,
@@ -604,7 +664,7 @@ class ZyraEndedJourneyMenu extends StatelessWidget {
       ),
       const Divider(height: 1, color: ZyraColors.divider),
       ZyraMenuOption(
-        label: 'Remove from my Journeys',
+        label: zyraAppCopy(context, 'Remove from my Journeys'),
         destructive: true,
         onPressed: ZyraTapFeedback.onTap(
           context,

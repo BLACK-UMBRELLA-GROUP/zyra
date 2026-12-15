@@ -1,3 +1,5 @@
+import 'zyra_app_copy.dart';
+import 'zyra_planned_copy_keys.dart';
 import '../theme/zyra_button_style.dart';
 import 'package:flutter/material.dart';
 
@@ -28,6 +30,7 @@ class ZyraGuardianFamilySheet extends StatefulWidget {
     required this.onCancelInvite,
     required this.onClose,
     this.onPurchaseNotice,
+    this.onSourceNotice,
     this.canRetainLegal,
     this.onLegalReturn,
   });
@@ -42,6 +45,7 @@ class ZyraGuardianFamilySheet extends StatefulWidget {
   final VoidCallback onCancelInvite;
   final VoidCallback onClose;
   final ValueChanged<String>? onPurchaseNotice;
+  final ValueChanged<ZyraSourceCopy>? onSourceNotice;
   final bool Function()? canRetainLegal;
   final VoidCallback? onLegalReturn;
 
@@ -130,14 +134,31 @@ class _ZyraGuardianFamilySheetState extends State<ZyraGuardianFamilySheet> {
     final revision = ++_renderRevision;
     final name = widget.guardianName;
     final title = switch (_step) {
-      _FamilyStep.introduction => '$name can view, but not chat',
-      _FamilyStep.price => 'Cover $name with ZYRA Family',
-      _FamilyStep.invited => 'Invite sent to $name',
+      _FamilyStep.introduction => ZyraSourceCopy(
+        '{0} can view, but not chat',
+        arguments: {'0': name},
+      ),
+      _FamilyStep.price => ZyraSourceCopy(
+        'Cover {0} with ZYRA Family',
+        arguments: {'0': name},
+      ),
+      _FamilyStep.invited => ZyraSourceCopy(
+        'Invite sent to {0}',
+        arguments: {'0': name},
+      ),
     };
     final subtitle = switch (_step) {
-      _FamilyStep.introduction => '$name is on Guardian Basic',
-      _FamilyStep.price => 'Guardian One for $name, in your monthly plan',
-      _FamilyStep.invited => 'Guardian One · ZYRA Family place',
+      _FamilyStep.introduction => ZyraSourceCopy(
+        '{0} is on Guardian Basic',
+        arguments: {'0': name},
+      ),
+      _FamilyStep.price => ZyraSourceCopy(
+        'Guardian One for {0}, in your monthly plan',
+        arguments: {'0': name},
+      ),
+      _FamilyStep.invited => const ZyraSourceCopy(
+        'Guardian One · ZYRA Family place',
+      ),
     };
     return Material(
       key: const ValueKey('guardian-family-sheet'),
@@ -180,17 +201,23 @@ class _ZyraGuardianFamilySheetState extends State<ZyraGuardianFamilySheet> {
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
                         Text(
-                          title,
-                          style: ZyraText.heading(
-                            size: 20,
-                          ).copyWith(height: 1.25),
+                          title.display(context),
+                          style: zyraAppReadingStyle(
+                            context,
+                            ZyraText.heading(size: 20).copyWith(height: 1.25),
+                            text: title.display(context),
+                          ),
                         ),
                         const SizedBox(height: 3),
                         Text(
-                          subtitle,
-                          style: ZyraText.subtext(
-                            size: 13,
-                            color: ZyraColors.secondaryStrong,
+                          subtitle.display(context),
+                          style: zyraAppReadingStyle(
+                            context,
+                            ZyraText.subtext(
+                              size: 13,
+                              color: ZyraColors.secondaryStrong,
+                            ),
+                            text: subtitle.display(context),
                           ),
                         ),
                       ],
@@ -212,6 +239,7 @@ class _ZyraGuardianFamilySheetState extends State<ZyraGuardianFamilySheet> {
                   offer: ZyraPurchaseOffer.zyraFamily,
                   familyMonthlyPence: _nextQuote.formulaMonthlyPence,
                   onNotice: _previewNotice,
+                  onSourceNotice: _previewSourceNotice,
                   canAct: () => _current(revision, widget.canAct),
                   canRetainLegal: widget.canRetainLegal,
                   onLegalReturn: widget.onLegalReturn,
@@ -239,9 +267,12 @@ class _ZyraGuardianFamilySheetState extends State<ZyraGuardianFamilySheet> {
                 ),
                 child: Text(
                   switch (_step) {
-                    _FamilyStep.introduction => 'Not now',
-                    _FamilyStep.price => 'Back',
-                    _FamilyStep.invited => 'Cancel invite',
+                    _FamilyStep.introduction => zyraAppCopy(context, 'Not now'),
+                    _FamilyStep.price => zyraAppCopy(context, 'Back'),
+                    _FamilyStep.invited => zyraAppCopy(
+                      context,
+                      'Cancel invite',
+                    ),
                   },
                   style: ZyraText.body(
                     size: 14,
@@ -272,70 +303,100 @@ class _ZyraGuardianFamilySheetState extends State<ZyraGuardianFamilySheet> {
 
   Widget _divider() => Divider(height: 1, color: ZyraColors.divider);
 
-  Widget _row(IconData icon, String title, String body) => Padding(
-    padding: const EdgeInsets.symmetric(vertical: 15),
-    child: Row(
-      crossAxisAlignment: CrossAxisAlignment.start,
-      children: [
-        Padding(
-          padding: const EdgeInsets.only(top: 1),
-          child: Icon(icon, size: 17, color: ZyraColors.goldTextFill),
+  Widget _row(IconData icon, ZyraSourceCopy title, ZyraSourceCopy body) =>
+      Padding(
+        padding: const EdgeInsets.symmetric(vertical: 15),
+        child: Row(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Padding(
+              padding: const EdgeInsets.only(top: 1),
+              child: Icon(icon, size: 17, color: ZyraColors.goldTextFill),
+            ),
+            const SizedBox(width: 11),
+            Expanded(
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [
+                  Text(
+                    title.display(context),
+                    style: zyraAppReadingStyle(
+                      context,
+                      ZyraText.body(size: 14).copyWith(height: 1.3),
+                      text: title.display(context),
+                    ),
+                  ),
+                  const SizedBox(height: 4),
+                  Text(
+                    body.display(context),
+                    style: zyraAppReadingStyle(
+                      context,
+                      ZyraText.helper().copyWith(height: 1.3),
+                      text: body.display(context),
+                    ),
+                  ),
+                ],
+              ),
+            ),
+          ],
         ),
-        const SizedBox(width: 11),
-        Expanded(
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              Text(title, style: ZyraText.body(size: 14).copyWith(height: 1.3)),
-              const SizedBox(height: 4),
-              Text(body, style: ZyraText.helper().copyWith(height: 1.3)),
-            ],
-          ),
-        ),
-      ],
-    ),
-  );
+      );
 
   Widget _introduction(String name) => _group([
     _row(
       Icons.visibility_outlined,
-      'What $name can do now',
-      'See the Journeys you let them view, follow each stage, and read your '
-          'Guardian Circle.',
+      ZyraSourceCopy('What {0} can do now', arguments: {'0': name}),
+      const ZyraSourceCopy(
+        'See the Journeys you let them view, follow each stage, and read your Guardian Circle.',
+      ),
     ),
     _divider(),
     _row(
       Icons.forum_outlined,
-      'Chat comes with Guardian One',
-      'With Guardian One, $name can also chat in your Journeys when you '
-          'turn Chat on.',
+      const ZyraSourceCopy('Chat comes with Guardian One'),
+      ZyraSourceCopy(
+        'With Guardian One, {0} can also chat in your Journeys when you turn Chat on.',
+        arguments: {'0': name},
+      ),
     ),
     _divider(),
     _row(
       Icons.add,
       switch (widget.familyState) {
-        ZyraGuardianFamilyState.noFamily => 'Pay for $name with ZYRA Family',
-        ZyraGuardianFamilyState.freePlace =>
-          'Give $name your free Guardian place',
-        ZyraGuardianFamilyState.full => 'Add a Guardian place for $name',
+        ZyraGuardianFamilyState.noFamily => ZyraSourceCopy(
+          'Pay for {0} with ZYRA Family',
+          arguments: {'0': name},
+        ),
+        ZyraGuardianFamilyState.freePlace => ZyraSourceCopy(
+          'Give {0} your free Guardian place',
+          arguments: {'0': name},
+        ),
+        ZyraGuardianFamilyState.full => ZyraSourceCopy(
+          'Add a Guardian place for {0}',
+          arguments: {'0': name},
+        ),
       },
       switch (widget.familyState) {
-        ZyraGuardianFamilyState.noFamily =>
-          'Put your membership and $name\'s Guardian One in one monthly plan. '
-              'You\'ll see the price first.',
-        ZyraGuardianFamilyState.freePlace =>
-          'Your ZYRA Family has a Guardian One place free. It costs you '
-              'nothing more.',
-        ZyraGuardianFamilyState.full =>
-          'Your ZYRA Family has no free Guardian place. You\'ll see the new '
-              'price first.',
+        ZyraGuardianFamilyState.noFamily => ZyraSourceCopy(
+          "Put your membership and {0}'s Guardian One in one monthly plan. You'll see the price first.",
+          arguments: {'0': name},
+        ),
+        ZyraGuardianFamilyState.freePlace => const ZyraSourceCopy(
+          'Your ZYRA Family has a Guardian One place free. It costs you nothing more.',
+        ),
+        ZyraGuardianFamilyState.full => const ZyraSourceCopy(
+          "Your ZYRA Family has no free Guardian place. You'll see the new price first.",
+        ),
       },
     ),
     _divider(),
     _row(
       Icons.person_outline,
-      'Or $name upgrades',
-      'Guardian One is also in Profile → Membership in $name\'s app.',
+      ZyraSourceCopy('Or {0} upgrades', arguments: {'0': name}),
+      ZyraSourceCopy(
+        "Guardian One is also in Profile → Membership in {0}'s app.",
+        arguments: {'0': name},
+      ),
     ),
   ]);
 
@@ -348,86 +409,105 @@ class _ZyraGuardianFamilySheetState extends State<ZyraGuardianFamilySheet> {
     return _group([
       _priceLine(
         noFamily
-            ? 'Now · Your membership'
-            : 'Now · ZYRA Family · ${current!.members} places',
+            ? const ZyraSourceCopy('Now · Your membership')
+            : ZyraSourceCopy(
+                'Now · ZYRA Family · {0} places',
+                arguments: {'0': current!.members},
+              ),
         noFamily
             ? ZyraMembershipCatalog.seekerOneMonthlyPence
             : current!.formulaMonthlyPence,
       ),
       _divider(),
       _priceLine(
-        'New · ZYRA Family · ${next.members} places',
+        ZyraSourceCopy(
+          'New · ZYRA Family · {0} places',
+          arguments: {'0': next.members},
+        ),
         next.formulaMonthlyPence,
         next: true,
       ),
       _divider(),
       Padding(
         padding: const EdgeInsets.symmetric(vertical: 10),
-        child: Text(
-          '${noFamily ? 'You keep Seeker One as your own Family place; your current membership is replaced. ' : ''}'
-          'Starts today; Apple adjusts this month\'s charge. $name still has '
-          'to accept.',
+        child: ZyraAppText(
+          noFamily
+              ? "You keep Seeker One as your own Family place; your current membership is replaced. Starts today; Apple adjusts this month's charge. {0} still has to accept."
+              : "Starts today; Apple adjusts this month's charge. {0} still has to accept.",
+          arguments: {'0': zyraAppArgument(context, name)},
           style: ZyraText.subtext(size: 12),
         ),
       ),
     ]);
   }
 
-  Widget _priceLine(String label, int pence, {bool next = false}) => Padding(
-    padding: const EdgeInsets.symmetric(vertical: 14),
-    child: LayoutBuilder(
-      builder: (context, box) {
-        final price = '${ZyraMembershipCatalog.pounds(pence)} a month';
-        final labelText = Text(
-          label,
-          style: ZyraText.body(
-            size: 14,
-            color: next ? ZyraColors.foreground : ZyraColors.mutedText,
-          ),
-        );
-        final priceText = Text(
-          price,
-          key: ValueKey(
-            next
-                ? 'guardian-family-new-price'
-                : 'guardian-family-current-price',
-          ),
-          style: ZyraText.body(
-            size: 14,
-            color: next ? ZyraColors.goldText : ZyraColors.mutedText,
-          ),
-        );
-        if (box.maxWidth < 320 ||
-            MediaQuery.textScalerOf(context).scale(14) > 18) {
-          return Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [labelText, const SizedBox(height: 6), priceText],
-          );
-        }
-        return Row(
-          crossAxisAlignment: CrossAxisAlignment.start,
-          children: [
-            Expanded(child: labelText),
-            const SizedBox(width: 8),
-            priceText,
-          ],
-        );
-      },
-    ),
-  );
+  Widget _priceLine(ZyraSourceCopy label, int pence, {bool next = false}) =>
+      Padding(
+        padding: const EdgeInsets.symmetric(vertical: 14),
+        child: LayoutBuilder(
+          builder: (context, box) {
+            final price = zyraAppCopy(
+              context,
+              '£{0} a month',
+              arguments: {
+                '0': zyraAppArgument(context, ZyraPoundsArgument(pence)),
+              },
+            );
+            final labelText = Text(
+              label.display(context),
+              style: ZyraText.body(
+                size: 14,
+                color: next ? ZyraColors.foreground : ZyraColors.mutedText,
+              ),
+            );
+            final priceText = Text(
+              price,
+              key: ValueKey(
+                next
+                    ? 'guardian-family-new-price'
+                    : 'guardian-family-current-price',
+              ),
+              style: ZyraText.body(
+                size: 14,
+                color: next ? ZyraColors.goldText : ZyraColors.mutedText,
+              ),
+            );
+            if (box.maxWidth < 320 ||
+                MediaQuery.textScalerOf(context).scale(14) > 18) {
+              return Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [labelText, const SizedBox(height: 6), priceText],
+              );
+            }
+            return Row(
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                Expanded(child: labelText),
+                const SizedBox(width: 8),
+                priceText,
+              ],
+            );
+          },
+        ),
+      );
 
   Widget _invited(String name) => _group([
     _row(
       Icons.mail_outline,
-      '$name accepts in their app',
-      '$name has 14 days to accept. If they don\'t, the place stays free for you.',
+      ZyraSourceCopy('{0} accepts in their app', arguments: {'0': name}),
+      ZyraSourceCopy(
+        "{0} has {1} days to accept. If they don't, the place stays free for you.",
+        arguments: {'0': name, '1': 14},
+      ),
     ),
     _divider(),
     _row(
       Icons.forum_outlined,
-      'Then you choose Chat',
-      'Once $name accepts, the Chat switch opens here. It stays off until '
-          'you turn it on.',
+      const ZyraSourceCopy('Then you choose Chat'),
+      ZyraSourceCopy(
+        'Once {0} accepts, the Chat switch opens here. It stays off until you turn it on.',
+        arguments: {'0': name},
+      ),
     ),
   ]);
 
@@ -446,7 +526,9 @@ class _ZyraGuardianFamilySheetState extends State<ZyraGuardianFamilySheet> {
             }
             return;
           case _FamilyStep.price:
-            _previewNotice(ZyraPurchaseFinePrint.appleNotice);
+            _previewSourceNotice(
+              const ZyraSourceCopy(ZyraPlannedCopy.k93193c4de133),
+            );
             return;
           case _FamilyStep.invited:
             _close();
@@ -462,16 +544,20 @@ class _ZyraGuardianFamilySheetState extends State<ZyraGuardianFamilySheet> {
           shape: const StadiumBorder(),
         ),
       ),
-      child: Text(
+      child: ZyraAppText(
         switch (_step) {
           _FamilyStep.introduction => switch (widget.familyState) {
             ZyraGuardianFamilyState.noFamily => 'See the price',
-            ZyraGuardianFamilyState.freePlace =>
-              'Give ${widget.guardianName} the place',
+            ZyraGuardianFamilyState.freePlace => 'Give {0} the place',
             ZyraGuardianFamilyState.full => 'Add a place',
           },
           _FamilyStep.price => 'Continue with Apple',
           _FamilyStep.invited => 'Done',
+        },
+        arguments: {
+          if (_step == _FamilyStep.introduction &&
+              widget.familyState == ZyraGuardianFamilyState.freePlace)
+            '0': zyraAppArgument(context, widget.guardianName),
         },
         style: ZyraText.button(size: 14, color: ZyraColors.espresso),
         textAlign: TextAlign.center,
@@ -483,6 +569,18 @@ class _ZyraGuardianFamilySheetState extends State<ZyraGuardianFamilySheet> {
       widget.familyState == ZyraGuardianFamilyState.noFamily
       ? ZyraMembershipCatalog.familyQuote(1, 1)
       : ZyraMembershipCatalog.familyQuote(widget.seekers, widget.guardians + 1);
+
+  void _previewSourceNotice(ZyraSourceCopy copy) {
+    if (widget.onSourceNotice case final callback?) {
+      callback(copy);
+    } else if (widget.onPurchaseNotice case final callback?) {
+      callback(copy.original);
+    } else {
+      ScaffoldMessenger.maybeOf(
+        context,
+      )?.showSnackBar(SnackBar(content: Text(copy.display(context))));
+    }
+  }
 
   void _previewNotice(String message) {
     if (widget.onPurchaseNotice case final callback?) {

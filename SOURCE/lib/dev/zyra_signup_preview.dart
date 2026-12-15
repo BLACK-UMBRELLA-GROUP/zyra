@@ -1,3 +1,10 @@
+import 'zyra_original_text_direction.dart';
+import 'zyra_input_reading_metrics.dart';
+import 'zyra_preview_context_menu.dart';
+import 'zyra_app_copy.dart';
+import 'zyra_language_controller.dart';
+import 'zyra_reference_copy.dart';
+import 'zyra_planned_copy_keys.dart';
 import '../theme/zyra_button_style.dart';
 import 'dart:async';
 import 'dart:math' as math;
@@ -210,9 +217,23 @@ class _ZyraSignupPreviewState extends State<ZyraSignupPreview> {
       _ => _step(),
     };
     final textScale = MediaQuery.textScalerOf(context).scale(14) / 14;
+    final readingSample = zyraAppCopy(context, 'Continue');
+    final expandedReading =
+        ZyraLanguageScope.maybeOf(context) != null &&
+        (zyraAppReadingStyle(
+                  context,
+                  ZyraText.body(size: 14),
+                  text: readingSample,
+                ).height ??
+                1) >=
+            2.5;
     final compactEnlarged =
-        MediaQuery.sizeOf(context).height < 700 &&
-        (textScale > 1.2 || c.step == ZyraSignupStep.accountReady) &&
+        (MediaQuery.sizeOf(context).height < 700 ||
+            expandedReading ||
+            (ZyraLanguageScope.maybeOf(context) != null && textScale > 1.2)) &&
+        (textScale > 1.2 ||
+            expandedReading ||
+            c.step == ZyraSignupStep.accountReady) &&
         c.step != ZyraSignupStep.splash &&
         c.step != ZyraSignupStep.welcome &&
         c.step != ZyraSignupStep.recovery;
@@ -266,8 +287,8 @@ class _ZyraSignupPreviewState extends State<ZyraSignupPreview> {
         style: ZyraText.wordmark(size: 54).copyWith(letterSpacing: 14),
       ),
       const SizedBox(height: 8),
-      Text(
-        'Connecting Through Trust',
+      ZyraAppText(
+        ZyraPlannedCopy.k422890cf92ab,
         style: ZyraText.subtext(size: ZyraText.taglineSize(context)),
       ),
       if (line) ...[
@@ -285,10 +306,11 @@ class _ZyraSignupPreviewState extends State<ZyraSignupPreview> {
 
   Widget _welcome() {
     final appleFirst = Theme.of(context).platform != TargetPlatform.android;
-    Widget signIn(bool apple) => _button(
+    Widget signIn(bool apple, double availableWidth) => _button(
       id: apple ? 'signup_apple' : 'signup_google',
       label: apple ? 'Continue with Apple' : 'Continue with Google',
       dark: true,
+      availableWidth: availableWidth,
       leading: apple
           ? const Icon(Icons.apple, color: ZyraColors.ivoryTop, size: 20)
           : Text('G', style: ZyraText.button(color: ZyraColors.ivoryTop)),
@@ -304,9 +326,9 @@ class _ZyraSignupPreviewState extends State<ZyraSignupPreview> {
               key: const ValueKey('signup_welcome'),
               children: [
                 Expanded(child: Center(child: _brand())),
-                signIn(appleFirst),
+                signIn(appleFirst, viewport.maxWidth),
                 const SizedBox(height: 12),
-                signIn(!appleFirst),
+                signIn(!appleFirst, viewport.maxWidth),
                 const SizedBox(height: 8),
                 TextButton(
                   key: const ValueKey('signup_open_recovery'),
@@ -315,7 +337,7 @@ class _ZyraSignupPreviewState extends State<ZyraSignupPreview> {
                     foregroundColor: ZyraColors.goldText,
                     textStyle: ZyraText.body(size: 14),
                   ),
-                  child: const Text('Can’t sign in?'),
+                  child: const ZyraAppText(ZyraPlannedCopy.k7b3d5b8aca14),
                 ),
                 const SizedBox(height: 14),
               ],
@@ -332,7 +354,7 @@ class _ZyraSignupPreviewState extends State<ZyraSignupPreview> {
       key: const ValueKey('signup_back'),
       padding: EdgeInsets.zero,
       alignment: Alignment.centerLeft,
-      tooltip: 'Back',
+      tooltip: zyraAppCopy(context, 'Back'),
       onPressed: _action(
         c.back,
         currentVisit: c.step == ZyraSignupStep.recovery,
@@ -362,8 +384,8 @@ class _ZyraSignupPreviewState extends State<ZyraSignupPreview> {
                     'with it on any phone — your ZYRA account comes with you.',
               ),
               const SizedBox(height: 22),
-              Text(
-                'LOST YOUR APPLE OR GOOGLE ACCOUNT?',
+              ZyraAppText(
+                ZyraPlannedCopy.kdeba0793fe99,
                 style: ZyraText.label(),
               ),
               const Divider(height: 12),
@@ -391,8 +413,9 @@ class _ZyraSignupPreviewState extends State<ZyraSignupPreview> {
         id: 'signup_recovery_contact',
         label: 'Contact support',
         currentVisit: true,
-        onPressed: () =>
-            _showPreviewNotice('Opens the support form — no sign-in needed'),
+        onPressed: () => _showSourceNotice(
+          const ZyraSourceCopy(ZyraPlannedCopy.ka6cdb5b1ec3f),
+        ),
       ),
     ],
   );
@@ -412,8 +435,9 @@ class _ZyraSignupPreviewState extends State<ZyraSignupPreview> {
             ),
           ),
           alignment: Alignment.center,
-          child: Text(
-            '$number',
+          child: ZyraAppText(
+            ZyraPlannedCopy.ka00644508de9,
+            arguments: {"0": zyraAppArgument(context, number)},
             style: ZyraText.body(size: 12, color: ZyraColors.goldText),
           ),
         ),
@@ -422,9 +446,12 @@ class _ZyraSignupPreviewState extends State<ZyraSignupPreview> {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              Text(title, style: ZyraText.mainText()),
+              ZyraAppText(title, style: ZyraText.mainText()),
               const SizedBox(height: 5),
-              Text(copy, style: ZyraText.helper().copyWith(height: 1.45)),
+              ZyraAppText(
+                copy,
+                style: ZyraText.helper().copyWith(height: 1.45),
+              ),
             ],
           ),
         ),
@@ -445,8 +472,9 @@ class _ZyraSignupPreviewState extends State<ZyraSignupPreview> {
                   child: Padding(
                     padding: const EdgeInsets.symmetric(vertical: 12),
                     child: Semantics(
-                      label: 'Sign up progress',
-                      value: '${(c.progress * 100).round()}%',
+                      label: zyraAppCopy(context, 'Sign up progress'),
+                      value:
+                          '${zyraAppArgument(context, (c.progress * 100).round())}%',
                       child: LinearProgressIndicator(
                         key: const ValueKey('signup_progress'),
                         value: c.progress,
@@ -480,20 +508,27 @@ class _ZyraSignupPreviewState extends State<ZyraSignupPreview> {
                     shape: const StadiumBorder(),
                     textStyle: ZyraText.body(size: 11),
                   ),
-                  child: const Text('Skip'),
+                  child: const ZyraAppText(ZyraPlannedCopy.k28d03596d24e),
                 ),
               ],
             ],
           ),
   );
 
-  Widget _title(String title, [String? detail]) => Column(
+  Widget _title(
+    String title, [
+    String? detail,
+    Map<String, Object?> detailArguments = const {},
+  ]) => Column(
     crossAxisAlignment: CrossAxisAlignment.start,
     children: [
-      Text(title, style: ZyraText.pageTitle()),
+      ZyraAppText(title, style: ZyraText.pageTitle()),
       if (detail != null) ...[
         const SizedBox(height: 7),
-        Text(detail, style: ZyraText.helper().copyWith(height: 1.45)),
+        _sourceText(
+          ZyraSourceCopy.capture(detail, arguments: detailArguments),
+          ZyraText.helper().copyWith(height: 1.45),
+        ),
       ],
     ],
   );
@@ -523,84 +558,142 @@ class _ZyraSignupPreviewState extends State<ZyraSignupPreview> {
         ),
       );
 
+  Widget _sourceText(
+    ZyraSourceCopy copy,
+    TextStyle style, {
+    TextAlign? textAlign,
+  }) {
+    final shown = copy.display(context);
+    return Text(
+      shown,
+      textAlign: textAlign,
+      style: zyraAppReadingStyle(context, style, text: shown),
+    );
+  }
+
   Widget _button({
     required String id,
     required String label,
     required VoidCallback? onPressed,
+    Map<String, Object?> labelArguments = const {},
     bool dark = false,
     bool outlined = false,
     bool currentVisit = false,
     Widget? leading,
+    double? availableWidth,
   }) {
-    final height = dark ? 54.0 : ZyraButtonStyle.mainHeight;
-    final textSize = dark ? 16.0 : ZyraButtonStyle.mainTextSize;
-    final filledGeometry = FilledButton.styleFrom(
-      backgroundColor: dark ? ZyraColors.espresso : ZyraColors.ivoryTop,
-      foregroundColor: dark ? ZyraColors.ivoryTop : ZyraColors.onAction,
-      disabledBackgroundColor: ZyraColors.ivoryTop.withValues(alpha: .42),
-      disabledForegroundColor: ZyraColors.secondaryStrong,
-      elevation: 0,
-      padding: const EdgeInsets.symmetric(horizontal: 12),
-      side: BorderSide.none,
-      shape: const StadiumBorder(),
-      minimumSize: Size(0, height),
-      textStyle: ZyraText.button(size: textSize),
-    );
-    final button = SizedBox(
-      width: double.infinity,
-      height: math.max(
-        height,
-        height * MediaQuery.textScalerOf(context).scale(textSize) / textSize,
-      ),
-      child: outlined
-          ? OutlinedButton(
-              key: ValueKey(id),
-              onPressed: onPressed == null
-                  ? null
-                  : _action(onPressed, currentVisit: currentVisit),
-              style: OutlinedButton.styleFrom(
-                backgroundColor: Colors.transparent,
-                foregroundColor: ZyraColors.onAction,
-                padding: const EdgeInsets.symmetric(horizontal: 12),
-                side: BorderSide(
-                  color: ZyraColors.warmOverlay.withValues(alpha: .25),
-                ),
-                shape: const StadiumBorder(),
-              ),
-              child: Text(
-                label,
-                textAlign: TextAlign.center,
-                style: ZyraText.button(size: 14),
-              ),
-            )
-          : FilledButton(
-              key: ValueKey(id),
-              onPressed: onPressed == null
-                  ? null
-                  : _action(onPressed, currentVisit: currentVisit),
-              style: dark
-                  ? filledGeometry
-                  : ZyraButtonStyle.main(filledGeometry),
-              child: Row(
-                mainAxisAlignment: MainAxisAlignment.center,
-                children: [
-                  if (leading != null) ...[leading, const SizedBox(width: 7)],
-                  Flexible(
-                    child: Text(
-                      label,
-                      textAlign: TextAlign.center,
-                      style: ZyraText.button(size: textSize),
-                    ),
-                  ),
-                ],
-              ),
+    Widget sizedButton(BuildContext context, double width) {
+      final shown = ZyraSourceCopy.capture(
+        label,
+        arguments: labelArguments,
+      ).display(context);
+      final height = dark ? 54.0 : ZyraButtonStyle.mainHeight;
+      final textSize = outlined
+          ? 14.0
+          : dark
+          ? 16.0
+          : ZyraButtonStyle.mainTextSize;
+      final readingStyle = zyraAppReadingStyle(
+        context,
+        ZyraText.button(size: textSize),
+        text: shown,
+      );
+      final painter =
+          TextPainter(
+            text: TextSpan(
+              text: shown,
+              style: DefaultTextStyle.of(context).style.merge(readingStyle),
             ),
-    );
-    // Default native actions own their enabled/disabled shadow. The dark
-    // provider action retains its separate surface; outlined actions stay clear.
-    return outlined || !dark
-        ? button
-        : ZyraFloatingSurface(radius: 999, child: button);
+            textDirection: Directionality.of(context),
+            textScaler: MediaQuery.textScalerOf(context),
+          )..layout(
+            maxWidth: math.max(
+              1,
+              width - 24 - (leading == null ? 0 : 27),
+            ),
+          );
+      final contentHeight = painter.height;
+      painter.dispose();
+      final filledGeometry = FilledButton.styleFrom(
+        backgroundColor: dark ? ZyraColors.espresso : ZyraColors.ivoryTop,
+        foregroundColor: dark ? ZyraColors.ivoryTop : ZyraColors.onAction,
+        disabledBackgroundColor: ZyraColors.ivoryTop.withValues(alpha: .42),
+        disabledForegroundColor: ZyraColors.secondaryStrong,
+        elevation: 0,
+        padding: const EdgeInsets.symmetric(horizontal: 12),
+        side: BorderSide.none,
+        shape: const StadiumBorder(),
+        minimumSize: Size(0, height),
+        textStyle: ZyraText.button(size: textSize),
+      );
+      final button = SizedBox(
+        width: double.infinity,
+        height: math.max(
+          math.max(
+            height,
+            height *
+                MediaQuery.textScalerOf(context).scale(textSize) /
+                textSize,
+          ),
+          contentHeight + 24,
+        ),
+        child: outlined
+            ? OutlinedButton(
+                key: ValueKey(id),
+                onPressed: onPressed == null
+                    ? null
+                    : _action(onPressed, currentVisit: currentVisit),
+                style: OutlinedButton.styleFrom(
+                  backgroundColor: Colors.transparent,
+                  foregroundColor: ZyraColors.onAction,
+                  padding: const EdgeInsets.symmetric(horizontal: 12),
+                  side: BorderSide(
+                    color: ZyraColors.warmOverlay.withValues(alpha: .25),
+                  ),
+                  shape: const StadiumBorder(),
+                ),
+                child: Text(
+                  shown,
+                  textAlign: TextAlign.center,
+                  style: readingStyle,
+                ),
+              )
+            : FilledButton(
+                key: ValueKey(id),
+                onPressed: onPressed == null
+                    ? null
+                    : _action(onPressed, currentVisit: currentVisit),
+                style: dark
+                    ? filledGeometry
+                    : ZyraButtonStyle.main(filledGeometry),
+                child: Row(
+                  mainAxisAlignment: MainAxisAlignment.center,
+                  children: [
+                    if (leading != null) ...[leading, const SizedBox(width: 7)],
+                    Flexible(
+                      child: Text(
+                        shown,
+                        textAlign: TextAlign.center,
+                        style: readingStyle,
+                      ),
+                    ),
+                  ],
+                ),
+              ),
+      );
+      return outlined || !dark
+          ? button
+          : ZyraFloatingSurface(radius: 999, child: button);
+    }
+
+    // Welcome already has the width above its IntrinsicHeight. Reuse it so
+    // that measuring the column never queries a LayoutBuilder intrinsically.
+    return availableWidth == null
+        ? LayoutBuilder(
+            builder: (context, constraints) =>
+                sizedButton(context, constraints.maxWidth),
+          )
+        : Builder(builder: (context) => sizedButton(context, availableWidth));
   }
 
   Widget _quietAction({
@@ -617,7 +710,7 @@ class _ZyraSignupPreviewState extends State<ZyraSignupPreview> {
       padding: const EdgeInsets.symmetric(vertical: 6),
       textStyle: ZyraText.helper(),
     ),
-    child: Text(label),
+    child: ZyraAppText(label),
   );
 
   Widget _later() => Padding(
@@ -631,7 +724,7 @@ class _ZyraSignupPreviewState extends State<ZyraSignupPreview> {
         minimumSize: const Size.fromHeight(32),
         padding: const EdgeInsets.symmetric(vertical: 6),
       ),
-      child: const Text('Finish later and go to ZYRA'),
+      child: const ZyraAppText(ZyraPlannedCopy.k69e0818a95ac),
     ),
   );
 
@@ -645,8 +738,12 @@ class _ZyraSignupPreviewState extends State<ZyraSignupPreview> {
       dotKey: (index) =>
           ValueKey('signup_${membership ? 'plan' : 'role'}_dot_$index'),
       itemLabel: (index) => membership
-          ? (index == 0 ? 'Seeker Basic' : 'Seeker One')
-          : (index == 0 ? 'Seeker' : 'Guardian'),
+          ? (index == 0
+                ? zyraAppCopy(context, 'Seeker Basic')
+                : zyraAppCopy(context, 'Seeker One'))
+          : (index == 0
+                ? zyraAppCopy(context, 'Seeker')
+                : zyraAppCopy(context, 'Guardian')),
       canAct: widget.canAct,
       canSelect: () => !swipe.isMoving,
       onSelected: swipe.animateTo,
@@ -682,14 +779,14 @@ class _ZyraSignupPreviewState extends State<ZyraSignupPreview> {
                 : 'SUPPORTING A FAMILY MEMBER',
             lines: index == 0
                 ? const [
-                    'Build your profile and photos',
-                    'Send and receive Journey requests',
-                    'Bring your Guardians into each Journey',
+                    ZyraSourceCopy('Build your profile and photos'),
+                    ZyraSourceCopy('Send and receive Journey requests'),
+                    ZyraSourceCopy('Bring your Guardians into each Journey'),
                   ]
                 : const [
-                    'Link to your Seeker with their ZYRA Code',
-                    'See their Journeys as they allow',
-                    'Lead Family Review as Main Guardian',
+                    ZyraSourceCopy('Link to your Seeker with their ZYRA Code'),
+                    ZyraSourceCopy('See their Journeys as they allow'),
+                    ZyraSourceCopy('Lead Family Review as Main Guardian'),
                   ],
           ),
         ),
@@ -703,8 +800,8 @@ class _ZyraSignupPreviewState extends State<ZyraSignupPreview> {
     required String monogram,
     required String title,
     required String eyebrow,
-    required List<String> lines,
-    String? price,
+    required List<ZyraSourceCopy> lines,
+    ZyraSourceCopy? price,
   }) => LayoutBuilder(
     builder: (context, box) => _card(
       Column(
@@ -721,7 +818,7 @@ class _ZyraSignupPreviewState extends State<ZyraSignupPreview> {
                     size: 76,
                     fontSize: monogram.length > 1 ? 14 : 32,
                     child: monogram.length > 1
-                        ? Text(
+                        ? ZyraAppText(
                             monogram,
                             style: ZyraText.body(
                               size: 14,
@@ -735,9 +832,9 @@ class _ZyraSignupPreviewState extends State<ZyraSignupPreview> {
                     child: Column(
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
-                        Text(title, style: ZyraText.smallTitle()),
+                        ZyraAppText(title, style: ZyraText.smallTitle()),
                         const SizedBox(height: 3),
-                        Text(eyebrow, style: ZyraText.label()),
+                        ZyraAppText(eyebrow, style: ZyraText.label()),
                       ],
                     ),
                   ),
@@ -745,7 +842,7 @@ class _ZyraSignupPreviewState extends State<ZyraSignupPreview> {
               ),
               if (price != null) ...[
                 const SizedBox(height: 20),
-                Text(price, style: ZyraText.helper(color: ZyraColors.goldText)),
+                _sourceText(price, ZyraText.helper(color: ZyraColors.goldText)),
               ],
             ],
           ),
@@ -764,7 +861,7 @@ class _ZyraSignupPreviewState extends State<ZyraSignupPreview> {
                       Icon(Icons.check, color: ZyraColors.goldText, size: 15),
                       const SizedBox(width: 12),
                       Expanded(
-                        child: Text(line, style: ZyraText.body(size: 14)),
+                        child: _sourceText(line, ZyraText.body(size: 14)),
                       ),
                     ],
                   ),
@@ -793,11 +890,23 @@ class _ZyraSignupPreviewState extends State<ZyraSignupPreview> {
     );
   }
 
-  void _showPreviewNotice(String message) {
+  void _showSourceNotice(ZyraSourceCopy copy) {
     if (!widget.canAct()) return;
     ScaffoldMessenger.maybeOf(
       context,
-    )?.showSnackBar(SnackBar(content: Text(message)));
+    )?.showSnackBar(SnackBar(content: _sourceText(copy, const TextStyle())));
+  }
+
+  void _showPreviewNotice(String message) {
+    if (!widget.canAct()) return;
+    ScaffoldMessenger.maybeOf(context)?.showSnackBar(
+      SnackBar(
+        content: Text(
+          message,
+          style: zyraAppReadingStyle(context, const TextStyle(), text: message),
+        ),
+      ),
+    );
   }
 
   Widget _membership() => Column(
@@ -825,18 +934,42 @@ class _ZyraSignupPreviewState extends State<ZyraSignupPreview> {
             title: index == 0 ? 'Seeker Basic' : 'Seeker One',
             eyebrow: index == 0 ? 'START SIMPLE' : 'EVERYTHING ZYRA OFFERS',
             price: index == 0
-                ? '${ZyraMembershipCatalog.pounds(ZyraMembershipCatalog.basicJoiningPence)} once'
-                : '14 days free, then ${ZyraMembershipCatalog.pounds(ZyraMembershipCatalog.seekerOneMonthlyPence)} a month',
+                ? const ZyraSourceCopy(
+                    '£{0} once',
+                    arguments: {
+                      '0': ZyraPoundsArgument(
+                        ZyraMembershipCatalog.basicJoiningPence,
+                      ),
+                    },
+                  )
+                : const ZyraSourceCopy(
+                    '{0} days free, then £{1} a month',
+                    arguments: {
+                      '0': 14,
+                      '1': ZyraPoundsArgument(
+                        ZyraMembershipCatalog.seekerOneMonthlyPence,
+                      ),
+                    },
+                  ),
             lines: index == 0
                 ? const [
-                    '1 Journey place',
-                    '25 profiles every 4 hours',
-                    '10 Guardians, 1 on the free place',
+                    ZyraSourceCopy('{0} Journey place', arguments: {'0': 1}),
+                    ZyraSourceCopy(
+                      '{0} profiles every {1} hours',
+                      arguments: {'0': 25, '1': 4},
+                    ),
+                    ZyraSourceCopy(
+                      '{0} Guardians, {1} on the free place',
+                      arguments: {'0': 10, '1': 1},
+                    ),
                   ]
                 : const [
-                    '3 Journey places',
-                    'Unlimited profiles and all filters',
-                    '10 Guardians on any plan',
+                    ZyraSourceCopy('{0} Journey places', arguments: {'0': 3}),
+                    ZyraSourceCopy('Unlimited profiles and all filters'),
+                    ZyraSourceCopy(
+                      '{0} Guardians on any plan',
+                      arguments: {'0': 10},
+                    ),
                   ],
           ),
         ),
@@ -847,6 +980,7 @@ class _ZyraSignupPreviewState extends State<ZyraSignupPreview> {
             ? ZyraPurchaseOffer.seekerBasic
             : ZyraPurchaseOffer.seekerOne,
         onNotice: _showPreviewNotice,
+        onSourceNotice: _showSourceNotice,
         canAct: widget.canAct,
         canRetainLegal: () =>
             mounted &&
@@ -858,12 +992,26 @@ class _ZyraSignupPreviewState extends State<ZyraSignupPreview> {
       _button(
         id: 'signup_membership_checkout',
         label: c.membershipBasic
-            ? 'Pay ${ZyraMembershipCatalog.pounds(ZyraMembershipCatalog.basicJoiningPence)} for Seeker Basic'
-            : 'Start 14 days free, then ${ZyraMembershipCatalog.pounds(ZyraMembershipCatalog.seekerOneMonthlyPence)} a month',
+            ? 'Pay £{0} for Seeker Basic'
+            : 'Start {0} days free, then £{1} a month',
+        labelArguments: c.membershipBasic
+            ? const {
+                '0': ZyraPoundsArgument(
+                  ZyraMembershipCatalog.basicJoiningPence,
+                ),
+              }
+            : const {
+                '0': 14,
+                '1': ZyraPoundsArgument(
+                  ZyraMembershipCatalog.seekerOneMonthlyPence,
+                ),
+              },
         onPressed: c.verified
             ? c.membershipBasic
                   ? _holdMembership
-                  : () => _showPreviewNotice(ZyraPurchaseFinePrint.appleNotice)
+                  : () => _showSourceNotice(
+                      const ZyraSourceCopy(ZyraPlannedCopy.k93193c4de133),
+                    )
             : null,
       ),
     ],
@@ -896,7 +1044,7 @@ class _ZyraSignupPreviewState extends State<ZyraSignupPreview> {
       button: true,
       selected: selected,
       inMutuallyExclusiveGroup: true,
-      label: label,
+      label: zyraAppCopy(context, label),
       child: ZyraFloatingSurface(
         child: Material(
           color: ZyraColors.cardSurface,
@@ -931,11 +1079,11 @@ class _ZyraSignupPreviewState extends State<ZyraSignupPreview> {
                         : null,
                   ),
                   const SizedBox(height: 16),
-                  Text(label, style: ZyraText.bigLine()),
+                  ZyraAppText(label, style: ZyraText.bigLine()),
                   if (selected) ...[
                     const SizedBox(height: 8),
-                    Text(
-                      '✓ CHOSEN',
+                    ZyraAppText(
+                      ZyraPlannedCopy.k3f286281590c,
                       style: ZyraText.label(color: ZyraColors.goldText),
                     ),
                   ],
@@ -1027,78 +1175,109 @@ class _ZyraSignupPreviewState extends State<ZyraSignupPreview> {
     int lines = 1,
     bool numeric = false,
     bool countFromZero = false,
-  }) => TextField(
-    key: ValueKey('signup_$id'),
-    controller: _text(id, value),
-    onChanged: _change(onChanged),
-    enabled: widget.canAct(),
-    keyboardType: keyboardType,
-    maxLines: lines,
-    textInputAction: lines == 1
-        ? TextInputAction.next
-        : TextInputAction.newline,
-    textCapitalization: numeric
-        ? TextCapitalization.none
-        : TextCapitalization.sentences,
-    inputFormatters: [
-      if (numeric) FilteringTextInputFormatter.digitsOnly,
-      if (limit != null) LengthLimitingTextInputFormatter(limit),
-    ],
-    style: ZyraText.subheading(),
-    cursorColor: ZyraColors.journeyGold,
-    decoration: InputDecoration(
-      hintText: hint,
-      hintStyle: ZyraText.subheading(color: ZyraColors.secondaryText),
-      suffixIconConstraints: const BoxConstraints(minHeight: 24),
-      suffixIcon:
-          limit != null &&
-              !numeric &&
-              lines == 1 &&
-              (countFromZero || limit - value.characters.length <= 5)
-          ? Padding(
-              padding: const EdgeInsets.only(right: 14),
-              child: Text(
-                '${value.characters.length}/$limit',
-                style: ZyraText.subtext(
-                  size: 12,
-                  color: value.characters.length == limit
-                      ? ZyraColors.goldText
-                      : ZyraColors.secondaryText,
+  }) {
+    final shownHint = numeric || id == 'seeker_code'
+        ? hint
+        : zyraAppCopy(context, hint);
+    return TextField(
+      contextMenuBuilder: zyraPreviewTextFieldContextMenu(context),
+      key: ValueKey('signup_$id'),
+      controller: _text(id, value),
+      onChanged: _change(onChanged),
+      enabled: widget.canAct(),
+      keyboardType: keyboardType,
+      maxLines: lines,
+      textInputAction: lines == 1
+          ? TextInputAction.next
+          : TextInputAction.newline,
+      textCapitalization: numeric
+          ? TextCapitalization.none
+          : TextCapitalization.sentences,
+      inputFormatters: [
+        if (numeric) FilteringTextInputFormatter.digitsOnly,
+        if (limit != null) LengthLimitingTextInputFormatter(limit),
+      ],
+      style: zyraAppReadingStyle(context, ZyraText.subheading(), text: value),
+      strutStyle: numeric || id == 'seeker_code'
+          ? null
+          : zyraInputStrut(context, value),
+      textDirection: ZyraLanguageScope.maybeOf(context) == null
+          ? null
+          : numeric || id == 'seeker_code'
+          ? TextDirection.ltr
+          : value.isEmpty
+          ? null
+          : zyraOriginalTextDirection(context, value),
+      textAlign: numeric || id == 'seeker_code'
+          ? TextAlign.start
+          : zyraOriginalTextAlign(context, TextAlign.start) ?? TextAlign.start,
+      cursorColor: ZyraColors.journeyGold,
+      decoration: InputDecoration(
+        hintText: shownHint,
+        hintStyle: zyraAppReadingStyle(
+          context,
+          ZyraText.subheading(color: ZyraColors.secondaryText),
+          text: shownHint,
+        ),
+        suffixIconConstraints: const BoxConstraints(minHeight: 24),
+        suffixIcon:
+            limit != null &&
+                !numeric &&
+                lines == 1 &&
+                (countFromZero || limit - value.characters.length <= 5)
+            ? Padding(
+                padding: const EdgeInsets.only(right: 14),
+                child: Text(
+                  '${zyraAppArgument(context, value.characters.length)}/${zyraAppArgument(context, limit)}',
+                  textDirection: ZyraLanguageScope.maybeOf(context) == null
+                      ? null
+                      : TextDirection.ltr,
+                  style: ZyraText.subtext(
+                    size: 12,
+                    color: value.characters.length == limit
+                        ? ZyraColors.goldText
+                        : ZyraColors.secondaryText,
+                  ),
                 ),
-              ),
-            )
-          : null,
-      filled: error != null,
-      fillColor: ZyraColors.dangerText.withValues(alpha: .045),
-      isDense: true,
-      contentPadding: const EdgeInsets.symmetric(horizontal: 15, vertical: 16),
-      border: OutlineInputBorder(
-        borderRadius: BorderRadius.circular(ZyraCardMetrics.innerRadius),
-        borderSide: BorderSide(
-          color: error != null
-              ? ZyraColors.dangerText
-              : ZyraColors.surfaceBorder,
-          width: error != null ? 1.5 : 1,
+              )
+            : null,
+        filled: error != null,
+        fillColor: ZyraColors.dangerText.withValues(alpha: .045),
+        isDense: true,
+        contentPadding: const EdgeInsets.symmetric(
+          horizontal: 15,
+          vertical: 16,
+        ),
+        border: OutlineInputBorder(
+          borderRadius: BorderRadius.circular(ZyraCardMetrics.innerRadius),
+          borderSide: BorderSide(
+            color: error != null
+                ? ZyraColors.dangerText
+                : ZyraColors.surfaceBorder,
+            width: error != null ? 1.5 : 1,
+          ),
+        ),
+        enabledBorder: OutlineInputBorder(
+          borderRadius: BorderRadius.circular(ZyraCardMetrics.innerRadius),
+          borderSide: BorderSide(
+            color: error != null
+                ? ZyraColors.dangerText
+                : ZyraColors.surfaceBorder,
+            width: error != null ? 1.5 : 1,
+          ),
+        ),
+        focusedBorder: OutlineInputBorder(
+          borderRadius: BorderRadius.circular(ZyraCardMetrics.innerRadius),
+          borderSide: BorderSide(
+            color: error != null
+                ? ZyraColors.dangerText
+                : ZyraColors.journeyGold,
+            width: error != null ? 1.5 : 1,
+          ),
         ),
       ),
-      enabledBorder: OutlineInputBorder(
-        borderRadius: BorderRadius.circular(ZyraCardMetrics.innerRadius),
-        borderSide: BorderSide(
-          color: error != null
-              ? ZyraColors.dangerText
-              : ZyraColors.surfaceBorder,
-          width: error != null ? 1.5 : 1,
-        ),
-      ),
-      focusedBorder: OutlineInputBorder(
-        borderRadius: BorderRadius.circular(ZyraCardMetrics.innerRadius),
-        borderSide: BorderSide(
-          color: error != null ? ZyraColors.dangerText : ZyraColors.journeyGold,
-          width: error != null ? 1.5 : 1,
-        ),
-      ),
-    ),
-  );
+    );
+  }
 
   Widget _name() => Column(
     crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -1106,7 +1285,8 @@ class _ZyraSignupPreviewState extends State<ZyraSignupPreview> {
     children: [
       _title(
         'Your name',
-        "Filled in from your ${c.provider} account. Check it’s right; you can change it.",
+        "Filled in from your {0} account. Check it’s right; you can change it.",
+        {'0': c.provider},
       ),
       const SizedBox(height: 20),
       _input(
@@ -1137,7 +1317,8 @@ class _ZyraSignupPreviewState extends State<ZyraSignupPreview> {
     children: [
       _title(
         'Date of birth',
-        'ZYRA is for adults aged 18 and over. Your identity check confirms it later.',
+        'ZYRA is for adults aged {0} and over. Your identity check confirms it later.',
+        {'0': 18},
       ),
       const SizedBox(height: 20),
       Row(
@@ -1193,14 +1374,15 @@ class _ZyraSignupPreviewState extends State<ZyraSignupPreview> {
       ),
       if (c.dateError != null) ...[
         const SizedBox(height: 10),
-        Text(
+        ZyraAppText(
           c.dateError!,
           style: ZyraText.subtext(size: 12, color: ZyraColors.dangerText),
         ),
       ] else if (c.age != null) ...[
         const SizedBox(height: 10),
-        Text(
-          '${c.age} years old',
+        ZyraAppText(
+          '{0} years old',
+          arguments: {'0': zyraAppArgument(context, c.age)},
           style: ZyraText.subtext(size: 13, color: ZyraColors.goldText),
         ),
       ],
@@ -1241,8 +1423,17 @@ class _ZyraSignupPreviewState extends State<ZyraSignupPreview> {
       ...sampleChoices,
       if (!location) ...(ethnicity ? zyraEthnicityNames : zyraNationalityNames),
     };
+    final kind = ethnicity
+        ? ZyraReferenceCopyKind.ethnicity
+        : ZyraReferenceCopyKind.nationality;
+    String display(String value) =>
+        location ? value : zyraReferenceCopy(context, kind, value);
     final results = choices
-        .where((item) => item.toLowerCase().contains(_search.toLowerCase()))
+        .where(
+          (item) =>
+              item.toLowerCase().contains(_search.toLowerCase()) ||
+              display(item).toLowerCase().contains(_search.toLowerCase()),
+        )
         .take(6)
         .toList();
     final selected = ethnicity
@@ -1296,8 +1487,12 @@ class _ZyraSignupPreviewState extends State<ZyraSignupPreview> {
                 ActionChip(
                   key: ValueKey('signup_remove_$value'),
                   label: Text(
-                    '$value ×',
-                    style: ZyraText.body(size: 12, color: ZyraColors.goldText),
+                    '${display(value)} ×',
+                    style: zyraAppReadingStyle(
+                      context,
+                      ZyraText.body(size: 12, color: ZyraColors.goldText),
+                      text: display(value),
+                    ),
                   ),
                   backgroundColor: ZyraColors.journeyGold.withValues(
                     alpha: .07,
@@ -1321,8 +1516,8 @@ class _ZyraSignupPreviewState extends State<ZyraSignupPreview> {
         if (results.isEmpty)
           Padding(
             padding: const EdgeInsets.symmetric(vertical: 18),
-            child: Text(
-              'No match. Try another spelling.',
+            child: ZyraAppText(
+              ZyraPlannedCopy.k7d270eb84396,
               style: ZyraText.body(size: 14),
             ),
           )
@@ -1340,7 +1535,14 @@ class _ZyraSignupPreviewState extends State<ZyraSignupPreview> {
                   child: Row(
                     children: [
                       Expanded(
-                        child: Text(value, style: ZyraText.body(size: 14)),
+                        child: Text(
+                          display(value),
+                          style: zyraAppReadingStyle(
+                            context,
+                            ZyraText.body(size: 14),
+                            text: display(value),
+                          ),
+                        ),
                       ),
                       if (selected.contains(value) ||
                           (location &&
@@ -1379,8 +1581,16 @@ class _ZyraSignupPreviewState extends State<ZyraSignupPreview> {
           return Semantics(
             button: true,
             label: filled
-                ? 'Remove photo ${index + 1}'
-                : 'Add photo ${index + 1}',
+                ? zyraAppCopy(
+                    context,
+                    'Remove photo {0}',
+                    arguments: {'0': zyraAppArgument(context, index + 1)},
+                  )
+                : zyraAppCopy(
+                    context,
+                    'Add photo {0}',
+                    arguments: {'0': zyraAppArgument(context, index + 1)},
+                  ),
             child: InkWell(
               key: ValueKey('signup_photo_$index'),
               borderRadius: BorderRadius.circular(16),
@@ -1453,7 +1663,7 @@ class _ZyraSignupPreviewState extends State<ZyraSignupPreview> {
               child: ChoiceChip(
                 key: ValueKey('signup_relationship_$label'),
                 label: Text(
-                  label,
+                  zyraAppCopy(context, label),
                   style: ZyraText.body(
                     size: 14,
                     color: c.relationship == label
@@ -1499,7 +1709,7 @@ class _ZyraSignupPreviewState extends State<ZyraSignupPreview> {
       ),
       if (c.seekerCode.isNotEmpty && c.pendingSeekerName == null) ...[
         const SizedBox(height: 8),
-        Text(
+        ZyraAppText(
           'Invalid code. Please try again.',
           style: ZyraText.subtext(size: 12, color: ZyraColors.dangerText),
         ),
@@ -1513,7 +1723,8 @@ class _ZyraSignupPreviewState extends State<ZyraSignupPreview> {
     children: [
       _title(
         'Verify your identity',
-        'Every member is checked so families can trust who they meet. It takes about 2 minutes.',
+        'Every member is checked so families can trust who they meet. It takes about {0} minutes.',
+        {'0': 2},
       ),
       Column(
         children: [
@@ -1540,13 +1751,16 @@ class _ZyraSignupPreviewState extends State<ZyraSignupPreview> {
                         color: ZyraColors.journeyGold.withValues(alpha: .6),
                       ),
                     ),
-                    child: Text(
-                      '${index + 1}',
+                    child: ZyraAppText(
+                      ZyraPlannedCopy.ka00644508de9,
+                      arguments: {"0": zyraAppArgument(context, index + 1)},
                       style: ZyraText.body(color: ZyraColors.goldText),
                     ),
                   ),
                   const SizedBox(width: 14),
-                  Expanded(child: Text(line, style: ZyraText.body(size: 14))),
+                  Expanded(
+                    child: ZyraAppText(line, style: ZyraText.body(size: 14)),
+                  ),
                 ],
               ),
             ),
@@ -1555,9 +1769,9 @@ class _ZyraSignupPreviewState extends State<ZyraSignupPreview> {
       Column(
         children: [
           if (c.verificationDeferred)
-            Text(
+            ZyraAppText(
               key: const ValueKey('signup_verify_deferred_message'),
-              'You can look around, but profiles stay hidden and membership can’t start until you’re verified. No one sees you either.',
+              ZyraPlannedCopy.k2ad05a0637c2,
               style: ZyraText.helper(),
               textAlign: TextAlign.center,
             ),
@@ -1585,14 +1799,15 @@ class _ZyraSignupPreviewState extends State<ZyraSignupPreview> {
             ),
           ),
           const SizedBox(height: 18),
-          Text(
-            c.firstName.isEmpty ? 'Welcome to ZYRA' : 'Welcome, ${c.firstName}',
+          ZyraAppText(
+            c.firstName.isEmpty ? 'Welcome to ZYRA' : 'Welcome, {0}',
+            arguments: c.firstName.isEmpty ? const {} : {'0': c.firstName},
             textAlign: TextAlign.center,
             style: ZyraText.pageTitle(),
           ),
           const SizedBox(height: 8),
-          Text(
-            'Your account is ready. Here’s what’s left.',
+          ZyraAppText(
+            ZyraPlannedCopy.k8b155a152a2f,
             textAlign: TextAlign.center,
             style: ZyraText.helper(),
           ),
@@ -1657,8 +1872,8 @@ class _ZyraSignupPreviewState extends State<ZyraSignupPreview> {
             color: ZyraColors.espresso,
           ),
           const SizedBox(height: 12),
-          Text(
-            'You need a finished profile to start a Journey.',
+          ZyraAppText(
+            ZyraPlannedCopy.kf898a65b4386,
             textAlign: TextAlign.center,
             style: ZyraText.helper(),
           ),
@@ -1682,11 +1897,12 @@ class _ZyraSignupPreviewState extends State<ZyraSignupPreview> {
     padding: const EdgeInsets.symmetric(vertical: 13),
     child: LayoutBuilder(
       builder: (context, box) {
-        final titleStyle = DefaultTextStyle.of(
-          context,
-        ).style.merge(ZyraText.mainText());
+        final shownTitle = zyraAppCopy(context, title);
+        final titleStyle = DefaultTextStyle.of(context).style.merge(
+          zyraAppReadingStyle(context, ZyraText.mainText(), text: shownTitle),
+        );
         final titleMeasure = TextPainter(
-          text: TextSpan(text: title, style: titleStyle),
+          text: TextSpan(text: shownTitle, style: titleStyle),
           textDirection: Directionality.of(context),
           textScaler: MediaQuery.textScalerOf(context),
         )..layout();
@@ -1721,13 +1937,13 @@ class _ZyraSignupPreviewState extends State<ZyraSignupPreview> {
             const SizedBox(width: 12),
             SizedBox(
               width: titleWidth,
-              child: Text(title, style: titleStyle),
+              child: Text(shownTitle, style: titleStyle),
             ),
             const SizedBox(width: 8),
             Expanded(
               child: Align(
                 alignment: Alignment.centerRight,
-                child: Text(
+                child: ZyraAppText(
                   detail,
                   textAlign: TextAlign.end,
                   style: ZyraText.helper(
@@ -1764,7 +1980,7 @@ class _ZyraSignupPreviewState extends State<ZyraSignupPreview> {
       ),
       const SizedBox(height: 5),
       Text(
-        '${c.aboutYou.characters.length}/300',
+        '${zyraAppArgument(context, c.aboutYou.characters.length)}/${zyraAppArgument(context, 300)}',
         textAlign: TextAlign.end,
         style: ZyraText.subtext(
           size: 12,
@@ -1792,7 +2008,8 @@ class _ZyraSignupPreviewState extends State<ZyraSignupPreview> {
         'Add a Guardian',
         c.verified
             ? 'A parent or family member who walks the Journey with you. Share your ZYRA Code with them; you still choose who links.'
-            : 'Guardians only link to verified members. Verify your identity first; it takes about 2 minutes.',
+            : 'Guardians only link to verified members. Verify your identity first; it takes about {0} minutes.',
+        c.verified ? const {} : const {'0': 2},
       ),
       const SizedBox(height: 20),
       Container(
@@ -1804,8 +2021,8 @@ class _ZyraSignupPreviewState extends State<ZyraSignupPreview> {
         child: c.verified
             ? Column(
                 children: [
-                  Text(
-                    'YOUR ZYRA CODE',
+                  ZyraAppText(
+                    ZyraPlannedCopy.k2adaebc21788,
                     style: ZyraText.chapterLabel(color: ZyraColors.goldText),
                   ),
                   const SizedBox(height: 10),
@@ -1823,8 +2040,8 @@ class _ZyraSignupPreviewState extends State<ZyraSignupPreview> {
                       side: BorderSide(color: ZyraColors.journeyGold),
                       shape: const StadiumBorder(),
                     ),
-                    child: Text(
-                      'Share my code',
+                    child: ZyraAppText(
+                      ZyraPlannedCopy.kb02094c88228,
                       style: ZyraText.button(
                         size: 13,
                         color: ZyraColors.goldText,
@@ -1849,8 +2066,8 @@ class _ZyraSignupPreviewState extends State<ZyraSignupPreview> {
                     ),
                   ),
                   const SizedBox(height: 14),
-                  Text(
-                    'VERIFIED MEMBERS ONLY',
+                  ZyraAppText(
+                    ZyraPlannedCopy.kd2d6121bc0a9,
                     style: ZyraText.chapterLabel(color: ZyraColors.goldText),
                   ),
                   const SizedBox(height: 12),
@@ -1860,8 +2077,8 @@ class _ZyraSignupPreviewState extends State<ZyraSignupPreview> {
                       widget.onVerifyIdentity ??
                           () => c.setStep(ZyraSignupStep.verify),
                     ),
-                    child: Text(
-                      'Verify now',
+                    child: ZyraAppText(
+                      ZyraPlannedCopy.kdb383efba6ae,
                       style: ZyraText.button(
                         size: 13,
                         color: ZyraColors.goldText,
@@ -1872,7 +2089,7 @@ class _ZyraSignupPreviewState extends State<ZyraSignupPreview> {
               ),
       ),
       const SizedBox(height: 18),
-      Text(
+      ZyraAppText(
         c.verified
             ? 'You can also do this later from the Guardian tab.'
             : 'Once you’re verified, add a Guardian from the Guardian tab.',
@@ -1895,10 +2112,10 @@ class _ZyraSignupPreviewState extends State<ZyraSignupPreview> {
         child: Icon(Icons.check, size: 43, color: ZyraColors.positiveGreen),
       ),
       const SizedBox(height: 30),
-      Text('You’re all set', style: ZyraText.pageTitle()),
+      ZyraAppText(ZyraPlannedCopy.kf195f8e22631, style: ZyraText.pageTitle()),
       const SizedBox(height: 12),
-      Text(
-        'Your profile is complete. You can now start Journeys.',
+      ZyraAppText(
+        ZyraPlannedCopy.k3f845942288e,
         textAlign: TextAlign.center,
         style: ZyraText.helper().copyWith(height: 1.45),
       ),

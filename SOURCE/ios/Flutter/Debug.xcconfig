@@ -1,1 +1,4 @@
 #include "Generated.xcconfig"
+
+// LOCK54 / Q272: required by the approved static ML Kit archives.
+OTHER_LDFLAGS = $(inherited) -ObjC -all_load

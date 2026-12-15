@@ -1,3 +1,4 @@
+import 'zyra_app_copy.dart';
 import '../widgets/zyra_developer_title.dart';
 import '../widgets/zyra_floating_surface.dart';
 // Pure presentation for the protected One Journey comparison. The source of
@@ -195,8 +196,8 @@ class _ZyraOneJourneyBrowsePresentationState
               children: [
                 widget.imageBuilder(context, photo),
                 if (photos.length > 1)
-                  Positioned(
-                    left: 16,
+                  PositionedDirectional(
+                    start: 16,
                     top: 0,
                     bottom: 0,
                     child: Center(
@@ -265,9 +266,12 @@ class _ZyraOneJourneyBrowsePresentationState
                 SafeArea(
                   bottom: false,
                   child: Align(
-                    alignment: Alignment.topLeft,
+                    alignment: AlignmentDirectional.topStart,
                     child: Padding(
-                      padding: const EdgeInsets.only(top: 8, left: 16),
+                      padding: const EdgeInsetsDirectional.only(
+                        top: 8,
+                        start: 16,
+                      ),
                       child: Row(
                         mainAxisSize: MainAxisSize.min,
                         children: [
@@ -295,13 +299,13 @@ class _ZyraOneJourneyBrowsePresentationState
                     bottom: false,
                     child: Align(
                       alignment: widget.menuOnLeft
-                          ? Alignment.topLeft
-                          : Alignment.topRight,
+                          ? AlignmentDirectional.topStart
+                          : AlignmentDirectional.topEnd,
                       child: Padding(
-                        padding: EdgeInsets.only(
+                        padding: EdgeInsetsDirectional.only(
                           top: 8,
-                          left: widget.menuOnLeft ? 16 : 0,
-                          right: widget.menuOnLeft ? 0 : 16,
+                          start: widget.menuOnLeft ? 16 : 0,
+                          end: widget.menuOnLeft ? 0 : 16,
                         ),
                         child:
                             widget.menuButton ??
@@ -386,7 +390,7 @@ class ZyraOneJourneyConnectionsPresentation extends StatefulWidget {
     this.bottomPadding = 100,
     this.pageTopPadding = 16,
     this.title = 'Connections',
-    this.titleAlignment = Alignment.centerLeft,
+    this.titleAlignment = AlignmentDirectional.centerStart,
     this.fillSinglePage = false,
     this.singlePageMaxHeight,
     this.expandedCard,
@@ -403,7 +407,7 @@ class ZyraOneJourneyConnectionsPresentation extends StatefulWidget {
   final double bottomPadding;
   final double pageTopPadding;
   final String title;
-  final Alignment titleAlignment;
+  final AlignmentGeometry titleAlignment;
   final bool fillSinglePage;
   final double? singlePageMaxHeight;
   final Widget? expandedCard;
@@ -566,9 +570,13 @@ class _ZyraOneJourneyConnectionsPresentationState
                       child: Text(
                         widget.title,
                         key: const ValueKey('concept_connections_title'),
-                        textAlign: widget.titleAlignment.x > 0
+                        textAlign:
+                            widget.titleAlignment
+                                    .resolve(Directionality.of(context))
+                                    .x >
+                                0
                             ? TextAlign.right
-                            : TextAlign.left,
+                            : TextAlign.start,
                         style: ZyraText.pageTitle(),
                       ),
                     ),
@@ -577,7 +585,7 @@ class _ZyraOneJourneyConnectionsPresentationState
                 if (widget.onBack != null)
                   IconButton(
                     key: const ValueKey('concept_activity_back'),
-                    tooltip: 'Back',
+                    tooltip: zyraAppCopy(context, 'Back'),
                     onPressed: ZyraTapFeedback.onTap(context, widget.onBack),
                     icon: Icon(
                       Icons.arrow_back,
@@ -675,6 +683,7 @@ class ZyraOneJourneyConnectionsSectionHeading extends StatelessWidget {
 class ZyraOneJourneyConnectionsAction {
   const ZyraOneJourneyConnectionsAction({
     required this.label,
+    this.labelCopy,
     required this.icon,
     required this.onTap,
     this.key,
@@ -683,6 +692,7 @@ class ZyraOneJourneyConnectionsAction {
   });
 
   final String label;
+  final ZyraSourceCopy? labelCopy;
   final IconData? icon;
   final VoidCallback? onTap;
   final Key? key;
@@ -707,6 +717,7 @@ class ZyraOneJourneyConnectionsActionButton extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
+    final shownLabel = action.labelCopy?.display(context) ?? action.label;
     final borderWidth = primary ? 1.0 : .6;
     final tint = action.onTap == null
         ? ZyraColors.ink(.34)
@@ -759,13 +770,21 @@ class ZyraOneJourneyConnectionsActionButton extends StatelessWidget {
                   Flexible(
                     child: invitationSent != null
                         ? ZyraInvitationLabel(
-                            label: action.label,
+                            label: shownLabel,
                             sent: invitationSent!,
-                            style: ZyraText.button(size: 13, color: textTint),
+                            style: zyraAppReadingStyle(
+                              context,
+                              ZyraText.button(size: 13, color: textTint),
+                              text: shownLabel,
+                            ),
                           )
                         : Text(
-                            action.label,
-                            style: ZyraText.button(size: 13, color: textTint),
+                            shownLabel,
+                            style: zyraAppReadingStyle(
+                              context,
+                              ZyraText.button(size: 13, color: textTint),
+                              text: shownLabel,
+                            ),
                           ),
                   ),
                 ],
@@ -782,8 +801,12 @@ class ZyraOneJourneyConnectionsActionButton extends StatelessWidget {
       label:
           semanticLabel ??
           (invitationSent == true
-              ? '${action.label}. Tap to cancel invitation'
-              : action.label),
+              ? zyraAppCopy(
+                  context,
+                  '{0}. Tap to cancel invitation',
+                  arguments: {'0': shownLabel},
+                )
+              : shownLabel),
       onTap: ZyraTapFeedback.onTap(context, action.onTap),
       excludeSemantics: true,
       child: ZyraPressFeedback(enabled: action.onTap != null, child: button),
@@ -1179,7 +1202,7 @@ class ZyraOneJourneyConnectionsActiveCard extends StatelessWidget {
           ? photo
           : Semantics(
               button: true,
-              label: 'View archived Journey details',
+              label: zyraAppCopy(context, "View archived Journey details"),
               child: GestureDetector(
                 key: ValueKey('draft_archive_details_${profile.id}'),
                 behavior: HitTestBehavior.opaque,
@@ -1262,7 +1285,11 @@ class _ReportFlag extends StatelessWidget {
   Widget build(BuildContext context) => Semantics(
     container: true,
     button: true,
-    label: 'Report $firstName',
+    label: zyraAppCopy(
+      context,
+      "Report {0}",
+      arguments: {"0": zyraAppArgument(context, firstName)},
+    ),
     onTap: ZyraTapFeedback.onTap(context, onTap),
     excludeSemantics: true,
     child: GestureDetector(
@@ -1275,7 +1302,7 @@ class _ReportFlag extends StatelessWidget {
         // The same 15px glyph stays at the header's original top-right edge;
         // only the invisible hit area grows downwards and towards the identity.
         child: Align(
-          alignment: Alignment.topRight,
+          alignment: AlignmentDirectional.topEnd,
           child: Icon(
             Icons.flag_outlined,
             size: 15,

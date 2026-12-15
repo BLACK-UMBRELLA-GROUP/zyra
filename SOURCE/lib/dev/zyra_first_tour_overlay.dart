@@ -1,3 +1,4 @@
+import 'zyra_app_copy.dart';
 import '../theme/zyra_button_style.dart';
 import 'dart:math' as math;
 
@@ -281,7 +282,7 @@ class _ZyraFirstTourOverlayState extends State<ZyraFirstTourOverlay>
 
   Widget _button(String label, VoidCallback onPressed) => Semantics(
     button: true,
-    label: label,
+    label: zyraAppCopy(context, label),
     onTap: onPressed,
     excludeSemantics: true,
     child: GestureDetector(
@@ -289,11 +290,11 @@ class _ZyraFirstTourOverlayState extends State<ZyraFirstTourOverlay>
       behavior: HitTestBehavior.opaque,
       onTap: onPressed,
       child: Container(
-        height: 36,
+        constraints: const BoxConstraints(minHeight: 36),
         padding: const EdgeInsets.symmetric(horizontal: 18),
         alignment: Alignment.center,
         decoration: ZyraButtonStyle.decoration(radius: 18),
-        child: Text(
+        child: ZyraAppText(
           label,
           style: ZyraText.button(
             size: 14,
@@ -334,8 +335,20 @@ class _ZyraFirstTourOverlayState extends State<ZyraFirstTourOverlay>
             sortKey: const OrdinalSortKey(0),
             child: Text(
               welcome
-                  ? 'Hi ${widget.firstName}, welcome'
-                  : 'That’s everything, ${widget.firstName}',
+                  ? zyraAppCopy(
+                      context,
+                      "Hi {0}, welcome",
+                      arguments: {
+                        "0": zyraAppArgument(context, widget.firstName),
+                      },
+                    )
+                  : zyraAppCopy(
+                      context,
+                      "That’s everything, {0}",
+                      arguments: {
+                        "0": zyraAppArgument(context, widget.firstName),
+                      },
+                    ),
               textAlign: TextAlign.center,
               style: ZyraText.body(
                 size: 24,
@@ -348,8 +361,14 @@ class _ZyraFirstTourOverlayState extends State<ZyraFirstTourOverlay>
             sortKey: const OrdinalSortKey(1),
             child: Text(
               welcome
-                  ? 'Let’s walk through the app together, one page at a time. It only takes a minute.'
-                  : 'You can see this again any time from Settings. Bismillah — let’s begin.',
+                  ? zyraAppCopy(
+                      context,
+                      "Let’s walk through the app together, one page at a time. It only takes a minute.",
+                    )
+                  : zyraAppCopy(
+                      context,
+                      "You can see this again any time from Settings. Bismillah — let’s begin.",
+                    ),
               textAlign: TextAlign.center,
               style: ZyraText.body(
                 size: 13,
@@ -401,7 +420,15 @@ class _ZyraFirstTourOverlayState extends State<ZyraFirstTourOverlay>
           children: [
             ExcludeSemantics(
               child: Text(
-                '${page.toUpperCase()} · PAGE ${step.tab + 1} OF 5',
+                zyraAppCopy(
+                  context,
+                  "{0} · PAGE {1} OF {2}",
+                  arguments: {
+                    "0": zyraAppCopy(context, page).toUpperCase(),
+                    "1": zyraAppArgument(context, step.tab + 1),
+                    "2": zyraAppArgument(context, 5),
+                  },
+                ),
                 style: ZyraText.label(),
               ),
             ),
@@ -409,7 +436,7 @@ class _ZyraFirstTourOverlayState extends State<ZyraFirstTourOverlay>
             Semantics(
               sortKey: const OrdinalSortKey(0),
               liveRegion: true,
-              child: Text(
+              child: ZyraAppText(
                 step.title,
                 style: ZyraText.body(
                   size: 20,
@@ -420,7 +447,7 @@ class _ZyraFirstTourOverlayState extends State<ZyraFirstTourOverlay>
             const SizedBox(height: 4),
             Semantics(
               sortKey: const OrdinalSortKey(1),
-              child: Text(
+              child: ZyraAppText(
                 step.body,
                 style: ZyraText.body(
                   size: 14,

@@ -30,6 +30,12 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
+  # LOCK 54 / Q271: approved Dart preparation; native integration is separate.
+  flutter_localizations:
+    sdk: flutter
+  google_mlkit_translation: 1.0.3
+  google_mlkit_language_id: 1.0.3
+  intl: 0.20.2
 
   # The following adds the Cupertino Icons font to your application.
   # Use with the CupertinoIcons class for iOS style icons.
@@ -217,6 +223,7 @@ flutter:
 
   # To add assets to your application, add an assets section, like this:
   assets:
+    - lib/dev/l10n/
     # Official Google Identity asset, downloaded from Google's current
     # Sign in with Google branding pack. Do not recolour or replace it with
     # Material's monochrome g_mobiledata glyph.

@@ -1,4 +1,5 @@
 import 'package:flutter/material.dart';
+import 'zyra_app_copy.dart';
 
 /// LOCK17: the shared unread count for an existing conversation icon button.
 class ZyraConversationUnreadBadge extends StatelessWidget {
@@ -8,12 +9,14 @@ class ZyraConversationUnreadBadge extends StatelessWidget {
     required this.unreadCount,
     this.backgroundColor,
     this.muted = false,
+    this.sourceCopy = false,
   });
 
   final Widget child;
   final int unreadCount;
   final Color? backgroundColor;
   final bool muted;
+  final bool sourceCopy;
 
   @override
   Widget build(BuildContext context) {
@@ -29,6 +32,7 @@ class ZyraConversationUnreadBadge extends StatelessWidget {
           child: IgnorePointer(
             child: ZyraConversationUnreadCount(
               count: unreadCount,
+              sourceCopy: sourceCopy,
               backgroundColor: backgroundColor,
               muted: muted,
             ),
@@ -46,17 +50,25 @@ class ZyraConversationUnreadCount extends StatelessWidget {
     required this.count,
     this.backgroundColor,
     this.muted = false,
+    this.sourceCopy = false,
   });
 
   final int count;
   final Color? backgroundColor;
   final bool muted;
+  final bool sourceCopy;
 
   @override
   Widget build(BuildContext context) {
     if (count <= 0) return const SizedBox.shrink();
     return Semantics(
-      label: zyraConversationUnreadLabel(count),
+      label: sourceCopy
+          ? zyraAppCopy(
+              context,
+              count == 1 ? '{0} unread message' : '{0} unread messages',
+              arguments: {'0': zyraAppArgument(context, count)},
+            )
+          : zyraConversationUnreadLabel(count),
       child: ExcludeSemantics(
         child: DecoratedBox(
           decoration: BoxDecoration(
@@ -83,7 +95,13 @@ class ZyraConversationUnreadCount extends StatelessWidget {
               child: Center(
                 widthFactor: 1,
                 child: Text(
-                  count >= 10 ? '9+' : '$count',
+                  sourceCopy
+                      ? (count >= 10
+                            ? '${zyraAppArgument(context, 9)}+'
+                            : zyraAppArgument(context, count))
+                      : count >= 10
+                      ? '9+'
+                      : '$count',
                   style: TextStyle(
                     color: muted
                         ? const Color(0xFF5C5048)

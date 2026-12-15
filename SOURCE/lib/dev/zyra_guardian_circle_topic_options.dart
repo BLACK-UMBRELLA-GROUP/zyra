@@ -1,3 +1,9 @@
+import 'zyra_original_text_direction.dart';
+import 'zyra_input_reading_metrics.dart';
+import 'zyra_preview_context_menu.dart';
+import 'zyra_app_copy.dart';
+import 'zyra_language_controller.dart';
+import 'zyra_planned_copy_keys.dart';
 import '../widgets/zyra_tap_feedback.dart';
 import 'dart:math' as math;
 
@@ -29,6 +35,7 @@ class ZyraCircleDiscussionTopic {
     required this.kind,
     this.endedOn,
     this.sharedSummaryLabel,
+    this.sharedSummaryCopy,
   });
 
   static const general = ZyraCircleDiscussionTopic(
@@ -47,15 +54,30 @@ class ZyraCircleDiscussionTopic {
 
   /// Caller-supplied first names and dates for a shared past summary only.
   final String? sharedSummaryLabel;
+  final ZyraSourceCopy? sharedSummaryCopy;
 
   bool get isGeneral => kind == ZyraCircleTopicKind.general;
   bool get isPast => kind == ZyraCircleTopicKind.past;
 }
 
-String _topicLabel(ZyraCircleDiscussionTopic topic) => topic.isGeneral
-    ? 'General conversation'
-    : topic.sharedSummaryLabel ??
-          '${topic.isPast ? 'Past Journey' : 'Journey'} · ${topic.firstName}';
+String zyraCircleTopicLabel(
+  BuildContext context,
+  ZyraCircleDiscussionTopic topic,
+) {
+  if (topic.isGeneral) return zyraAppCopy(context, 'General conversation');
+  if (topic.sharedSummaryLabel case final original?) {
+    return topic.sharedSummaryCopy?.display(context) ?? original;
+  }
+  return zyraAppCopy(
+    context,
+    topic.isPast ? 'Past Journey · {0}' : 'Journey · {0}',
+    arguments: {'0': zyraAppArgument(context, topic.firstName)},
+  );
+}
+
+String _topicDateDisplay(BuildContext context, DateTime date) =>
+    ZyraLanguageScope.previewOf(context)?.region?.date(date) ??
+    _topicDate(date);
 
 String _topicDate(DateTime date) {
   const months = [
@@ -110,7 +132,7 @@ class ZyraCircleDiscussLauncher extends StatelessWidget {
       ],
     ),
     child: IconButton(
-      tooltip: 'Discuss a Journey',
+      tooltip: zyraAppCopy(context, "Discuss a Journey"),
       onPressed: ZyraTapFeedback.onTap(context, onChoose),
       style: IconButton.styleFrom(
         minimumSize: const Size(48, 48),
@@ -150,8 +172,12 @@ class ZyraCircleTopicTag extends StatelessWidget {
       ),
     ),
     child: Text(
-      _topicLabel(topic),
-      style: ZyraText.detail(color: ZyraColors.goldText),
+      zyraCircleTopicLabel(context, topic),
+      style: zyraAppReadingStyle(
+        context,
+        ZyraText.detail(color: ZyraColors.goldText),
+        text: zyraCircleTopicLabel(context, topic),
+      ),
     ),
   );
 }
@@ -169,6 +195,15 @@ class ZyraCircleDiscussionBubble extends StatelessWidget {
   final ZyraCircleDiscussionTopic topic;
   final VoidCallback? onViewProfile;
   final VoidCallback? onViewJourney;
+
+  String _summary(BuildContext context) =>
+      topic.sharedSummaryCopy?.display(context) ??
+      topic.sharedSummaryLabel ??
+      zyraAppCopy(
+        context,
+        'Journey with {0}',
+        arguments: {'0': topic.firstName},
+      );
 
   @override
   Widget build(BuildContext context) => Container(
@@ -202,25 +237,37 @@ class ZyraCircleDiscussionBubble extends StatelessWidget {
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  Text(
+                  ZyraAppText(
                     topic.isGeneral
-                        ? 'Back to general conversation'
-                        : 'Discussing',
+                        ? "Back to general conversation"
+                        : "Discussing",
                     style: ZyraText.detail(color: ZyraColors.goldText),
                   ),
                   if (!topic.isGeneral) ...[
                     const SizedBox(height: 4),
                     Text(
-                      topic.sharedSummaryLabel ??
-                          'Journey with ${topic.firstName}',
-                      style: ZyraText.smallTitle(),
+                      _summary(context),
+                      style: zyraAppReadingStyle(
+                        context,
+                        ZyraText.smallTitle(),
+                        text: _summary(context),
+                      ),
                     ),
                     if (topic.sharedSummaryLabel == null) ...[
                       const SizedBox(height: 5),
                       Text(
                         topic.isPast && topic.endedOn != null
-                            ? 'Past Journey · Ended ${_topicDate(topic.endedOn!)}'
-                            : 'Current Journey',
+                            ? zyraAppCopy(
+                                context,
+                                'Past Journey · Ended {0}',
+                                arguments: {
+                                  '0': _topicDateDisplay(
+                                    context,
+                                    topic.endedOn!,
+                                  ),
+                                },
+                              )
+                            : zyraAppCopy(context, 'Current Journey'),
                         style: ZyraText.helper(),
                       ),
                     ],
@@ -241,8 +288,8 @@ class ZyraCircleDiscussionBubble extends StatelessWidget {
                   key: ValueKey('circle_discussion_journey_${topic.id}'),
                   onPressed: ZyraTapFeedback.onTap(context, onViewJourney),
                   style: _actionStyle(),
-                  child: Text(
-                    'View Journey',
+                  child: ZyraAppText(
+                    ZyraPlannedCopy.k00013e1aae2d,
                     style: ZyraText.button(
                       size: 13,
                       color: ZyraColors.goldText,
@@ -254,8 +301,8 @@ class ZyraCircleDiscussionBubble extends StatelessWidget {
                   key: ValueKey('circle_discussion_profile_${topic.id}'),
                   onPressed: ZyraTapFeedback.onTap(context, onViewProfile),
                   style: _actionStyle(),
-                  child: Text(
-                    'View profile',
+                  child: ZyraAppText(
+                    ZyraPlannedCopy.kd4788f256f73,
                     style: ZyraText.button(
                       size: 13,
                       color: ZyraColors.goldText,
@@ -292,11 +339,15 @@ class ZyraCircleTopicPicker extends StatefulWidget {
     required this.onSelected,
     required this.canSelect,
     this.embedded = false,
-    this.title = 'Discuss a Journey',
+    String? title,
+    ZyraSourceCopy? titleCopy,
     this.showGeneralConversation = true,
     this.bubbleDesign,
     this.onClose,
-  });
+  }) : title = title ?? 'Discuss a Journey',
+       titleCopy =
+           titleCopy ??
+           (title == null ? const ZyraSourceCopy('Discuss a Journey') : null);
 
   final List<ZyraCircleDiscussionTopic> currentTopics;
   final List<ZyraCircleDiscussionTopic> pastTopics;
@@ -305,6 +356,7 @@ class ZyraCircleTopicPicker extends StatefulWidget {
   final bool Function() canSelect;
   final bool embedded;
   final String title;
+  final ZyraSourceCopy? titleCopy;
 
   /// Legacy message-reference pickers use General to remove a Journey link.
   /// Floating discussion pickers only offer the supplied Journey topics.
@@ -376,7 +428,8 @@ class _ZyraCircleTopicPickerState extends State<ZyraCircleTopicPicker> {
     if (date == null) return false;
     final month = date.month.toString().padLeft(2, '0');
     final day = date.day.toString().padLeft(2, '0');
-    return _topicDate(date).toLowerCase().contains(query) ||
+    return _topicDateDisplay(context, date).toLowerCase().contains(query) ||
+        _topicDate(date).toLowerCase().contains(query) ||
         '${date.year}-$month-$day'.contains(query) ||
         '$day/$month/${date.year}'.contains(query);
   }
@@ -438,7 +491,17 @@ class _ZyraCircleTopicPickerState extends State<ZyraCircleTopicPicker> {
                           crossAxisAlignment: CrossAxisAlignment.stretch,
                           children: [
                             if (widget.bubbleDesign == null)
-                              Text(widget.title, style: ZyraText.smallTitle())
+                              Text(
+                                widget.titleCopy?.display(context) ??
+                                    widget.title,
+                                style: zyraAppReadingStyle(
+                                  context,
+                                  ZyraText.smallTitle(),
+                                  text:
+                                      widget.titleCopy?.display(context) ??
+                                      widget.title,
+                                ),
+                              )
                             else
                               _presentationHeader(),
                             const SizedBox(height: 14),
@@ -474,6 +537,8 @@ class _ZyraCircleTopicPickerState extends State<ZyraCircleTopicPicker> {
                             ],
                             if (_tab == 1) ...[
                               TextField(
+                                contextMenuBuilder:
+                                    zyraPreviewTextFieldContextMenu(context),
                                 key: const ValueKey('circle_topic_search'),
                                 controller: _search,
                                 enabled: enabled,
@@ -481,9 +546,32 @@ class _ZyraCircleTopicPickerState extends State<ZyraCircleTopicPicker> {
                                 onChanged: (_) {
                                   if (_allowed()) setState(() {});
                                 },
-                                style: ZyraText.subheading(),
+                                style: zyraAppReadingStyle(
+                                  context,
+                                  ZyraText.subheading(),
+                                  text: _search.text,
+                                ),
+                                strutStyle: zyraInputStrut(
+                                  context,
+                                  _search.text,
+                                ),
+                                textDirection: _search.text.isEmpty
+                                    ? null
+                                    : zyraOriginalTextDirection(
+                                        context,
+                                        _search.text,
+                                      ),
+                                textAlign:
+                                    zyraOriginalTextAlign(
+                                      context,
+                                      TextAlign.start,
+                                    ) ??
+                                    TextAlign.start,
                                 decoration: InputDecoration(
-                                  hintText: 'Search past Journeys',
+                                  hintText: zyraAppCopy(
+                                    context,
+                                    "Search past Journeys",
+                                  ),
                                   hintStyle: ZyraText.subheading(
                                     color: ZyraColors.secondaryText,
                                   ),
@@ -535,12 +623,12 @@ class _ZyraCircleTopicPickerState extends State<ZyraCircleTopicPicker> {
                         SliverFillRemaining(
                           hasScrollBody: false,
                           child: Center(
-                            child: Text(
+                            child: ZyraAppText(
                               query.isNotEmpty && _tab == 1
-                                  ? 'No matching Journeys'
+                                  ? "No matching Journeys"
                                   : _tab == 1
-                                  ? 'No past Journeys'
-                                  : 'No current Journeys',
+                                  ? "No past Journeys"
+                                  : "No current Journeys",
                               style: ZyraText.helper(),
                               textAlign: TextAlign.center,
                             ),
@@ -572,11 +660,20 @@ class _ZyraCircleTopicPickerState extends State<ZyraCircleTopicPicker> {
       Row(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          Expanded(child: Text(widget.title, style: ZyraText.smallTitle())),
+          Expanded(
+            child: Text(
+              widget.titleCopy?.display(context) ?? widget.title,
+              style: zyraAppReadingStyle(
+                context,
+                ZyraText.smallTitle(),
+                text: widget.titleCopy?.display(context) ?? widget.title,
+              ),
+            ),
+          ),
           const SizedBox(width: 6),
           IconButton(
             key: const ValueKey('circle_topic_picker_close'),
-            tooltip: 'Close',
+            tooltip: zyraAppCopy(context, 'Close'),
             onPressed: ZyraTapFeedback.onTap(context, widget.onClose),
             icon: Icon(
               Icons.close_rounded,
@@ -591,8 +688,8 @@ class _ZyraCircleTopicPickerState extends State<ZyraCircleTopicPicker> {
         ],
       ),
       const SizedBox(height: 8),
-      Text(
-        'Choose a Journey to bring into this conversation.',
+      ZyraAppText(
+        "Choose a Journey to bring into this conversation.",
         style: ZyraText.helper(),
       ),
     ],
@@ -611,8 +708,20 @@ class _ZyraCircleTopicPickerState extends State<ZyraCircleTopicPicker> {
       mainAxisSize: MainAxisSize.min,
       children: [
         Text(
-          topic.sharedSummaryLabel ?? topic.firstName,
-          style: ZyraText.mainText(),
+          topic.isGeneral
+              ? zyraAppCopy(context, 'General conversation')
+              : topic.sharedSummaryCopy?.display(context) ??
+                    topic.sharedSummaryLabel ??
+                    topic.firstName,
+          style: zyraAppReadingStyle(
+            context,
+            ZyraText.mainText(),
+            text: topic.isGeneral
+                ? zyraAppCopy(context, 'General conversation')
+                : topic.sharedSummaryCopy?.display(context) ??
+                      topic.sharedSummaryLabel ??
+                      topic.firstName,
+          ),
         ),
         if (topic.sharedSummaryLabel == null &&
             !legacy &&
@@ -620,7 +729,9 @@ class _ZyraCircleTopicPickerState extends State<ZyraCircleTopicPicker> {
             !keyboardReading) ...[
           const SizedBox(height: 4),
           Text(
-            topic.isPast ? 'Past Journey' : 'Current Journey',
+            topic.isPast
+                ? zyraAppCopy(context, "Past Journey")
+                : zyraAppCopy(context, 'Current Journey'),
             style: ZyraText.helper(),
           ),
         ],
@@ -628,7 +739,10 @@ class _ZyraCircleTopicPickerState extends State<ZyraCircleTopicPicker> {
             topic.isPast &&
             topic.endedOn != null) ...[
           const SizedBox(height: 3),
-          Text(_topicDate(topic.endedOn!), style: ZyraText.detail()),
+          Text(
+            _topicDateDisplay(context, topic.endedOn!),
+            style: ZyraText.detail(),
+          ),
         ],
       ],
     );

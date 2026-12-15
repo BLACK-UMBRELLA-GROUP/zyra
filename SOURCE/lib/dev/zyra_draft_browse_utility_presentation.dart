@@ -1,3 +1,5 @@
+import 'zyra_app_copy.dart';
+import 'zyra_planned_copy_keys.dart';
 import '../widgets/zyra_profile_name_block.dart';
 import '../widgets/zyra_developer_title.dart';
 import '../widgets/zyra_floating_surface.dart';
@@ -37,8 +39,8 @@ class ZyraDraftScanPresentation extends StatelessWidget {
               children: [
                 const _UtilityTitle('Scan', id: 'draft_scan_title'),
                 const SizedBox(height: 14),
-                Text(
-                  'Find a profile from a shared ZYRA Code.',
+                ZyraAppText(
+                  "Find a profile from a shared ZYRA Code.",
                   style: ZyraText.body(size: 16).copyWith(height: 1.4),
                 ),
               ],
@@ -47,7 +49,10 @@ class ZyraDraftScanPresentation extends StatelessWidget {
               padding: const EdgeInsets.symmetric(vertical: 24),
               child: Center(
                 child: Semantics(
-                  label: 'ZYRA Code scan illustration. Camera is not active.',
+                  label: zyraAppCopy(
+                    context,
+                    "ZYRA Code scan illustration. Camera is not active.",
+                  ),
                   excludeSemantics: true,
                   child: SizedBox.square(
                     key: const ValueKey('draft_scan_frame'),
@@ -68,8 +73,8 @@ class ZyraDraftScanPresentation extends StatelessWidget {
                               color: ZyraColors.journeyGold,
                             ),
                             const SizedBox(height: 12),
-                            Text(
-                              'ZYRA CODE',
+                            ZyraAppText(
+                              "ZYRA CODE",
                               style: ZyraText.chapterLabel(
                                 color: ZyraColors.goldText,
                               ),
@@ -91,8 +96,8 @@ class ZyraDraftScanPresentation extends StatelessWidget {
                   icon: Icons.qr_code_scanner_rounded,
                 ),
                 const SizedBox(height: 12),
-                Text(
-                  'Scanning isn’t available yet.',
+                ZyraAppText(
+                  "Scanning isn’t available yet.",
                   textAlign: TextAlign.center,
                   style: ZyraText.subtext(size: 14).copyWith(height: 1.4),
                 ),
@@ -218,8 +223,8 @@ class _ZyraDraftReportPresentationState
                           ),
                           const SizedBox(height: 16),
                           ZyraDeveloperTitle(
-                            child: Text(
-                              'Choose a profile to report',
+                            child: ZyraAppText(
+                              ZyraPlannedCopy.k4c1c152617ea,
                               textAlign: TextAlign.center,
                               style: ZyraText.smallTitle(),
                             ),
@@ -227,9 +232,8 @@ class _ZyraDraftReportPresentationState
                           const SizedBox(height: 10),
                           Padding(
                             padding: const EdgeInsets.symmetric(horizontal: 22),
-                            child: Text(
-                              'Open the person’s profile and choose Report. '
-                              'You can then pick the reason that fits best.',
+                            child: ZyraAppText(
+                              ZyraPlannedCopy.k1842fcc85455,
                               textAlign: TextAlign.center,
                               style: ZyraText.subtext(
                                 size: 13,
@@ -266,7 +270,11 @@ class _ZyraDraftReportPresentationState
                 const _UtilityTitle('Report profile', id: 'draft_report_title'),
                 const SizedBox(height: 16),
                 Semantics(
-                  label: 'Reporting profile: $name',
+                  label: zyraAppCopy(
+                    context,
+                    "Reporting profile: {0}",
+                    arguments: {"0": zyraAppArgument(context, name)},
+                  ),
                   child: Column(
                     key: const ValueKey('draft_report_target'),
                     children: [
@@ -312,8 +320,8 @@ class _ZyraDraftReportPresentationState
                           ).copyWith(fontWeight: FontWeight.w300),
                         ),
                       const SizedBox(height: 6),
-                      Text(
-                        'CHOOSE THE REASON',
+                      ZyraAppText(
+                        ZyraPlannedCopy.keb750b992822,
                         textAlign: TextAlign.center,
                         style: ZyraText.label(),
                       ),
@@ -390,7 +398,7 @@ class _ZyraDraftReportPresentationState
                                   ),
                                   const SizedBox(width: 12),
                                   Expanded(
-                                    child: Text(
+                                    child: ZyraAppText(
                                       reason.label,
                                       style: ZyraText.body(
                                         size: 14,
@@ -430,7 +438,7 @@ class _ZyraDraftReportPresentationState
                       canAct: () => _current(epoch),
                     ),
                     icon: const Icon(Icons.flag_outlined),
-                    label: const Text('Submit report'),
+                    label: const ZyraAppText(ZyraPlannedCopy.kb41fd589ad91),
                   ),
                 if (widget.onHide != null || widget.onBlock != null) ...[
                   const SizedBox(height: 8),
@@ -450,7 +458,9 @@ class _ZyraDraftReportPresentationState
                             canAct: () => _current(epoch),
                           ),
                           style: _quietActionStyle,
-                          child: const Text('Hide profile'),
+                          child: const ZyraAppText(
+                            ZyraPlannedCopy.k9e6772b99cca,
+                          ),
                         ),
                       if (widget.onBlock != null)
                         TextButton(
@@ -467,7 +477,9 @@ class _ZyraDraftReportPresentationState
                               ZyraColors.dangerTextStrong,
                             ),
                           ),
-                          child: const Text('Block profile'),
+                          child: const ZyraAppText(
+                            ZyraPlannedCopy.kfe810d74e7db,
+                          ),
                         ),
                     ],
                   ),
@@ -517,7 +529,7 @@ class _UtilityTitle extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) => ZyraDeveloperTitle(
-    child: Text(
+    child: ZyraAppText(
       title,
       key: ValueKey(id),
       textAlign: TextAlign.left,
@@ -575,7 +587,7 @@ class _UnavailableAction extends StatelessWidget {
           ),
           const SizedBox(width: 10),
           Flexible(
-            child: Text(
+            child: ZyraAppText(
               label,
               textAlign: TextAlign.center,
               style: report

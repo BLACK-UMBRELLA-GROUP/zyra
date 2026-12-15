@@ -1,3 +1,4 @@
+import 'zyra_app_copy.dart';
 import '../theme/zyra_button_style.dart';
 import '../theme/zyra_card_metrics.dart';
 import '../widgets/zyra_floating_surface.dart';
@@ -26,20 +27,24 @@ class ZyraOneJourneyLocationSheet extends StatelessWidget {
   final VoidCallback onHome, onCurrent, onContinue, onClose;
 
   Text _text(
-    String value, {
+    BuildContext context,
+    ZyraSourceCopy value, {
     double size = 13,
     Color? color,
     TextAlign? align,
     FontWeight weight = FontWeight.w300,
   }) => Text(
-    value,
+    value.display(context),
     textAlign: align,
-    style: ZyraText.body(size: size, color: color ?? ZyraColors.ink(.68))
-        .copyWith(
-          fontWeight: ZyraText.minimumReadingWeight(size, weight),
-          height: 1.4,
-          letterSpacing: 0,
-        ),
+    style: zyraAppReadingStyle(
+      context,
+      ZyraText.body(size: size, color: color ?? ZyraColors.ink(.68)).copyWith(
+        fontWeight: ZyraText.minimumReadingWeight(size, weight),
+        height: 1.4,
+        letterSpacing: 0,
+      ),
+      text: value.display(context),
+    ),
   );
   VoidCallback? _tap(BuildContext context, VoidCallback action) =>
       ZyraTapFeedback.onTap(context, () {
@@ -79,15 +84,24 @@ class ZyraOneJourneyLocationSheet extends StatelessWidget {
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
                     _text(
-                      area ? 'My current area' : 'Home town',
+                      context,
+                      area
+                          ? const ZyraSourceCopy("My current area")
+                          : const ZyraSourceCopy("Home town"),
                       size: 14,
                       color: ZyraColors.ink(.95),
                     ),
                     const SizedBox(height: 5),
                     _text(
+                      context,
                       area
-                          ? 'Uses your phone’s location, roughly — never your exact spot.'
-                          : '$town — from your profile. No permission needed.',
+                          ? const ZyraSourceCopy(
+                              "Uses your phone’s location, roughly — never your exact spot.",
+                            )
+                          : ZyraSourceCopy.capture(
+                              "{0} — from your profile. No permission needed.",
+                              arguments: {"0": town},
+                            ),
                       size: 12,
                     ),
                   ],
@@ -126,8 +140,8 @@ class ZyraOneJourneyLocationSheet extends StatelessWidget {
             explicitChildNodes: true,
             namesRoute: true,
             label: explain
-                ? 'Use your current area?'
-                : 'Where should distance start?',
+                ? zyraAppCopy(context, "Use your current area?")
+                : zyraAppCopy(context, "Where should distance start?"),
             child: ZyraFloatingSurface(
               radius: 22,
               circle: false,
@@ -177,7 +191,8 @@ class ZyraOneJourneyLocationSheet extends StatelessWidget {
                         ),
                         const SizedBox(height: 12),
                         _text(
-                          'Use your current area?',
+                          context,
+                          const ZyraSourceCopy("Use your current area?"),
                           size: 20,
                           color: ZyraColors.ink(.95),
                           align: TextAlign.center,
@@ -185,9 +200,10 @@ class ZyraOneJourneyLocationSheet extends StatelessWidget {
                         ),
                         const SizedBox(height: 12),
                         _text(
-                          'ZYRA uses your approximate area only to measure distance in Filters. '
-                          'It is never shown on your profile or to anyone else, and you can '
-                          'switch it off in Phone access.',
+                          context,
+                          const ZyraSourceCopy(
+                            "ZYRA uses your approximate area only to measure distance in Filters. It is never shown on your profile or to anyone else, and you can switch it off in Phone access.",
+                          ),
                           size: 13,
                           align: TextAlign.center,
                         ),
@@ -207,7 +223,8 @@ class ZyraOneJourneyLocationSheet extends StatelessWidget {
                               ),
                             ),
                             child: _text(
-                              'Continue',
+                              context,
+                              const ZyraSourceCopy("Continue"),
                               size: 14,
                               weight: FontWeight.w400,
                               color: ZyraColors.luxuryDarkPurple,
@@ -217,14 +234,18 @@ class ZyraOneJourneyLocationSheet extends StatelessWidget {
                         const SizedBox(height: 12),
                       ] else ...[
                         _text(
-                          'Where should distance start?',
+                          context,
+                          const ZyraSourceCopy("Where should distance start?"),
                           size: 20,
                           color: ZyraColors.ink(.95),
                           weight: FontWeight.w300,
                         ),
                         const SizedBox(height: 10),
                         _text(
-                          'Only used to sort and filter by distance. Nobody else ever sees it.',
+                          context,
+                          const ZyraSourceCopy(
+                            "Only used to sort and filter by distance. Nobody else ever sees it.",
+                          ),
                         ),
                         const SizedBox(height: 20),
                         _option(context, false),
@@ -242,7 +263,10 @@ class ZyraOneJourneyLocationSheet extends StatelessWidget {
                           tapTargetSize: MaterialTapTargetSize.shrinkWrap,
                         ),
                         child: _text(
-                          explain ? 'Not now' : 'Done',
+                          context,
+                          explain
+                              ? const ZyraSourceCopy("Not now")
+                              : const ZyraSourceCopy("Done"),
                           size: 13,
                           color: ZyraColors.ink(.95),
                         ),

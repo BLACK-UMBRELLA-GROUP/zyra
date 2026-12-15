@@ -1,5 +1,6 @@
 // Detached, caller-owned Circle discussion examples. These tests do not
 // establish a member link, history consent, messaging or payment authority.
+import 'dart:async';
 import 'dart:io';
 import 'dart:ui' as ui;
 
@@ -423,6 +424,7 @@ Future<void> _mountShell(
   tester.view.devicePixelRatio = 1;
   addTearDown(tester.view.resetPhysicalSize);
   addTearDown(tester.view.resetDevicePixelRatio);
+  final shellReady = Completer<void>();
   await tester.pumpWidget(
     _app(
       ViewRequestDraftScreen(
@@ -430,30 +432,45 @@ Future<void> _mountShell(
         ownerGeneration: ZyraAccountState.generation,
         ownerId: ZyraAccountState.userId,
         initialGuardianRole: guardian,
+        onPresentationReady: () {
+          if (!shellReady.isCompleted) shellReady.complete();
+        },
         onExit: () => fail('Circle Page options must not exit its owner.'),
       ),
       scale: scale,
     ),
   );
+  // Both roles first await the wrapper's language/catalog load and then the
+  // actual shell's bundled-photo preparation callback. pumpAndSettle alone
+  // cannot settle those real asynchronous asset futures on the test clock.
+  final prepared = await tester.runAsync<bool>(() async {
+    final deadline = DateTime.now().add(const Duration(seconds: 5));
+    while (!shellReady.isCompleted && DateTime.now().isBefore(deadline)) {
+      await Future<void>.delayed(const Duration(milliseconds: 5));
+      await tester.pump();
+    }
+    return shellReady.isCompleted;
+  });
+  expect(
+    prepared,
+    isTrue,
+    reason:
+        'The canonical ${guardian ? 'Guardian' : 'Seeker'} shell must finish preparing.',
+  );
+  // This Completer belongs to the widget-test zone. Await it only after
+  // runAsync returns; awaiting it inside the real-async zone stalls delivery.
+  await shellReady.future;
   await tester.pumpAndSettle();
   if (!guardian) {
-    await tester.runAsync(() async {
-      final deadline = DateTime.now().add(const Duration(seconds: 5));
-      while (DateTime.now().isBefore(deadline)) {
-        final target = find.byType(ZyraOneJourneyBrowseDesigns);
-        if (target.evaluate().isNotEmpty) {
-          final deck = tester.widget<ZyraOneJourneyBrowseDesigns>(target);
-          if (deck.profiles.isNotEmpty &&
-              deck.profiles.every((person) => person.photos.isNotEmpty)) {
-            return;
-          }
-        }
-        await Future<void>.delayed(const Duration(milliseconds: 5));
-        await tester.pump();
-      }
-      fail('The bundled offline Browse deck did not prepare.');
-    });
-    await tester.pumpAndSettle();
+    final target = find.byType(ZyraOneJourneyBrowseDesigns);
+    expect(target, findsOneWidget);
+    final deck = tester.widget<ZyraOneJourneyBrowseDesigns>(target);
+    expect(deck.profiles, isNotEmpty);
+    expect(
+      deck.profiles.every((person) => person.photos.isNotEmpty),
+      isTrue,
+      reason: 'The bundled offline Browse deck must be prepared.',
+    );
   }
   expect(tester.takeException(), isNull);
 }

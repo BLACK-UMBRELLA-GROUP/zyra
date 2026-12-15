@@ -10,6 +10,8 @@ import 'package:zyra/theme/zyra_text.dart';
 import 'package:zyra/widgets/zyra_guardian_add_card.dart';
 import 'package:zyra/widgets/zyra_state_widgets.dart';
 
+import 'support/zyra_rendered_text.dart';
+
 void main() {
   TestWidgetsFlutterBinding.ensureInitialized();
 
@@ -140,7 +142,8 @@ void main() {
     final prompt = tester.getRect(
       find.byKey(const ValueKey('guardianship-manager-empty')),
     );
-    final title = tester.widget<Text>(
+    final title = renderedText(
+      tester,
       find.byKey(const ValueKey('guardian-manager-title')),
     );
     final titleRect = tester.getRect(

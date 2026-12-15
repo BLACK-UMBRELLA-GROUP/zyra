@@ -1,3 +1,5 @@
+import 'zyra_app_copy.dart';
+import 'zyra_planned_copy_keys.dart';
 import 'package:flutter/material.dart';
 
 import '../theme/zyra_colors.dart';
@@ -42,7 +44,10 @@ class ZyraEmailSettingsPreview extends StatelessWidget {
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.stretch,
                   children: [
-                    Text('Notifications & emails', style: ZyraText.pageTitle()),
+                    ZyraAppText(
+                      ZyraPlannedCopy.k29749070fb6d,
+                      style: ZyraText.pageTitle(),
+                    ),
                     const SizedBox(height: 49),
                     _sectionLabel('ON YOUR PHONE'),
                     const SizedBox(height: 12),
@@ -97,8 +102,8 @@ class ZyraEmailSettingsPreview extends StatelessWidget {
                       ),
                     ),
                     const SizedBox(height: 4),
-                    Text(
-                      'Membership reminders and account and safety emails are always sent, because the law or your safety needs them.',
+                    ZyraAppText(
+                      ZyraPlannedCopy.k4cfd1e06154a,
                       style: ZyraText.detail().copyWith(height: 1.5),
                     ),
                   ],
@@ -124,8 +129,10 @@ class ZyraEmailSettingsPreview extends StatelessWidget {
   Widget _stretchRows(List<Widget> rows) =>
       Column(children: [for (final row in rows) Expanded(child: row)]);
 
-  Widget _sectionLabel(String label) =>
-      Text(label, style: ZyraText.label(color: ZyraColors.secondaryText));
+  Widget _sectionLabel(String label) => ZyraAppText(
+    label,
+    style: ZyraText.label(color: ZyraColors.secondaryText),
+  );
 
   Widget _switchRow(String label, ZyraEmailSetting setting, {String? detail}) =>
       ConstrainedBox(
@@ -139,7 +146,7 @@ class ZyraEmailSettingsPreview extends StatelessWidget {
                   mainAxisAlignment: MainAxisAlignment.center,
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    Text(
+                    ZyraAppText(
                       label,
                       style: ZyraText.body(
                         size: 14,
@@ -147,7 +154,7 @@ class ZyraEmailSettingsPreview extends StatelessWidget {
                       ),
                     ),
                     if (detail != null)
-                      Text(
+                      ZyraAppText(
                         detail,
                         style: ZyraText.body(
                           size: 12,
@@ -210,8 +217,8 @@ class ZyraEmailSettingsPreview extends StatelessWidget {
               mainAxisAlignment: MainAxisAlignment.center,
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                Text(label, style: ZyraText.body(size: 14)),
-                Text(
+                ZyraAppText(label, style: ZyraText.body(size: 14)),
+                ZyraAppText(
                   detail,
                   style: ZyraText.body(
                     size: 12,
@@ -222,8 +229,8 @@ class ZyraEmailSettingsPreview extends StatelessWidget {
             ),
           ),
           const SizedBox(width: 8),
-          Text(
-            'Always on',
+          ZyraAppText(
+            ZyraPlannedCopy.k044ba8a9ae43,
             style: ZyraText.body(size: 13, color: ZyraColors.secondaryText),
           ),
         ],

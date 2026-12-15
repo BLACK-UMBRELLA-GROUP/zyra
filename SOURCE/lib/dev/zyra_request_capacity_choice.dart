@@ -1,3 +1,5 @@
+import 'zyra_app_copy.dart';
+import 'zyra_planned_copy_keys.dart';
 import '../widgets/zyra_developer_title.dart';
 import '../widgets/zyra_floating_surface.dart';
 import '../widgets/zyra_tap_feedback.dart';
@@ -14,12 +16,16 @@ class ZyraRequestCapacityItem {
     required this.id,
     required this.name,
     this.subtitle,
+    this.subtitleCopy,
+    this.nameCopy,
     this.portrait,
   });
 
   final String id;
   final String name;
+  final ZyraSourceCopy? nameCopy;
   final String? subtitle;
+  final ZyraSourceCopy? subtitleCopy;
   final Widget? portrait;
 }
 
@@ -72,13 +78,27 @@ class ZyraRequestCapacityChoice extends StatelessWidget {
                 crossAxisAlignment: CrossAxisAlignment.stretch,
                 children: [
                   Semantics(
-                    value:
-                        '$capacity Journey ${capacity == 1 ? 'place' : 'places'} in use',
+                    value: zyraAppCopy(
+                      context,
+                      capacity == 1
+                          ? '{0} Journey place in use'
+                          : '{0} Journey places in use',
+                      arguments: {'0': zyraAppArgument(context, capacity)},
+                    ),
                     child: ZyraDeveloperTitle(
                       child: Text(
                         acceptedSent
-                            ? '$firstName accepted your request.'
-                            : 'Your Journey places are full.',
+                            ? zyraAppCopy(
+                                context,
+                                "{0} accepted your request.",
+                                arguments: {
+                                  "0": zyraAppArgument(context, firstName),
+                                },
+                              )
+                            : zyraAppCopy(
+                                context,
+                                'Your Journey places are full.',
+                              ),
                         style: ZyraText.title(),
                       ),
                     ),
@@ -86,11 +106,29 @@ class ZyraRequestCapacityChoice extends StatelessWidget {
                   const SizedBox(height: 12),
                   Text(
                     acceptedSent
-                        ? 'Your Journey places are full. Choose a Journey to end to begin with $firstName, or keep your Journeys and let the request go.'
+                        ? zyraAppCopy(
+                            context,
+                            "Your Journey places are full. Choose a Journey to end to begin with {0}, or keep your Journeys and let the request go.",
+                            arguments: {
+                              "0": zyraAppArgument(context, firstName),
+                            },
+                          )
                         : holdEnding
-                        ? 'Choose which Journey would end to begin with $firstName. Nothing ends until $firstName confirms too.'
-                        : 'Choose a Journey to end before beginning with $firstName, '
-                              'or keep your Journeys and leave the request for now.',
+                        ? zyraAppCopy(
+                            context,
+                            "Choose which Journey would end to begin with {0}. Nothing ends until {1} confirms too.",
+                            arguments: {
+                              "0": zyraAppArgument(context, firstName),
+                              "1": zyraAppArgument(context, firstName),
+                            },
+                          )
+                        : zyraAppCopy(
+                            context,
+                            "Choose a Journey to end before beginning with {0}, or keep your Journeys and leave the request for now.",
+                            arguments: {
+                              "0": zyraAppArgument(context, firstName),
+                            },
+                          ),
                     style: ZyraText.helper().copyWith(height: 1.4),
                   ),
                 ],
@@ -144,10 +182,16 @@ class ZyraRequestCapacityChoice extends StatelessWidget {
                       ),
                       child: Text(
                         acceptedSent
-                            ? 'End & begin with $firstName'
+                            ? zyraAppCopy(
+                                context,
+                                "End & begin with {0}",
+                                arguments: {
+                                  "0": zyraAppArgument(context, firstName),
+                                },
+                              )
                             : holdEnding
-                            ? 'Accept request'
-                            : 'End & accept request',
+                            ? zyraAppCopy(context, 'Accept request')
+                            : zyraAppCopy(context, 'End & accept request'),
                         textAlign: TextAlign.center,
                         style: ZyraText.button(
                           size: 14,
@@ -171,8 +215,8 @@ class ZyraRequestCapacityChoice extends StatelessWidget {
                         ),
                         foregroundColor: ZyraColors.foregroundSecondary,
                       ),
-                      child: Text(
-                        'Keep my Journeys',
+                      child: ZyraAppText(
+                        ZyraPlannedCopy.k22581075c32d,
                         style: ZyraText.button(
                           size: 13,
                           color: ZyraColors.foregroundSecondary,
@@ -203,12 +247,14 @@ class _CapacityRow extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) {
-    final subtitle = item.subtitle?.trim();
+    final shownName = item.nameCopy?.display(context) ?? item.name;
+    final subtitle = (item.subtitleCopy?.display(context) ?? item.subtitle)
+        ?.trim();
     final radius = BorderRadius.circular(ZyraCardMetrics.cardRadius);
     void select() => onSelected(item.id);
     return Semantics(
       key: ValueKey('request_capacity_journey_${item.id}'),
-      label: item.name,
+      label: shownName,
       value: subtitle,
       checked: selected,
       inMutuallyExclusiveGroup: true,
@@ -262,15 +308,22 @@ class _CapacityRow extends StatelessWidget {
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
                           Text(
-                            item.name,
+                            shownName,
                             style: ZyraText.smallTitle(),
                             maxLines: 1,
                             overflow: TextOverflow.ellipsis,
-                            semanticsLabel: item.name,
+                            semanticsLabel: shownName,
                           ),
                           if (subtitle != null && subtitle.isNotEmpty) ...[
                             const SizedBox(height: 4),
-                            Text(subtitle, style: ZyraText.helper()),
+                            Text(
+                              subtitle,
+                              style: zyraAppReadingStyle(
+                                context,
+                                ZyraText.helper(),
+                                text: subtitle,
+                              ),
+                            ),
                           ],
                         ],
                       ),

@@ -31,6 +31,7 @@ import 'package:zyra/widgets/zyra_focus_dashboard.dart';
 import 'package:zyra/widgets/zyra_shell_navigation.dart';
 
 import 'support/zyra_hidden_dev_controls_driver.dart';
+import 'support/zyra_preview_ready.dart';
 
 const _captureDirectory = String.fromEnvironment(
   'ZYRA_PAGE_OPTIONS_CAPTURE_DIR',
@@ -99,26 +100,11 @@ Future<void> _mount(
       ),
     ),
   );
+  await waitForZyraPreviewShell(
+    tester,
+    photos: guardian ? null : ZyraPreviewPhotos.all,
+  );
   await tester.pumpAndSettle();
-  if (!guardian) {
-    await tester.runAsync(() async {
-      final deadline = DateTime.now().add(const Duration(seconds: 5));
-      while (DateTime.now().isBefore(deadline)) {
-        final target = find.byType(ZyraOneJourneyBrowseDesigns);
-        if (target.evaluate().isNotEmpty) {
-          final deck = tester.widget<ZyraOneJourneyBrowseDesigns>(target);
-          if (deck.profiles.isNotEmpty &&
-              deck.profiles.every((person) => person.photos.isNotEmpty)) {
-            return;
-          }
-        }
-        await Future<void>.delayed(const Duration(milliseconds: 5));
-        await tester.pump();
-      }
-      fail('The offline Browse deck did not publish prepared image frames.');
-    });
-    await tester.pumpAndSettle();
-  }
   expect(tester.takeException(), isNull);
 }
 

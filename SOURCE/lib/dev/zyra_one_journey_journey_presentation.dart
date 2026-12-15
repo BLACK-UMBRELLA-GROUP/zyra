@@ -1,3 +1,6 @@
+import 'zyra_preview_context_menu.dart';
+import 'zyra_app_copy.dart';
+import 'zyra_planned_copy_keys.dart';
 import '../widgets/zyra_developer_title.dart';
 import '../widgets/zyra_floating_surface.dart';
 // Current Journey presentation with caller-owned, disposable local actions.
@@ -25,12 +28,15 @@ class ZyraConceptJourneyThresholdBody extends StatelessWidget {
     required this.theirs,
     required this.headline,
     required this.body,
+    this.headlineCopy,
+    this.bodyCopy,
     this.selfPhoto,
     this.selfAvatarAlignment = Offset.zero,
     this.otherPhoto,
     this.salam = false,
     this.actionKey,
     this.actionLabel,
+    this.actionLabelCopy,
     this.onAction,
     this.actionIcon = Icons.waving_hand_outlined,
   });
@@ -39,20 +45,30 @@ class ZyraConceptJourneyThresholdBody extends StatelessWidget {
   final bool theirs;
   final String headline;
   final String body;
+  final ZyraSourceCopy? headlineCopy, bodyCopy;
   final String? selfPhoto;
   final Offset selfAvatarAlignment;
   final String? otherPhoto;
   final bool salam;
   final Key? actionKey;
   final String? actionLabel;
+  final ZyraSourceCopy? actionLabelCopy;
   final VoidCallback? onAction;
   final IconData actionIcon;
 
   @override
   Widget build(BuildContext context) {
+    final shownHeadline = headlineCopy?.display(context) ?? headline;
+    final shownBody = bodyCopy?.display(context) ?? body;
+    final headlineStyle = salam && headline == 'Assalamu alaikum'
+        ? ZyraText.heading(size: 29)
+        : ZyraText.bigLine();
+    final bodyStyle = salam && body == 'Wa alaikum assalam.'
+        ? ZyraText.subtext(size: 14.5, color: ZyraColors.secondaryStrong)
+        : ZyraText.helper(color: salam ? ZyraColors.secondaryStrong : null);
     Widget portrait(bool you, bool complete) {
-      final name = you ? 'You' : firstName;
-      final label = salam
+      final name = you ? zyraAppCopy(context, 'You') : firstName;
+      final labelKey = salam
           ? you
                 ? complete
                       ? 'Salam sent'
@@ -65,6 +81,7 @@ class ZyraConceptJourneyThresholdBody extends StatelessWidget {
           : complete
           ? 'Done'
           : 'Waiting';
+      final label = zyraAppCopy(context, labelKey);
       final photo = you ? selfPhoto : otherPhoto;
       return Semantics(
         label: '$name, $label',
@@ -118,8 +135,8 @@ class ZyraConceptJourneyThresholdBody extends StatelessWidget {
               constraints: const BoxConstraints(minHeight: 26),
               child: SizedBox(
                 width: 92,
-                child: Text(
-                  label,
+                child: ZyraAppText(
+                  labelKey,
                   textAlign: TextAlign.center,
                   style: ZyraText.label(
                     color: complete
@@ -167,10 +184,12 @@ class ZyraConceptJourneyThresholdBody extends StatelessWidget {
             constraints: const BoxConstraints(minHeight: 64),
             child: Center(
               child: Text(
-                headline,
-                style: salam && headline == 'Assalamu alaikum'
-                    ? ZyraText.heading(size: 29)
-                    : ZyraText.bigLine(),
+                shownHeadline,
+                style: zyraAppReadingStyle(
+                  context,
+                  headlineStyle,
+                  text: shownHeadline,
+                ),
                 textAlign: TextAlign.center,
               ),
             ),
@@ -180,15 +199,8 @@ class ZyraConceptJourneyThresholdBody extends StatelessWidget {
             constraints: const BoxConstraints(minHeight: 50),
             child: Center(
               child: Text(
-                body,
-                style: salam && body == 'Wa alaikum assalam.'
-                    ? ZyraText.subtext(
-                        size: 14.5,
-                        color: ZyraColors.secondaryStrong,
-                      )
-                    : ZyraText.helper(
-                        color: salam ? ZyraColors.secondaryStrong : null,
-                      ),
+                shownBody,
+                style: zyraAppReadingStyle(context, bodyStyle, text: shownBody),
                 textAlign: TextAlign.center,
               ),
             ),
@@ -201,7 +213,7 @@ class ZyraConceptJourneyThresholdBody extends StatelessWidget {
                   ? null
                   : _LocalRoundAction(
                       key: actionKey,
-                      label: actionLabel!,
+                      label: actionLabelCopy?.display(context) ?? actionLabel!,
                       onTap: onAction,
                       icon: actionIcon,
                     ),
@@ -233,12 +245,16 @@ class ZyraConceptJourneyFirstQuestion extends StatelessWidget {
             children: [
               Expanded(
                 child: Text(
-                  stage.label.toUpperCase(),
+                  zyraAppCopy(context, stage.label).toUpperCase(),
                   style: ZyraText.label(color: ZyraColors.ink(0.54)),
                 ),
               ),
-              Text(
-                'Question 1 of ${questions.length}',
+              ZyraAppText(
+                "Question {0} of {1}",
+                arguments: {
+                  "0": zyraAppArgument(context, 1),
+                  "1": zyraAppArgument(context, questions.length),
+                },
                 style: ZyraText.detail(color: ZyraColors.ink(0.38)),
               ),
             ],
@@ -253,27 +269,28 @@ class ZyraConceptJourneyFirstQuestion extends StatelessWidget {
               boxShadow: ZyraColors.cardShadows,
             ),
             child: Text.rich(
-              TextSpan(
-                children: [
-                  TextSpan(
-                    text: 'You are answering privately. ',
+              zyraAppRichCopy(
+                context,
+                '{private} After all {0}, you can review every answer before sealing. When you both seal, the answers open to both of you and your Guardians.',
+                arguments: {'0': zyraAppArgument(context, questions.length)},
+                highlighted: {
+                  'private': ZyraRichCopyPart(
+                    'You are answering privately.',
                     style: ZyraText.mainText(color: ZyraColors.goldText),
                   ),
-                  TextSpan(
-                    text:
-                        'After all ${questions.length}, you can review every answer before sealing. When you both seal, the answers open to both of you and your Guardians.',
-                    style: ZyraText.mainText(
-                      color: ZyraColors.foreground.withValues(alpha: 0.66),
-                    ),
-                  ),
-                ],
+                },
+                style: ZyraText.mainText(
+                  color: ZyraColors.foreground.withValues(alpha: 0.66),
+                ),
               ),
             ),
           ),
           const SizedBox(height: 18),
-          Text(questions.first.text, style: ZyraText.subheading()),
+          ZyraAppText(questions.first.text, style: ZyraText.subheading()),
           const SizedBox(height: 14),
           TextField(
+            contextMenuBuilder: zyraPreviewTextFieldContextMenu(context),
+            buildCounter: zyraPreviewPhoneRegionCounter(context),
             key: ValueKey('concept_phase_display_${stage.value}'),
             readOnly: true,
             maxLines: 5,
@@ -286,7 +303,7 @@ class ZyraConceptJourneyFirstQuestion extends StatelessWidget {
                 borderRadius: BorderRadius.circular(10),
                 borderSide: BorderSide.none,
               ),
-              hintText: 'In your own words…',
+              hintText: zyraAppCopy(context, 'In your own words…'),
               hintStyle: ZyraText.subheading(color: ZyraColors.secondaryText),
               counterStyle: ZyraText.detail(color: ZyraColors.ink(0.38)),
             ),
@@ -475,7 +492,7 @@ class _ZyraConceptJourneyPresentationState
                         if (widget.showBackButton)
                           IconButton(
                             key: const ValueKey('concept_journey_back'),
-                            tooltip: 'Back',
+                            tooltip: zyraAppCopy(context, 'Back'),
                             onPressed: ZyraTapFeedback.onTap(
                               context,
                               widget.onBack,
@@ -488,8 +505,11 @@ class _ZyraConceptJourneyPresentationState
                           ),
                         Expanded(
                           child: ZyraDeveloperTitle(
-                            child: Text(
-                              'Journey with ${widget.firstName}',
+                            child: ZyraAppText(
+                              ZyraPlannedCopy.kce04fa00d643,
+                              arguments: {
+                                "0": zyraAppArgument(context, widget.firstName),
+                              },
                               style: ZyraText.title(),
                               textAlign: TextAlign.center,
                             ),
@@ -579,7 +599,7 @@ class ZyraConceptJourneyRibbon extends StatelessWidget {
                   ],
                 ),
                 child: Text(
-                  '${current.order} · ${reviewOpen ? ZyraJourneyStages.familyReviewOverride : current.label}',
+                  '${zyraAppArgument(context, current.order)} · ${zyraAppCopy(context, reviewOpen ? ZyraJourneyStages.familyReviewOverride : current.label)}',
                   style: ZyraText.detail(
                     color: ZyraColors.espresso,
                   ).copyWith(letterSpacing: 0),
@@ -596,8 +616,22 @@ class ZyraConceptJourneyRibbon extends StatelessWidget {
             button: walked,
             enabled: walked,
             label: walked
-                ? 'View completed Stage ${candidate.order}: ${candidate.label}'
-                : 'Stage ${candidate.order}: ${candidate.label}',
+                ? zyraAppCopy(
+                    context,
+                    'View completed Stage {0}: {1}',
+                    arguments: {
+                      '0': zyraAppArgument(context, candidate.order),
+                      '1': zyraAppCopy(context, candidate.label),
+                    },
+                  )
+                : zyraAppCopy(
+                    context,
+                    'Stage {0}: {1}',
+                    arguments: {
+                      '0': zyraAppArgument(context, candidate.order),
+                      '1': zyraAppCopy(context, candidate.label),
+                    },
+                  ),
             child: InkResponse(
               key: ValueKey('concept_journey_stage_${candidate.value}'),
               onTap: ZyraTapFeedback.onTap(
@@ -907,7 +941,11 @@ class _StagePagesState extends State<_StagePages> {
                     child: Padding(
                       padding: const EdgeInsets.only(top: 8),
                       child: _UpCue(
-                        label: 'Stage $index above',
+                        label: zyraAppCopy(
+                          context,
+                          'Stage {0} above',
+                          arguments: {'0': zyraAppArgument(context, index)},
+                        ),
                         onTap: () => showPage(index - 1),
                       ),
                     ),
@@ -919,7 +957,11 @@ class _StagePagesState extends State<_StagePages> {
                     // the safe inset; keep stage traversal above that gutter.
                     padding: const EdgeInsets.only(bottom: 34),
                     child: _DownCue(
-                      label: 'Stage ${index + 2} below',
+                      label: zyraAppCopy(
+                        context,
+                        'Stage {0} below',
+                        arguments: {'0': zyraAppArgument(context, index + 2)},
+                      ),
                       onTap: () => showPage(index + 1),
                     ),
                   ),
@@ -947,7 +989,13 @@ class _StagePagesState extends State<_StagePages> {
               constraints: const BoxConstraints(minHeight: 58),
               child: Center(
                 child: _UpCue(
-                  label: 'Stage ${widget.stage.order} arrival above',
+                  label: zyraAppCopy(
+                    context,
+                    'Stage {0} arrival above',
+                    arguments: {
+                      '0': zyraAppArgument(context, widget.stage.order),
+                    },
+                  ),
                   onTap: () => showPage(_arrival),
                 ),
               ),
@@ -987,26 +1035,41 @@ class ZyraConceptJourneyArrival extends StatelessWidget {
     final questionCount = JourneyQuestions.forStageValue(stage.value)?.length;
     final downLabel = questionCount == null
         ? stage.order == 1
-              ? 'Scroll to begin'
-              : 'Continue'
-        : 'Begin Question 1 of $questionCount';
-    final upLabel = 'Stage ${stage.order - 1} above';
+              ? zyraAppCopy(context, 'Scroll to begin')
+              : zyraAppCopy(context, 'Continue')
+        : zyraAppCopy(
+            context,
+            'Begin Question {0} of {1}',
+            arguments: {
+              '0': zyraAppArgument(context, 1),
+              '1': zyraAppArgument(context, questionCount),
+            },
+          );
+    final upLabel = zyraAppCopy(
+      context,
+      'Stage {0} above',
+      arguments: {'0': zyraAppArgument(context, stage.order - 1)},
+    );
     final body = Column(
       mainAxisSize: MainAxisSize.min,
       children: [
-        Text(
-          'STAGE ${stage.order} OF ${ZyraJourneyStages.count}',
+        ZyraAppText(
+          "STAGE {0} OF {1}",
+          arguments: {
+            "0": zyraAppArgument(context, stage.order),
+            "1": zyraAppArgument(context, ZyraJourneyStages.count),
+          },
           style: ZyraText.label(color: ZyraColors.ink(0.54)),
           textAlign: TextAlign.center,
         ),
         const SizedBox(height: 10),
-        Text(
+        ZyraAppText(
           stage.arrivalTitle ?? stage.label,
           style: ZyraText.bigLine(),
           textAlign: TextAlign.center,
         ),
         const SizedBox(height: 16),
-        Text(
+        ZyraAppText(
           stage.introduction,
           style: ZyraText.helper(
             color: ZyraColors.foreground.withValues(alpha: 0.9),
@@ -1015,7 +1078,7 @@ class ZyraConceptJourneyArrival extends StatelessWidget {
         ),
         if (secondary != null) ...[
           const SizedBox(height: 10),
-          Text(
+          ZyraAppText(
             secondary,
             style: ZyraText.helper(),
             textAlign: TextAlign.center,
@@ -1035,7 +1098,11 @@ class ZyraConceptJourneyArrival extends StatelessWidget {
             final painter = TextPainter(
               text: TextSpan(
                 text: text,
-                style: DefaultTextStyle.of(context).style.merge(style),
+                style: zyraAppReadingStyle(
+                  context,
+                  DefaultTextStyle.of(context).style.merge(style),
+                  text: text,
+                ),
               ),
               textDirection: Directionality.of(context),
               textScaler: MediaQuery.textScalerOf(context),
@@ -1083,13 +1150,23 @@ class ZyraConceptJourneyArrival extends StatelessWidget {
           // A fixed pixel cutoff can still clip large accessibility text.
           final minimumReadingHeight =
               (textHeight(
-                        'STAGE ${stage.order} OF ${ZyraJourneyStages.count}',
+                        zyraAppCopy(
+                          context,
+                          'STAGE {0} OF {1}',
+                          arguments: {
+                            '0': zyraAppArgument(context, stage.order),
+                            '1': zyraAppArgument(
+                              context,
+                              ZyraJourneyStages.count,
+                            ),
+                          },
+                        ),
                         ZyraText.label(color: ZyraColors.ink(0.54)),
                         constraints.maxWidth,
                       ) +
                       10 +
                       textHeight(
-                        stage.arrivalTitle ?? stage.label,
+                        zyraAppCopy(context, stage.arrivalTitle ?? stage.label),
                         ZyraText.bigLine(),
                         constraints.maxWidth,
                       ) +
@@ -1214,7 +1291,10 @@ class ZyraConceptJourneyDecisionPresentation extends StatelessWidget {
                 children: [
                   Semantics(
                     button: true,
-                    label: 'Return to the completed stage',
+                    label: zyraAppCopy(
+                      context,
+                      'Return to the completed stage',
+                    ),
                     child: InkWell(
                       borderRadius: BorderRadius.circular(16),
                       onTap: ZyraTapFeedback.onTap(
@@ -1233,8 +1313,11 @@ class ZyraConceptJourneyDecisionPresentation extends StatelessWidget {
                                 alpha: 0.52,
                               ),
                             ),
-                            Text(
-                              'Stage ${stage.order} completion above',
+                            ZyraAppText(
+                              "Stage {0} completion above",
+                              arguments: {
+                                "0": zyraAppArgument(context, stage.order),
+                              },
                               style: ZyraText.detail(
                                 color: ZyraColors.foreground.withValues(
                                   alpha: 0.52,
@@ -1253,22 +1336,37 @@ class ZyraConceptJourneyDecisionPresentation extends StatelessWidget {
                       children: [
                         Text(
                           completionConfirmed
-                              ? 'STAGE ${stage.order} COMPLETE'
-                              : 'STAGE ${stage.order} CHECKPOINT',
+                              ? zyraAppCopy(
+                                  context,
+                                  "STAGE {0} COMPLETE",
+                                  arguments: {
+                                    "0": zyraAppArgument(context, stage.order),
+                                  },
+                                )
+                              : zyraAppCopy(
+                                  context,
+                                  "STAGE {0} CHECKPOINT",
+                                  arguments: {
+                                    "0": zyraAppArgument(context, stage.order),
+                                  },
+                                ),
                           style: ZyraText.label(color: ZyraColors.ink(0.54)),
                         ),
                         const SizedBox(height: 8),
                         Text(
                           completionConfirmed
-                              ? stage.completionHeading
-                              : 'Ready to move forward?',
+                              ? zyraAppCopy(context, stage.completionHeading)
+                              : zyraAppCopy(context, "Ready to move forward?"),
                           style: ZyraText.bigLine(),
                         ),
                         const SizedBox(height: 7),
                         Text(
                           completionConfirmed
-                              ? stage.completionLine
-                              : 'ZYRA will first confirm that both Main Guardians are present.',
+                              ? zyraAppCopy(context, stage.completionLine)
+                              : zyraAppCopy(
+                                  context,
+                                  "ZYRA will first confirm that both Main Guardians are present.",
+                                ),
                           style: ZyraText.helper(),
                         ),
                       ],
@@ -1279,15 +1377,18 @@ class ZyraConceptJourneyDecisionPresentation extends StatelessWidget {
                     child: Column(
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
-                        Text(
-                          'STAGE ${stage.order + 1} AHEAD',
+                        ZyraAppText(
+                          "STAGE {0} AHEAD",
+                          arguments: {
+                            "0": zyraAppArgument(context, stage.order + 1),
+                          },
                           style: ZyraText.label(color: ZyraColors.ink(0.54)),
                         ),
                         const SizedBox(height: 8),
-                        Text(nextLabel, style: ZyraText.bigLine()),
+                        ZyraAppText(nextLabel, style: ZyraText.bigLine()),
                         const SizedBox(height: 6),
-                        Text(
-                          'The next chapter waits below.',
+                        ZyraAppText(
+                          "The next chapter waits below.",
                           style: ZyraText.helper(),
                         ),
                       ],
@@ -1299,18 +1400,18 @@ class ZyraConceptJourneyDecisionPresentation extends StatelessWidget {
                     child: Column(
                       crossAxisAlignment: CrossAxisAlignment.start,
                       children: [
-                        Text(
-                          'YOUR DECISION',
+                        ZyraAppText(
+                          "YOUR DECISION",
                           style: ZyraText.label(color: ZyraColors.ink(0.54)),
                         ),
                         const SizedBox(height: 8),
-                        Text(
-                          'How will you continue?',
+                        ZyraAppText(
+                          "How will you continue?",
                           style: ZyraText.bigLine(),
                         ),
                         const SizedBox(height: 6),
-                        Text(
-                          'Continue, pause, or end your Journey.',
+                        ZyraAppText(
+                          "Continue, pause, or end your Journey.",
                           style: ZyraText.helper(),
                         ),
                         const SizedBox(height: 15),
@@ -1325,7 +1426,7 @@ class ZyraConceptJourneyDecisionPresentation extends StatelessWidget {
                         if (continueSelected) ...[
                           const SizedBox(height: 8),
                           _DownCue(
-                            label: 'Continue',
+                            label: zyraAppCopy(context, 'Continue'),
                             onTap: busy || !canContinue
                                 ? null
                                 : onCommitContinue,
@@ -1349,8 +1450,11 @@ class _QuestionBriefing extends StatelessWidget {
   final int questionCount;
   @override
   Widget build(BuildContext context) => Semantics(
-    label:
-        '$questionCount questions, one at a time. Answer privately, review and seal, then open together.',
+    label: zyraAppCopy(
+      context,
+      '{0} questions, one at a time. Answer privately, review and seal, then open together.',
+      arguments: {'0': zyraAppArgument(context, questionCount)},
+    ),
     child: ExcludeSemantics(
       child: Column(
         mainAxisSize: MainAxisSize.min,
@@ -1382,8 +1486,9 @@ class _QuestionBriefing extends StatelessWidget {
               ),
               const SizedBox(width: 6),
               Flexible(
-                child: Text(
-                  '$questionCount questions · one at a time',
+                child: ZyraAppText(
+                  '{0} questions · one at a time',
+                  arguments: {'0': zyraAppArgument(context, questionCount)},
                   textAlign: TextAlign.center,
                   style: ZyraText.detail(color: ZyraColors.secondaryStrong),
                 ),
@@ -1414,13 +1519,14 @@ class _BriefingStep extends StatelessWidget {
             color: ZyraColors.journeyGold.withValues(alpha: 0.76),
           ),
         ),
-        child: Text(
-          '$number',
+        child: ZyraAppText(
+          ZyraPlannedCopy.ka00644508de9,
+          arguments: {"0": zyraAppArgument(context, number)},
           style: ZyraText.subtext(size: 9.5, color: ZyraColors.goldText),
         ),
       ),
       const SizedBox(height: 6),
-      Text(
+      ZyraAppText(
         label,
         style: ZyraText.detail(
           color: ZyraColors.foreground.withValues(alpha: 0.78),
@@ -1469,26 +1575,30 @@ class _CompletedStage extends StatelessWidget {
                 color: ZyraColors.journeyGold.withValues(alpha: 0.72),
               ),
               const SizedBox(height: 11),
-              Text(
-                'STAGE ${stage.order} · ${stage.label.toUpperCase()}',
+              ZyraAppText(
+                'STAGE {0} · {1}',
+                arguments: {
+                  '0': zyraAppArgument(context, stage.order),
+                  '1': zyraAppCopy(context, stage.label).toUpperCase(),
+                },
                 style: ZyraText.label(color: ZyraColors.ink(0.54)),
                 textAlign: TextAlign.center,
               ),
               const SizedBox(height: 10),
-              Text(
+              ZyraAppText(
                 stage.completionHeading,
                 style: ZyraText.bigLine(),
                 textAlign: TextAlign.center,
               ),
               const SizedBox(height: 7),
-              Text(
+              ZyraAppText(
                 stage.completionLine,
                 style: ZyraText.helper(),
                 textAlign: TextAlign.center,
               ),
               if (stage.guidingQuestion != null) ...[
                 const SizedBox(height: 10),
-                Text(
+                ZyraAppText(
                   stage.guidingQuestion!,
                   style: ZyraText.mainText(
                     color: ZyraColors.foreground.withValues(alpha: 0.62),
@@ -1501,8 +1611,8 @@ class _CompletedStage extends StatelessWidget {
                 const SizedBox(height: 8),
                 TextButton(
                   onPressed: ZyraTapFeedback.onTap(context, onTimeline),
-                  child: Text(
-                    'Read this stage in your Timeline',
+                  child: ZyraAppText(
+                    "Read this stage in your Timeline",
                     style: ZyraText.button(
                       size: 13,
                       color: ZyraColors.secondaryStrong,
@@ -1770,7 +1880,7 @@ class _DecisionAction extends StatelessWidget {
               ),
               const SizedBox(width: 14),
               Expanded(
-                child: Text(
+                child: ZyraAppText(
                   label,
                   style: ZyraText.mainText(
                     color: onTap == null

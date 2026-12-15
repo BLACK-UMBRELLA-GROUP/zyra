@@ -1,3 +1,5 @@
+import 'zyra_app_copy.dart';
+import 'zyra_planned_copy_keys.dart';
 import '../theme/zyra_button_style.dart';
 // Protected sample wrapper for the shared Portrait Browse presentation.
 // Only in-memory data:image references may reach its image widget. No member
@@ -135,6 +137,7 @@ class _ZyraOneJourneyBrowseDesignsState
     selectedIndex: widget.selectedIndex,
     design: widget.design,
     showFeedChrome: widget.showFeedChrome,
+    localizeCopy: true,
     photoBuilder: _photo,
     onPrevious: widget.onPrevious,
     onNext: widget.onNext,
@@ -218,8 +221,8 @@ class ZyraBrowseBackUpgradeSheet extends StatelessWidget {
               ),
             ),
             const SizedBox(height: 12),
-            Text(
-              'Going back comes with Seeker One',
+            ZyraAppText(
+              "Going back comes with Seeker One",
               textAlign: TextAlign.center,
               style: ZyraText.smallTitle(),
             ),
@@ -227,9 +230,9 @@ class ZyraBrowseBackUpgradeSheet extends StatelessWidget {
             Center(
               child: ConstrainedBox(
                 constraints: const BoxConstraints(maxWidth: 300),
-                child: Text(
-                  'Seeker Basic shows each profile once. With Seeker One you '
-                  'can swipe back and look again at up to 10 profiles you passed.',
+                child: ZyraAppText(
+                  "Seeker Basic shows each profile once. With Seeker One you can swipe back and look again at up to {0} profiles you passed.",
+                  arguments: {"0": zyraAppArgument(context, 10)},
                   textAlign: TextAlign.center,
                   style: ZyraText.helper(),
                 ),
@@ -248,7 +251,7 @@ class ZyraBrowseBackUpgradeSheet extends StatelessWidget {
                 ),
               ),
               onPressed: ZyraTapFeedback.onTap(context, onUpgrade),
-              child: const Text('See Seeker One'),
+              child: const ZyraAppText(ZyraPlannedCopy.k0894e85a7cfe),
             ),
             const SizedBox(height: 8),
             TextButton(
@@ -259,7 +262,7 @@ class ZyraBrowseBackUpgradeSheet extends StatelessWidget {
                 textStyle: ZyraText.button(size: 13),
               ),
               onPressed: ZyraTapFeedback.onTap(context, onDismiss),
-              child: const Text('Not now'),
+              child: const ZyraAppText(ZyraPlannedCopy.ka0e63d7c7125),
             ),
           ],
         ),

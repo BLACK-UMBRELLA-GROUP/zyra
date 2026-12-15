@@ -1,3 +1,6 @@
+import '../../dev/zyra_language_routes.dart';
+import '../../dev/zyra_app_copy.dart';
+import '../../dev/zyra_planned_copy_keys.dart';
 import 'dart:typed_data';
 
 import 'package:flutter/material.dart';
@@ -53,12 +56,21 @@ Future<ZyraPhotoBatchResult> runZyraPhotoBatchFlow(
   required int remaining,
   required bool localPreview,
   required ValueChanged<String?> onProgress,
+  ValueChanged<ZyraSourceCopy?>? onSourceProgress,
   bool Function()? canProceed,
   Listenable? canProceedChanges,
   bool preview = false,
   String? previewGender,
   ZyraPhotoSelectionResult? preparedSelection,
 }) async {
+  void reportProgress(ZyraSourceCopy? copy) {
+    if (onSourceProgress case final callback?) {
+      callback(copy);
+    } else {
+      onProgress(copy?.original);
+    }
+  }
+
   bool current() {
     if (!context.mounted) return false;
     try {
@@ -86,10 +98,13 @@ Future<ZyraPhotoBatchResult> runZyraPhotoBatchFlow(
         limit: remaining,
         onProgress: (prepared, total) {
           if (current()) {
-            onProgress(
+            reportProgress(
               prepared == 0
-                  ? 'Preparing photos…'
-                  : 'Preparing $prepared of $total',
+                  ? const ZyraSourceCopy(ZyraPlannedCopy.k0941468fb3e5)
+                  : ZyraSourceCopy(
+                      ZyraPlannedCopy.k8f987e8fd8fe,
+                      arguments: {'0': prepared, '1': total},
+                    ),
             );
           }
         },
@@ -101,10 +116,10 @@ Future<ZyraPhotoBatchResult> runZyraPhotoBatchFlow(
   }
   switch (selection.outcome) {
     case ZyraPhotoSelectionOutcome.cancelled:
-      if (current()) onProgress(null);
+      if (current()) reportProgress(null);
       return const ZyraPhotoBatchResult.cancelled();
     case ZyraPhotoSelectionOutcome.error:
-      if (current()) onProgress(null);
+      if (current()) reportProgress(null);
       return ZyraPhotoBatchResult.error(
         ZyraPhotoFailureKind.processing,
         selection.failure,
@@ -116,13 +131,14 @@ Future<ZyraPhotoBatchResult> runZyraPhotoBatchFlow(
   if (!parentCurrent()) {
     return const ZyraPhotoBatchResult.cancelled();
   }
-  onProgress(null);
+  reportProgress(null);
   // The caller's progress callback can also remove the owning route.
   if (!context.mounted || !parentCurrent()) {
     return const ZyraPhotoBatchResult.cancelled();
   }
   final reviewed = await Navigator.of(context).push<List<Uint8List>>(
-    MaterialPageRoute(
+    zyraLanguageMaterialRoute(
+      sourceContext: context,
       builder: (_) => PhotoCropReviewScreen(
         photos: selection.photos,
         preview: preview,
@@ -139,10 +155,13 @@ Future<ZyraPhotoBatchResult> runZyraPhotoBatchFlow(
   final saved = <String>[];
   for (var i = 0; i < reviewed.length; i++) {
     if (!current()) return const ZyraPhotoBatchResult.cancelled();
-    onProgress(
-      localPreview
-          ? 'Adding ${i + 1} of ${reviewed.length}'
-          : 'Uploading ${i + 1} of ${reviewed.length}',
+    reportProgress(
+      ZyraSourceCopy(
+        localPreview
+            ? ZyraPlannedCopy.k5615b584c025
+            : ZyraPlannedCopy.k9a4acbe0c5d0,
+        arguments: {'0': i + 1, '1': reviewed.length},
+      ),
     );
     final result = await ZyraPhotoService.saveReviewedPhoto(
       reviewed[i],
@@ -154,7 +173,7 @@ Future<ZyraPhotoBatchResult> runZyraPhotoBatchFlow(
       if (!localPreview) {
         await ZyraPhotoService.discardNewUploads(saved, canProceed: current);
       }
-      onProgress(null);
+      reportProgress(null);
       return ZyraPhotoBatchResult.error(
         result.failureKind ?? ZyraPhotoFailureKind.unknown,
         result.preparationFailure,
@@ -162,6 +181,6 @@ Future<ZyraPhotoBatchResult> runZyraPhotoBatchFlow(
     }
     saved.add(result.url!);
   }
-  onProgress(null);
+  reportProgress(null);
   return ZyraPhotoBatchResult.added(saved);
 }

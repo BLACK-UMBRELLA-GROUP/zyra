@@ -19,6 +19,7 @@ import 'package:zyra/state/app_state.dart';
 import 'package:zyra/theme/zyra_text.dart';
 import 'package:zyra/widgets/zyra_gold_action_pill.dart';
 import 'package:zyra/widgets/zyra_account_session_host.dart';
+import 'support/zyra_rendered_text.dart';
 
 const _profile = SeekerProfile(
   id: 'dev-compatibility-route-noor',
@@ -1000,7 +1001,7 @@ void main() {
         const ValueKey('draft_compatibility_store_unavailable'),
       );
       expect(
-        tester.widget<Text>(unavailable).data,
+        renderedText(tester, unavailable).data,
         contains('Purchasing isn’t available yet'),
       );
 

@@ -1,3 +1,5 @@
+import '../dev/zyra_planned_copy_keys.dart';
+import '../dev/zyra_app_copy.dart';
 import '../theme/zyra_button_style.dart';
 // LOCK15 V2 Focus presentation. Callers own sources, navigation and authority.
 import 'package:flutter/material.dart';
@@ -66,6 +68,7 @@ class ZyraFocusDashboard extends StatefulWidget {
   const ZyraFocusDashboard({
     super.key,
     this.title = 'My ZYRA',
+    this.localizeCopy = false,
     this.greeting,
     this.tileColumns,
     required this.items,
@@ -77,6 +80,7 @@ class ZyraFocusDashboard extends StatefulWidget {
     this.previewControls,
   });
   final String title;
+  final bool localizeCopy;
   final String? greeting;
   final int? tileColumns;
   final List<ZyraFocusItem> items;
@@ -129,18 +133,21 @@ class _ZyraFocusDashboardState extends State<ZyraFocusDashboard> {
   }) => Text(
     value,
     textAlign: TextAlign.center,
-    style:
-        ZyraText.body(
-          size: size,
-          color: gold
-              ? ZyraColors.goldText
-              : muted
-              ? ZyraColors.foregroundMuted
-              : ZyraColors.foreground,
-        ).copyWith(
-          fontWeight: ZyraText.minimumReadingWeight(size, weight),
-          height: height,
-        ),
+    style: zyraAppReadingStyle(
+      context,
+      ZyraText.body(
+        size: size,
+        color: gold
+            ? ZyraColors.goldText
+            : muted
+            ? ZyraColors.foregroundMuted
+            : ZyraColors.foreground,
+      ).copyWith(
+        fontWeight: ZyraText.minimumReadingWeight(size, weight),
+        height: height,
+      ),
+      text: value,
+    ),
   );
 
   Widget button(
@@ -176,10 +183,14 @@ class _ZyraFocusDashboardState extends State<ZyraFocusDashboard> {
         child: Text(
           label,
           textAlign: TextAlign.center,
-          style: ZyraText.body(
-            size: 14,
-            color: gold ? ZyraColors.onPrimaryAction : ZyraColors.foreground,
-          ).copyWith(fontWeight: FontWeight.w400),
+          style: zyraAppReadingStyle(
+            context,
+            ZyraText.body(
+              size: 14,
+              color: gold ? ZyraColors.onPrimaryAction : ZyraColors.foreground,
+            ).copyWith(fontWeight: FontWeight.w400),
+            text: label,
+          ),
         ),
       ),
     ),
@@ -187,9 +198,13 @@ class _ZyraFocusDashboardState extends State<ZyraFocusDashboard> {
 
   Widget balancedTitle(String title) => LayoutBuilder(
     builder: (context, box) {
-      final style = ZyraText.body(
-        size: 24,
-      ).copyWith(fontWeight: FontWeight.w300, height: 1.25);
+      final style = zyraAppReadingStyle(
+        context,
+        ZyraText.body(
+          size: 24,
+        ).copyWith(fontWeight: FontWeight.w300, height: 1.25),
+        text: title,
+      );
       double width(String value) {
         final painter = TextPainter(
           text: TextSpan(text: value, style: style),
@@ -223,9 +238,21 @@ class _ZyraFocusDashboardState extends State<ZyraFocusDashboard> {
   Widget _caughtUp() => Column(
     mainAxisSize: MainAxisSize.min,
     children: [
-      text('ALL CAUGHT UP', 11, muted: true),
+      text(
+        widget.localizeCopy
+            ? zyraAppCopy(context, ZyraPlannedCopy.k0f20e69dfb60)
+            : 'ALL CAUGHT UP',
+        11,
+        muted: true,
+      ),
       const SizedBox(height: 5),
-      text('Nothing needs you right now.', 21, weight: FontWeight.w300),
+      text(
+        widget.localizeCopy
+            ? zyraAppCopy(context, ZyraPlannedCopy.kd61ed3c5af68)
+            : 'Nothing needs you right now.',
+        21,
+        weight: FontWeight.w300,
+      ),
     ],
   );
 
@@ -247,7 +274,18 @@ class _ZyraFocusDashboardState extends State<ZyraFocusDashboard> {
         ),
         const SizedBox(height: 16),
         Text(
-          widget.items.length == 1
+          widget.localizeCopy
+              ? widget.items.length == 1
+                    ? zyraAppCopy(context, ZyraPlannedCopy.ka380f9e15918)
+                    : zyraAppCopy(
+                        context,
+                        ZyraPlannedCopy.k81353d978457,
+                        arguments: {
+                          '0': zyraAppArgument(context, (page + 1)),
+                          '1': zyraAppArgument(context, widget.items.length),
+                        },
+                      )
+              : widget.items.length == 1
               ? 'NEEDS YOU'
               : 'NEEDS YOU · ${page + 1} OF ${widget.items.length}',
           style: ZyraText.label(),
@@ -421,12 +459,16 @@ class _ZyraFocusDashboardState extends State<ZyraFocusDashboard> {
                 Text(
                   tile.status,
                   textAlign: TextAlign.center,
-                  style: ZyraText.body(
-                    size: 12,
-                    color: tile.isNew
-                        ? ZyraColors.goldTextStrong
-                        : ZyraColors.secondaryStrong,
-                  ).copyWith(height: 1.45, letterSpacing: 0),
+                  style: zyraAppReadingStyle(
+                    context,
+                    ZyraText.body(
+                      size: 12,
+                      color: tile.isNew
+                          ? ZyraColors.goldTextStrong
+                          : ZyraColors.secondaryStrong,
+                    ).copyWith(height: 1.45, letterSpacing: 0),
+                    text: tile.status,
+                  ),
                 ),
               ],
             ),
@@ -476,9 +518,17 @@ class _ZyraFocusDashboardState extends State<ZyraFocusDashboard> {
     final scaler = MediaQuery.textScalerOf(context);
     final direction = Directionality.of(context);
     final inherited = DefaultTextStyle.of(context).style;
-    var style = inherited
-        .merge(ZyraText.helper())
-        .copyWith(fontWeight: FontWeight.w400, letterSpacing: 0, height: 1.25);
+    var style = zyraAppReadingStyle(
+      context,
+      inherited
+          .merge(ZyraText.helper())
+          .copyWith(
+            fontWeight: FontWeight.w400,
+            letterSpacing: 0,
+            height: 1.25,
+          ),
+      text: value,
+    );
     double measure(String text, TextStyle atStyle) {
       final painter = TextPainter(
         text: TextSpan(text: text, style: atStyle),
@@ -604,16 +654,20 @@ class _ZyraFocusDashboardState extends State<ZyraFocusDashboard> {
       final painter = TextPainter(
         text: TextSpan(
           text: value,
-          style: DefaultTextStyle.of(context).style
-              .merge(ZyraText.body(size: size))
-              .copyWith(
-                height: lineHeight,
-                letterSpacing: 0,
-                fontWeight: ZyraText.minimumReadingWeight(
-                  size,
-                  FontWeight.w300,
+          style: zyraAppReadingStyle(
+            context,
+            DefaultTextStyle.of(context).style
+                .merge(ZyraText.body(size: size))
+                .copyWith(
+                  height: lineHeight,
+                  letterSpacing: 0,
+                  fontWeight: ZyraText.minimumReadingWeight(
+                    size,
+                    FontWeight.w300,
+                  ),
                 ),
-              ),
+            text: value,
+          ),
         ),
         textDirection: Directionality.of(context),
         textScaler: MediaQuery.textScalerOf(context),
@@ -769,10 +823,20 @@ class _ZyraFocusDashboardState extends State<ZyraFocusDashboard> {
                 Column(
                   crossAxisAlignment: CrossAxisAlignment.stretch,
                   children: [
-                    ZyraTabTitle(widget.title),
+                    ZyraTabTitle(
+                      widget.title,
+                      localizeCopy: widget.localizeCopy,
+                    ),
                     if (widget.greeting != null) ...[
                       const SizedBox(height: 14),
-                      Text(widget.greeting!, style: ZyraText.helper()),
+                      Text(
+                        widget.greeting!,
+                        style: zyraAppReadingStyle(
+                          context,
+                          ZyraText.helper(),
+                          text: widget.greeting!,
+                        ),
+                      ),
                     ],
                     if (widget.items.length > 1) ...[
                       const SizedBox(height: ZyraPreviewSpacing.titleToDots),
@@ -781,8 +845,14 @@ class _ZyraFocusDashboardState extends State<ZyraFocusDashboard> {
                         index: index,
                         dotKey: (i) => ValueKey('focus-dot-$i'),
                         targetKey: (i) => ValueKey('focus-dot-target-$i'),
-                        itemLabel: (i) =>
-                            'Item ${i + 1} of ${widget.items.length}',
+                        itemLabel: (i) => zyraAppCopy(
+                          context,
+                          'Item {0} of {1}',
+                          arguments: {
+                            '0': zyraAppArgument(context, i + 1),
+                            '1': zyraAppArgument(context, widget.items.length),
+                          },
+                        ),
                         canAct: current,
                         onSelected: (i) {
                           if (current()) _track.animateTo(i);

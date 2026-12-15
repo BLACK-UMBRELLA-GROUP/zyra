@@ -1,3 +1,8 @@
+import 'zyra_reference_copy.dart';
+import 'zyra_language_routes.dart';
+import 'zyra_app_copy.dart';
+import 'zyra_language_controller.dart';
+import 'zyra_planned_copy_keys.dart';
 // LOCK 19: Founder preview Guardian cards.
 import 'package:flutter/material.dart';
 import '../data/zyra_guardian_capacity.dart';
@@ -62,8 +67,18 @@ class _GuardianCardMenuContent extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final main = person.isMain;
-    final role = main ? 'MAIN GUARDIAN' : 'ADDITIONAL GUARDIAN';
-    final relation = person.relationshipLabel;
+    final role = zyraAppCopy(
+      context,
+      main ? 'MAIN GUARDIAN' : 'ADDITIONAL GUARDIAN',
+    );
+    final originalRelation = person.relationshipLabel;
+    final relation = originalRelation == null
+        ? null
+        : zyraReferenceCopy(
+            context,
+            ZyraReferenceCopyKind.relationship,
+            originalRelation,
+          );
     return Column(
       mainAxisSize: MainAxisSize.min,
       crossAxisAlignment: CrossAxisAlignment.stretch,
@@ -111,8 +126,13 @@ class _GuardianCardMenuContent extends StatelessWidget {
           style: ZyraText.smallTitle().copyWith(height: 1.45),
         ),
         const SizedBox(height: 3),
-        Text(
-          '$role${relation == null || relation.isEmpty ? '' : ' · ${relation.toUpperCase()}'}',
+        ZyraAppText(
+          relation == null || relation.isEmpty
+              ? main
+                    ? 'MAIN GUARDIAN'
+                    : 'ADDITIONAL GUARDIAN'
+              : '{0} · {1}',
+          arguments: {'0': role, '1': relation?.toUpperCase() ?? ''},
           textAlign: TextAlign.center,
           style: ZyraText.label(
             color: main ? ZyraColors.goldText : ZyraColors.secondaryText,
@@ -143,12 +163,15 @@ class _GuardianCardMenuContent extends StatelessWidget {
                     main ? 'guardian-clear-main' : 'guardian-make-main',
                   ),
                   icon: Icons.security,
-                  label: main
-                      ? 'Remove as Main Guardian'
-                      : 'Make Main Guardian',
+                  label: ZyraSourceCopy(
+                    main ? 'Remove as Main Guardian' : 'Make Main Guardian',
+                  ),
                   subtitle: main
-                      ? 'You choose who takes over'
-                      : '${person.firstName} walks every Journey with you',
+                      ? const ZyraSourceCopy('You choose who takes over')
+                      : ZyraSourceCopy.capture(
+                          '{0} walks every Journey with you',
+                          arguments: {'0': person.firstName},
+                        ),
                   canAct: canAct,
                   onTap: () => onSelect(
                     main
@@ -160,8 +183,13 @@ class _GuardianCardMenuContent extends StatelessWidget {
                 _GuardianCardMenuAction(
                   key: const ValueKey('guardian-remove'),
                   icon: Icons.person_remove,
-                  label: 'Remove ${person.firstName}',
-                  subtitle: 'They leave your Guardian Circle',
+                  label: ZyraSourceCopy.capture(
+                    'Remove {0}',
+                    arguments: {'0': person.firstName},
+                  ),
+                  subtitle: const ZyraSourceCopy(
+                    'They leave your Guardian Circle',
+                  ),
                   destructive: true,
                   canAct: canAct,
                   onTap: () => onSelect(ZyraGuardianManagementAction.remove),
@@ -182,8 +210,8 @@ class _GuardianCardMenuContent extends StatelessWidget {
             ),
           ),
           onPressed: ZyraTapFeedback.onTap(context, onCancel, canAct: canAct),
-          child: Text(
-            'Cancel',
+          child: ZyraAppText(
+            ZyraPlannedCopy.k19766ed6ccb2,
             textAlign: TextAlign.center,
             style: ZyraText.body(
               size: 14,
@@ -209,7 +237,7 @@ class _GuardianCardMenuAction extends StatelessWidget {
   });
 
   final IconData icon;
-  final String label, subtitle;
+  final ZyraSourceCopy label, subtitle;
   final bool divider, destructive;
   final bool Function() canAct;
   final VoidCallback onTap;
@@ -239,7 +267,7 @@ class _GuardianCardMenuAction extends StatelessWidget {
               crossAxisAlignment: CrossAxisAlignment.start,
               mainAxisSize: MainAxisSize.min,
               children: [
-                Text(
+                ZyraGuardianSourceText(
                   label,
                   style: ZyraText.body(
                     size: 14,
@@ -249,7 +277,10 @@ class _GuardianCardMenuAction extends StatelessWidget {
                   ).copyWith(height: 1.45),
                 ),
                 const SizedBox(height: 2),
-                Text(subtitle, style: ZyraText.helper().copyWith(height: 1.45)),
+                ZyraGuardianSourceText(
+                  subtitle,
+                  style: ZyraText.helper().copyWith(height: 1.45),
+                ),
               ],
             ),
           ),
@@ -275,9 +306,11 @@ class ZyraGuardianCardJourney {
     required this.chat,
     required this.canChange,
     this.chatCanChange,
+    this.stageNameCopy,
     this.photo,
   });
   final String id, name, stageName;
+  final ZyraSourceCopy? stageNameCopy;
   final int? attempt;
   final int stageNumber;
   final String? photo;
@@ -770,7 +803,7 @@ class _GuardianCardsState extends State<ZyraOneJourneyGuardianCards> {
         shape: const RoundedRectangleBorder(
           borderRadius: BorderRadius.vertical(top: Radius.circular(26)),
         ),
-        builder: (sheetContext) {
+        builder: zyraLanguageRouteBuilder(context, (sheetContext) {
           ownedContext = sheetContext;
           _sheetRoute = ModalRoute.of(sheetContext);
           sheetEpoch ??= widget.interactionEpoch();
@@ -804,7 +837,7 @@ class _GuardianCardsState extends State<ZyraOneJourneyGuardianCards> {
               if (current()) Navigator.of(sheetContext).pop();
             },
           );
-        },
+        }),
       );
     } finally {
       if (mounted && identical(_sheetLease, lease)) {
@@ -855,6 +888,7 @@ class _GuardianCardsState extends State<ZyraOneJourneyGuardianCards> {
               builder: (context, box) {
                 const title = ZyraTabTitle(
                   'Guardian',
+                  localizeCopy: true,
                   textKey: ValueKey('guardian-manager-title'),
                 );
                 final actions = Row(
@@ -879,7 +913,10 @@ class _GuardianCardsState extends State<ZyraOneJourneyGuardianCards> {
                     children: [
                       title,
                       const SizedBox(height: 8),
-                      Align(alignment: Alignment.centerRight, child: actions),
+                      Align(
+                        alignment: AlignmentDirectional.centerEnd,
+                        child: actions,
+                      ),
                     ],
                   );
                 }
@@ -902,7 +939,7 @@ class _GuardianCardsState extends State<ZyraOneJourneyGuardianCards> {
                 itemLabel: (i) => i < people.length
                     ? people[i].person.firstName
                     : i == _length - 1
-                    ? 'Add a Guardian'
+                    ? zyraAppCopy(context, 'Add a Guardian')
                     : 'Omar',
                 canAct: faceLease,
                 canSelect: () => !_swipe.isMoving,
@@ -975,21 +1012,22 @@ class _GuardianCardsState extends State<ZyraOneJourneyGuardianCards> {
     );
   }
 
-  Widget _edge({required bool left, required VoidCallback onTap}) => Positioned(
-    top: 0,
-    bottom: 0,
-    left: left ? 0 : null,
-    right: left ? null : 0,
-    width: 26,
-    child: GestureDetector(
-      key: ValueKey(
-        left ? 'guardian-card-edge-left' : 'guardian-card-edge-right',
-      ),
-      behavior: HitTestBehavior.opaque,
-      excludeFromSemantics: true,
-      onTap: onTap,
-    ),
-  );
+  Widget _edge({required bool left, required VoidCallback onTap}) =>
+      PositionedDirectional(
+        top: 0,
+        bottom: 0,
+        start: left ? 0 : null,
+        end: left ? null : 0,
+        width: 26,
+        child: GestureDetector(
+          key: ValueKey(
+            left ? 'guardian-card-edge-left' : 'guardian-card-edge-right',
+          ),
+          behavior: HitTestBehavior.opaque,
+          excludeFromSemantics: true,
+          onTap: onTap,
+        ),
+      );
 
   Widget _card(ZyraGuardianCardPerson? person, String target) =>
       ZyraFloatingSurface(
@@ -1074,6 +1112,7 @@ class _GuardianCardsState extends State<ZyraOneJourneyGuardianCards> {
     required double width,
     required double availableHeight,
   }) {
+    final shownRole = zyraAppCopy(context, role);
     final nameStyle = ZyraText.title().copyWith(height: 1.15);
     final roleStyle = ZyraText.label(
       color: main ? ZyraColors.goldText : ZyraColors.secondaryText,
@@ -1082,7 +1121,7 @@ class _GuardianCardsState extends State<ZyraOneJourneyGuardianCards> {
         zyraCardTextHeight(context, name, nameStyle, width) +
         (guardianOne ? 7 + zyraCardOneHeight(context) : 0) +
         6 +
-        zyraCardTextHeight(context, role, roleStyle, width);
+        zyraCardTextHeight(context, shownRole, roleStyle, width);
     return Stack(
       key: const ValueKey('tour_guardian_name'),
       children: [
@@ -1122,7 +1161,7 @@ class _GuardianCardsState extends State<ZyraOneJourneyGuardianCards> {
                 const SizedBox(height: 6),
                 zyraCardWords(
                   context,
-                  role,
+                  shownRole,
                   roleStyle,
                   textWidth,
                   align: compact ? TextAlign.start : TextAlign.center,
@@ -1137,7 +1176,7 @@ class _GuardianCardsState extends State<ZyraOneJourneyGuardianCards> {
             top: -4,
             child: IconButton(
               key: const ValueKey('guardian-card-menu'),
-              tooltip: 'Guardian actions',
+              tooltip: zyraAppCopy(context, "Guardian actions"),
               icon: const Icon(Icons.more_horiz, size: 22),
               onPressed: _action(_openMenu, expectedTarget: guardianId),
               constraints: const BoxConstraints.tightFor(width: 44, height: 44),
@@ -1225,6 +1264,8 @@ class _GuardianCardsState extends State<ZyraOneJourneyGuardianCards> {
 
   String _date(DateTime? date, {bool short = false}) {
     if (date == null) return '';
+    final region = ZyraLanguageScope.previewOf(context)?.region;
+    if (region != null) return region.date(date);
     const months = [
       'Jan',
       'Feb',
@@ -1257,21 +1298,34 @@ class _GuardianCardsState extends State<ZyraOneJourneyGuardianCards> {
     final stackIdentity = width < 245 || textScaler.scale(12) > 16;
     final relationship = (
       'RELATIONSHIP',
-      guardian.relationshipLabel ?? 'Guardian',
+      guardian.relationshipLabel == null
+          ? zyraAppCopy(context, 'Guardian')
+          : zyraReferenceCopy(
+              context,
+              ZyraReferenceCopyKind.relationship,
+              guardian.relationshipLabel!,
+            ),
     );
     final linked = (
       'LINKED',
-      guardian.linkedAt == null ? 'Not recorded' : _date(guardian.linkedAt),
+      guardian.linkedAt == null
+          ? zyraAppCopy(context, 'Not recorded')
+          : _date(guardian.linkedAt),
     );
     final membership = person.familyPlace
-        ? 'Guardian One · Family place'
+        ? zyraAppCopy(context, 'Guardian One · Family place')
         : person.membership;
     final free = widget.capacity - rows.length;
     final bodyHeight =
         12 +
         _factsHeight(relationship, linked, membership, width) +
         14 +
-        zyraCardTextHeight(context, 'JOURNEY ACCESS', ZyraText.label(), width) +
+        zyraCardTextHeight(
+          context,
+          zyraAppCopy(context, 'JOURNEY ACCESS'),
+          ZyraText.label(),
+          width,
+        ) +
         6 +
         rows.length *
             (stackIdentity
@@ -1299,8 +1353,8 @@ class _GuardianCardsState extends State<ZyraOneJourneyGuardianCards> {
         SizedBox(height: compact ? 8 : 12),
         _facts(relationship, linked, membership, width),
         SizedBox(height: compact ? 12 : 14),
-        Text(
-          'JOURNEY ACCESS',
+        ZyraAppText(
+          ZyraPlannedCopy.kf5722edb3a0d,
           key: const ValueKey('guardian-card-journey-label'),
           style: ZyraText.label(),
         ),
@@ -1328,12 +1382,12 @@ class _GuardianCardsState extends State<ZyraOneJourneyGuardianCards> {
       () => widget.onHistory(id, !person.history),
       expectedTarget: id,
     );
-    final label = Text(
-      'Past Journey summaries',
+    final label = ZyraAppText(
+      ZyraPlannedCopy.kf394ba53a232,
       style: ZyraText.body(size: 14, color: ZyraColors.ink(.55)),
     );
-    final alwaysShared = Text(
-      'Always shared',
+    final alwaysShared = ZyraAppText(
+      ZyraPlannedCopy.k9fbc0f8eacac,
       key: ValueKey('guardian-card-history-always-$id'),
       style: ZyraText.helper(color: ZyraColors.goldText),
     );
@@ -1353,7 +1407,10 @@ class _GuardianCardsState extends State<ZyraOneJourneyGuardianCards> {
               children: [
                 label,
                 const SizedBox(height: 6),
-                Align(alignment: Alignment.centerRight, child: alwaysShared),
+                Align(
+                  alignment: AlignmentDirectional.centerEnd,
+                  child: alwaysShared,
+                ),
               ],
             )
           : Row(
@@ -1368,7 +1425,7 @@ class _GuardianCardsState extends State<ZyraOneJourneyGuardianCards> {
                     excludeFromSemantics: true,
                     child: Semantics(
                       key: ValueKey('guardian-card-history-$id'),
-                      label: 'Past Journey summaries',
+                      label: zyraAppCopy(context, 'Past Journey summaries'),
                       toggled: person.history,
                       onTap: action,
                       child: Container(
@@ -1384,8 +1441,8 @@ class _GuardianCardsState extends State<ZyraOneJourneyGuardianCards> {
                         ),
                         child: Align(
                           alignment: person.history
-                              ? Alignment.centerRight
-                              : Alignment.centerLeft,
+                              ? AlignmentDirectional.centerEnd
+                              : AlignmentDirectional.centerStart,
                           child: Container(
                             width: 18,
                             height: 18,
@@ -1436,8 +1493,15 @@ class _GuardianCardsState extends State<ZyraOneJourneyGuardianCards> {
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
               Text(firstName, style: ZyraText.mainText()),
-              Text(
-                'Stage ${journey.stageNumber} of 8\n${journey.stageName}',
+              ZyraAppText(
+                'Stage {0} of {1}\n{2}',
+                arguments: {
+                  '0': zyraAppArgument(context, journey.stageNumber),
+                  '1': zyraAppArgument(context, 8),
+                  '2':
+                      journey.stageNameCopy?.display(context) ??
+                      journey.stageName,
+                },
                 style: ZyraText.body(
                   size: 13,
                   color: ZyraColors.ink(.55),
@@ -1506,12 +1570,16 @@ class _GuardianCardsState extends State<ZyraOneJourneyGuardianCards> {
             mainAxisSize: MainAxisSize.min,
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              Text(
-                '$count free Journey place${count == 1 ? '' : 's'}',
+              ZyraAppText(
+                count == 1
+                    ? '{0} free Journey place'
+                    : '{0} free Journey places',
+                arguments: {'0': zyraAppArgument(context, count)},
                 style: ZyraText.mainText(),
               ),
-              Text(
-                "$name's access is set when a Journey begins",
+              ZyraAppText(
+                ZyraPlannedCopy.kd325eb110d79,
+                arguments: {"0": zyraAppArgument(context, name)},
                 style: ZyraText.helper(color: ZyraColors.ink(.55)),
               ),
             ],
@@ -1543,7 +1611,8 @@ class _GuardianCardsState extends State<ZyraOneJourneyGuardianCards> {
         (widget.familyInvited?.call(person.person.id) ??
             _invites.contains(person.person.id));
     final enabled = chat ? journey.chat : journey.view;
-    final label = chat ? (invited ? 'Invited' : 'Chat') : 'View';
+    final labelKey = chat ? (invited ? 'Invited' : 'Chat') : 'View';
+    final label = zyraAppCopy(context, labelKey);
     final canChange =
         locked ||
         ((chat
@@ -1608,8 +1677,8 @@ class _GuardianCardsState extends State<ZyraOneJourneyGuardianCards> {
                     ),
                     const SizedBox(width: 2),
                   ],
-                  Text(
-                    label,
+                  ZyraAppText(
+                    labelKey,
                     style: ZyraText.body(
                       size: 13,
                       color: locked || !enabled
@@ -1636,6 +1705,22 @@ class _GuardianCardsState extends State<ZyraOneJourneyGuardianCards> {
     final expired = !(widget.previewInvitationNow ?? sent).isBefore(expiry);
     final sentOn = _date(sent, short: true);
     final expiresOn = _date(expiry, short: true);
+    final title = ZyraSourceCopy.capture(
+      expired ? 'The invitation has expired' : 'Waiting for {0} to accept',
+      arguments: {'0': 'Omar'},
+    );
+    final sentence = expired
+        ? ZyraSourceCopy.capture(
+            "{0} didn't accept within {1} days (ended {2}).",
+            arguments: {'0': 'Omar', '1': 14, '2': expiresOn},
+          )
+        : ZyraSourceCopy.capture(
+            'Invitation sent {0}. {1} has until {2} to accept in their app. Access starts once they accept.',
+            arguments: {'0': sentOn, '1': 'Omar', '2': expiresOn},
+          );
+    final status = expired
+        ? ZyraSourceCopy.capture('Expired {0}', arguments: {'0': expiresOn})
+        : const ZyraSourceCopy('Waiting for {0}', arguments: {'0': 'Omar'});
     final cancel = widget.onCancelPreviewInvitation;
     final muted = ZyraColors.foregroundMuted;
     final details = CustomPaint(
@@ -1677,10 +1762,8 @@ class _GuardianCardsState extends State<ZyraOneJourneyGuardianCards> {
                     ),
             ),
             const SizedBox(height: 9),
-            Text(
-              expired
-                  ? 'The invitation has expired'
-                  : 'Waiting for Omar to accept',
+            ZyraGuardianSourceText(
+              title,
               textAlign: TextAlign.center,
               style: ZyraText.body(
                 size: 14,
@@ -1689,11 +1772,8 @@ class _GuardianCardsState extends State<ZyraOneJourneyGuardianCards> {
             const SizedBox(height: 6),
             ConstrainedBox(
               constraints: const BoxConstraints(maxWidth: 270),
-              child: Text(
-                expired
-                    ? "Omar didn't accept within 14 days (ended $expiresOn)."
-                    : 'Invitation sent $sentOn. Omar has until $expiresOn '
-                          'to accept in their app. Access starts once they accept.',
+              child: ZyraGuardianSourceText(
+                sentence,
                 textAlign: TextAlign.center,
                 style: ZyraText.body(
                   size: 13,
@@ -1709,8 +1789,8 @@ class _GuardianCardsState extends State<ZyraOneJourneyGuardianCards> {
                   cancel,
                   expectedTarget: 'preview-invited-omar',
                 ),
-                child: Text(
-                  'Cancel invitation',
+                child: ZyraAppText(
+                  ZyraPlannedCopy.k11c9c977f31c,
                   style: ZyraText.body(size: 13, color: muted),
                 ),
               ),
@@ -1720,23 +1800,26 @@ class _GuardianCardsState extends State<ZyraOneJourneyGuardianCards> {
       ),
     );
     final factsHeight = _factsHeight(
-      ('RELATIONSHIP', 'Brother'),
-      ('STATUS', expired ? 'Expired $expiresOn' : 'Waiting for Omar'),
-      'Not joined yet',
+      (
+        'RELATIONSHIP',
+        zyraReferenceCopy(
+          context,
+          ZyraReferenceCopyKind.relationship,
+          'Brother',
+        ),
+      ),
+      ('STATUS', status.display(context)),
+      zyraAppCopy(context, 'Not joined yet'),
       width,
     );
     final detailsWidth = (width - 32).clamp(1.0, 270.0);
-    final sentence = expired
-        ? "Omar didn't accept within 14 days (ended $expiresOn)."
-        : 'Invitation sent $sentOn. Omar has until $expiresOn '
-              'to accept in their app. Access starts once they accept.';
     final detailsHeight =
         32 +
         (expired ? 24 : 34) +
         9 +
         zyraCardTextHeight(
           context,
-          expired ? 'The invitation has expired' : 'Waiting for Omar to accept',
+          title.display(context),
           ZyraText.mainText().copyWith(
             height: 1.45,
             fontWeight: FontWeight.w600,
@@ -1746,7 +1829,7 @@ class _GuardianCardsState extends State<ZyraOneJourneyGuardianCards> {
         6 +
         zyraCardTextHeight(
           context,
-          sentence,
+          sentence.display(context),
           ZyraText.helper().copyWith(height: 1.45),
           detailsWidth,
         ) +
@@ -1766,14 +1849,47 @@ class _GuardianCardsState extends State<ZyraOneJourneyGuardianCards> {
         if (expandDetails) Expanded(child: top) else top,
         SizedBox(height: gap),
         _facts(
-          ('RELATIONSHIP', 'Brother'),
-          ('STATUS', expired ? 'Expired $expiresOn' : 'Waiting for Omar'),
-          'Not joined yet',
+          (
+            'RELATIONSHIP',
+            zyraReferenceCopy(
+              context,
+              ZyraReferenceCopyKind.relationship,
+              'Brother',
+            ),
+          ),
+          ('STATUS', status.display(context)),
+          zyraAppCopy(context, 'Not joined yet'),
           width,
         ),
         SizedBox(height: gap),
         details,
       ],
+    );
+  }
+}
+
+/// Explicit known source copy only; never constructs keys from shown text.
+class ZyraGuardianSourceText extends StatelessWidget {
+  const ZyraGuardianSourceText(
+    this.copy, {
+    super.key,
+    this.style,
+    this.textAlign,
+  });
+  final ZyraSourceCopy copy;
+  final TextStyle? style;
+  final TextAlign? textAlign;
+  @override
+  Widget build(BuildContext context) {
+    final text = copy.display(context);
+    return Text(
+      text,
+      textAlign: textAlign,
+      style: zyraAppReadingStyle(
+        context,
+        style ?? const TextStyle(),
+        text: text,
+      ),
     );
   }
 }

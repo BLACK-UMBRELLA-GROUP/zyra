@@ -1,3 +1,6 @@
+import 'zyra_language_routes.dart';
+import 'zyra_app_copy.dart';
+import 'zyra_planned_copy_keys.dart';
 import '../theme/zyra_button_style.dart';
 // LOCK 34 setup wrapper. The existing preference editor owns its questions;
 // this caller-owned surface keeps the continuation bar above every child.
@@ -101,7 +104,8 @@ class _ZyraSignupPreferencesPreviewState
     child: Navigator(
       key: _navigator,
       observers: [ZyraPreviewRouteObserver()],
-      onGenerateRoute: (_) => MaterialPageRoute<void>(
+      onGenerateRoute: (_) => zyraLanguageMaterialRoute<void>(
+        sourceContext: context,
         builder: (_) => CompatibilityEditorScreen.preview(
           kind: CompatibilityEditorKind.trafficLights,
           initialDraft: _initial,
@@ -118,9 +122,12 @@ class _ZyraSignupPreferencesPreviewState
   );
 
   Widget _bar({required bool stacked}) {
-    final progress = Text(
-      'Setting up · Partner preferences\n'
-      '${_draft.preferenceAnswerCount}/${_draft.preferenceOptionCount} answered',
+    final progress = ZyraAppText(
+      "Setting up · Partner preferences\n{0} answered",
+      arguments: {
+        "0":
+            '\u2066${zyraAppArgument(context, _draft.preferenceAnswerCount)}/${zyraAppArgument(context, _draft.preferenceOptionCount)}\u2069',
+      },
       key: const ValueKey('signup_preference_progress'),
       style: ZyraText.body(size: 12, color: ZyraColors.ivoryTop),
     );
@@ -133,7 +140,7 @@ class _ZyraSignupPreferencesPreviewState
         foregroundColor: ZyraColors.ivoryTop,
         textStyle: ZyraText.button(size: 11),
       ),
-      child: const Text('Finish later'),
+      child: const ZyraAppText(ZyraPlannedCopy.kebe1b4195ee4),
     );
     final next = FilledButton(
       key: const ValueKey('signup_preferences_next'),
@@ -150,7 +157,7 @@ class _ZyraSignupPreferencesPreviewState
           textStyle: ZyraText.button(size: 14),
         ),
       ),
-      child: const Text('Next ›'),
+      child: const ZyraAppText(ZyraPlannedCopy.k868d16703db4),
     );
     return DecoratedBox(
       decoration: BoxDecoration(

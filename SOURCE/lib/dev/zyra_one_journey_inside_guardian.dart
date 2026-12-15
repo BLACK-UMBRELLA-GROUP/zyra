@@ -14,11 +14,29 @@ extension _GuardianInsidePresentation on _InsidePageState {
             child: Column(
               mainAxisSize: MainAxisSize.min,
               children: [
-                text('$_gOwn’s Journey with $name', ZyraText.title()),
+                text(
+                  zyraAppCopy(
+                    context,
+                    ZyraPlannedCopy.k1adfc1754b48,
+                    arguments: {
+                      '0': zyraAppArgument(context, _gOwn),
+                      '1': zyraAppArgument(context, name),
+                    },
+                  ),
+                  ZyraText.title(),
+                ),
                 help(
                   _gMain
-                      ? 'You are with $_gOwn as his Main Guardian.'
-                      : '$_gOwn has shared this Journey with you.',
+                      ? zyraAppCopy(
+                          context,
+                          ZyraPlannedCopy.k18a32ad83a70,
+                          arguments: {'0': zyraAppArgument(context, _gOwn)},
+                        )
+                      : zyraAppCopy(
+                          context,
+                          ZyraPlannedCopy.kfc54ad9244f4,
+                          arguments: {'0': zyraAppArgument(context, _gOwn)},
+                        ),
                 ),
               ],
             ),
@@ -40,8 +58,28 @@ extension _GuardianInsidePresentation on _InsidePageState {
   bool get _gWrite => !widget.guardianBasic && widget.guardianChat;
   String get _gOwn => widget.ownName;
   String get _gFoot => _gMain
-      ? 'You are $_gOwn’s Main Guardian${widget.guardianBasic ? ' · view only' : ''}.'
-      : '$_gOwn shared this Journey with you · ${_gWrite ? 'view and chat' : 'view only'}.';
+      ? widget.guardianBasic
+            ? zyraAppCopy(
+                context,
+                ZyraInsideCaseCopy.k7de09ec779c1,
+                arguments: {'0': zyraAppArgument(context, _gOwn)},
+              )
+            : zyraAppCopy(
+                context,
+                ZyraInsideCaseCopy.k096125be3a36,
+                arguments: {'0': zyraAppArgument(context, _gOwn)},
+              )
+      : _gWrite
+      ? zyraAppCopy(
+          context,
+          ZyraInsideCaseCopy.k894530f3b88f,
+          arguments: {'0': zyraAppArgument(context, _gOwn)},
+        )
+      : zyraAppCopy(
+          context,
+          ZyraInsideCaseCopy.k986368add484,
+          arguments: {'0': zyraAppArgument(context, _gOwn)},
+        );
   bool get _gWriting =>
       s.stage == 7 &&
       _gMain &&
@@ -85,7 +123,7 @@ extension _GuardianInsidePresentation on _InsidePageState {
                   circle(
                     Icons.close,
                     widget.onLeave,
-                    'Leave Journey',
+                    zyraAppCopy(context, ZyraPlannedCopy.kd7cd20f41f79),
                     key: 'inside_leave',
                   ),
                   circle(
@@ -94,7 +132,7 @@ extension _GuardianInsidePresentation on _InsidePageState {
                       _guardianOptions = true;
                       readers();
                     },
-                    'Journey options',
+                    zyraAppCopy(context, ZyraPlannedCopy.kb2eeefa00b9a),
                     key: 'inside_options',
                   ),
                 ],
@@ -151,9 +189,20 @@ extension _GuardianInsidePresentation on _InsidePageState {
                     Flexible(
                       child: text(
                         ended != null
-                            ? 'Main Guardians always see ended Journeys, in My ZYRA.'
+                            ? zyraAppCopy(
+                                context,
+                                ZyraPlannedCopy.k54c2c4813766,
+                              )
                             : reading
-                            ? 'You read these as $_gOwn’s Guardian. Only $_gOwn and $name add private notes.'
+                            ? zyraAppCopy(
+                                context,
+                                ZyraPlannedCopy.k18d01b0f048e,
+                                arguments: {
+                                  '0': zyraAppArgument(context, _gOwn),
+                                  '1': zyraAppArgument(context, _gOwn),
+                                  '2': zyraAppArgument(context, name),
+                                },
+                              )
                             : _gFoot,
                         ZyraText.detail(),
                       ),
@@ -169,38 +218,94 @@ extension _GuardianInsidePresentation on _InsidePageState {
   }
 
   List<Widget> _gHold() => [
-    heading('Waiting for ${s.ownMainPresent ? name : _gOwn}’s Main Guardian.'),
+    heading(
+      zyraAppCopy(
+        context,
+        ZyraPlannedCopy.k09df2f7becde,
+        arguments: {
+          '0': zyraAppArgument(context, s.ownMainPresent ? name : _gOwn),
+        },
+      ),
+    ),
     help(
-      'This Journey is on hold until ${s.ownMainPresent ? name : _gOwn} has a Main Guardian.',
+      zyraAppCopy(
+        context,
+        ZyraInsideCaseCopy.k86dc93d7736f,
+        arguments: {
+          '0': zyraAppArgument(context, s.ownMainPresent ? name : _gOwn),
+        },
+      ),
     ),
     const SizedBox(height: 20),
     panel([
       cap(
-        '${(s.ownMainPresent ? name : _gOwn).toUpperCase()}’S GUARDIANS',
+        zyraAppCopy(
+          context,
+          ZyraInsideCaseCopy.kbb732cfb3c50,
+          arguments: {
+            '0': zyraAppArgument(context, s.ownMainPresent ? name : _gOwn),
+          },
+        ).toUpperCase(),
         align: TextAlign.left,
       ),
-      row('No Main Guardian', divider: false),
+      row(zyraAppCopy(context, ZyraPlannedCopy.ka047367030df), divider: false),
     ]),
   ];
   List<Widget> _gEndedBody() {
     final end = widget.endedSummary!;
     return [
-      heading('$_gOwn’s Journey with $name has ended.'),
-      help('It is now read-only. $_gOwn’s Journey place is free again.'),
+      heading(
+        zyraAppCopy(
+          context,
+          ZyraPlannedCopy.kd9ace6fd7efb,
+          arguments: {
+            '0': zyraAppArgument(context, _gOwn),
+            '1': zyraAppArgument(context, name),
+          },
+        ),
+      ),
+      help(
+        zyraAppCopy(
+          context,
+          ZyraPlannedCopy.k3ff5f0f9c377,
+          arguments: {'0': zyraAppArgument(context, _gOwn)},
+        ),
+      ),
       const SizedBox(height: 20),
       panel([
-        cap('HOW IT ENDED', align: TextAlign.left),
+        cap(
+          zyraAppCopy(context, ZyraPlannedCopy.kb1e48ac87265),
+          align: TextAlign.left,
+        ),
         row(
-          'Ended by',
+          zyraAppCopy(context, ZyraPlannedCopy.k1ddfdcddd78c),
           status: end.endedBy,
           icon: Icons.person_outline,
           divider: false,
         ),
-        row('Reason', status: end.reason, icon: Icons.help_outline),
-        row('Journey', status: end.dates, icon: Icons.history),
         row(
-          'Reached',
-          status: 'Stage ${end.stage} · ${end.stageName}',
+          zyraAppCopy(context, ZyraPlannedCopy.kf81ab834de5f),
+          status: end.reason,
+          icon: Icons.help_outline,
+        ),
+        row(
+          zyraAppCopy(context, ZyraPlannedCopy.kfe50ed105fe4),
+          status: end.dates,
+          icon: Icons.history,
+        ),
+        row(
+          zyraAppCopy(context, ZyraPlannedCopy.k1dfd43176a2c),
+          status: zyraAppCopy(
+            context,
+            ZyraInsideCaseCopy.kf196f9ba3076,
+            arguments: {
+              '0': zyraAppArgument(context, end.stage),
+              '1': zyraAppArgument(
+                context,
+                zyraAppCopy(context, end.stageName),
+              ),
+            },
+          ),
           icon: Icons.flag_outlined,
         ),
       ]),
@@ -212,17 +317,39 @@ extension _GuardianInsidePresentation on _InsidePageState {
       return [
         heading(
           s.stageReady
-              ? '$_gOwn and $name have exchanged Salam.'
+              ? zyraAppCopy(
+                  context,
+                  ZyraPlannedCopy.k5cc2da29cb5e,
+                  arguments: {
+                    '0': zyraAppArgument(context, _gOwn),
+                    '1': zyraAppArgument(context, name),
+                  },
+                )
               : s.sentSalam
-              ? '$_gOwn has sent Salam.'
-              : '$_gOwn and $name begin with Salam.',
+              ? zyraAppCopy(
+                  context,
+                  ZyraPlannedCopy.k3be9b34e60af,
+                  arguments: {'0': zyraAppArgument(context, _gOwn)},
+                )
+              : zyraAppCopy(
+                  context,
+                  ZyraPlannedCopy.kf302d1721e73,
+                  arguments: {
+                    '0': zyraAppArgument(context, _gOwn),
+                    '1': zyraAppArgument(context, name),
+                  },
+                ),
         ),
         help(
           s.stageReady
-              ? 'Compatibility is next.'
+              ? zyraAppCopy(context, ZyraPlannedCopy.k9d30b6d39744)
               : s.sentSalam
-              ? 'When $name sends hers, they move on to Compatibility.'
-              : 'Each sends a greeting. When both have, the Journey moves on to Compatibility.',
+              ? zyraAppCopy(
+                  context,
+                  ZyraPlannedCopy.k181f54340c17,
+                  arguments: {'0': zyraAppArgument(context, name)},
+                )
+              : zyraAppCopy(context, ZyraPlannedCopy.kdb4c1e7ffc03),
         ),
         const SizedBox(height: 22),
         if (s.sentSalam) ...[greeting(false, sent: true)],
@@ -237,14 +364,25 @@ extension _GuardianInsidePresentation on _InsidePageState {
       return [
         heading(
           both
-              ? '$_gOwn and $name'
+              ? zyraAppCopy(
+                  context,
+                  ZyraPlannedCopy.k8bfee7217ac5,
+                  arguments: {
+                    '0': zyraAppArgument(context, _gOwn),
+                    '1': zyraAppArgument(context, name),
+                  },
+                )
               : s.compatibilityChosen
-              ? '$_gOwn has chosen to reveal.'
-              : 'Compatibility reveal.',
+              ? zyraAppCopy(
+                  context,
+                  ZyraPlannedCopy.k4475e12f8640,
+                  arguments: {'0': zyraAppArgument(context, _gOwn)},
+                )
+              : zyraAppCopy(context, ZyraPlannedCopy.kea123fcdf2b6),
         ),
         if (both) ...[
           const SizedBox(height: 6),
-          cap('OVERALL COMPATIBILITY'),
+          cap(zyraAppCopy(context, ZyraPlannedCopy.k10a80d3e8695)),
           const SizedBox(height: 20),
           strongestAreasPanel(),
           if (widget.guardianScoreAvailable)
@@ -253,13 +391,24 @@ extension _GuardianInsidePresentation on _InsidePageState {
                   ? null
                   : ValueKey(widget.guardianCompatibilityActionKey!),
               onPressed: canInteract ? widget.onCompatibility : null,
-              child: const Text('See every area ›'),
+              child: const ZyraAppText(ZyraPlannedCopy.k70ebffd589a4),
             ),
         ] else
           help(
             s.compatibilityChosen
-                ? 'The score appears for everyone when $name chooses too.'
-                : '$_gOwn and $name each choose to reveal. You see the score once both have.',
+                ? zyraAppCopy(
+                    context,
+                    ZyraPlannedCopy.kda2025c08cf6,
+                    arguments: {'0': zyraAppArgument(context, name)},
+                  )
+                : zyraAppCopy(
+                    context,
+                    ZyraPlannedCopy.k34ecac08ac09,
+                    arguments: {
+                      '0': zyraAppArgument(context, _gOwn),
+                      '1': zyraAppArgument(context, name),
+                    },
+                  ),
           ),
       ];
     }
@@ -268,21 +417,42 @@ extension _GuardianInsidePresentation on _InsidePageState {
       return [
         heading(
           both
-              ? 'Their Journey Bios are open.'
+              ? zyraAppCopy(context, ZyraPlannedCopy.k81999e271ea3)
               : s.bioShared
-              ? '$_gOwn has shared his Journey Bio.'
-              : '$_gOwn and $name share their Journey Bios.',
+              ? zyraAppCopy(
+                  context,
+                  ZyraPlannedCopy.k06bde097f3b4,
+                  arguments: {'0': zyraAppArgument(context, _gOwn)},
+                )
+              : zyraAppCopy(
+                  context,
+                  ZyraPlannedCopy.kd45b840c3f98,
+                  arguments: {
+                    '0': zyraAppArgument(context, _gOwn),
+                    '1': zyraAppArgument(context, name),
+                  },
+                ),
         ),
         help(
           both
-              ? 'Meet the Guardians is next. That is where you come in.'
+              ? zyraAppCopy(context, ZyraPlannedCopy.ke63160fb1cfa)
               : s.bioShared
-              ? 'When $name shares hers, they read each other’s.'
-              : 'Each chooses to share. They read each other’s only when both have.',
+              ? zyraAppCopy(
+                  context,
+                  ZyraPlannedCopy.k5f9464f73930,
+                  arguments: {'0': zyraAppArgument(context, name)},
+                )
+              : zyraAppCopy(context, ZyraPlannedCopy.kef6b2c2016bc),
         ),
         SizedBox(height: both ? 6 : 22),
         if (both) ...[
-          cap('${name.toUpperCase()}’S JOURNEY BIO'),
+          cap(
+            zyraAppCopy(
+              context,
+              ZyraInsideCaseCopy.kaaf4a4ac0b00,
+              arguments: {'0': zyraAppArgument(context, name)},
+            ).toUpperCase(),
+          ),
           const SizedBox(height: 12),
           text(
             '“I value faith, family and a peaceful home. I am looking for a marriage built on kindness, honesty and teamwork.”',
@@ -290,11 +460,27 @@ extension _GuardianInsidePresentation on _InsidePageState {
           ),
         ] else
           panel([
-            cap('WHAT’S IN A JOURNEY BIO', align: TextAlign.left),
-            row('Work and education', icon: Icons.subject, divider: false),
-            row('Family and marriage', icon: Icons.diversity_3),
-            row('Practical life', icon: Icons.home_outlined),
-            row('Photos and video', icon: Icons.photo_camera_outlined),
+            cap(
+              zyraAppCopy(context, ZyraPlannedCopy.k2cb5eba5be43),
+              align: TextAlign.left,
+            ),
+            row(
+              zyraAppCopy(context, ZyraPlannedCopy.k3517fdff15fc),
+              icon: Icons.subject,
+              divider: false,
+            ),
+            row(
+              zyraAppCopy(context, ZyraPlannedCopy.k0f1e3f61231c),
+              icon: Icons.diversity_3,
+            ),
+            row(
+              zyraAppCopy(context, ZyraPlannedCopy.k7b41c105929d),
+              icon: Icons.home_outlined,
+            ),
+            row(
+              zyraAppCopy(context, ZyraPlannedCopy.k2c3c8c30d98f),
+              icon: Icons.photo_camera_outlined,
+            ),
           ]),
       ];
     }
@@ -302,32 +488,64 @@ extension _GuardianInsidePresentation on _InsidePageState {
       return [
         heading(
           s.guardianExchangeComplete
-              ? 'Both families have exchanged Salam.'
+              ? zyraAppCopy(context, ZyraPlannedCopy.k862ff9c4f52b)
               : s.guardianSalamBackSent
-              ? 'Your Salam is with $name.'
-              : '$name sent Salam to your family.',
+              ? zyraAppCopy(
+                  context,
+                  ZyraPlannedCopy.k161f9757209f,
+                  arguments: {'0': zyraAppArgument(context, name)},
+                )
+              : zyraAppCopy(
+                  context,
+                  ZyraPlannedCopy.kbcce406a1d50,
+                  arguments: {'0': zyraAppArgument(context, name)},
+                ),
         ),
         help(
           s.guardianExchangeComplete
-              ? 'Faith & Values is next.'
+              ? zyraAppCopy(context, ZyraPlannedCopy.kc4cf8dead701)
               : s.guardianSalamBackSent
-              ? 'The Journey moves on when both families have replied, or when the 48 hours end.'
-              : 'You can send Salam back in the next 48 hours, if you wish. The Journey moves on either way.',
+              ? zyraAppCopy(
+                  context,
+                  ZyraInsideCaseCopy.kbba9532a9256,
+                  arguments: {'0': zyraAppArgument(context, 48)},
+                )
+              : zyraAppCopy(
+                  context,
+                  ZyraInsideCaseCopy.k9cde7e236032,
+                  arguments: {'0': zyraAppArgument(context, 48)},
+                ),
           top: 6,
         ),
         const SizedBox(height: 12),
         guardianPanel(
-          '${_gOwn.toUpperCase()}’S GUARDIANS',
+          zyraAppCopy(
+            context,
+            ZyraInsideCaseCopy.kbb732cfb3c50,
+            arguments: {'0': zyraAppArgument(context, _gOwn)},
+          ).toUpperCase(),
           widget.ownGuardians,
           replied: s.guardianSalamBackSent,
-          note: '$name sent Salam',
+          note: zyraAppCopy(
+            context,
+            ZyraPlannedCopy.kc2ad39b8fb46,
+            arguments: {'0': zyraAppArgument(context, name)},
+          ),
         ),
         const SizedBox(height: 8),
         guardianPanel(
-          '${name.toUpperCase()}’S GUARDIANS',
+          zyraAppCopy(
+            context,
+            ZyraInsideCaseCopy.kbb732cfb3c50,
+            arguments: {'0': zyraAppArgument(context, name)},
+          ).toUpperCase(),
           widget.peerGuardians,
           replied: s.peerFamilyReplied,
-          note: '$_gOwn sent Salam',
+          note: zyraAppCopy(
+            context,
+            ZyraPlannedCopy.kc2ad39b8fb46,
+            arguments: {'0': zyraAppArgument(context, _gOwn)},
+          ),
         ),
       ];
     }
@@ -336,12 +554,28 @@ extension _GuardianInsidePresentation on _InsidePageState {
     if (s.answersOpened) {
       return [
         heading(
-          family ? 'All the answers are open.' : 'Their answers are open.',
+          family
+              ? zyraAppCopy(context, ZyraPlannedCopy.k7c92068d50c5)
+              : zyraAppCopy(context, ZyraPlannedCopy.k29ee7bb83b1e),
         ),
         help(
           family
-              ? '$_gOwn, $name and both families read both exchanges together. Then your families review.'
-              : '$_gOwn and $name are reading them together. When they close the chapter, the Family Review begins.',
+              ? zyraAppCopy(
+                  context,
+                  ZyraPlannedCopy.k6a9900047479,
+                  arguments: {
+                    '0': zyraAppArgument(context, _gOwn),
+                    '1': zyraAppArgument(context, name),
+                  },
+                )
+              : zyraAppCopy(
+                  context,
+                  ZyraPlannedCopy.k60a5093f5477,
+                  arguments: {
+                    '0': zyraAppArgument(context, _gOwn),
+                    '1': zyraAppArgument(context, name),
+                  },
+                ),
         ),
       ];
     }
@@ -349,77 +583,227 @@ extension _GuardianInsidePresentation on _InsidePageState {
       return [
         heading(
           _gMain
-              ? 'Your answers are sealed.'
-              : '${widget.ownMainName}’s answers are sealed.',
+              ? zyraAppCopy(context, ZyraPlannedCopy.k122c916f48a3)
+              : zyraAppCopy(
+                  context,
+                  ZyraPlannedCopy.ke01c45e45ce2,
+                  arguments: {
+                    '0': zyraAppArgument(context, widget.ownMainName),
+                  },
+                ),
         ),
-        help(
-          'Everyone opens them together once all four have finished. There is no clock on this.',
-        ),
+        help(zyraAppCopy(context, ZyraPlannedCopy.kdf445492c743)),
         const SizedBox(height: 20),
         panel([
-          cap('WHO HAS FINISHED', align: TextAlign.left),
+          cap(
+            zyraAppCopy(context, ZyraPlannedCopy.k05c49d11085a),
+            align: TextAlign.left,
+          ),
           row(
-            _gMain ? 'You' : '${widget.ownMainName} · $_gOwn’s Main Guardian',
-            status: 'Sealed',
+            _gMain
+                ? zyraAppCopy(context, ZyraPlannedCopy.k08b041935798)
+                : zyraAppCopy(
+                    context,
+                    ZyraPlannedCopy.k5e1be32449c9,
+                    arguments: {
+                      '0': zyraAppArgument(context, widget.ownMainName),
+                      '1': zyraAppArgument(context, _gOwn),
+                    },
+                  ),
+            status: zyraAppCopy(context, ZyraPlannedCopy.kbbb86506271c),
             divider: false,
           ),
           row(
             _gOwn,
-            status: s.ownSealed ? 'Sealed' : 'Still writing',
+            status: s.ownSealed
+                ? zyraAppCopy(context, ZyraPlannedCopy.kbbb86506271c)
+                : zyraAppCopy(context, ZyraPlannedCopy.k870a40a28846),
             icon: Icons.person_outline,
           ),
           row(
             name,
-            status: s.peerSealed ? 'Sealed' : 'Still writing',
+            status: s.peerSealed
+                ? zyraAppCopy(context, ZyraPlannedCopy.kbbb86506271c)
+                : zyraAppCopy(context, ZyraPlannedCopy.k870a40a28846),
             icon: Icons.person_outline,
           ),
           row(
-            '${widget.peerMainName} · $name’s Main Guardian',
-            status: s.peerMainSealed ? 'Sealed' : 'Still writing',
+            zyraAppCopy(
+              context,
+              ZyraPlannedCopy.k5e1be32449c9,
+              arguments: {
+                '0': zyraAppArgument(context, widget.peerMainName),
+                '1': zyraAppArgument(context, name),
+              },
+            ),
+            status: s.peerMainSealed
+                ? zyraAppCopy(context, ZyraPlannedCopy.kbbb86506271c)
+                : zyraAppCopy(context, ZyraPlannedCopy.k870a40a28846),
           ),
         ]),
       ];
     }
     if (!family && s.ownSealed) {
       return [
-        heading('$_gOwn has sealed his answers.'),
+        heading(
+          zyraAppCopy(
+            context,
+            ZyraPlannedCopy.k98657638281e,
+            arguments: {'0': zyraAppArgument(context, _gOwn)},
+          ),
+        ),
         help(
-          '$name is still writing. They open them together when she finishes. There is no clock on this.',
+          zyraAppCopy(
+            context,
+            ZyraPlannedCopy.k1149234307f8,
+            arguments: {'0': zyraAppArgument(context, name)},
+          ),
         ),
       ];
     }
     return [
-      heading('$stageTitle.'),
+      heading(
+        zyraAppCopy(
+          context,
+          ZyraInsideCaseCopy.k76d1d6166217,
+          arguments: {
+            '0': zyraAppArgument(context, zyraAppCopy(context, stageTitle)),
+          },
+        ),
+      ),
       help(
-        '“${ZyraInsideContent.guidingPrompt(s.stage)}” ${family ? '$_gOwn and $name answer four questions from each other’s family. You answer four from $name.' : '$_gOwn and $name answer ${s.questionCount == 8 ? 'eight' : 'seven'} questions each, privately.'}',
+        family
+            ? zyraAppCopy(
+                context,
+                ZyraInsideCaseCopy.k7039caed19a1,
+                arguments: {
+                  '0': zyraAppArgument(
+                    context,
+                    zyraAppCopy(
+                      context,
+                      ZyraInsideContent.guidingPrompt(s.stage),
+                    ),
+                  ),
+                  '1': zyraAppArgument(context, _gOwn),
+                  '2': zyraAppArgument(context, name),
+                },
+              )
+            : s.questionCount == 8
+            ? zyraAppCopy(
+                context,
+                ZyraInsideCaseCopy.ka949c7edb990,
+                arguments: {
+                  '0': zyraAppArgument(
+                    context,
+                    zyraAppCopy(
+                      context,
+                      ZyraInsideContent.guidingPrompt(s.stage),
+                    ),
+                  ),
+                  '1': zyraAppArgument(context, _gOwn),
+                  '2': zyraAppArgument(context, name),
+                },
+              )
+            : zyraAppCopy(
+                context,
+                ZyraInsideCaseCopy.kda31cb02603d,
+                arguments: {
+                  '0': zyraAppArgument(
+                    context,
+                    zyraAppCopy(
+                      context,
+                      ZyraInsideContent.guidingPrompt(s.stage),
+                    ),
+                  ),
+                  '1': zyraAppArgument(context, _gOwn),
+                  '2': zyraAppArgument(context, name),
+                },
+              ),
       ),
       const SizedBox(height: 20),
       panel([
-        cap('HOW THIS STAGE WORKS', align: TextAlign.left),
+        cap(
+          zyraAppCopy(context, ZyraPlannedCopy.k478416a3e54f),
+          align: TextAlign.left,
+        ),
         if (family) ...[
           row(
-            '${_gMain ? 'You answer' : '${widget.ownMainName} answers'} 4 questions from $name',
+            _gMain
+                ? zyraAppCopy(
+                    context,
+                    ZyraInsideCaseCopy.kdac2245fa463,
+                    arguments: {
+                      '0': zyraAppArgument(context, 4),
+                      '1': zyraAppArgument(context, name),
+                    },
+                  )
+                : zyraAppCopy(
+                    context,
+                    ZyraInsideCaseCopy.k075cacb4f8e4,
+                    arguments: {
+                      '0': zyraAppArgument(context, widget.ownMainName),
+                      '1': zyraAppArgument(context, 4),
+                      '2': zyraAppArgument(context, name),
+                    },
+                  ),
             icon: Icons.subject,
             divider: false,
           ),
           row(
-            '$_gOwn answers 4 from $name’s family',
+            zyraAppCopy(
+              context,
+              ZyraInsideCaseCopy.kf7d2e8729428,
+              arguments: {
+                '0': zyraAppArgument(context, _gOwn),
+                '1': zyraAppArgument(context, 4),
+                '2': zyraAppArgument(context, name),
+              },
+            ),
             icon: Icons.send_outlined,
           ),
-          row('$name and her family do the same', icon: Icons.diversity_3),
+          row(
+            zyraAppCopy(
+              context,
+              ZyraPlannedCopy.k9064c833a5bc,
+              arguments: {'0': zyraAppArgument(context, name)},
+            ),
+            icon: Icons.diversity_3,
+          ),
         ] else
           row(
-            '$_gOwn and $name answer privately',
+            zyraAppCopy(
+              context,
+              ZyraPlannedCopy.k3211aef92b5d,
+              arguments: {
+                '0': zyraAppArgument(context, _gOwn),
+                '1': zyraAppArgument(context, name),
+              },
+            ),
             icon: Icons.subject,
             divider: false,
           ),
         row(
-          'Answers stay sealed until ${family ? 'all four have' : 'both have'} finished',
+          family
+              ? zyraAppCopy(context, ZyraInsideCaseCopy.k076c884a0b97)
+              : zyraAppCopy(context, ZyraInsideCaseCopy.k2b5649012008),
           icon: Icons.lock_outline,
         ),
-        row('Then you can read them', icon: Icons.format_list_bulleted),
         row(
-          'Then ${_gMain ? 'you have' : 'the Main Guardians have'} 48 hours to review',
+          zyraAppCopy(context, ZyraPlannedCopy.kf0097c709547),
+          icon: Icons.format_list_bulleted,
+        ),
+        row(
+          _gMain
+              ? zyraAppCopy(
+                  context,
+                  ZyraInsideCaseCopy.k746470faea18,
+                  arguments: {'0': zyraAppArgument(context, 48)},
+                )
+              : zyraAppCopy(
+                  context,
+                  ZyraInsideCaseCopy.k01e2b8823ae4,
+                  arguments: {'0': zyraAppArgument(context, 48)},
+                ),
           icon: Icons.shield_outlined,
         ),
       ]),
@@ -429,55 +813,165 @@ extension _GuardianInsidePresentation on _InsidePageState {
   List<Widget> _gFamilyReview() => [
     heading(
       s.reviewComplete
-          ? 'Your families have reviewed.'
+          ? zyraAppCopy(context, ZyraPlannedCopy.kae7203334964)
           : s.familyPaused
           ? _gMain
-                ? 'You paused the Family Review.'
-                : 'The families are taking more time.'
-          : 'Family Review.',
+                ? zyraAppCopy(context, ZyraPlannedCopy.kfe20d551e24e)
+                : zyraAppCopy(context, ZyraPlannedCopy.kb2bfcece7c5b)
+          : zyraAppCopy(context, ZyraPlannedCopy.k8d94fe08cd8d),
     ),
     help(
       s.reviewComplete
-          ? '${ZyraInsideContent.nextStageName(s.stage)} is next.'
+          ? zyraAppCopy(
+              context,
+              ZyraInsideCaseCopy.k3815c9fbf0f7,
+              arguments: {
+                '0': zyraAppArgument(
+                  context,
+                  zyraAppCopy(
+                    context,
+                    ZyraInsideContent.nextStageName(s.stage),
+                  ),
+                ),
+              },
+            )
           : s.familyPaused
-          ? '$_gOwn and $name stay on $stageTitle. They are told their families are taking more time.${_gMain ? ' Reopen the review when your families have spoken; it runs for a fresh 48 hours.' : ''}'
+          ? _gMain
+                ? zyraAppCopy(
+                    context,
+                    ZyraInsideCaseCopy.k5a2213e55035,
+                    arguments: {
+                      '0': zyraAppArgument(context, _gOwn),
+                      '1': zyraAppArgument(context, name),
+                      '2': zyraAppArgument(
+                        context,
+                        zyraAppCopy(context, stageTitle),
+                      ),
+                      '3': zyraAppArgument(context, 48),
+                    },
+                  )
+                : zyraAppCopy(
+                    context,
+                    ZyraInsideCaseCopy.k8c8a82a26692,
+                    arguments: {
+                      '0': zyraAppArgument(context, _gOwn),
+                      '1': zyraAppArgument(context, name),
+                      '2': zyraAppArgument(
+                        context,
+                        zyraAppCopy(context, stageTitle),
+                      ),
+                    },
+                  )
           : _gMain
           ? s.ownFamilyReviewed
-                ? 'You chose Continue. If $name’s family does not pause, the Journey moves on to ${ZyraInsideContent.nextStageName(s.stage)}.'
-                : '$stageTitle is complete. You have ${s.hoursLeft} hours to continue or pause. If you do nothing, the Journey moves on to ${ZyraInsideContent.nextStageName(s.stage)}.'
-          : '${widget.ownMainName} and ${widget.peerMainName} have ${s.hoursLeft} hours to continue or pause. If no one pauses, the Journey moves on to ${ZyraInsideContent.nextStageName(s.stage)}.',
+                ? zyraAppCopy(
+                    context,
+                    ZyraInsideCaseCopy.kfc0d399c2a4d,
+                    arguments: {
+                      '0': zyraAppArgument(context, name),
+                      '1': zyraAppArgument(
+                        context,
+                        zyraAppCopy(
+                          context,
+                          ZyraInsideContent.nextStageName(s.stage),
+                        ),
+                      ),
+                    },
+                  )
+                : zyraAppCopy(
+                    context,
+                    ZyraInsideCaseCopy.k33899c76efdd,
+                    arguments: {
+                      '0': zyraAppArgument(
+                        context,
+                        zyraAppCopy(context, stageTitle),
+                      ),
+                      '1': zyraAppArgument(context, s.hoursLeft),
+                      '2': zyraAppArgument(
+                        context,
+                        zyraAppCopy(
+                          context,
+                          ZyraInsideContent.nextStageName(s.stage),
+                        ),
+                      ),
+                    },
+                  )
+          : zyraAppCopy(
+              context,
+              ZyraInsideCaseCopy.k490b44320c73,
+              arguments: {
+                '0': zyraAppArgument(context, widget.ownMainName),
+                '1': zyraAppArgument(context, widget.peerMainName),
+                '2': zyraAppArgument(context, s.hoursLeft),
+                '3': zyraAppArgument(
+                  context,
+                  zyraAppCopy(
+                    context,
+                    ZyraInsideContent.nextStageName(s.stage),
+                  ),
+                ),
+              },
+            ),
     ),
     const SizedBox(height: 20),
     panel([
-      cap('FAMILY REVIEW', align: TextAlign.left),
+      cap(
+        zyraAppCopy(context, ZyraPlannedCopy.k4e3cc0182ffe),
+        align: TextAlign.left,
+      ),
       row(
         s.reviewComplete
-            ? 'Review complete'
+            ? zyraAppCopy(context, ZyraPlannedCopy.k73e01b91e228)
             : s.familyPaused
-            ? 'Paused'
-            : '${s.hoursLeft} hours left',
+            ? zyraAppCopy(context, ZyraPlannedCopy.ke159b06187d3)
+            : zyraAppCopy(
+                context,
+                ZyraPlannedCopy.kdf0767f604cf,
+                arguments: {'0': zyraAppArgument(context, s.hoursLeft)},
+              ),
         icon: Icons.history,
         divider: false,
       ),
       row(
-        '${_gMain ? 'You' : widget.ownMainName} · $_gOwn’s Main Guardian',
+        zyraAppCopy(
+          context,
+          ZyraPlannedCopy.k5e1be32449c9,
+          arguments: {
+            '0': zyraAppArgument(
+              context,
+              _gMain
+                  ? zyraAppCopy(context, ZyraPlannedCopy.k08b041935798)
+                  : widget.ownMainName,
+            ),
+            '1': zyraAppArgument(context, _gOwn),
+          },
+        ),
         status: s.reviewComplete || s.ownFamilyReviewed
-            ? 'Continued'
+            ? zyraAppCopy(context, ZyraPlannedCopy.k37145972530b)
             : s.familyPaused
-            ? 'Paused'
-            : 'Reviewing',
+            ? zyraAppCopy(context, ZyraPlannedCopy.ke159b06187d3)
+            : zyraAppCopy(context, ZyraPlannedCopy.kf25c17d74655),
       ),
       row(
-        '${widget.peerMainName} · $name’s Main Guardian',
+        zyraAppCopy(
+          context,
+          ZyraPlannedCopy.k5e1be32449c9,
+          arguments: {
+            '0': zyraAppArgument(context, widget.peerMainName),
+            '1': zyraAppArgument(context, name),
+          },
+        ),
         status: s.reviewComplete
-            ? 'Continued'
+            ? zyraAppCopy(context, ZyraPlannedCopy.k37145972530b)
             : s.familyPaused
             ? ''
-            : 'Reviewing',
+            : zyraAppCopy(context, ZyraPlannedCopy.kf25c17d74655),
       ),
     ]),
     link(
-      s.stage == 7 ? 'Read the answers again ›' : 'Read their answers ›',
+      s.stage == 7
+          ? zyraAppCopy(context, ZyraInsideCaseCopy.kbf1faa5de618)
+          : zyraAppCopy(context, ZyraPlannedCopy.k60adefc84ef3),
       _gStartReading,
       key: 'guardian_inside_read',
     ),
@@ -500,18 +994,39 @@ extension _GuardianInsidePresentation on _InsidePageState {
     final peer = family ? s.openedPeerMainAnswers : s.openedPeerAnswers;
     return [
       cap(
-        '${stageTitle.toUpperCase()} · ${i + 1} OF ${s.openedQuestionCount}',
+        zyraAppCopy(
+          context,
+          ZyraInsideCaseCopy.k27cf576245ee,
+          arguments: {
+            '0': zyraAppArgument(
+              context,
+              zyraAppCopy(context, stageTitle).toUpperCase(),
+            ),
+            '1': zyraAppArgument(context, i + 1),
+            '2': zyraAppArgument(context, s.openedQuestionCount),
+          },
+        ),
         location: true,
       ),
       const SizedBox(height: 8),
       text(
-        q.questionText(child: 'son or daughter'),
+        _questionCopy(q, child: 'son or daughter'),
         ZyraText.smallTitle().copyWith(height: 1.3),
       ),
       const SizedBox(height: 14),
       answerPanel(
         family
-            ? '${widget.peerMainName.toUpperCase()} · TO ${_gOwn.toUpperCase()}'
+            ? zyraAppCopy(
+                context,
+                ZyraInsideCaseCopy.k1b4157e390d0,
+                arguments: {
+                  '0': zyraAppArgument(
+                    context,
+                    widget.peerMainName.toUpperCase(),
+                  ),
+                  '1': zyraAppArgument(context, _gOwn.toUpperCase()),
+                },
+              )
             : _gOwn.toUpperCase(),
         index < (family ? peer : own).length
             ? (family ? peer : own)[index]
@@ -520,7 +1035,19 @@ extension _GuardianInsidePresentation on _InsidePageState {
       const SizedBox(height: 8),
       answerPanel(
         family
-            ? '${widget.guardianOwnMainAuthor ? 'YOU' : widget.guardianAnswerAuthorName.toUpperCase()} · TO ${name.toUpperCase()}'
+            ? zyraAppCopy(
+                context,
+                ZyraInsideCaseCopy.k1b4157e390d0,
+                arguments: {
+                  '0': zyraAppArgument(
+                    context,
+                    widget.guardianOwnMainAuthor
+                        ? zyraAppCopy(context, ZyraPlannedCopy.ka0d4a6737a54)
+                        : widget.guardianAnswerAuthorName.toUpperCase(),
+                  ),
+                  '1': zyraAppArgument(context, name.toUpperCase()),
+                },
+              )
             : name.toUpperCase(),
         index < (family ? own : peer).length
             ? (family ? own : peer)[index]
@@ -531,14 +1058,20 @@ extension _GuardianInsidePresentation on _InsidePageState {
 
   Widget _gButton() {
     if (widget.endedSummary != null) {
-      return button('Back to Journeys', () {
+      return button(zyraAppCopy(context, ZyraPlannedCopy.k1bea8a11803a), () {
         widget.onLeave();
         return true;
       });
     }
     if (s.onHold) {
       return button(
-        'Waiting for ${s.ownMainPresent ? name : _gOwn}’s Main Guardian',
+        zyraAppCopy(
+          context,
+          ZyraPlannedCopy.kc5826b5c6288,
+          arguments: {
+            '0': zyraAppArgument(context, s.ownMainPresent ? name : _gOwn),
+          },
+        ),
         null,
       );
     }
@@ -556,7 +1089,9 @@ extension _GuardianInsidePresentation on _InsidePageState {
                 );
               }
             },
-            reading == 0 ? 'Back' : 'Previous',
+            reading == 0
+                ? zyraAppCopy(context, ZyraPlannedCopy.k76900f1bfd16)
+                : zyraAppCopy(context, ZyraInsideCaseCopy.ka57b08a480b8),
             size: 52,
             key: 'guardian_inside_reader_back',
           ),
@@ -564,8 +1099,15 @@ extension _GuardianInsidePresentation on _InsidePageState {
           Expanded(
             child: button(
               reading < count - 1
-                  ? 'Next · ${reading + 2} of ${s.openedQuestionCount}'
-                  : 'Done reading',
+                  ? zyraAppCopy(
+                      context,
+                      ZyraPlannedCopy.k1738cdbf3280,
+                      arguments: {
+                        '0': zyraAppArgument(context, reading + 2),
+                        '1': zyraAppArgument(context, s.openedQuestionCount),
+                      },
+                    )
+                  : zyraAppCopy(context, ZyraInsideCaseCopy.kacf97ab469c6),
               () {
                 updatePresentation(
                   () => _guardianReading = reading < count - 1
@@ -585,7 +1127,7 @@ extension _GuardianInsidePresentation on _InsidePageState {
           circle(
             Icons.arrow_back,
             () => act(s.previousGuardianQuestion),
-            'Previous question',
+            zyraAppCopy(context, ZyraInsideCaseCopy.kd237e091b80c),
             size: 52,
             key: 'guardian_inside_question_back',
           ),
@@ -593,10 +1135,20 @@ extension _GuardianInsidePresentation on _InsidePageState {
           Expanded(
             child: button(
               s.guardianEditingFromReview
-                  ? 'Save answer'
+                  ? zyraAppCopy(context, ZyraPlannedCopy.k819ab9d8adb4)
                   : s.guardianQuestionIndex == 3
-                  ? 'Review my answers'
-                  : 'Next · Question ${s.guardianQuestionIndex + 2} of 4',
+                  ? zyraAppCopy(context, ZyraInsideCaseCopy.k43637d05a081)
+                  : zyraAppCopy(
+                      context,
+                      ZyraPlannedCopy.k9e8eae63274a,
+                      arguments: {
+                        '0': zyraAppArgument(
+                          context,
+                          s.guardianQuestionIndex + 2,
+                        ),
+                        '1': zyraAppArgument(context, 4),
+                      },
+                    ),
               s.guardianAnswers[s.guardianQuestionIndex].trim().isEmpty
                   ? null
                   : s.nextGuardianQuestion,
@@ -607,30 +1159,53 @@ extension _GuardianInsidePresentation on _InsidePageState {
     }
     if (_gReviewing) {
       return button(
-        'Seal my answers',
+        zyraAppCopy(context, ZyraPlannedCopy.k989cd26c1a7e),
         s.allGuardianAnswered ? s.sealGuardianAnswers : null,
       );
     }
     if (s.familyReviewStarted) {
       if (s.reviewComplete) {
         return button(
-          '${ZyraInsideContent.nextStageName(s.stage)} is next',
+          zyraAppCopy(
+            context,
+            ZyraNamedJourneyCopy.k35d6c7178951,
+            arguments: {
+              '0': zyraAppArgument(
+                context,
+                zyraAppCopy(context, ZyraInsideContent.nextStageName(s.stage)),
+              ),
+            },
+          ),
           null,
         );
       }
       if (!_gMain) {
         return button(
           s.familyPaused
-              ? 'Family Review paused'
-              : 'Moves on in ${s.hoursLeft} hours',
+              ? zyraAppCopy(context, ZyraPlannedCopy.k921ef74cf465)
+              : zyraAppCopy(
+                  context,
+                  ZyraPlannedCopy.k5e45a05179fb,
+                  arguments: {'0': zyraAppArgument(context, s.hoursLeft)},
+                ),
           null,
         );
       }
       if (s.familyPaused) {
-        return button('Reopen the review', s.reopenFamilyReview);
+        return button(
+          zyraAppCopy(context, ZyraPlannedCopy.kbcd65872e57a),
+          s.reopenFamilyReview,
+        );
       }
       if (s.ownFamilyReviewed || s.reviewComplete) {
-        return button('Moves on in ${s.hoursLeft} hours', null);
+        return button(
+          zyraAppCopy(
+            context,
+            ZyraPlannedCopy.k5e45a05179fb,
+            arguments: {'0': zyraAppArgument(context, s.hoursLeft)},
+          ),
+          null,
+        );
       }
       return Row(
         children: [
@@ -644,13 +1219,13 @@ extension _GuardianInsidePresentation on _InsidePageState {
               onPressed: () => act(
                 () => s.applyFamilyReviewChoice(ownFamily: true, pause: true),
               ),
-              child: const Text('Pause'),
+              child: const ZyraAppText(ZyraPlannedCopy.k858e4ba7a29f),
             ),
           ),
           const SizedBox(width: 10),
           Expanded(
             child: button(
-              'Continue',
+              zyraAppCopy(context, ZyraPlannedCopy.k31fbef162594),
               () => s.applyFamilyReviewChoice(ownFamily: true, pause: false),
             ),
           ),
@@ -658,21 +1233,28 @@ extension _GuardianInsidePresentation on _InsidePageState {
       );
     }
     if (s.isQuestionStage && s.answersOpened) {
-      return button('Read their answers', () {
+      return button(zyraAppCopy(context, ZyraPlannedCopy.k5d5d680fafe5), () {
         _gStartReading();
         return true;
       });
     }
     if (s.stage == 7 && _gMain && !s.ownMainSealed) {
-      return button('Begin your questions', s.beginGuardianQuestions);
+      return button(
+        zyraAppCopy(context, ZyraPlannedCopy.k6be6c9b0229e),
+        s.beginGuardianQuestions,
+      );
     }
     if (s.stage == 3) {
       return button(
         s.guardianExchangeComplete
-            ? 'Faith & Values is next'
+            ? zyraAppCopy(context, ZyraPlannedCopy.kbb37cb886593)
             : s.guardianSalamBackSent
-            ? 'Salam sent'
-            : 'Send Salam back to $name',
+            ? zyraAppCopy(context, ZyraPlannedCopy.ke65e42b79f83)
+            : zyraAppCopy(
+                context,
+                ZyraPlannedCopy.k280b188a5275,
+                arguments: {'0': zyraAppArgument(context, name)},
+              ),
         !s.guardianExchangeComplete && !s.guardianSalamBackSent
             ? s.sendSalamBack
             : null,
@@ -681,21 +1263,83 @@ extension _GuardianInsidePresentation on _InsidePageState {
     return button(
       s.stage == 1
           ? s.stageReady
-                ? 'Compatibility is next'
-                : 'Waiting for ${s.sentSalam ? name : '$_gOwn and $name'}'
+                ? zyraAppCopy(context, ZyraPlannedCopy.k578dc2eae636)
+                : zyraAppCopy(
+                    context,
+                    ZyraPlannedCopy.k758c485c3d2c,
+                    arguments: {
+                      '0': zyraAppArgument(
+                        context,
+                        s.sentSalam
+                            ? name
+                            : zyraAppCopy(
+                                context,
+                                ZyraPlannedCopy.k8bfee7217ac5,
+                                arguments: {
+                                  '0': zyraAppArgument(context, _gOwn),
+                                  '1': zyraAppArgument(context, name),
+                                },
+                              ),
+                      ),
+                    },
+                  )
           : s.stage == 2
           ? s.bio
                 ? s.bioShared && s.peerBioShared
-                      ? 'Meet the Guardians is next'
-                      : 'Waiting for ${s.bioShared ? name : '$_gOwn and $name'}'
+                      ? zyraAppCopy(context, ZyraPlannedCopy.kdf4c48e83ac2)
+                      : zyraAppCopy(
+                          context,
+                          ZyraPlannedCopy.k758c485c3d2c,
+                          arguments: {
+                            '0': zyraAppArgument(
+                              context,
+                              s.bioShared
+                                  ? name
+                                  : zyraAppCopy(
+                                      context,
+                                      ZyraPlannedCopy.k8bfee7217ac5,
+                                      arguments: {
+                                        '0': zyraAppArgument(context, _gOwn),
+                                        '1': zyraAppArgument(context, name),
+                                      },
+                                    ),
+                            ),
+                          },
+                        )
                 : s.compatibilityChosen && s.peerCompatibilityChosen
-                ? 'Journey Bio is next'
-                : 'Waiting for ${s.compatibilityChosen ? name : '$_gOwn and $name'}'
+                ? zyraAppCopy(context, ZyraPlannedCopy.kadd6bbdb70fb)
+                : zyraAppCopy(
+                    context,
+                    ZyraPlannedCopy.k758c485c3d2c,
+                    arguments: {
+                      '0': zyraAppArgument(
+                        context,
+                        s.compatibilityChosen
+                            ? name
+                            : zyraAppCopy(
+                                context,
+                                ZyraPlannedCopy.k8bfee7217ac5,
+                                arguments: {
+                                  '0': zyraAppArgument(context, _gOwn),
+                                  '1': zyraAppArgument(context, name),
+                                },
+                              ),
+                      ),
+                    },
+                  )
           : s.stage == 7
           ? s.ownMainSealed
-                ? 'Waiting for everyone'
-                : 'Waiting for ${widget.ownMainName}, $_gOwn and $name'
-          : 'Answers are sealed until both finish',
+                ? zyraAppCopy(context, ZyraPlannedCopy.kc18e18fb4d84)
+                : zyraAppCopy(
+                    context,
+                    ZyraPlannedCopy.ka0cfb40a5be9,
+                    arguments: {
+                      '0': zyraAppArgument(context, widget.ownMainName),
+                      '1': zyraAppArgument(context, _gOwn),
+                      '2': zyraAppArgument(context, name),
+                    },
+                  )
+          : zyraAppCopy(context, ZyraPlannedCopy.k499c2f3caea0),
       null,
     );
   }
@@ -715,8 +1359,8 @@ extension _GuardianInsidePresentation on _InsidePageState {
             child: Stack(
               children: [
                 portrait(widget.ownPhoto, 44, false),
-                Positioned(
-                  left: 32,
+                PositionedDirectional(
+                  start: 32,
                   child: portrait(widget.peerPhoto, 44, false),
                 ),
               ],
@@ -733,7 +1377,14 @@ extension _GuardianInsidePresentation on _InsidePageState {
                   align: TextAlign.left,
                 ),
                 text(
-                  'STAGE 8 OF 8 · OPEN CONVERSATION',
+                  zyraAppCopy(
+                    context,
+                    ZyraInsideCaseCopy.ka6a72f245e4b,
+                    arguments: {
+                      '0': zyraAppArgument(context, 8),
+                      '1': zyraAppArgument(context, 8),
+                    },
+                  ).toUpperCase(),
                   ZyraText.label(color: _InsidePageState.gold),
                   align: TextAlign.left,
                 ),
@@ -771,8 +1422,8 @@ extension _GuardianInsidePresentation on _InsidePageState {
               Expanded(
                 child: text(
                   _gWrite
-                      ? 'You can read and write here'
-                      : 'You can read this conversation',
+                      ? zyraAppCopy(context, ZyraPlannedCopy.ka5db461c68a8)
+                      : zyraAppCopy(context, ZyraPlannedCopy.k6003020d3fdb),
                   ZyraText.detail(),
                 ),
               ),
@@ -791,13 +1442,13 @@ extension _GuardianInsidePresentation on _InsidePageState {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
-              cap('CONVERSATION STARTED · TODAY'),
+              cap(zyraAppCopy(context, ZyraPlannedCopy.kb52b8796992c)),
               for (var i = 0; i < widget.messages.length; i++) ...[
                 if (i == 0 ||
                     widget.messages[i - 1].author != widget.messages[i].author)
                   text(
                     widget.messages[i].mine
-                        ? 'You'
+                        ? zyraAppCopy(context, ZyraPlannedCopy.k08b041935798)
                         : widget.messages[i].author ?? name,
                     ZyraText.label(),
                     align: widget.messages[i].mine
@@ -814,21 +1465,54 @@ extension _GuardianInsidePresentation on _InsidePageState {
         Row(
           children: [
             Expanded(
-              child: TextField(
-                key: const ValueKey('inside_message'),
-                controller: _message,
-                style: ZyraText.mainText(),
-                decoration: InputDecoration(
-                  hintText: 'Message $_gOwn and $name',
-                  filled: true,
-                  fillColor: ZyraColors.highlightSurface,
-                  enabledBorder: OutlineInputBorder(
-                    borderRadius: BorderRadius.circular(99),
-                    borderSide: BorderSide(color: ZyraColors.edgeSoftGold),
+              child: ValueListenableBuilder<TextEditingValue>(
+                valueListenable: _message,
+                builder: (context, editing, _) => TextField(
+                  contextMenuBuilder: zyraPreviewTextFieldContextMenu(context),
+                  key: const ValueKey('inside_message'),
+                  controller: _message,
+                  style: zyraAppReadingStyle(
+                    context,
+                    ZyraText.mainText(),
+                    text: editing.text,
                   ),
-                  focusedBorder: OutlineInputBorder(
-                    borderRadius: BorderRadius.circular(99),
-                    borderSide: BorderSide(color: ZyraColors.edgeGold),
+                  strutStyle: zyraInputStrut(context, editing.text),
+                  textDirection: editing.text.isEmpty
+                      ? null
+                      : zyraOriginalTextDirection(context, editing.text),
+                  textAlign:
+                      zyraOriginalTextAlign(context, TextAlign.start) ??
+                      TextAlign.start,
+                  decoration: InputDecoration(
+                    hintText: zyraAppCopy(
+                      context,
+                      ZyraPlannedCopy.k2660febaf89f,
+                      arguments: {
+                        '0': zyraAppArgument(context, _gOwn),
+                        '1': zyraAppArgument(context, name),
+                      },
+                    ),
+                    hintStyle: zyraInputHintStyle(
+                      context,
+                      zyraAppCopy(
+                        context,
+                        ZyraPlannedCopy.k2660febaf89f,
+                        arguments: {
+                          '0': zyraAppArgument(context, _gOwn),
+                          '1': zyraAppArgument(context, name),
+                        },
+                      ),
+                    ),
+                    filled: true,
+                    fillColor: ZyraColors.highlightSurface,
+                    enabledBorder: OutlineInputBorder(
+                      borderRadius: BorderRadius.circular(99),
+                      borderSide: BorderSide(color: ZyraColors.edgeSoftGold),
+                    ),
+                    focusedBorder: OutlineInputBorder(
+                      borderRadius: BorderRadius.circular(99),
+                      borderSide: BorderSide(color: ZyraColors.edgeGold),
+                    ),
                   ),
                 ),
               ),
@@ -868,8 +1552,12 @@ extension _GuardianInsidePresentation on _InsidePageState {
               Expanded(
                 child: text(
                   widget.guardianBasic
-                      ? 'You can read this conversation. Writing comes with Guardian One.'
-                      : 'You can read this conversation. $_gOwn has not switched Chat on for you.',
+                      ? zyraAppCopy(context, ZyraPlannedCopy.kbd0400f9b350)
+                      : zyraAppCopy(
+                          context,
+                          ZyraPlannedCopy.k58cca7285e97,
+                          arguments: {'0': zyraAppArgument(context, _gOwn)},
+                        ),
                   ZyraText.helper(),
                   align: TextAlign.left,
                 ),

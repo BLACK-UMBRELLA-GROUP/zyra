@@ -21,6 +21,7 @@ import 'package:zyra/widgets/zyra_pull_down_back_scope.dart';
 import 'package:zyra/widgets/zyra_shell_navigation.dart';
 
 import 'support/zyra_hidden_dev_controls_driver.dart';
+import 'support/zyra_rendered_text.dart';
 
 const _capture = bool.fromEnvironment('ZYRA_COMPATIBILITY_CAPTURE');
 const _directory = String.fromEnvironment(
@@ -640,7 +641,7 @@ void main() {
     expect(store.balance, 1);
     expect(find.text('Unlocks remaining'), findsNothing);
     expect(
-      tester.widget<Text>(_key('draft_compatibility_store_balance_count')).data,
+      renderedText(tester, _key('draft_compatibility_store_balance_count')).data,
       '1',
     );
     expect(_key('draft_compatibility_store_use_unlocks'), findsNothing);
@@ -735,7 +736,7 @@ void main() {
     );
     expect(find.text('Unlocks remaining'), findsNothing);
     expect(
-      tester.widget<Text>(_key('draft_compatibility_store_balance_count')).data,
+      renderedText(tester, _key('draft_compatibility_store_balance_count')).data,
       '1',
     );
     store.onTerms!();

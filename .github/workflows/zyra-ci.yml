@@ -103,6 +103,9 @@ jobs:
         run: flutter pub get --enforce-lockfile
       - name: Analyze
         run: flutter analyze --no-pub
+      - name: Check all language catalogs and planned copy
+        if: matrix.shard == 0 && needs.scope.outputs.mode != 'full'
+        run: flutter test --no-pub --flavor offline-ci test/zyra_language_source_scan_test.dart test/zyra_language_catalog_test.dart
       - name: Run the assigned Flutter tests
         if: needs.scope.outputs.mode != 'none'
         shell: bash

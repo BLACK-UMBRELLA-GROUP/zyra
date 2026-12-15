@@ -6,9 +6,9 @@ import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:shared_preferences/shared_preferences.dart';
 import 'package:zyra/dev/dev_discovery_directions.dart';
 import 'package:zyra/dev/zyra_dev_scenario.dart';
-import 'package:zyra/dev/zyra_one_journey_browse_designs.dart';
 import 'package:zyra/dev/zyra_one_journey_concept_shell.dart';
 import 'package:zyra/dev/zyra_one_journey_guardian_cards.dart';
 import 'package:zyra/dev/zyra_view_request_draft_model.dart';
@@ -23,6 +23,7 @@ import 'package:zyra/widgets/floating_nav_bar.dart';
 import 'package:zyra/widgets/zyra_shell_navigation.dart';
 
 import 'support/zyra_hidden_dev_controls_driver.dart';
+import 'support/zyra_preview_ready.dart';
 
 const _hassan = 'draft-guardian-hassan';
 const _yusuf = 'draft-guardian-yusuf';
@@ -80,23 +81,8 @@ Future<void> _mount(
           ),
     ),
   );
-  await tester.pumpAndSettle();
   if (home == null) {
-    await tester.runAsync(() async {
-      final deadline = DateTime.now().add(const Duration(seconds: 5));
-      while (DateTime.now().isBefore(deadline)) {
-        final browse = tester.widget<ZyraOneJourneyBrowseDesigns>(
-          find.byType(ZyraOneJourneyBrowseDesigns),
-        );
-        if (browse.profiles.isNotEmpty &&
-            browse.profiles.every((person) => person.photos.isNotEmpty)) {
-          return;
-        }
-        await Future<void>.delayed(const Duration(milliseconds: 5));
-        await tester.pump();
-      }
-      fail('The real offline asset preparation did not publish.');
-    });
+    await waitForZyraPreviewShell(tester, photos: ZyraPreviewPhotos.all);
   }
   await tester.pumpAndSettle();
   expect(tester.takeException(), isNull);
@@ -275,6 +261,7 @@ void main() {
     () => WidgetController.hitTestWarningShouldBeFatal = previousFatal,
   );
   setUp(() {
+    SharedPreferences.setMockInitialValues({});
     ZyraText.useTestFontStubs = true;
     ZyraText.testReadingFontFamily = 'PoppinsGuardianPolish';
     ZyraAccountState.resetForTesting();

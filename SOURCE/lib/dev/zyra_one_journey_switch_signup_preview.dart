@@ -1,3 +1,4 @@
+import 'zyra_app_copy.dart';
 import '../widgets/zyra_developer_title.dart';
 import '../widgets/zyra_floating_surface.dart';
 import '../widgets/zyra_tap_feedback.dart';
@@ -47,8 +48,12 @@ class ZyraSwitchSignupPreview extends StatelessWidget {
             child: ZyraDeveloperTitle(
               child: Text(
                 setupOverview
-                    ? 'Set up your $_target profile'
-                    : 'Switch Account',
+                    ? zyraAppCopy(
+                        context,
+                        "Set up your {0} profile",
+                        arguments: {"0": zyraAppCopy(context, _target)},
+                      )
+                    : zyraAppCopy(context, "Switch Account"),
                 style: ZyraText.pageTitle(),
               ),
             ),
@@ -56,30 +61,40 @@ class ZyraSwitchSignupPreview extends StatelessWidget {
           const SizedBox(height: 12),
           Text(
             setupOverview
-                ? 'A separate profile, with the same login. Here is what comes next.'
-                : 'Your $_current profile is ready. Add a $_target profile without another email or signing out.',
+                ? zyraAppCopy(
+                    context,
+                    "A separate profile, with the same login. Here is what comes next.",
+                  )
+                : zyraAppCopy(
+                    context,
+                    "Your {0} profile is ready. Add a {1} profile without another email or signing out.",
+                    arguments: {
+                      "0": zyraAppCopy(context, _current),
+                      "1": zyraAppCopy(context, _target),
+                    },
+                  ),
             style: ZyraText.helper().copyWith(height: 1.5),
           ),
           const SizedBox(height: 24),
           if (setupOverview)
-            _setupSteps()
+            _setupSteps(context)
           else ...[
-            _currentProfile(),
+            _currentProfile(context),
             const SizedBox(height: 14),
-            _missingProfile(),
+            _missingProfile(context),
           ],
           const SizedBox(height: 24),
           _sharedLogin(),
           const SizedBox(height: 20),
-          Text(
-            'Setup preview · no profile is created.',
+          ZyraAppText(
+            "Setup preview · no profile is created.",
             textAlign: TextAlign.center,
             style: ZyraText.detail(),
           ),
           const SizedBox(height: 16),
           _action(
             id: 'concept_switch_return_profile',
-            label: 'Back to Profile',
+            label: zyraAppCopy(context, "Back to Profile"),
             onPressed: onReturnToProfile,
           ),
         ],
@@ -87,7 +102,7 @@ class ZyraSwitchSignupPreview extends StatelessWidget {
     ),
   );
 
-  Widget _currentProfile() => _card(
+  Widget _currentProfile(BuildContext context) => _card(
     id: 'concept_switch_current',
     child: Row(
       crossAxisAlignment: CrossAxisAlignment.start,
@@ -98,11 +113,18 @@ class ZyraSwitchSignupPreview extends StatelessWidget {
           child: Column(
             crossAxisAlignment: CrossAxisAlignment.start,
             children: [
-              Text('$_current profile', style: ZyraText.smallTitle()),
+              Text(
+                zyraAppCopy(
+                  context,
+                  "{0} profile",
+                  arguments: {"0": zyraAppCopy(context, _current)},
+                ),
+                style: ZyraText.smallTitle(),
+              ),
               const SizedBox(height: 5),
-              Text(currentMembership, style: ZyraText.subtext(size: 13)),
+              ZyraAppText(currentMembership, style: ZyraText.subtext(size: 13)),
               const SizedBox(height: 12),
-              Text('CURRENT', style: ZyraText.label()),
+              Text(zyraAppCopy(context, "CURRENT"), style: ZyraText.label()),
             ],
           ),
         ),
@@ -110,7 +132,7 @@ class ZyraSwitchSignupPreview extends StatelessWidget {
     ),
   );
 
-  Widget _missingProfile() => _card(
+  Widget _missingProfile(BuildContext context) => _card(
     id: 'concept_switch_missing',
     emphasized: true,
     child: Column(
@@ -125,10 +147,17 @@ class ZyraSwitchSignupPreview extends StatelessWidget {
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  Text('$_target profile', style: ZyraText.smallTitle()),
+                  Text(
+                    zyraAppCopy(
+                      context,
+                      "{0} profile",
+                      arguments: {"0": zyraAppCopy(context, _target)},
+                    ),
+                    style: ZyraText.smallTitle(),
+                  ),
                   const SizedBox(height: 5),
                   Text(
-                    'Not set up yet',
+                    zyraAppCopy(context, "Not set up yet"),
                     style: ZyraText.subtext(
                       size: 13,
                       color: ZyraColors.goldText,
@@ -142,14 +171,24 @@ class ZyraSwitchSignupPreview extends StatelessWidget {
         const SizedBox(height: 18),
         Text(
           guardian
-              ? 'Create your own Seeker profile when you are ready to begin your marriage journey.'
-              : 'Create your Guardian profile before you can support someone in their Journey.',
+              ? zyraAppCopy(
+                  context,
+                  "Create your own Seeker profile when you are ready to begin your marriage journey.",
+                )
+              : zyraAppCopy(
+                  context,
+                  "Create your Guardian profile before you can support someone in their Journey.",
+                ),
           style: ZyraText.subtext(size: 13).copyWith(height: 1.5),
         ),
         const SizedBox(height: 20),
         _action(
           id: 'concept_switch_start_setup',
-          label: 'Set up $_target profile',
+          label: zyraAppCopy(
+            context,
+            "Set up {0} profile",
+            arguments: {"0": zyraAppCopy(context, _target)},
+          ),
           onPressed: onStartSetup,
           emphasized: true,
         ),
@@ -157,7 +196,7 @@ class ZyraSwitchSignupPreview extends StatelessWidget {
     ),
   );
 
-  Widget _setupSteps() {
+  Widget _setupSteps(BuildContext context) {
     final steps = guardian
         ? const [
             (
@@ -224,9 +263,12 @@ class ZyraSwitchSignupPreview extends StatelessWidget {
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
-                      Text(steps[index].$1, style: ZyraText.body(size: 14)),
+                      ZyraAppText(
+                        steps[index].$1,
+                        style: ZyraText.body(size: 14),
+                      ),
                       const SizedBox(height: 6),
-                      Text(
+                      ZyraAppText(
                         steps[index].$2,
                         style: ZyraText.helper().copyWith(height: 1.5),
                       ),
@@ -245,19 +287,19 @@ class ZyraSwitchSignupPreview extends StatelessWidget {
     child: Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        Text(
-          'ONE LOGIN',
+        ZyraAppText(
+          "ONE LOGIN",
           style: ZyraText.chapterLabel(color: ZyraColors.goldText),
         ),
         const SizedBox(height: 10),
-        Text(
-          'Your existing identity check stays with your login.',
+        ZyraAppText(
+          "Your existing identity check stays with your login.",
           style: ZyraText.mainText(
             color: ZyraColors.secondaryText,
           ).copyWith(height: 1.5),
         ),
         const SizedBox(height: 8),
-        Text(
+        ZyraAppText(
           ZyraAccountContextPolicy.separateSummary,
           style: ZyraText.mainText(
             color: ZyraColors.secondaryText,

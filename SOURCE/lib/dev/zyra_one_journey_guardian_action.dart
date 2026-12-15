@@ -1,3 +1,7 @@
+import 'zyra_language_controller.dart';
+import 'zyra_reference_copy.dart';
+import 'zyra_app_copy.dart';
+import 'zyra_planned_copy_keys.dart';
 import '../widgets/zyra_developer_title.dart';
 // LOCK 8 V7: presentation only. The admitted shell owns action/route leases.
 import 'package:flutter/material.dart';
@@ -38,76 +42,146 @@ class ZyraGuardianActionPage extends StatelessWidget {
   final ZyraBrowsePhotoBuilder? photoBuilder;
   final bool unverified;
 
-  Widget _text(String value, {bool muted = false}) => Text(
-    value,
-    style: ZyraText.body(
-      size: muted ? 12 : 14,
-      color: muted ? ZyraColors.ink(.55) : ZyraColors.foreground,
-    ).copyWith(height: 1.45),
-  );
-
-  Widget _row(IconData icon, String title, String detail) => Padding(
-    padding: const EdgeInsets.symmetric(vertical: 14),
-    child: Row(
-      crossAxisAlignment: CrossAxisAlignment.start,
-      children: [
-        Padding(
-          padding: const EdgeInsets.only(top: 2),
-          child: Icon(icon, size: 18, color: ZyraColors.journeyGold),
-        ),
-        const SizedBox(width: 14),
-        Expanded(
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [_text(title), _text(detail, muted: true)],
-          ),
-        ),
-      ],
+  Widget _text(ZyraSourceCopy value, {bool muted = false}) => Builder(
+    builder: (context) => Text(
+      value.display(context),
+      style: zyraAppReadingStyle(
+        context,
+        ZyraText.body(
+          size: muted ? 12 : 14,
+          color: muted ? ZyraColors.ink(.55) : ZyraColors.foreground,
+        ).copyWith(height: 1.45),
+        text: value.display(context),
+      ),
     ),
   );
 
-  Widget _card() {
-    final his = seekerGender.toLowerCase() == 'female' ? 'her' : 'his';
+  Widget _row(IconData icon, ZyraSourceCopy title, ZyraSourceCopy detail) =>
+      Padding(
+        padding: const EdgeInsets.symmetric(vertical: 14),
+        child: Row(
+          crossAxisAlignment: CrossAxisAlignment.start,
+          children: [
+            Padding(
+              padding: const EdgeInsets.only(top: 2),
+              child: Icon(icon, size: 18, color: ZyraColors.journeyGold),
+            ),
+            const SizedBox(width: 14),
+            Expanded(
+              child: Column(
+                crossAxisAlignment: CrossAxisAlignment.start,
+                children: [_text(title), _text(detail, muted: true)],
+              ),
+            ),
+          ],
+        ),
+      );
+
+  Widget _card(BuildContext context) {
+    final female = seekerGender.toLowerCase() == 'female';
     final invite = familyInvite;
     final rows = invite != null
         ? [
             (
               Icons.workspace_premium_outlined,
-              'What Guardian One adds',
-              'Chat in ${invite.seekerName}’s Journeys when ${invite.pronoun} turns it on, plus Connect with Guardian and Introductions.',
+              const ZyraSourceCopy("What Guardian One adds"),
+              invite.seekerGender.toLowerCase() == 'female'
+                  ? ZyraSourceCopy.capture(
+                      "Chat in {0}’s Journeys when she turns it on, plus Connect with Guardian and Introductions.",
+                      arguments: {"0": invite.seekerName},
+                    )
+                  : ZyraSourceCopy.capture(
+                      "Chat in {0}’s Journeys when he turns it on, plus Connect with Guardian and Introductions.",
+                      arguments: {"0": invite.seekerName},
+                    ),
             ),
             (
               Icons.payments,
-              '${invite.seekerName} pays',
-              'It’s a place in ${invite.seekerName}’s ZYRA Family. You pay nothing.',
+              ZyraSourceCopy.capture(
+                "{0} pays",
+                arguments: {"0": invite.seekerName},
+              ),
+              ZyraSourceCopy.capture(
+                "It’s a place in {0}’s ZYRA Family. You pay nothing.",
+                arguments: {"0": invite.seekerName},
+              ),
             ),
             (
               Icons.people,
-              'Your role stays the same',
-              'You stay ${invite.seekerName}’s ${invite.relationship} and ${invite.main ? 'Main' : 'Additional'} Guardian. Chat stays off until ${invite.seekerName} turns it on.',
+              const ZyraSourceCopy("Your role stays the same"),
+              ZyraSourceCopy.capture(
+                "You stay {0}’s {1} and {2}. Chat stays off until {0} turns it on.",
+                arguments: {
+                  "0": invite.seekerName,
+                  "1": zyraReferenceCopy(
+                    context,
+                    ZyraReferenceCopyKind.relationship,
+                    invite.relationship,
+                  ),
+                  "2": invite.main
+                      ? const ZyraSourceCopy('Main Guardian')
+                      : const ZyraSourceCopy('Additional Guardian'),
+                },
+              ),
             ),
             (
               Icons.history_outlined,
-              'Choose by ${invite.chooseBy}',
-              'If you don’t accept, the place stays free for ${invite.seekerName}.',
+              ZyraSourceCopy.capture(
+                "Choose by {0}",
+                arguments: {
+                  "0":
+                      ZyraLanguageScope.previewOf(context)?.region?.monthDay(
+                        invite.expiresAt.month,
+                        invite.expiresAt.day,
+                      ) ??
+                      invite.chooseBy,
+                },
+              ),
+              ZyraSourceCopy.capture(
+                "If you don’t accept, the place stays free for {0}.",
+                arguments: {"0": invite.seekerName},
+              ),
             ),
           ]
         : introduction
         ? [
             (
               Icons.person_outline,
-              '$seekerName sees $personName in $his Introductions',
-              'Marked “Put forward by Hassan”.',
+              female
+                  ? ZyraSourceCopy.capture(
+                      "{0} sees {1} in her Introductions",
+                      arguments: {"0": seekerName, "1": personName},
+                    )
+                  : ZyraSourceCopy.capture(
+                      "{0} sees {1} in his Introductions",
+                      arguments: {"0": seekerName, "1": personName},
+                    ),
+              ZyraSourceCopy.capture(
+                "Marked “Put forward by {0}”.",
+                arguments: {"0": 'Hassan'},
+              ),
             ),
             (
               Icons.send,
-              '$seekerName decides',
-              'Whether to send a Journey request is $his choice.',
+              ZyraSourceCopy.capture(
+                "{0} decides",
+                arguments: {"0": seekerName},
+              ),
+              female
+                  ? const ZyraSourceCopy(
+                      "Whether to send a Journey request is her choice.",
+                    )
+                  : const ZyraSourceCopy(
+                      "Whether to send a Journey request is his choice.",
+                    ),
             ),
             (
               Icons.lock_outline,
-              '$personName and her family are not told',
-              'Nothing is sent to them.',
+              ZyraSourceCopy.capture(
+                "{0} and her family are not told",
+                arguments: {"0": personName},
+              ),
+              const ZyraSourceCopy("Nothing is sent to them."),
             ),
           ]
         : familyIntroduction
@@ -115,37 +189,60 @@ class ZyraGuardianActionPage extends StatelessWidget {
             if (ownMainGuardian)
               (
                 Icons.send,
-                'Sent to her Main Guardian',
-                'To the Main Guardian supporting $personName.',
+                const ZyraSourceCopy("Sent to her Main Guardian"),
+                ZyraSourceCopy.capture(
+                  "To the Main Guardian supporting {0}.",
+                  arguments: {"0": personName},
+                ),
               )
             else
               (
                 Icons.send,
-                '$seekerName’s Main Guardian approves first',
-                'You are not $seekerName’s Main Guardian, so they approve before it goes to $personName’s family.',
+                ZyraSourceCopy.capture(
+                  "{0}’s Main Guardian approves first",
+                  arguments: {"0": seekerName},
+                ),
+                ZyraSourceCopy.capture(
+                  "You are not {0}’s Main Guardian, so they approve before it goes to {1}’s family.",
+                  arguments: {"0": seekerName, "1": personName},
+                ),
               ),
             (
               Icons.people_outline,
-              'They answer with a set reply',
-              '“We’re open to this”, “Let us think about it” or “Not at this time”. No messages and no numbers are shared.',
+              const ZyraSourceCopy("They answer with a set reply"),
+              const ZyraSourceCopy(
+                "“We’re open to this”, “Let us think about it” or “Not at this time”. No messages and no numbers are shared.",
+              ),
             ),
             (
               Icons.lock_outline,
-              'If both families are open',
-              '$seekerName and $personName are each asked privately. A Journey begins only if both say yes.',
+              const ZyraSourceCopy("If both families are open"),
+              ZyraSourceCopy.capture(
+                "{0} and {1} are each asked privately. A Journey begins only if both say yes.",
+                arguments: {"0": seekerName, "1": personName},
+              ),
             ),
           ]
         : [
             (
               Icons.send,
-              'Send a request',
-              'To the Main Guardian supporting $personName.',
+              const ZyraSourceCopy("Send a request"),
+              ZyraSourceCopy.capture(
+                "To the Main Guardian supporting {0}.",
+                arguments: {"0": personName},
+              ),
             ),
-            (Icons.people, 'They choose', 'Whether to respond is up to them.'),
+            (
+              Icons.people,
+              const ZyraSourceCopy("They choose"),
+              const ZyraSourceCopy("Whether to respond is up to them."),
+            ),
             (
               Icons.lock_outline,
-              'If they accept',
-              'A private chat opens between the two of you.',
+              const ZyraSourceCopy("If they accept"),
+              const ZyraSourceCopy(
+                "A private chat opens between the two of you.",
+              ),
             ),
           ];
     return ZyraMonogramCard(
@@ -156,7 +253,7 @@ class ZyraGuardianActionPage extends StatelessWidget {
           for (var i = 0; i < rows.length; i++) ...[
             if (i > 0)
               Padding(
-                padding: const EdgeInsets.only(left: 36),
+                padding: const EdgeInsetsDirectional.only(start: 36),
                 child: Divider(height: 1, color: ZyraColors.surfaceBorder),
               ),
             _row(rows[i].$1, rows[i].$2, rows[i].$3),
@@ -175,6 +272,25 @@ class ZyraGuardianActionPage extends StatelessWidget {
         : introduction
         ? 'Put $personName forward to $seekerName?'
         : '$personName’s Main Guardian',
+    titleCopy: familyInvite != null
+        ? ZyraSourceCopy.capture(
+            "{0} has given you Guardian One",
+            arguments: {"0": familyInvite!.seekerName},
+          )
+        : introduction
+        ? ZyraSourceCopy.capture(
+            "Put {0} forward to {1}?",
+            arguments: {"0": personName, "1": seekerName},
+          )
+        : ZyraSourceCopy.capture(
+            "{0}’s Main Guardian",
+            arguments: {"0": personName},
+          ),
+    eyebrowCopy: familyInvite != null
+        ? const ZyraSourceCopy("ZYRA FAMILY PLACE")
+        : introduction
+        ? const ZyraSourceCopy("INTRODUCTION")
+        : const ZyraSourceCopy("CONNECT WITH GUARDIAN"),
     eyebrow: familyInvite != null
         ? 'ZYRA FAMILY PLACE'
         : introduction
@@ -258,7 +374,7 @@ class ZyraGuardianActionPage extends StatelessWidget {
               shape: const StadiumBorder(),
             ),
           ),
-          child: Text(
+          child: ZyraAppText(
             familyInvite != null
                 ? 'Accept Guardian One'
                 : introduction
@@ -285,14 +401,18 @@ class ZyraGuardianActionPage extends StatelessWidget {
           padding: const EdgeInsets.symmetric(vertical: 8),
         ),
         child: familyInvite != null
-            ? Text(
-                'Decline',
+            ? ZyraAppText(
+                ZyraPlannedCopy.ka2d285b35287,
                 style: ZyraText.body(
                   size: 14,
                   color: ZyraColors.dangerText,
                 ).copyWith(height: 1.45),
               )
-            : _text(introduction ? 'Not now' : 'Not yet'),
+            : _text(
+                introduction
+                    ? const ZyraSourceCopy("Not now")
+                    : const ZyraSourceCopy("Not yet"),
+              ),
       ),
     ],
   );
@@ -312,10 +432,14 @@ class ZyraGuardianActionPage extends StatelessWidget {
           children: [
             Text(
               familyInvite != null
-                  ? 'Guardian One'
+                  ? zyraAppCopy(context, "Guardian One")
                   : introduction
-                  ? 'Introduce to $seekerName'
-                  : 'Connect with Guardian',
+                  ? zyraAppCopy(
+                      context,
+                      "Introduce to {0}",
+                      arguments: {"0": zyraAppArgument(context, seekerName)},
+                    )
+                  : zyraAppCopy(context, "Connect with Guardian"),
               style: ZyraText.heading(
                 size: 28,
               ).copyWith(fontWeight: FontWeight.w300, height: 1.2),
@@ -323,7 +447,7 @@ class ZyraGuardianActionPage extends StatelessWidget {
             const SizedBox(height: 28),
             _head(context),
             const SizedBox(height: 20),
-            _card(),
+            _card(context),
             if (scroll) const SizedBox(height: 32) else const Spacer(),
             _actions(context),
           ],
@@ -358,45 +482,69 @@ class ZyraGuardianFreePlacePage extends StatelessWidget {
   static const _rows = [
     (
       Icons.people_outline,
-      'Adam is on Seeker Basic',
-      'One of his Guardians can join on Guardian Basic. That place is already used.',
+      ZyraSourceCopy("{0} is on Seeker Basic", arguments: {"0": 'Adam'}),
+      ZyraSourceCopy(
+        "One of his Guardians can join on Guardian Basic. That place is already used.",
+      ),
     ),
     (
       Icons.workspace_premium_outlined,
-      'Join on Guardian One',
-      'Become Adam’s Guardian now. Chat in his Journeys when he turns it on, plus Connect with Guardian and Introductions.',
+      ZyraSourceCopy("Join on Guardian One"),
+      ZyraSourceCopy(
+        "Become {0}’s Guardian now. Chat in his Journeys when he turns it on, plus Connect with Guardian and Introductions.",
+        arguments: {"0": 'Adam'},
+      ),
     ),
     (
       Icons.history_outlined,
-      'Or wait for Adam',
-      'If Adam moves to Seeker One, his Guardians can join on any plan. Your invitation stays open for 14 days.',
+      ZyraSourceCopy("Or wait for {0}", arguments: {"0": 'Adam'}),
+      ZyraSourceCopy(
+        "If {0} moves to Seeker One, his Guardians can join on any plan. Your invitation stays open for {1} days.",
+        arguments: {"0": 'Adam', "1": 14},
+      ),
     ),
   ];
 
-  Widget _infoRow(IconData icon, String title, String detail, double padding) =>
-      Padding(
-        padding: EdgeInsets.symmetric(vertical: padding),
-        child: Row(
-          crossAxisAlignment: CrossAxisAlignment.start,
-          children: [
-            Icon(icon, size: 18, color: ZyraColors.journeyGold),
-            const SizedBox(width: 12),
-            Expanded(
-              child: Column(
-                crossAxisAlignment: CrossAxisAlignment.start,
-                children: [
-                  Text(title, style: ZyraText.body(size: 14)),
-                  const SizedBox(height: 2),
-                  Text(
-                    detail,
-                    style: ZyraText.subtext(size: 12).copyWith(height: 1.4),
-                  ),
-                ],
+  Widget _infoRow(
+    BuildContext context,
+    IconData icon,
+    ZyraSourceCopy title,
+    ZyraSourceCopy detail,
+    double padding,
+  ) => Padding(
+    padding: EdgeInsets.symmetric(vertical: padding),
+    child: Row(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
+        Icon(icon, size: 18, color: ZyraColors.journeyGold),
+        const SizedBox(width: 12),
+        Expanded(
+          child: Column(
+            crossAxisAlignment: CrossAxisAlignment.start,
+            children: [
+              Text(
+                title.display(context),
+                style: zyraAppReadingStyle(
+                  context,
+                  ZyraText.body(size: 14),
+                  text: title.display(context),
+                ),
               ),
-            ),
-          ],
+              const SizedBox(height: 2),
+              Text(
+                detail.display(context),
+                style: zyraAppReadingStyle(
+                  context,
+                  ZyraText.subtext(size: 12).copyWith(height: 1.4),
+                  text: detail.display(context),
+                ),
+              ),
+            ],
+          ),
         ),
-      );
+      ],
+    ),
+  );
 
   @override
   Widget build(BuildContext context) => SafeArea(
@@ -414,12 +562,20 @@ class ZyraGuardianFreePlacePage extends StatelessWidget {
                   crossAxisAlignment: CrossAxisAlignment.stretch,
                   children: [
                     ZyraDeveloperTitle(
-                      child: Text('Invitation', style: ZyraText.pageTitle()),
+                      child: ZyraAppText(
+                        ZyraPlannedCopy.kaf4ea02852eb,
+                        style: ZyraText.pageTitle(),
+                      ),
                     ),
                     SizedBox(height: gap),
                     const ZyraMonogramHead(
                       name: 'Adam',
                       title: 'Adam’s free place is taken',
+                      titleCopy: ZyraSourceCopy(
+                        '{0}’s free place is taken',
+                        arguments: {'0': 'Adam'},
+                      ),
+                      eyebrowCopy: ZyraSourceCopy('GUARDIAN INVITATION'),
                       eyebrow: 'GUARDIAN INVITATION',
                       monogramKey: ValueKey('guardian_free_place_monogram'),
                     ),
@@ -438,13 +594,21 @@ class ZyraGuardianFreePlacePage extends StatelessWidget {
                                 in _rows.indexed) ...[
                               if (index > 0)
                                 Padding(
-                                  padding: const EdgeInsets.only(left: 38),
+                                  padding: const EdgeInsetsDirectional.only(
+                                    start: 38,
+                                  ),
                                   child: Divider(
                                     height: 1,
                                     color: ZyraColors.surfaceBorder,
                                   ),
                                 ),
-                              _infoRow(icon, title, detail, compact ? 10 : 12),
+                              _infoRow(
+                                context,
+                                icon,
+                                title,
+                                detail,
+                                compact ? 10 : 12,
+                              ),
                             ],
                           ],
                         ),
@@ -469,8 +633,8 @@ class ZyraGuardianFreePlacePage extends StatelessWidget {
                             foregroundColor: ZyraColors.foreground,
                           ),
                         ),
-                        child: Text(
-                          'Join with Guardian One',
+                        child: ZyraAppText(
+                          ZyraPlannedCopy.k33fdd5b0a727,
                           style: ZyraText.body(
                             size: 14,
                           ).copyWith(fontWeight: FontWeight.w400),
@@ -490,7 +654,10 @@ class ZyraGuardianFreePlacePage extends StatelessWidget {
                         tapTargetSize: MaterialTapTargetSize.shrinkWrap,
                         padding: const EdgeInsets.symmetric(vertical: 8),
                       ),
-                      child: Text('Not now', style: ZyraText.body(size: 13)),
+                      child: ZyraAppText(
+                        ZyraPlannedCopy.ka0e63d7c7125,
+                        style: ZyraText.body(size: 13),
+                      ),
                     ),
                   ],
                 ),

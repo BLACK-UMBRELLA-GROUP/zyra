@@ -1,3 +1,4 @@
+import '../dev/zyra_app_copy.dart';
 import 'package:flutter/material.dart';
 
 import '../theme/zyra_colors.dart';
@@ -18,9 +19,11 @@ class ZyraRequestTabPill extends StatelessWidget {
     this.semanticsKey,
     this.child,
     this.bind,
+    this.sourceCopy = false,
   });
 
   final String label;
+  final bool sourceCopy;
   final bool selected;
   final VoidCallback onTap;
   final Key? tapKey;
@@ -37,15 +40,19 @@ class ZyraRequestTabPill extends StatelessWidget {
     final radius = BorderRadius.circular(999);
     final action =
         bind?.call(context, onTap) ?? ZyraTapFeedback.onTap(context, onTap)!;
-    final style = ZyraText.helper(
+    final shown = sourceCopy ? zyraAppCopy(context, label) : label;
+    final originalStyle = ZyraText.helper(
       color: selected ? ZyraColors.foreground : ZyraColors.secondaryText,
     );
+    final style = sourceCopy
+        ? zyraAppReadingStyle(context, originalStyle, text: shown)
+        : originalStyle;
     return Semantics(
       key: semanticsKey,
       selected: selected,
       inMutuallyExclusiveGroup: true,
       button: true,
-      label: semanticLabel ?? label,
+      label: semanticLabel ?? shown,
       value: semanticValue,
       onTap: action,
       excludeSemantics: true,
@@ -75,7 +82,7 @@ class ZyraRequestTabPill extends StatelessWidget {
                 style: style,
                 child:
                     child ??
-                    Text(label, textAlign: TextAlign.center, softWrap: false),
+                    Text(shown, textAlign: TextAlign.center, softWrap: false),
               ),
             ),
           ),
@@ -94,9 +101,11 @@ class ZyraRequestTabRow extends StatelessWidget {
     required this.onChanged,
     this.segmentKeys = const [],
     this.badges = const [],
+    this.sourceCopy = false,
   });
 
   final List<String> labels;
+  final bool sourceCopy;
   final int selectedIndex;
   final ValueChanged<int> onChanged;
   final List<Key> segmentKeys;
@@ -107,9 +116,16 @@ class ZyraRequestTabRow extends StatelessWidget {
     builder: (context, constraints) {
       final width =
           (constraints.maxWidth - 6 * (labels.length - 1)) / labels.length;
-      final fits = labels.every((label) {
+      final shownLabels = sourceCopy
+          ? [for (final label in labels) zyraAppCopy(context, label)]
+          : labels;
+      final fits = shownLabels.every((label) {
+        final originalStyle = ZyraText.helper();
+        final style = sourceCopy
+            ? zyraAppReadingStyle(context, originalStyle, text: label)
+            : originalStyle;
         final painter = TextPainter(
-          text: TextSpan(text: label, style: ZyraText.helper()),
+          text: TextSpan(text: label, style: style),
           textDirection: Directionality.of(context),
           textScaler: MediaQuery.textScalerOf(context),
         )..layout();
@@ -119,6 +135,7 @@ class ZyraRequestTabRow extends StatelessWidget {
       });
       Widget tab(int index) => ZyraRequestTabPill(
         label: labels[index],
+        sourceCopy: sourceCopy,
         selected: selectedIndex == index,
         semanticValue: index < badges.length && badges[index] > 0
             ? '${badges[index]} unseen'

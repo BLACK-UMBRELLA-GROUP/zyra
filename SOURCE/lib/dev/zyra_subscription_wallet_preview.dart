@@ -1,3 +1,6 @@
+import 'zyra_language_routes.dart';
+import 'zyra_app_copy.dart';
+import 'zyra_planned_copy_keys.dart';
 import '../widgets/zyra_request_tab_pill.dart';
 import '../theme/zyra_button_style.dart';
 import '../theme/zyra_card_metrics.dart';
@@ -97,8 +100,16 @@ class _WalletHaloPagerState extends State<_WalletHaloPager> {
     final epoch = ++_epoch;
     Widget arrow(bool previous) => IconButton(
       key: ValueKey('wallet_${widget.group}_${previous ? 'previous' : 'next'}'),
-      tooltip:
-          '${previous ? 'Previous' : 'Next'} ${widget.group == 'profiles' ? 'profile' : 'Family place'}',
+      tooltip: zyraAppCopy(
+        context,
+        widget.group == 'profiles'
+            ? previous
+                  ? 'Previous profile'
+                  : 'Next profile'
+            : previous
+            ? 'Previous Family place'
+            : 'Next Family place',
+      ),
       constraints: const BoxConstraints.tightFor(width: 44, height: 44),
       padding: const EdgeInsets.all(10),
       style: IconButton.styleFrom(
@@ -148,10 +159,27 @@ class _WalletHaloPagerState extends State<_WalletHaloPager> {
                   mainAxisAlignment: MainAxisAlignment.center,
                   children: [
                     Text(
-                      '${_page + 1} of ${widget.count} ${widget.group == 'profiles' ? 'profiles' : 'places'}',
+                      zyraAppCopy(
+                        context,
+                        widget.group == 'profiles'
+                            ? '{0} of {1} profiles'
+                            : '{0} of {1} places',
+                        arguments: {
+                          '0': zyraAppArgument(context, _page + 1),
+                          '1': zyraAppArgument(context, widget.count),
+                        },
+                      ),
                       key: ValueKey('wallet_${widget.group}_position'),
-                      semanticsLabel:
-                          '${widget.group == 'profiles' ? 'Profile' : 'Family place'} ${_page + 1} of ${widget.count}',
+                      semanticsLabel: zyraAppCopy(
+                        context,
+                        widget.group == 'profiles'
+                            ? 'Profile {0} of {1}'
+                            : 'Family place {0} of {1}',
+                        arguments: {
+                          '0': zyraAppArgument(context, _page + 1),
+                          '1': zyraAppArgument(context, widget.count),
+                        },
+                      ),
                       textAlign: TextAlign.center,
                       style: _walletBodyStyle(11),
                     ),
@@ -193,6 +221,7 @@ TextStyle get _walletButtonStyle =>
       textBaseline: TextBaseline.alphabetic,
     );
 Size _walletTextSize(
+  BuildContext context,
   String value,
   TextStyle style,
   TextScaler scaler,
@@ -200,7 +229,10 @@ Size _walletTextSize(
   double width,
 ) {
   final painter = TextPainter(
-    text: TextSpan(text: value, style: style),
+    text: TextSpan(
+      text: value,
+      style: zyraAppReadingStyle(context, style, text: value),
+    ),
     textScaler: scaler,
     textDirection: direction,
   )..layout(maxWidth: width.clamp(1, double.infinity).toDouble());
@@ -210,12 +242,14 @@ Size _walletTextSize(
 }
 
 double _actionHeight(
+  BuildContext context,
   String label,
   double width,
   TextScaler scaler,
   TextDirection direction,
 ) =>
     (_walletTextSize(
+              context,
               label,
               _walletButtonStyle,
               scaler,
@@ -227,6 +261,7 @@ double _actionHeight(
         .toDouble();
 
 bool _identityStacks(
+  BuildContext context,
   String title,
   String subtitle,
   double titleSize,
@@ -241,6 +276,7 @@ bool _identityStacks(
   ]) {
     for (final word in entry.$1.split(RegExp(r'\s+'))) {
       if (_walletTextSize(
+            context,
             word,
             entry.$2,
             scaler,
@@ -256,6 +292,7 @@ bool _identityStacks(
 }
 
 double _identityHeight(
+  BuildContext context,
   String title,
   String subtitle,
   double titleSize,
@@ -264,6 +301,7 @@ double _identityHeight(
   TextDirection direction,
 ) {
   final stacked = _identityStacks(
+    context,
     title,
     subtitle,
     titleSize,
@@ -274,6 +312,7 @@ double _identityHeight(
   final textWidth = stacked ? width : width - 98;
   final textHeight =
       _walletTextSize(
+        context,
         title,
         _walletHeading(titleSize),
         scaler,
@@ -282,6 +321,7 @@ double _identityHeight(
       ).height +
       6 +
       _walletTextSize(
+        context,
         subtitle,
         _walletBodyStyle(13),
         scaler,
@@ -331,6 +371,78 @@ class ZyraSubscriptionSwitchPreview extends StatelessWidget {
     switchOnly: true,
   );
 }
+
+ZyraSourceCopy _walletRoleCopy(ZyraWalletRole role) => switch (role) {
+  ZyraWalletRole.seeker => const ZyraSourceCopy('Seeker'),
+  ZyraWalletRole.guardian => const ZyraSourceCopy('Guardian'),
+};
+ZyraSourceCopy _walletProfileCopy(ZyraWalletRole role) => switch (role) {
+  ZyraWalletRole.seeker => const ZyraSourceCopy('Seeker profile'),
+  ZyraWalletRole.guardian => const ZyraSourceCopy('Guardian profile'),
+};
+ZyraSourceCopy _walletOneCopy(ZyraWalletRole role) => switch (role) {
+  ZyraWalletRole.seeker => const ZyraSourceCopy('Seeker One'),
+  ZyraWalletRole.guardian => const ZyraSourceCopy('Guardian One'),
+};
+ZyraSourceCopy _walletCoverageCopy(
+  ZyraWalletRole role,
+  ZyraWalletCoverage coverage,
+) => switch (coverage) {
+  ZyraWalletCoverage.individualOne =>
+    role == ZyraWalletRole.seeker
+        ? const ZyraSourceCopy('Seeker One · Individual')
+        : const ZyraSourceCopy('Guardian One · Individual'),
+  ZyraWalletCoverage.assignedFamily =>
+    role == ZyraWalletRole.seeker
+        ? const ZyraSourceCopy('Seeker One · ZYRA Family')
+        : const ZyraSourceCopy('Guardian One · ZYRA Family'),
+  ZyraWalletCoverage.basic =>
+    role == ZyraWalletRole.seeker
+        ? const ZyraSourceCopy('Seeker Basic')
+        : const ZyraSourceCopy('Guardian Basic'),
+  ZyraWalletCoverage.none => const ZyraSourceCopy('No membership confirmed'),
+  ZyraWalletCoverage.unavailable => const ZyraSourceCopy(
+    'Coverage unavailable',
+  ),
+};
+ZyraSourceCopy _walletReadinessCopy(ZyraWalletReadiness readiness) =>
+    switch (readiness) {
+      ZyraWalletReadiness.ready => const ZyraSourceCopy('Profile ready'),
+      ZyraWalletReadiness.unfinished => const ZyraSourceCopy(
+        'Setup unfinished',
+      ),
+      ZyraWalletReadiness.missing => const ZyraSourceCopy('Profile not set up'),
+      ZyraWalletReadiness.unknown => const ZyraSourceCopy(
+        'Profile status unavailable',
+      ),
+    };
+ZyraSourceCopy _walletPlaceStatusCopy(ZyraWalletPlace place) =>
+    switch (place.state) {
+      ZyraWalletPlaceState.available => const ZyraSourceCopy(
+        'Available to use or assign',
+      ),
+      ZyraWalletPlaceState.assignedToSelf => const ZyraSourceCopy(
+        'Used by you',
+      ),
+      ZyraWalletPlaceState.assignedToOther => ZyraSourceCopy(
+        'Assigned to {0}',
+        arguments: {'0': place.recipient},
+      ),
+      ZyraWalletPlaceState.invitationPending =>
+        place.recipient == null
+            ? const ZyraSourceCopy('Invitation pending · Recipient')
+            : ZyraSourceCopy(
+                'Invitation pending · {0}',
+                arguments: {'0': place.recipient},
+              ),
+      ZyraWalletPlaceState.fundedUntilRenewal =>
+        place.recipient == null
+            ? const ZyraSourceCopy('Funded until renewal')
+            : ZyraSourceCopy(
+                'Funded until renewal · {0}',
+                arguments: {'0': place.recipient},
+              ),
+    };
 
 class _ZyraSubscriptionWalletPreviewState
     extends State<ZyraSubscriptionWalletPreview> {
@@ -392,16 +504,22 @@ class _ZyraSubscriptionWalletPreviewState
     if (!widget.switchOnly) return _haloWallet(fresh);
     if (ZyraProfileSheetScope.of(context)) {
       return ZyraProfileSheetBody(
+        sourceCopy: true,
         scrollKey: const ValueKey('wallet_switch_scroll'),
         title: 'Switch profile',
         children: [
           _body(
-            'Check the membership already covering your ${widget.currentRole.other.label} profile before you continue.',
+            ZyraSourceCopy(
+              'Check the membership already covering your {0} profile before you continue.',
+              arguments: {'0': _walletRoleCopy(widget.currentRole.other)},
+            ),
             size: 13,
           ),
           const SizedBox(height: 12),
           _body(
-            'No purchase, account or invitation is changed here.',
+            const ZyraSourceCopy(
+              'No purchase, account or invitation is changed here.',
+            ),
             size: 12,
           ),
           const SizedBox(height: 24),
@@ -431,8 +549,8 @@ class _ZyraSubscriptionWalletPreviewState
                     _guard(fresh, widget.onBack!),
                   ),
                   icon: const Icon(Icons.arrow_back, size: 22),
-                  label: Text(
-                    'Back',
+                  label: ZyraAppText(
+                    ZyraPlannedCopy.k76900f1bfd16,
                     style: ZyraText.button(color: ZyraColors.goldText),
                   ),
                 ),
@@ -442,17 +560,25 @@ class _ZyraSubscriptionWalletPreviewState
             Semantics(
               header: true,
               child: ZyraDeveloperTitle(
-                child: Text('Switch profile', style: ZyraText.pageTitle()),
+                child: ZyraAppText(
+                  ZyraPlannedCopy.kc1e0daeef31e,
+                  style: ZyraText.pageTitle(),
+                ),
               ),
             ),
             const SizedBox(height: 12),
             _body(
-              'Check the membership already covering your ${widget.currentRole.other.label} profile before you continue.',
+              ZyraSourceCopy(
+                'Check the membership already covering your {0} profile before you continue.',
+                arguments: {'0': _walletRoleCopy(widget.currentRole.other)},
+              ),
               size: 14,
             ),
             const SizedBox(height: 12),
             _body(
-              'No purchase, account or invitation is changed here.',
+              const ZyraSourceCopy(
+                'No purchase, account or invitation is changed here.',
+              ),
               size: 12,
             ),
             const SizedBox(height: 24),
@@ -490,11 +616,19 @@ class _ZyraSubscriptionWalletPreviewState
         final scaler = MediaQuery.textScalerOf(context);
         final direction = Directionality.of(context);
         double text(String value, TextStyle style, double available) =>
-            _walletTextSize(value, style, scaler, direction, available).height;
+            _walletTextSize(
+              context,
+              value,
+              style,
+              scaler,
+              direction,
+              available,
+            ).height;
         final titleStyle = ZyraText.pageTitle();
         final stacked =
             _walletTextSize(
-              'subscriptions',
+              context,
+              zyraAppCopy(context, 'Your subscriptions'),
               titleStyle,
               scaler,
               direction,
@@ -502,7 +636,7 @@ class _ZyraSubscriptionWalletPreviewState
             ).width >
             width - 52;
         final titleHeight = text(
-          'Your subscriptions',
+          zyraAppCopy(context, 'Your subscriptions'),
           titleStyle,
           stacked ? width : width - 52,
         );
@@ -512,9 +646,24 @@ class _ZyraSubscriptionWalletPreviewState
         const pillHeight = 42.0;
         final navigationHeight =
             (text(
-                      _family
-                          ? '${widget.draft.places.length} of ${widget.draft.places.length} places'
-                          : '2 of 2 profiles',
+                      zyraAppCopy(
+                        context,
+                        _family ? '{0} of {1} places' : '{0} of {1} profiles',
+                        arguments: {
+                          '0': zyraAppArgument(
+                            context,
+                            _family
+                                ? widget.draft.places.length
+                                : ZyraWalletRole.values.length,
+                          ),
+                          '1': zyraAppArgument(
+                            context,
+                            _family
+                                ? widget.draft.places.length
+                                : ZyraWalletRole.values.length,
+                          ),
+                        },
+                      ),
                       _walletBodyStyle(11),
                       width - 104,
                     ) +
@@ -525,7 +674,12 @@ class _ZyraSubscriptionWalletPreviewState
             _family &&
                 widget.draft.inventoryAvailable &&
                 widget.draft.places.isNotEmpty
-            ? (text(_availabilityLabel, _walletBodyStyle(13), width - 34) + 26)
+            ? (text(
+                            _availabilityCopy.display(context),
+                            _walletBodyStyle(13),
+                            width - 34,
+                          ) +
+                          26)
                       .clamp(52, double.infinity)
                       .toDouble() +
                   14
@@ -534,7 +688,12 @@ class _ZyraSubscriptionWalletPreviewState
         if (_family) {
           if (!widget.draft.inventoryAvailable) {
             pageHeight =
-                text(_emptyPlacesCopy, _walletBodyStyle(13), width - 38) + 38;
+                text(
+                  _emptyPlacesCopy.display(context),
+                  _walletBodyStyle(13),
+                  width - 38,
+                ) +
+                38;
           } else {
             for (final place in widget.draft.places) {
               final candidate = _placeHeight(place, width, scaler, direction);
@@ -551,7 +710,12 @@ class _ZyraSubscriptionWalletPreviewState
             !_family ||
             (widget.draft.inventoryAvailable && widget.draft.places.isNotEmpty);
         final backHeight = widget.showBackButton && widget.onBack != null
-            ? (text('Back', _walletButtonStyle, width - 8) + 16)
+            ? (text(
+                            zyraAppCopy(context, 'Back'),
+                            _walletButtonStyle,
+                            width - 8,
+                          ) +
+                          16)
                       .clamp(48, double.infinity)
                       .toDouble() +
                   12
@@ -613,9 +777,10 @@ class _ZyraSubscriptionWalletPreviewState
               )
             : widget.draft.inventoryAvailable
             ? ZyraEmptyState(
+                sourceCopy: true,
                 key: const ValueKey('wallet_places_empty'),
                 icon: Icons.card_giftcard_outlined,
-                message: _emptyPlacesCopy,
+                message: _emptyPlacesCopy.key,
               )
             : _card(
                 id: 'wallet_places_empty',
@@ -627,7 +792,7 @@ class _ZyraSubscriptionWalletPreviewState
               );
         final information = IconButton(
           key: const ValueKey('wallet_info'),
-          tooltip: 'About your subscriptions',
+          tooltip: zyraAppCopy(context, "About your subscriptions"),
           constraints: const BoxConstraints.tightFor(width: 44, height: 44),
           style: IconButton.styleFrom(
             minimumSize: const Size(44, 44),
@@ -643,8 +808,8 @@ class _ZyraSubscriptionWalletPreviewState
         final title = Semantics(
           header: true,
           child: ZyraDeveloperTitle(
-            child: Text(
-              'Your subscriptions',
+            child: ZyraAppText(
+              "Your subscriptions",
               key: const ValueKey('wallet_title'),
               style: titleStyle,
             ),
@@ -670,7 +835,10 @@ class _ZyraSubscriptionWalletPreviewState
                   _guard(fresh, widget.onBack!),
                 ),
                 icon: const Icon(Icons.arrow_back, size: 22),
-                label: Text('Back', style: _walletButtonStyle),
+                label: ZyraAppText(
+                  ZyraPlannedCopy.k76900f1bfd16,
+                  style: _walletButtonStyle,
+                ),
               ),
             ),
             const SizedBox(height: 12),
@@ -692,8 +860,14 @@ class _ZyraSubscriptionWalletPreviewState
               index: current,
               dotKey: (i) => ValueKey('wallet_${group}_dot_$i'),
               targetKey: (i) => ValueKey('wallet_${group}_dot_target_$i'),
-              itemLabel: (i) =>
-                  '${family ? 'Family place' : 'Profile'} ${i + 1} of $count',
+              itemLabel: (i) => zyraAppCopy(
+                context,
+                family ? 'Family place {0} of {1}' : 'Profile {0} of {1}',
+                arguments: {
+                  '0': zyraAppArgument(context, i + 1),
+                  '1': zyraAppArgument(context, count),
+                },
+              ),
               canAct: pagerFresh,
               onSelected: (i) {
                 if (!pagerFresh()) return;
@@ -716,7 +890,14 @@ class _ZyraSubscriptionWalletPreviewState
                   ZyraCardMetrics.floatingRadius,
                 ),
               ),
-              child: Text(_availabilityLabel, style: _walletBodyStyle(13)),
+              child: Text(
+                _availabilityCopy.display(context),
+                style: zyraAppReadingStyle(
+                  context,
+                  _walletBodyStyle(13),
+                  text: _availabilityCopy.display(context),
+                ),
+              ),
             ),
             const SizedBox(height: 14),
           ],
@@ -801,16 +982,23 @@ class _ZyraSubscriptionWalletPreviewState
     ),
   );
 
-  String get _availabilityLabel {
+  ZyraSourceCopy get _availabilityCopy {
     final count = widget.draft.places
         .where((place) => place.state == ZyraWalletPlaceState.available)
         .length;
-    return '$count ${count == 1 ? 'place' : 'places'} available';
+    return ZyraSourceCopy(
+      count == 1 ? '{0} place available' : '{0} places available',
+      arguments: {'0': count},
+    );
   }
 
-  String get _emptyPlacesCopy => widget.draft.inventoryAvailable
-      ? 'No Family places. Your individual memberships stay separate.'
-      : 'Your available places could not be checked. No places are assumed to be spare.';
+  ZyraSourceCopy get _emptyPlacesCopy => widget.draft.inventoryAvailable
+      ? const ZyraSourceCopy(
+          'No Family places. Your individual memberships stay separate.',
+        )
+      : const ZyraSourceCopy(
+          'Your available places could not be checked. No places are assumed to be spare.',
+        );
 
   Widget _groupPills(
     bool Function() fresh,
@@ -840,63 +1028,73 @@ class _ZyraSubscriptionWalletPreviewState
   void _showInformation() {
     showDialog<void>(
       context: context,
-      builder: (dialogContext) => Dialog(
-        key: const ValueKey('wallet_info_dialog'),
-        backgroundColor: ZyraColors.cardSurface,
-        surfaceTintColor: Colors.transparent,
-        child: Padding(
-          padding: const EdgeInsets.all(20),
-          child: Column(
-            mainAxisSize: MainAxisSize.min,
-            crossAxisAlignment: CrossAxisAlignment.stretch,
-            children: [
-              Row(
-                children: [
-                  Expanded(
-                    child: Text(
-                      'About your subscriptions',
-                      style: _walletHeading(20),
+      builder: zyraLanguageRouteBuilder(
+        context,
+        (dialogContext) => Dialog(
+          key: const ValueKey('wallet_info_dialog'),
+          backgroundColor: ZyraColors.cardSurface,
+          surfaceTintColor: Colors.transparent,
+          child: Padding(
+            padding: const EdgeInsets.all(20),
+            child: Column(
+              mainAxisSize: MainAxisSize.min,
+              crossAxisAlignment: CrossAxisAlignment.stretch,
+              children: [
+                Row(
+                  children: [
+                    Expanded(
+                      child: ZyraAppText(
+                        "About your subscriptions",
+                        style: _walletHeading(20),
+                      ),
                     ),
-                  ),
-                  IconButton(
-                    key: const ValueKey('wallet_info_close'),
-                    tooltip: 'Close',
-                    constraints: const BoxConstraints(
-                      minWidth: 44,
-                      minHeight: 44,
+                    IconButton(
+                      key: const ValueKey('wallet_info_close'),
+                      tooltip: zyraAppCopy(context, 'Close'),
+                      constraints: const BoxConstraints(
+                        minWidth: 44,
+                        minHeight: 44,
+                      ),
+                      onPressed: ZyraTapFeedback.onTap(context, () {
+                        if (dialogContext.mounted &&
+                            (ModalRoute.of(dialogContext)?.isCurrent ??
+                                false)) {
+                          Navigator.of(dialogContext).pop();
+                        }
+                      }),
+                      icon: Icon(Icons.close_rounded, color: _walletGold),
                     ),
-                    onPressed: ZyraTapFeedback.onTap(context, () {
-                      if (dialogContext.mounted &&
-                          (ModalRoute.of(dialogContext)?.isCurrent ?? false)) {
-                        Navigator.of(dialogContext).pop();
-                      }
-                    }),
-                    icon: Icon(Icons.close_rounded, color: _walletGold),
-                  ),
-                ],
-              ),
-              const SizedBox(height: 12),
-              Flexible(
-                child: SingleChildScrollView(
-                  child: Column(
-                    crossAxisAlignment: CrossAxisAlignment.stretch,
-                    children: [
-                      _body(
-                        'No purchase, account or invitation is changed here.',
-                      ),
-                      const SizedBox(height: 12),
-                      _body(
-                        'Profile readiness and membership coverage are separate. Real paid subscriptions are not verified here.',
-                      ),
-                      const SizedBox(height: 12),
-                      _body(
-                        'Assigning a place does not create a Guardian link or permission to view or chat. Invitations need the recipient’s agreement. Funded places cannot be reused until renewal.',
-                      ),
-                    ],
+                  ],
+                ),
+                const SizedBox(height: 12),
+                Flexible(
+                  child: SingleChildScrollView(
+                    child: Column(
+                      crossAxisAlignment: CrossAxisAlignment.stretch,
+                      children: [
+                        _body(
+                          const ZyraSourceCopy(
+                            'No purchase, account or invitation is changed here.',
+                          ),
+                        ),
+                        const SizedBox(height: 12),
+                        _body(
+                          const ZyraSourceCopy(
+                            'Profile readiness and membership coverage are separate. Real paid subscriptions are not verified here.',
+                          ),
+                        ),
+                        const SizedBox(height: 12),
+                        _body(
+                          const ZyraSourceCopy(
+                            'Assigning a place does not create a Guardian link or permission to view or chat. Invitations need the recipient’s agreement. Funded places cannot be reused until renewal.',
+                          ),
+                        ),
+                      ],
+                    ),
                   ),
                 ),
-              ),
-            ],
+              ],
+            ),
           ),
         ),
       ),
@@ -905,14 +1103,17 @@ class _ZyraSubscriptionWalletPreviewState
 
   Widget _roleHalo(
     ZyraWalletRole role, {
-    required String title,
-    required String subtitle,
+    required ZyraSourceCopy title,
+    required ZyraSourceCopy subtitle,
     required double titleSize,
   }) => LayoutBuilder(
     builder: (context, constraints) {
+      final shownTitle = title.display(context);
+      final shownSubtitle = subtitle.display(context);
       final stacked = _identityStacks(
-        title,
-        subtitle,
+        context,
+        shownTitle,
+        shownSubtitle,
         titleSize,
         constraints.maxWidth,
         MediaQuery.textScalerOf(context),
@@ -949,15 +1150,23 @@ class _ZyraSubscriptionWalletPreviewState
             : CrossAxisAlignment.start,
         children: [
           Text(
-            title,
-            textAlign: stacked ? TextAlign.center : TextAlign.left,
-            style: _walletHeading(titleSize),
+            shownTitle,
+            textAlign: stacked ? TextAlign.center : TextAlign.start,
+            style: zyraAppReadingStyle(
+              context,
+              _walletHeading(titleSize),
+              text: shownTitle,
+            ),
           ),
           const SizedBox(height: 6),
           Text(
-            subtitle,
-            textAlign: stacked ? TextAlign.center : TextAlign.left,
-            style: _walletBodyStyle(13),
+            shownSubtitle,
+            textAlign: stacked ? TextAlign.center : TextAlign.start,
+            style: zyraAppReadingStyle(
+              context,
+              _walletBodyStyle(13),
+              text: shownSubtitle,
+            ),
           ),
         ],
       );
@@ -983,19 +1192,36 @@ class _ZyraSubscriptionWalletPreviewState
     },
   );
 
-  String _primaryLabel(ZyraWalletRole role) {
+  ZyraSourceCopy _primaryLabel(ZyraWalletRole role) {
     final next = widget.draft.nextStep(role);
     if (role == widget.currentRole &&
         next == ZyraWalletNextStep.switchProfile) {
-      return 'Current profile';
+      return const ZyraSourceCopy('Current profile');
     }
     return switch (next) {
-      ZyraWalletNextStep.switchProfile => 'Switch to ${role.label}',
-      ZyraWalletNextStep.finishSetup => 'Finish ${role.label} setup',
-      ZyraWalletNextStep.usePlace => 'Use a ${role.label} place for me',
-      ZyraWalletNextStep.chooseMembership => 'Choose ${role.label} membership',
-      ZyraWalletNextStep.startSetup => 'Set up ${role.label} profile',
-      ZyraWalletNextStep.unavailable => 'Check unavailable',
+      ZyraWalletNextStep.switchProfile => ZyraSourceCopy(
+        'Switch to {0}',
+        arguments: {'0': _walletRoleCopy(role)},
+      ),
+      ZyraWalletNextStep.finishSetup => ZyraSourceCopy(
+        'Finish {0} setup',
+        arguments: {'0': _walletRoleCopy(role)},
+      ),
+      ZyraWalletNextStep.usePlace => ZyraSourceCopy(
+        'Use a {0} place for me',
+        arguments: {'0': _walletRoleCopy(role)},
+      ),
+      ZyraWalletNextStep.chooseMembership => ZyraSourceCopy(
+        'Choose {0} membership',
+        arguments: {'0': _walletRoleCopy(role)},
+      ),
+      ZyraWalletNextStep.startSetup => ZyraSourceCopy(
+        'Set up {0} profile',
+        arguments: {'0': _walletRoleCopy(role)},
+      ),
+      ZyraWalletNextStep.unavailable => const ZyraSourceCopy(
+        'Check unavailable',
+      ),
     };
   }
 
@@ -1010,12 +1236,12 @@ class _ZyraSubscriptionWalletPreviewState
         children: [
           _roleHalo(
             role,
-            title: '${role.label} profile',
-            subtitle: facts.coverageLabel(role),
+            title: _walletProfileCopy(role),
+            subtitle: _walletCoverageCopy(role, facts.coverage),
             titleSize: 20,
           ),
           const SizedBox(height: 16),
-          _body(facts.readinessLabel),
+          _body(_walletReadinessCopy(facts.readiness)),
           const SizedBox(height: 12),
           _body(_roleDetail(role, next), size: 12),
           const SizedBox(height: 18),
@@ -1052,28 +1278,34 @@ class _ZyraSubscriptionWalletPreviewState
       mainAxisAlignment: MainAxisAlignment.center,
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        _body('Family place ${index + 1}', size: 11),
+        _body(
+          ZyraSourceCopy('Family place {0}', arguments: {'0': index + 1}),
+          size: 11,
+        ),
         const SizedBox(height: 12),
         _roleHalo(
           place.role,
-          title: '${place.role.label} One',
-          subtitle: place.statusLabel,
+          title: _walletOneCopy(place.role),
+          subtitle: _walletPlaceStatusCopy(place),
           titleSize: 20,
         ),
         if (place.state == ZyraWalletPlaceState.invitationPending) ...[
           const SizedBox(height: 12),
-          _body('Not active · awaiting recipient agreement', size: 12),
+          _body(
+            const ZyraSourceCopy('Not active · awaiting recipient agreement'),
+            size: 12,
+          ),
         ],
         if (place.state == ZyraWalletPlaceState.fundedUntilRenewal) ...[
           const SizedBox(height: 12),
-          _body('Not available to reassign', size: 12),
+          _body(const ZyraSourceCopy('Not available to reassign'), size: 12),
         ],
         if (place.state == ZyraWalletPlaceState.available) ...[
           const SizedBox(height: 18),
           if (_canUsePlace(place)) ...[
             _action(
               id: 'wallet_use_${place.id}',
-              label: 'Use for me',
+              label: const ZyraSourceCopy('Use for me'),
               onPressed: _guard(
                 fresh,
                 () => _confirmPlace(place, forSelf: true),
@@ -1083,7 +1315,7 @@ class _ZyraSubscriptionWalletPreviewState
           ],
           _action(
             id: 'wallet_assign_${place.id}',
-            label: 'Assign to someone',
+            label: const ZyraSourceCopy('Assign to someone'),
             onPressed: _guard(
               fresh,
               () => _confirmPlace(place, forSelf: false),
@@ -1103,6 +1335,7 @@ class _ZyraSubscriptionWalletPreviewState
     final inner = width - 38;
     double text(String value, TextStyle style, [double? available]) =>
         _walletTextSize(
+          context,
           value,
           style,
           scaler,
@@ -1111,21 +1344,31 @@ class _ZyraSubscriptionWalletPreviewState
         ).height;
     final facts = widget.draft.forRole(role);
     final hero = _identityHeight(
-      '${role.label} profile',
-      facts.coverageLabel(role),
+      context,
+      _walletProfileCopy(role).display(context),
+      _walletCoverageCopy(role, facts.coverage).display(context),
       23,
       inner,
       scaler,
       direction,
     );
-    final action = _actionHeight(_primaryLabel(role), inner, scaler, direction);
+    final action = _actionHeight(
+      context,
+      _primaryLabel(role).display(context),
+      inner,
+      scaler,
+      direction,
+    );
     return 38 +
         hero +
         16 +
-        text(facts.readinessLabel, _walletBodyStyle(13)) +
+        text(
+          _walletReadinessCopy(facts.readiness).display(context),
+          _walletBodyStyle(13),
+        ) +
         12 +
         text(
-          _roleDetail(role, widget.draft.nextStep(role)),
+          _roleDetail(role, widget.draft.nextStep(role)).display(context),
           _walletBodyStyle(12),
         ) +
         18 +
@@ -1141,6 +1384,7 @@ class _ZyraSubscriptionWalletPreviewState
     final inner = width - 38;
     double text(String value, TextStyle style, [double? available]) =>
         _walletTextSize(
+          context,
           value,
           style,
           scaler,
@@ -1148,15 +1392,19 @@ class _ZyraSubscriptionWalletPreviewState
           available ?? inner,
         ).height;
     final hero = _identityHeight(
-      '${place.role.label} One',
-      place.statusLabel,
+      context,
+      _walletOneCopy(place.role).display(context),
+      _walletPlaceStatusCopy(place).display(context),
       20,
       inner,
       scaler,
       direction,
     );
     final numberHeight = text(
-      'Family place ${widget.draft.places.indexOf(place) + 1}',
+      ZyraSourceCopy(
+        'Family place {0}',
+        arguments: {'0': widget.draft.places.indexOf(place) + 1},
+      ).display(context),
       _walletBodyStyle(11),
       inner,
     );
@@ -1165,18 +1413,38 @@ class _ZyraSubscriptionWalletPreviewState
       height +=
           12 +
           text(
-            'Not active · awaiting recipient agreement',
+            zyraAppCopy(context, 'Not active · awaiting recipient agreement'),
             _walletBodyStyle(12),
           );
     }
     if (place.state == ZyraWalletPlaceState.fundedUntilRenewal) {
-      height += 12 + text('Not available to reassign', _walletBodyStyle(12));
+      height +=
+          12 +
+          text(
+            zyraAppCopy(context, 'Not available to reassign'),
+            _walletBodyStyle(12),
+          );
     }
     if (place.state == ZyraWalletPlaceState.available) {
       height +=
-          18 + _actionHeight('Assign to someone', inner, scaler, direction);
+          18 +
+          _actionHeight(
+            context,
+            zyraAppCopy(context, 'Assign to someone'),
+            inner,
+            scaler,
+            direction,
+          );
       if (_canUsePlace(place)) {
-        height += 8 + _actionHeight('Use for me', inner, scaler, direction);
+        height +=
+            8 +
+            _actionHeight(
+              context,
+              zyraAppCopy(context, 'Use for me'),
+              inner,
+              scaler,
+              direction,
+            );
       }
     }
     return height;
@@ -1187,17 +1455,7 @@ class _ZyraSubscriptionWalletPreviewState
     final next = widget.draft.nextStep(role);
     final current = role == widget.currentRole;
     final readyCurrent = current && next == ZyraWalletNextStep.switchProfile;
-    final label = readyCurrent
-        ? 'Current profile'
-        : switch (next) {
-            ZyraWalletNextStep.switchProfile => 'Switch to ${role.label}',
-            ZyraWalletNextStep.finishSetup => 'Finish ${role.label} setup',
-            ZyraWalletNextStep.usePlace => 'Use a ${role.label} place for me',
-            ZyraWalletNextStep.chooseMembership =>
-              'Choose ${role.label} membership',
-            ZyraWalletNextStep.startSetup => 'Set up ${role.label} profile',
-            ZyraWalletNextStep.unavailable => 'Check unavailable',
-          };
+    final label = _primaryLabel(role);
     return _card(
       id: 'wallet_role_${role.name}',
       child: Column(
@@ -1219,13 +1477,17 @@ class _ZyraSubscriptionWalletPreviewState
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
                     Text(
-                      '${role.label} profile',
-                      style: ZyraText.heading(size: 20),
+                      _walletProfileCopy(role).display(context),
+                      style: zyraAppReadingStyle(
+                        context,
+                        ZyraText.heading(size: 20),
+                        text: _walletProfileCopy(role).display(context),
+                      ),
                     ),
                     const SizedBox(height: 7),
-                    _body(facts.coverageLabel(role)),
+                    _body(_walletCoverageCopy(role, facts.coverage)),
                     const SizedBox(height: 6),
-                    _body(facts.readinessLabel, size: 12),
+                    _body(_walletReadinessCopy(facts.readiness), size: 12),
                   ],
                 ),
               ),
@@ -1246,23 +1508,37 @@ class _ZyraSubscriptionWalletPreviewState
     );
   }
 
-  String _roleDetail(ZyraWalletRole role, ZyraWalletNextStep next) {
+  ZyraSourceCopy _roleDetail(ZyraWalletRole role, ZyraWalletNextStep next) {
     final facts = widget.draft.forRole(role);
     return switch (next) {
       ZyraWalletNextStep.switchProfile =>
         facts.coverage == ZyraWalletCoverage.basic
-            ? 'Basic already covers this role. You do not need to buy it again to switch.'
-            : 'This role is already covered. No additional membership purchase is needed to switch.',
-      ZyraWalletNextStep.finishSetup =>
+            ? const ZyraSourceCopy(
+                'Basic already covers this role. You do not need to buy it again to switch.',
+              )
+            : const ZyraSourceCopy(
+                'This role is already covered. No additional membership purchase is needed to switch.',
+              ),
+      ZyraWalletNextStep.finishSetup => const ZyraSourceCopy(
         'Membership is already covered. Complete this profile’s setup without buying it again.',
+      ),
       ZyraWalletNextStep.usePlace =>
-        'You have an available ${role.label} One place. Review using it for yourself before continuing.',
-      ZyraWalletNextStep.chooseMembership =>
+        role == ZyraWalletRole.seeker
+            ? const ZyraSourceCopy(
+                'You have an available Seeker One place. Review using it for yourself before continuing.',
+              )
+            : const ZyraSourceCopy(
+                'You have an available Guardian One place. Review using it for yourself before continuing.',
+              ),
+      ZyraWalletNextStep.chooseMembership => const ZyraSourceCopy(
         'This profile is ready, but it has no confirmed membership. Review a membership before continuing.',
-      ZyraWalletNextStep.startSetup =>
+      ),
+      ZyraWalletNextStep.startSetup => const ZyraSourceCopy(
         'Set up this profile first. No membership is purchased automatically.',
-      ZyraWalletNextStep.unavailable =>
+      ),
+      ZyraWalletNextStep.unavailable => const ZyraSourceCopy(
         'We cannot confirm this profile, coverage or available places. Nothing is treated as unpaid and no purchase is offered.',
+      ),
     };
   }
 
@@ -1316,13 +1592,16 @@ class _ZyraSubscriptionWalletPreviewState
     try {
       final pending = showZyraConfirm(
         destructive: false,
+        sourceCopy: true,
         context: context,
-        title: forSelf
-            ? 'Use this ${place.role.label} place?'
-            : 'Assign this ${place.role.label} place?',
+        title: forSelf ? 'Use this {0} place?' : 'Assign this {0} place?',
+        titleArguments: {'0': _walletRoleCopy(place.role).display(context)},
         body: forSelf
             ? 'Profile setup stays separate. This preview makes no subscription changes.'
-            : 'Preview an invitation for $recipient. It stays pending until agreement and grants no access or Guardian link.',
+            : 'Preview an invitation for {0}. It stays pending until agreement and grants no access or Guardian link.',
+        bodyArguments: forSelf
+            ? const {}
+            : {'0': zyraAppArgument(context, recipient)},
         primaryLabel: forSelf ? 'Use this place' : 'Preview invitation',
         secondaryLabel: 'Cancel',
         personName: forSelf ? null : recipient,
@@ -1352,14 +1631,18 @@ class _ZyraSubscriptionWalletPreviewState
     }
   }
 
-  Widget _body(String value, {double size = 13}) => Text(
-    value,
-    style: widget.switchOnly
-        ? ZyraText.body(
-            size: size,
-            color: ZyraColors.foregroundBody,
-          ).copyWith(height: 1.5)
-        : _walletBodyStyle(size),
+  Widget _body(ZyraSourceCopy value, {double size = 13}) => Text(
+    value.display(context),
+    style: zyraAppReadingStyle(
+      context,
+      widget.switchOnly
+          ? ZyraText.body(
+              size: size,
+              color: ZyraColors.foregroundBody,
+            ).copyWith(height: 1.5)
+          : _walletBodyStyle(size),
+      text: value.display(context),
+    ),
   );
 
   Widget _card({String? id, required Widget child}) => Container(
@@ -1376,7 +1659,7 @@ class _ZyraSubscriptionWalletPreviewState
 
   Widget _action({
     required String id,
-    required String label,
+    required ZyraSourceCopy label,
     required VoidCallback? onPressed,
   }) => OutlinedButton(
     key: ValueKey(id),
@@ -1388,9 +1671,13 @@ class _ZyraSubscriptionWalletPreviewState
     ),
     onPressed: ZyraTapFeedback.onTap(context, onPressed),
     child: Text(
-      label,
+      label.display(context),
       textAlign: TextAlign.center,
-      style: ZyraText.button(size: 13),
+      style: zyraAppReadingStyle(
+        context,
+        ZyraText.button(size: 13),
+        text: label.display(context),
+      ),
     ),
   );
 }

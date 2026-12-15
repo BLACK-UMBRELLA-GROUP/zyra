@@ -27,6 +27,7 @@ import 'package:zyra/widgets/zyra_membership_choices.dart';
 import 'package:zyra/widgets/zyra_profile_image.dart';
 import 'package:zyra/widgets/zyra_profile_name_block.dart';
 import 'package:zyra/widgets/zyra_request_tab_pill.dart';
+import 'support/zyra_rendered_text.dart';
 
 class _NoNetwork extends HttpOverrides {
   int attempts = 0;
@@ -823,7 +824,7 @@ void main() {
         );
         expect(_key('concept_membership'), findsOneWidget);
         expect(_key('switch-account-button'), findsOneWidget);
-        final title = tester.widget<Text>(_key('concept_profile_title'));
+        final title = renderedText(tester, _key('concept_profile_title'));
         expect(title.data, 'Profile');
         expect(title.style?.fontSize, 28);
         expect(title.textAlign, TextAlign.left);

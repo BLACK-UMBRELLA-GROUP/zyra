@@ -1,3 +1,7 @@
+import 'zyra_preview_context_menu.dart';
+import 'zyra_language_routes.dart';
+import 'zyra_app_copy.dart';
+import 'zyra_planned_copy_keys.dart';
 import '../widgets/zyra_developer_title.dart';
 import 'dart:math' as math;
 
@@ -22,6 +26,8 @@ import '../theme/zyra_text.dart';
 import '../widgets/zyra_membership_choices.dart';
 import '../widgets/zyra_seeker_avatar.dart';
 import '../widgets/floating_nav_bar.dart';
+import 'zyra_language_catalog.dart';
+import 'zyra_language_controller.dart';
 
 enum ZyraConceptAccountAction {
   yourSeekers,
@@ -186,8 +192,10 @@ class ZyraConceptProfilePresentation extends StatelessWidget {
                       endIndent: 17,
                       color: ZyraColors.divider,
                     ),
-                  SizedBox(
-                    height: height + (i == 0 ? firstRowExtra : 0),
+                  ConstrainedBox(
+                    constraints: BoxConstraints(
+                      minHeight: height + (i == 0 ? firstRowExtra : 0),
+                    ),
                     child: rows[i],
                   ),
                 ],
@@ -230,7 +238,7 @@ class ZyraConceptProfilePresentation extends StatelessWidget {
                 const SizedBox(width: 8),
               ],
               Flexible(
-                child: Text(
+                child: ZyraAppText(
                   label,
                   style: ZyraText.body(
                     size: textSize,
@@ -274,8 +282,12 @@ class ZyraConceptProfilePresentation extends StatelessWidget {
     );
   }
 
-  Widget _avatar() => Semantics(
-    label: '${data.membership} profile',
+  Widget _avatar(BuildContext context) => Semantics(
+    label: zyraAppCopy(
+      context,
+      "{0} profile",
+      arguments: {"0": zyraAppCopy(context, data.membership)},
+    ),
     image: true,
     excludeSemantics: true,
     child: Container(
@@ -314,7 +326,7 @@ class ZyraConceptProfilePresentation extends StatelessWidget {
 
   Widget _header(BuildContext context) => Row(
     children: [
-      _avatar(),
+      _avatar(context),
       const SizedBox(width: 16),
       Expanded(
         child: Column(
@@ -330,7 +342,7 @@ class ZyraConceptProfilePresentation extends StatelessWidget {
             ),
             const SizedBox(height: 2),
             Text(
-              data.membership.toUpperCase(),
+              zyraAppCopy(context, data.membership).toUpperCase(),
               maxLines: 1,
               overflow: TextOverflow.ellipsis,
               style: ZyraText.label(
@@ -346,13 +358,13 @@ class ZyraConceptProfilePresentation extends StatelessWidget {
                   _pill(
                     context,
                     'concept_preview_profile',
-                    'Preview',
+                    ZyraPlannedCopy.k324b134f57c7,
                     () => onAction(ZyraConceptAccountAction.previewProfile),
                   ),
                   _pill(
                     context,
                     'concept_edit_profile',
-                    'Edit',
+                    ZyraPlannedCopy.k464c4ffd019e,
                     () => onAction(ZyraConceptAccountAction.editProfile),
                   ),
                 ],
@@ -363,7 +375,7 @@ class ZyraConceptProfilePresentation extends StatelessWidget {
                   child: _pill(
                     context,
                     'switch-account-button',
-                    'Switch',
+                    ZyraPlannedCopy.k39921a740bf2,
                     onSwitchRole,
                     switcher: true,
                   ),
@@ -381,7 +393,7 @@ class ZyraConceptProfilePresentation extends StatelessWidget {
       if (data.guardian)
         _row(
           'your_seekers',
-          'Your Seekers',
+          ZyraPlannedCopy.k94cb23d8604d,
           Icons.people,
           ZyraConceptAccountAction.yourSeekers,
           detail: data.linkedSeekerSummary,
@@ -389,7 +401,7 @@ class ZyraConceptProfilePresentation extends StatelessWidget {
       else
         _row(
           'manage_photos',
-          'Manage photos',
+          ZyraPlannedCopy.k6d385d88b8e5,
           Icons.photo_library_outlined,
           ZyraConceptAccountAction.managePhotos,
         ),
@@ -397,7 +409,7 @@ class ZyraConceptProfilePresentation extends StatelessWidget {
     [
       _row(
         'membership',
-        'Membership',
+        ZyraPlannedCopy.k9feceb9333b5,
         Icons.workspace_premium_outlined,
         ZyraConceptAccountAction.membership,
         detail: switch ((data.isOne, data.familyPlacePayer)) {
@@ -408,14 +420,14 @@ class ZyraConceptProfilePresentation extends StatelessWidget {
       if (!data.guardian)
         _row(
           'compatibility_buy_more',
-          'Compatibility Unlocks',
+          ZyraPlannedCopy.k66a9b88c9996,
           Icons.insights_outlined,
           ZyraConceptAccountAction.compatibilityStore,
           detail: '${data.plusUnlocks?.toString() ?? '—'} left',
         ),
       _row(
         'subscriptions',
-        'Your places',
+        ZyraPlannedCopy.ke028df5e18b4,
         Icons.card_membership,
         ZyraConceptAccountAction.subscriptions,
       ),
@@ -424,19 +436,19 @@ class ZyraConceptProfilePresentation extends StatelessWidget {
       if (!data.guardian)
         _row(
           'guardian_info',
-          'What Guardians can do',
+          ZyraPlannedCopy.k6195163cb60c,
           Icons.security,
           ZyraConceptAccountAction.guardianInfo,
         ),
       _row(
         'safety_advice',
-        'Safety & advice',
+        ZyraPlannedCopy.kdee10f271023,
         Icons.health_and_safety,
         ZyraConceptAccountAction.safetyAdvice,
       ),
       _row(
         'invite',
-        'Invite someone to ZYRA',
+        ZyraPlannedCopy.kc7d33026419a,
         Icons.person_add,
         ZyraConceptAccountAction.invite,
       ),
@@ -444,13 +456,13 @@ class ZyraConceptProfilePresentation extends StatelessWidget {
     [
       _row(
         'settings',
-        'Settings',
+        ZyraPlannedCopy.k74a883a037bc,
         Icons.settings,
         ZyraConceptAccountAction.settings,
       ),
       _row(
         'sign_out',
-        'Sign out',
+        ZyraPlannedCopy.k48f0d3d397d4,
         Icons.logout,
         ZyraConceptAccountAction.signOut,
         destructive: true,
@@ -487,11 +499,12 @@ class ZyraConceptProfilePresentation extends StatelessWidget {
                 8,
               ),
               child: Align(
-                alignment: Alignment.centerLeft,
+                alignment: AlignmentDirectional.centerStart,
                 child: ConstrainedBox(
                   constraints: const BoxConstraints(minHeight: 44),
                   child: const ZyraTabTitle(
-                    'Profile',
+                    ZyraPlannedCopy.kd696a35bdd18,
+                    localizeCopy: true,
                     textKey: ValueKey('concept_profile_title'),
                   ),
                 ),
@@ -610,7 +623,7 @@ class _ProfileRow extends StatelessWidget {
               ),
               const SizedBox(width: 14),
               Expanded(
-                child: Text(
+                child: ZyraAppText(
                   title,
                   maxLines: 1,
                   overflow: TextOverflow.ellipsis,
@@ -666,6 +679,7 @@ class ZyraConceptSettingsPresentation extends StatelessWidget {
     this.onHapticChanged,
     this.hapticOwner,
     this.readHapticLevel,
+    this.onLanguage,
   });
 
   final ZyraHapticLevel hapticLevel;
@@ -673,6 +687,7 @@ class ZyraConceptSettingsPresentation extends StatelessWidget {
   final bool Function(ZyraHapticLevel)? onHapticChanged;
   final Object? hapticOwner;
   final ZyraHapticLevel Function()? readHapticLevel;
+  final VoidCallback? onLanguage;
   final ZyraConceptAccountData data;
   final ZyraConceptAccountActionCallback onAction;
   final VoidCallback onBack;
@@ -681,15 +696,18 @@ class ZyraConceptSettingsPresentation extends StatelessWidget {
   @override
   Widget build(BuildContext context) {
     final smooth = data.smoothSettings;
+    final language = ZyraLanguageScope.maybeOf(context);
     Widget row(
       String label,
       ZyraConceptAccountAction action, {
       String? value,
       bool isNew = false,
+      bool valueIsCopy = false,
     }) => ZyraSettingsRow(
       key: ValueKey('concept_settings_${action.name}'),
       label: label,
       value: value,
+      valueIsCopy: valueIsCopy,
       isNew: isNew,
       newTagKey: action == ZyraConceptAccountAction.replayWalkthrough
           ? const ValueKey('walkthrough_new')
@@ -716,8 +734,8 @@ class ZyraConceptSettingsPresentation extends StatelessWidget {
             Padding(
               padding: const EdgeInsets.fromLTRB(20, 16, 20, 0),
               child: ZyraDeveloperTitle(
-                child: Text(
-                  'Settings',
+                child: ZyraAppText(
+                  ZyraPlannedCopy.k74a883a037bc,
                   key: const ValueKey('concept_settings_title'),
                   style: ZyraText.pageTitle(),
                 ),
@@ -734,8 +752,8 @@ class ZyraConceptSettingsPresentation extends StatelessWidget {
                       child: Column(
                         crossAxisAlignment: CrossAxisAlignment.start,
                         children: [
-                          Text(
-                            'Your account, your choices.',
+                          ZyraAppText(
+                            ZyraPlannedCopy.kc4961dd5c236,
                             style: ZyraText.subtext(
                               size: 13,
                               color: ZyraColors.ink(.58),
@@ -752,55 +770,82 @@ class ZyraConceptSettingsPresentation extends StatelessWidget {
                   ),
                   const SizedBox(height: 28),
                   _SettingsSection(
-                    title: 'ACCOUNT',
+                    title: ZyraPlannedCopy.k2d75b76b2dcf,
                     smooth: smooth,
                     children: [
                       row(
-                        'Sign-in & security',
+                        ZyraPlannedCopy.k7cd0c781e3b6,
                         ZyraConceptAccountAction.signInSecurity,
                         value: data.signedInWith,
                       ),
                       row(
-                        'App lock',
+                        ZyraPlannedCopy.kb0d015fdadc3,
                         ZyraConceptAccountAction.appLock,
-                        value: data.appLock ? 'On' : 'Off',
+                        valueIsCopy: true,
+                        value: data.appLock
+                            ? ZyraPlannedCopy.k130011756125
+                            : ZyraPlannedCopy.kca7981b46ecf,
                       ),
-                      row('Advanced', ZyraConceptAccountAction.advanced),
+                      row(
+                        ZyraPlannedCopy.k9f088dbebd6c,
+                        ZyraConceptAccountAction.advanced,
+                      ),
                     ],
                   ),
                   _SettingsSection(
-                    title: 'PRIVACY',
+                    title: ZyraPlannedCopy.k39d98d5b9cd5,
                     smooth: smooth,
                     children: [
                       if (!data.guardian) ...[
                         row(
-                          'Pause My Profile',
+                          ZyraPlannedCopy.k952943900681,
                           ZyraConceptAccountAction.visibility,
-                          value: data.profilePaused ? 'Paused' : null,
+                          valueIsCopy: true,
+                          value: data.profilePaused
+                              ? ZyraPlannedCopy.ke159b06187d3
+                              : null,
                         ),
                         row(
-                          'Private mode',
+                          ZyraPlannedCopy.kdefb207e462d,
                           ZyraConceptAccountAction.privateMode,
-                          value: data.privateMode ? 'On' : 'Off',
+                          valueIsCopy: true,
+                          value: data.privateMode
+                              ? ZyraPlannedCopy.k130011756125
+                              : ZyraPlannedCopy.kca7981b46ecf,
                         ),
                       ],
                       row(
-                        'Hidden and blocked',
+                        ZyraPlannedCopy.k684f0284ce01,
                         ZyraConceptAccountAction.hiddenProfiles,
                       ),
                       row(
-                        'Phone access',
+                        ZyraPlannedCopy.kc0c60da7a877,
                         ZyraConceptAccountAction.phoneAccess,
                         isNew: !data.phoneAccessSeen,
                       ),
                     ],
                   ),
+                  if (language != null && onLanguage != null)
+                    _SettingsSection(
+                      title: ZyraLanguageCopy.section,
+                      smooth: smooth,
+                      children: [
+                        ZyraSettingsRow(
+                          key: const ValueKey('concept_settings_language'),
+                          label: ZyraLanguageCopy.title,
+                          value: language.language.nativeName,
+                          wrapValue: true,
+                          smooth: smooth,
+                          onTap: onLanguage,
+                        ),
+                      ],
+                    ),
                   _SettingsSection(
-                    title: 'NOTIFICATIONS & HAPTICS',
+                    title: ZyraPlannedCopy.ka73ede5528a2,
                     smooth: smooth,
                     children: [
                       row(
-                        'Notifications & emails',
+                        ZyraPlannedCopy.k29749070fb6d,
                         ZyraConceptAccountAction.notificationSettings,
                       ),
                       ZyraHapticsSetting(
@@ -811,8 +856,9 @@ class ZyraConceptSettingsPresentation extends StatelessWidget {
                         onChanged: onHapticChanged ?? (_) => false,
                         row: (expanded, onTap) => ZyraSettingsRow(
                           key: const ValueKey('concept_settings_haptics'),
-                          label: 'Haptics',
+                          label: ZyraPlannedCopy.kfd4705a30cb4,
                           value: hapticLevel.label,
+                          valueIsCopy: true,
                           expanded: expanded,
                           smooth: smooth,
                           onTap: onTap,
@@ -821,31 +867,34 @@ class ZyraConceptSettingsPresentation extends StatelessWidget {
                     ],
                   ),
                   _SettingsSection(
-                    title: 'SUPPORT',
+                    title: ZyraPlannedCopy.ka42b8352b4c7,
                     smooth: smooth,
                     children: [
                       row(
-                        'Replay the walkthrough',
+                        ZyraPlannedCopy.k69176e53d9e6,
                         ZyraConceptAccountAction.replayWalkthrough,
                         isNew: true,
                       ),
                       row(
-                        'Help & support',
+                        ZyraPlannedCopy.k7a34ff85344e,
                         ZyraConceptAccountAction.helpSupport,
                       ),
                       row(
-                        'Contact support',
+                        ZyraPlannedCopy.k814f4ed2d5bd,
                         ZyraConceptAccountAction.contactSupport,
                       ),
-                      row('Send feedback', ZyraConceptAccountAction.feedback),
+                      row(
+                        ZyraPlannedCopy.k8235980b80ad,
+                        ZyraConceptAccountAction.feedback,
+                      ),
                     ],
                   ),
                   _SettingsSection(
-                    title: 'LEGAL',
+                    title: ZyraPlannedCopy.kab0730acb114,
                     smooth: smooth,
                     children: [
                       row(
-                        'Privacy & data',
+                        ZyraPlannedCopy.k4391d8a99171,
                         ZyraConceptAccountAction.privacyData,
                       ),
                     ],
@@ -864,6 +913,8 @@ class ZyraConceptSettingsPresentation extends StatelessWidget {
                         if (data.versionLine != null) ...[
                           const SizedBox(height: 3),
                           SelectableText(
+                            contextMenuBuilder:
+                                zyraPreviewSelectableContextMenu(context),
                             data.versionLine!,
                             style: ZyraText.subtext(
                               size: 11,
@@ -897,9 +948,10 @@ class ZyraConceptMembershipPresentation extends StatelessWidget {
     this.initialDraft,
     this.currentProducts,
     this.currentDetail,
+    this.currentDetailCopy,
     this.canAct,
     this.showBackButton = true,
-    this.storeName = 'App Store',
+    this.storeName = ZyraPlannedCopy.kc4424d160bca,
   });
 
   final ZyraConceptAccountData data;
@@ -910,6 +962,7 @@ class ZyraConceptMembershipPresentation extends StatelessWidget {
   final ZyraMembershipDraft? initialDraft;
   final Set<ZyraMembershipProduct>? currentProducts;
   final String? currentDetail;
+  final ZyraSourceCopy? currentDetailCopy;
   final bool Function()? canAct;
   final bool showBackButton;
   final String storeName;
@@ -923,7 +976,9 @@ class ZyraConceptMembershipPresentation extends StatelessWidget {
         currentProducts: currentProducts ?? {data.currentProduct},
         paymentHistory: data.membershipPaymentHistory,
         currentSummary: data.membership,
+        currentSummaryCopy: ZyraSourceCopy(data.membership),
         currentDetail: currentDetail,
+        currentDetailCopy: currentDetailCopy,
         canAct: canAct,
         onDraftChanged: onDraftChanged,
         onReview: onReview,
@@ -935,7 +990,10 @@ class ZyraConceptMembershipPresentation extends StatelessWidget {
             context: context,
             isScrollControlled: true,
             backgroundColor: Colors.transparent,
-            builder: (_) => const ZyraMembershipTermsSheet(),
+            builder: zyraLanguageRouteBuilder(
+              context,
+              (_) => const ZyraMembershipTermsSheet(),
+            ),
           );
         },
         currentContent: data.isOne
@@ -946,10 +1004,16 @@ class ZyraConceptMembershipPresentation extends StatelessWidget {
                     _MembershipAction(
                       key: const ValueKey('concept_cancel_membership'),
                       icon: Icons.cancel_outlined,
-                      title: 'Cancel membership',
+                      title: ZyraPlannedCopy.k84eb0e541d1f,
                       detail: data.guardian
                           ? 'If billed to you, manage or cancel securely in $storeName.'
                           : 'Turn off renewal securely in $storeName.',
+                      detailCopy: ZyraSourceCopy.capture(
+                        data.guardian
+                            ? 'If billed to you, manage or cancel securely in {0}.'
+                            : 'Turn off renewal securely in {0}.',
+                        arguments: {'0': ZyraSourceCopy(storeName)},
+                      ),
                       destructive: true,
                       onTap: () {
                         if (canAct?.call() ?? true) {
@@ -970,8 +1034,10 @@ class _SectionLabel extends StatelessWidget {
   const _SectionLabel(this.label);
   final String label;
   @override
-  Widget build(BuildContext context) =>
-      Text(label, style: ZyraText.chapterLabel(color: ZyraColors.ink(0.54)));
+  Widget build(BuildContext context) => ZyraAppText(
+    label,
+    style: ZyraText.chapterLabel(color: ZyraColors.ink(0.54)),
+  );
 }
 
 class _SettingsSummary extends StatelessWidget {
@@ -982,7 +1048,7 @@ class _SettingsSummary extends StatelessWidget {
     child: Row(
       children: [
         Expanded(
-          child: Text(
+          child: ZyraAppText(
             label,
             style: ZyraText.subtext(size: 13, color: ZyraColors.ink(0.54)),
           ),
@@ -990,7 +1056,7 @@ class _SettingsSummary extends StatelessWidget {
         Flexible(
           child: Text(
             value,
-            textAlign: TextAlign.right,
+            textAlign: TextAlign.end,
             maxLines: 2,
             overflow: TextOverflow.ellipsis,
             style: ZyraText.helper(color: ZyraColors.foreground),
@@ -1032,8 +1098,8 @@ class _SettingsSummary extends StatelessWidget {
                   ),
                   const SizedBox(width: 10),
                   Expanded(
-                    child: Text(
-                      'Your account',
+                    child: ZyraAppText(
+                      ZyraPlannedCopy.kdbb5f6371b6a,
                       maxLines: 2,
                       style: ZyraText.body(size: 16),
                     ),
@@ -1042,14 +1108,16 @@ class _SettingsSummary extends StatelessWidget {
               ),
               const SizedBox(height: 16),
             ],
-            line('Membership', data.membership),
+            line(ZyraPlannedCopy.k9feceb9333b5, data.membership),
             divider(),
             line(
-              data.guardian ? 'Linked Seekers' : 'Guardians',
+              data.guardian
+                  ? ZyraPlannedCopy.k0359148d39a2
+                  : ZyraPlannedCopy.k633c4afb66c2,
               data.guardian ? data.linkedSeekers : data.guardianCount,
             ),
             divider(),
-            line('Signed in with', data.signedInWith),
+            line(ZyraPlannedCopy.k118f3f0286af, data.signedInWith),
           ],
         ),
       ),
@@ -1104,6 +1172,8 @@ class ZyraSettingsRow extends StatelessWidget {
     required this.onTap,
     required this.smooth,
     this.value,
+    this.valueCopy,
+    this.valueIsCopy = false,
     this.isNew = false,
     this.newTagKey = const ValueKey('phone_access_new'),
     this.expanded = false,
@@ -1125,6 +1195,8 @@ class ZyraSettingsRow extends StatelessWidget {
   final Key newTagKey;
   final String label;
   final String? value;
+  final ZyraSourceCopy? valueCopy;
+  final bool valueIsCopy;
   final VoidCallback? onTap;
   final String? subtitle;
   final double? subtitleMaxWidth;
@@ -1132,6 +1204,16 @@ class ZyraSettingsRow extends StatelessWidget {
   final bool locked;
   final double? minHeight;
   final bool smooth;
+  Widget _explicitValue(BuildContext context, TextStyle style) => Text(
+    valueCopy!.display(context),
+    textAlign: TextAlign.end,
+    style: zyraAppReadingStyle(
+      context,
+      style,
+      text: valueCopy!.display(context),
+    ),
+  );
+
   IconData get icon => switch (label) {
     'Sign-in & security' => Icons.verified_user_outlined,
     'App lock' => Icons.lock_outline_rounded,
@@ -1176,7 +1258,7 @@ class ZyraSettingsRow extends StatelessWidget {
                 crossAxisAlignment: CrossAxisAlignment.start,
                 mainAxisSize: MainAxisSize.min,
                 children: [
-                  Text(label, style: ZyraText.mainText()),
+                  ZyraAppText(label, style: ZyraText.mainText()),
                   if (subtitle != null) ...[
                     const SizedBox(height: 2),
                     ConstrainedBox(
@@ -1200,7 +1282,15 @@ class ZyraSettingsRow extends StatelessWidget {
               ConstrainedBox(
                 constraints: BoxConstraints(maxWidth: (box.maxWidth - 26) / 2),
                 child: IntrinsicWidth(
-                  child: Text(value!, textAlign: TextAlign.right, style: style),
+                  child: valueCopy != null
+                      ? _explicitValue(context, style)
+                      : valueIsCopy
+                      ? ZyraAppText(
+                          value!,
+                          textAlign: TextAlign.end,
+                          style: style,
+                        )
+                      : Text(value!, textAlign: TextAlign.end, style: style),
                 ),
               ),
             ],
@@ -1251,7 +1341,7 @@ class ZyraSettingsRow extends StatelessWidget {
                       spacing: 10,
                       crossAxisAlignment: WrapCrossAlignment.center,
                       children: [
-                        Text(
+                        ZyraAppText(
                           label,
                           style: ZyraText.body(
                             size: 14,
@@ -1269,8 +1359,8 @@ class ZyraSettingsRow extends StatelessWidget {
                               color: ZyraColors.goldTextFill,
                               borderRadius: BorderRadius.circular(8),
                             ),
-                            child: Text(
-                              'NEW',
+                            child: ZyraAppText(
+                              ZyraPlannedCopy.ka253ff09c5a8,
                               style: ZyraText.label(color: ZyraColors.espresso),
                             ),
                           ),
@@ -1279,28 +1369,68 @@ class ZyraSettingsRow extends StatelessWidget {
                   ),
                   if (value != null && value!.isNotEmpty) ...[
                     if (wrapValue)
-                      Text(
-                        value!,
-                        textAlign: TextAlign.right,
-                        style: ZyraText.subtext(
-                          size: valueSize,
-                          color: ZyraColors.secondaryText,
-                        ),
+                      Flexible(
+                        child: valueCopy != null
+                            ? _explicitValue(
+                                context,
+                                ZyraText.subtext(
+                                  size: valueSize,
+                                  color: ZyraColors.secondaryText,
+                                ),
+                              )
+                            : valueIsCopy
+                            ? ZyraAppText(
+                                value!,
+                                textAlign: TextAlign.end,
+                                style: ZyraText.subtext(
+                                  size: valueSize,
+                                  color: ZyraColors.secondaryText,
+                                ),
+                              )
+                            : Text(
+                                value!,
+                                textAlign: TextAlign.end,
+                                style: ZyraText.subtext(
+                                  size: valueSize,
+                                  color: ZyraColors.secondaryText,
+                                ),
+                              ),
                       )
                     else
                       Flexible(
-                        child: Text(
-                          value!,
-                          maxLines: wrapValue ? null : 1,
-                          overflow: wrapValue
-                              ? TextOverflow.visible
-                              : TextOverflow.ellipsis,
-                          textAlign: wrapValue ? TextAlign.right : null,
-                          style: ZyraText.subtext(
-                            size: valueSize,
-                            color: ZyraColors.ink(0.38),
-                          ),
-                        ),
+                        child: valueCopy != null
+                            ? _explicitValue(
+                                context,
+                                ZyraText.subtext(
+                                  size: valueSize,
+                                  color: ZyraColors.ink(0.38),
+                                ),
+                              )
+                            : valueIsCopy
+                            ? ZyraAppText(
+                                value!,
+                                maxLines: wrapValue ? null : 1,
+                                overflow: wrapValue
+                                    ? TextOverflow.visible
+                                    : TextOverflow.ellipsis,
+                                textAlign: wrapValue ? TextAlign.end : null,
+                                style: ZyraText.subtext(
+                                  size: valueSize,
+                                  color: ZyraColors.ink(0.38),
+                                ),
+                              )
+                            : Text(
+                                value!,
+                                maxLines: wrapValue ? null : 1,
+                                overflow: wrapValue
+                                    ? TextOverflow.visible
+                                    : TextOverflow.ellipsis,
+                                textAlign: wrapValue ? TextAlign.end : null,
+                                style: ZyraText.subtext(
+                                  size: valueSize,
+                                  color: ZyraColors.ink(0.38),
+                                ),
+                              ),
                       ),
                     const SizedBox(width: 8),
                   ],
@@ -1345,12 +1475,14 @@ class _MembershipAction extends StatelessWidget {
     required this.icon,
     required this.title,
     required this.detail,
+    this.detailCopy,
     required this.onTap,
     this.destructive = false,
   });
   final IconData icon;
   final String title;
   final String detail;
+  final ZyraSourceCopy? detailCopy;
   final VoidCallback onTap;
   final bool destructive;
   @override
@@ -1384,12 +1516,19 @@ class _MembershipAction extends StatelessWidget {
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
-                      Text(
+                      ZyraAppText(
                         title,
                         style: ZyraText.body(size: 14, color: accent),
                       ),
                       const SizedBox(height: 3),
-                      Text(detail, style: ZyraText.detail()),
+                      Text(
+                        detailCopy?.display(context) ?? detail,
+                        style: zyraAppReadingStyle(
+                          context,
+                          ZyraText.detail(),
+                          text: detailCopy?.display(context) ?? detail,
+                        ),
+                      ),
                     ],
                   ),
                 ),

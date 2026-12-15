@@ -1,3 +1,7 @@
+import '../dev/zyra_language_routes.dart';
+import '../dev/zyra_app_copy.dart';
+import '../dev/zyra_language_controller.dart';
+import '../dev/zyra_planned_copy_keys.dart';
 import '../theme/zyra_button_style.dart';
 import 'dart:async';
 
@@ -123,9 +127,14 @@ class _ZyraFullScreenErrorState extends State<ZyraFullScreenError>
   void _openSupport() {
     if (!_visible) return;
     final reference = widget.referenceCode;
+    final sourceCopy = ZyraLanguageScope.previewOf(context) != null;
     Navigator.of(context).push<void>(
-      MaterialPageRoute(
-        builder: (_) => HelpSupportScreen(errorReference: reference),
+      zyraLanguageMaterialRoute(
+        sourceContext: context,
+        builder: (_) => HelpSupportScreen(
+          errorReference: reference,
+          sourceCopy: sourceCopy,
+        ),
       ),
     );
   }
@@ -177,26 +186,38 @@ class _ZyraFullScreenErrorState extends State<ZyraFullScreenError>
                             children: [
                               const _InterruptedConnectionMark(),
                               ZyraDeveloperTitle(
-                                child: Text(
-                                  content.title,
-                                  textAlign: TextAlign.center,
-                                  style: ZyraText.pageTitle(),
-                                ),
+                                child: kind == ZyraErrorKind.previewAccess
+                                    ? Text(
+                                        content.title,
+                                        textAlign: TextAlign.center,
+                                        style: ZyraText.pageTitle(),
+                                      )
+                                    : ZyraAppText(
+                                        content.title,
+                                        textAlign: TextAlign.center,
+                                        style: ZyraText.pageTitle(),
+                                      ),
                               ),
                               const SizedBox(height: 9),
-                              Text(
-                                content.message,
-                                textAlign: TextAlign.center,
-                                style: ZyraText.subtext(size: 13),
-                              ),
+                              kind == ZyraErrorKind.previewAccess
+                                  ? Text(
+                                      content.message,
+                                      textAlign: TextAlign.center,
+                                      style: ZyraText.subtext(size: 13),
+                                    )
+                                  : ZyraAppText(
+                                      content.message,
+                                      textAlign: TextAlign.center,
+                                      style: ZyraText.subtext(size: 13),
+                                    ),
                             ],
                           ),
                         ),
                         const SizedBox(height: 17),
                         Padding(
                           padding: const EdgeInsets.only(left: 3),
-                          child: Text(
-                            'WHAT YOU CAN TRY',
+                          child: ZyraAppText(
+                            ZyraPlannedCopy.k13cff449d2bb,
                             style:
                                 ZyraText.chapterLabel(
                                   color: ZyraColors.secondaryText,
@@ -218,10 +239,33 @@ class _ZyraFullScreenErrorState extends State<ZyraFullScreenError>
                         if (!signIn && widget._allowAutoRetry)
                           Text(
                             _working
-                                ? 'Trying again…'
-                                : 'Trying again in $_seconds s',
+                                ? zyraAppCopy(context, 'Trying again…')
+                                : zyraAppCopy(
+                                    context,
+                                    'Trying again in {0} s',
+                                    arguments: {
+                                      '0': zyraAppArgument(context, _seconds),
+                                    },
+                                  ),
                             textAlign: TextAlign.center,
-                            style: ZyraText.subtext(size: 12),
+                            style: (ZyraLanguageScope.maybeOf(context) != null
+                                ? zyraAppReadingStyle(
+                                    context,
+                                    (ZyraText.subtext(size: 12)),
+                                    text: (_working
+                                        ? zyraAppCopy(context, 'Trying again…')
+                                        : zyraAppCopy(
+                                            context,
+                                            'Trying again in {0} s',
+                                            arguments: {
+                                              '0': zyraAppArgument(
+                                                context,
+                                                _seconds,
+                                              ),
+                                            },
+                                          )),
+                                  )
+                                : (ZyraText.subtext(size: 12))),
                           ),
                         const SizedBox(height: 4),
                         ZyraFloatingSurface(
@@ -235,7 +279,7 @@ class _ZyraFullScreenErrorState extends State<ZyraFullScreenError>
                                   : _runPrimary,
                             ),
                             style: ZyraButtonStyle.main(),
-                            child: Text(
+                            child: ZyraAppText(
                               signIn
                                   ? 'Sign in again'
                                   : _working
@@ -252,8 +296,8 @@ class _ZyraFullScreenErrorState extends State<ZyraFullScreenError>
                             context,
                             _openSupport,
                           ),
-                          child: Text(
-                            'Contact support',
+                          child: ZyraAppText(
+                            ZyraPlannedCopy.k814f4ed2d5bd,
                             style: ZyraText.button(
                               size: 13,
                               color: ZyraColors.foreground,
@@ -264,6 +308,7 @@ class _ZyraFullScreenErrorState extends State<ZyraFullScreenError>
                         const SizedBox(height: 5),
                         ZyraReferenceLabel(
                           prefix: 'REFERENCE:',
+                          sourceCopy: true,
                           code: widget.referenceCode,
                           textAlign: TextAlign.center,
                           style: ZyraText.helper(
@@ -291,6 +336,7 @@ class _ErrorHelpCard extends StatelessWidget {
   final bool allowPageRetry;
 
   static const _retry = ZyraInfoRow(
+    sourceCopy: true,
     iconGap: 9,
     copySize: 13,
     icon: Icons.refresh_rounded,
@@ -298,6 +344,7 @@ class _ErrorHelpCard extends StatelessWidget {
     copy: 'ZYRA tries again on its own while this page is open.',
   );
   static const _support = ZyraInfoRow(
+    sourceCopy: true,
     iconGap: 9,
     copySize: 13,
     icon: Icons.help_outline_rounded,
@@ -310,6 +357,7 @@ class _ErrorHelpCard extends StatelessWidget {
     final rows = switch (kind) {
       ZyraErrorKind.offline => const [
         ZyraInfoRow(
+          sourceCopy: true,
           iconGap: 9,
           copySize: 13,
           icon: Icons.wifi_rounded,
@@ -322,6 +370,7 @@ class _ErrorHelpCard extends StatelessWidget {
       ZyraErrorKind.serviceUnavailable => const [
         _retry,
         ZyraInfoRow(
+          sourceCopy: true,
           iconGap: 9,
           copySize: 13,
           icon: Icons.lock_outline_rounded,
@@ -332,6 +381,7 @@ class _ErrorHelpCard extends StatelessWidget {
       ],
       ZyraErrorKind.sessionExpired || ZyraErrorKind.previewAccess => const [
         ZyraInfoRow(
+          sourceCopy: true,
           iconGap: 9,
           copySize: 13,
           icon: Icons.lock_outline_rounded,
@@ -340,6 +390,7 @@ class _ErrorHelpCard extends StatelessWidget {
               'Sessions end after a long time away, or when your Apple or Google sign-in changes.',
         ),
         ZyraInfoRow(
+          sourceCopy: true,
           iconGap: 9,
           copySize: 13,
           icon: Icons.help_outline_rounded,
@@ -379,7 +430,7 @@ class _InterruptedConnectionMark extends StatelessWidget {
 
   @override
   Widget build(BuildContext context) => Semantics(
-    label: 'Connection interrupted',
+    label: zyraAppCopy(context, 'Connection interrupted'),
     child: const RepaintBoundary(
       child: SizedBox(
         key: ValueKey('zyra_error_connection_mark'),

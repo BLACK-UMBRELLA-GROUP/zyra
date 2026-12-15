@@ -64,6 +64,7 @@ import 'package:zyra/widgets/zyra_profile_image.dart';
 import 'package:zyra/widgets/zyra_focus_dashboard.dart';
 
 import 'support/zyra_hidden_dev_controls_driver.dart';
+import 'support/zyra_preview_ready.dart';
 import 'support/zyra_qr_assertions.dart';
 
 // Retired control identities remain absence-only regression evidence.
@@ -283,6 +284,10 @@ Future<void> _openCodeFixture(
       ),
     ),
   );
+  if (generation == ZyraAccountState.generation &&
+      userId == ZyraAccountState.userId) {
+    await waitForZyraPreviewShell(tester);
+  }
   await tester.pumpAndSettle();
   expect(_key('dev_discovery_view_request'), findsNothing);
 }
@@ -313,6 +318,9 @@ Future<void> _mount(
       guardianReviewFixture: guardianReviewFixture,
     ),
   );
+  if (!launcher && enabled && generation == null) {
+    await waitForZyraPreviewShell(tester, photos: ZyraPreviewPhotos.first);
+  }
   await tester.pumpAndSettle();
   final effectiveScaler = MediaQuery.textScalerOf(
     tester.element(find.byKey(_boundary)),
@@ -322,25 +330,6 @@ Future<void> _mount(
     closeTo(scale > ZyraText.maximumTextScale ? 23 : 17 * scale, .0001),
     reason: 'The real-app fixture preserves phone size up to LOCK52 23/17.',
   );
-  // Real image codecs finish outside the fake test clock. Wait for the shell's
-  // guarded first-frame publication, not an arbitrary number of fake pumps.
-  if (!launcher && enabled && generation == null) {
-    await tester.runAsync(() async {
-      final deadline = DateTime.now().add(const Duration(seconds: 5));
-      while (DateTime.now().isBefore(deadline)) {
-        final browse = find.byType(ZyraOneJourneyBrowseDesigns);
-        if (browse.evaluate().isEmpty) return;
-        final deck = tester.widget<ZyraOneJourneyBrowseDesigns>(browse);
-        if (deck.profiles.isNotEmpty && deck.profiles.first.photos.isNotEmpty) {
-          return;
-        }
-        await Future<void>.delayed(const Duration(milliseconds: 5));
-        await tester.pump();
-      }
-      fail('The offline Browse deck did not publish prepared photo frames.');
-    });
-    await tester.pumpAndSettle();
-  }
   final failure = tester.takeException();
   if (failure is FlutterError) {
     debugPrint(
@@ -1348,6 +1337,7 @@ void main() {
   });
 
   setUp(() {
+    SharedPreferences.setMockInitialValues({});
     ZyraText.useTestFontStubs = true;
     ZyraText.testReadingFontFamily = _useRealFonts
         ? 'PoppinsViewRequestDraftAudit'

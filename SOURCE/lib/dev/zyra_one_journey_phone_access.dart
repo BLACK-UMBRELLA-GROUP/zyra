@@ -1,3 +1,5 @@
+import 'zyra_app_copy.dart';
+import 'zyra_planned_copy_keys.dart';
 import '../widgets/zyra_developer_title.dart';
 import '../widgets/zyra_floating_surface.dart';
 // LOCK12 V2: real device permissions inside the admitted Founder shell.
@@ -279,11 +281,14 @@ class ZyraPhoneAccessPresentation extends StatelessWidget {
           padding: const EdgeInsets.fromLTRB(20, 12, 20, 32),
           children: [
             ZyraDeveloperTitle(
-              child: Text('Phone access', style: ZyraText.heading(size: 28)),
+              child: ZyraAppText(
+                ZyraPlannedCopy.kc0c60da7a877,
+                style: ZyraText.heading(size: 28),
+              ),
             ),
             const SizedBox(height: 16),
-            Text(
-              'What ZYRA can use on this phone.',
+            ZyraAppText(
+              ZyraPlannedCopy.ke0eff0513df7,
               style: ZyraText.helper(color: ZyraColors.secondaryText),
             ),
             const SizedBox(height: 18),
@@ -317,8 +322,8 @@ class ZyraPhoneAccessPresentation extends StatelessWidget {
             const SizedBox(height: 16),
             Padding(
               padding: const EdgeInsets.symmetric(horizontal: 4),
-              child: Text(
-                "Your phone decides these. Tap one to change it in your phone's Settings. ZYRA asks for each one only when you first need it.",
+              child: ZyraAppText(
+                ZyraPlannedCopy.k4b9dda15782d,
                 style: ZyraText.subtext(size: 12, color: ZyraColors.ink(.65)),
               ),
             ),
@@ -352,9 +357,9 @@ class ZyraPhoneAccessPresentation extends StatelessWidget {
               child: Column(
                 crossAxisAlignment: CrossAxisAlignment.start,
                 children: [
-                  Text(row.name, style: ZyraText.mainText()),
+                  ZyraAppText(row.name, style: ZyraText.mainText()),
                   const SizedBox(height: 4),
-                  Text(
+                  ZyraAppText(
                     row.why,
                     style: ZyraText.subtext(
                       size: 12,
@@ -374,7 +379,7 @@ class ZyraPhoneAccessPresentation extends StatelessWidget {
                   color: color.withValues(alpha: gold ? .65 : .25),
                 ),
               ),
-              child: Text(
+              child: ZyraAppText(
                 controller.label(row.permission),
                 style: ZyraText.body(
                   size: 12,

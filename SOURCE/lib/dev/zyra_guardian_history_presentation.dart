@@ -1,3 +1,5 @@
+import 'zyra_app_copy.dart';
+import 'zyra_planned_copy_keys.dart';
 // PF-12/PF-15/Q249: detached client history, never membership authority.
 import 'package:flutter/material.dart';
 import '../theme/zyra_colors.dart';
@@ -116,8 +118,8 @@ class ZyraGuardianEndedHistoryRow extends StatelessWidget {
                   style: ZyraText.body(size: 12, color: ZyraColors.ink(.65)),
                 ),
                 const SizedBox(height: 4),
-                Text(
-                  'Journey ended',
+                ZyraAppText(
+                  ZyraPlannedCopy.ke518efa41a77,
                   style: ZyraText.body(size: 12, color: ZyraColors.ink(.65)),
                 ),
               ],

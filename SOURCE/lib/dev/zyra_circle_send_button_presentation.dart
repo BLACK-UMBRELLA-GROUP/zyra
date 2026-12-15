@@ -1,3 +1,4 @@
+import 'zyra_app_copy.dart';
 import '../widgets/zyra_tap_feedback.dart';
 import 'package:flutter/material.dart';
 
@@ -25,11 +26,13 @@ class ZyraCircleSendButton extends StatelessWidget {
       key: const ValueKey('circle_send_button'),
       button: true,
       enabled: enabled,
-      label: busy ? 'Sending message' : 'Send message',
+      label: busy
+          ? zyraAppCopy(context, 'Sending message')
+          : zyraAppCopy(context, 'Send message'),
       onTap: ZyraTapFeedback.onTap(context, enabled ? onSend : null),
       excludeSemantics: true,
       child: Tooltip(
-        message: 'Send message',
+        message: zyraAppCopy(context, 'Send message'),
         child: SizedBox(
           width: privateGuardian ? 48 : 52,
           height: privateGuardian ? 48 : 52,

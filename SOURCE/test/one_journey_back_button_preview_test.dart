@@ -12,7 +12,6 @@ import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:zyra/dev/dev_discovery_directions.dart';
-import 'package:zyra/dev/zyra_one_journey_browse_designs.dart';
 import 'package:zyra/dev/zyra_circle_topics_presentation.dart';
 import 'package:zyra/dev/zyra_journey_peer_guardians_presentation.dart';
 import 'package:zyra/dev/zyra_one_journey_concept_shell.dart';
@@ -33,6 +32,7 @@ import 'package:zyra/widgets/zyra_browse_designs.dart';
 import 'package:zyra/widgets/zyra_shell_navigation.dart';
 
 import 'support/zyra_hidden_dev_controls_driver.dart';
+import 'support/zyra_preview_ready.dart';
 
 const _font = 'PoppinsBackNavigationIntegration';
 const _captures = String.fromEnvironment('ZYRA_BACK_NAV_CAPTURE_DIR');
@@ -110,27 +110,13 @@ Future<void> _mount(
             ),
     ),
   );
-  await tester.pumpAndSettle();
   if (prepareOwnPhotos) {
     expect(guardian, isFalse);
-    await tester.runAsync(() async {
-      final deadline = DateTime.now().add(const Duration(seconds: 5));
-      while (DateTime.now().isBefore(deadline)) {
-        final browse = find.byType(ZyraOneJourneyBrowseDesigns);
-        if (browse.evaluate().isNotEmpty) {
-          final deck = tester.widget<ZyraOneJourneyBrowseDesigns>(browse);
-          if (deck.profiles.isNotEmpty &&
-              deck.profiles.first.photos.isNotEmpty) {
-            return;
-          }
-        }
-        await Future<void>.delayed(const Duration(milliseconds: 5));
-        await tester.pump();
-      }
-      fail('The bundled local own-profile photo did not prepare.');
-    });
-    await tester.pumpAndSettle();
+    await waitForZyraPreviewShell(tester, photos: ZyraPreviewPhotos.first);
+  } else if (protectedHost) {
+    await waitForZyraPreviewShell(tester);
   }
+  await tester.pumpAndSettle();
   expect(tester.takeException(), isNull);
 }
 

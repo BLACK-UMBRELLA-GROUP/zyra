@@ -1,3 +1,4 @@
+import '../dev/zyra_app_copy.dart';
 // Privacy indicator shown at the bottom of onboarding question content.
 // Spec: Onboarding Rules & UX §SCREEN ANATOMY — Privacy indicator, and
 // §PRIVACY INDICATOR — ASSIGNMENT BY QUESTION.
@@ -11,8 +12,16 @@ enum PrivacyLevel { public, unlock, private }
 class PrivacyIndicator extends StatelessWidget {
   final PrivacyLevel level;
   final String? overrideText;
+  final bool sourceCopy;
+  final ZyraSourceCopy? overrideCopy;
 
-  const PrivacyIndicator({super.key, required this.level, this.overrideText});
+  const PrivacyIndicator({
+    super.key,
+    required this.level,
+    this.overrideText,
+    this.sourceCopy = false,
+    this.overrideCopy,
+  });
 
   @override
   Widget build(BuildContext context) {
@@ -36,8 +45,16 @@ class PrivacyIndicator extends StatelessWidget {
         label = 'Private. Used only by ZYRA.';
         break;
     }
+    final original = overrideText ?? label;
+    final shown =
+        overrideCopy?.display(context) ??
+        (sourceCopy && overrideText == null
+            ? zyraAppCopy(context, label)
+            : original);
     return Padding(
-      padding: const EdgeInsets.only(right: 52, top: 12, bottom: 4),
+      padding: sourceCopy
+          ? const EdgeInsetsDirectional.only(end: 52, top: 12, bottom: 4)
+          : const EdgeInsets.only(right: 52, top: 12, bottom: 4),
       child: Row(
         mainAxisSize: MainAxisSize.min,
         children: [
@@ -49,8 +66,14 @@ class PrivacyIndicator extends StatelessWidget {
           const SizedBox(width: 6),
           Flexible(
             child: Text(
-              overrideText ?? label,
-              style: ZyraText.privacyText(color: textColor),
+              shown,
+              style: sourceCopy || overrideCopy != null
+                  ? zyraAppReadingStyle(
+                      context,
+                      ZyraText.privacyText(color: textColor),
+                      text: shown,
+                    )
+                  : ZyraText.privacyText(color: textColor),
             ),
           ),
         ],

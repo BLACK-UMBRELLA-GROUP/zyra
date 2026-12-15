@@ -1,3 +1,4 @@
+import '../dev/zyra_app_copy.dart';
 import 'package:flutter/material.dart';
 
 import '../theme/zyra_colors.dart';
@@ -39,7 +40,9 @@ class ZyraPhotoRulesCard extends StatelessWidget {
                     ),
                   ),
                   const SizedBox(width: 8),
-                  Expanded(child: Text(rule.$2, style: ZyraText.mainText())),
+                  Expanded(
+                    child: ZyraAppText(rule.$2, style: ZyraText.mainText()),
+                  ),
                 ],
               ),
             ),

@@ -1,3 +1,5 @@
+import '../dev/zyra_app_copy.dart';
+import '../dev/zyra_planned_copy_keys.dart';
 import 'zyra_floating_surface.dart';
 // Shared Portrait Browse with caller-owned identity, selection and actions.
 // This presenter owns only per-profile gallery position and layout. It has no
@@ -74,6 +76,7 @@ class ZyraBrowseDesigns extends StatefulWidget {
     required this.photoBuilder,
     this.readOnlyPreview = false,
     this.showFeedChrome = true,
+    this.localizeCopy = false,
     this.onPrevious,
     this.onNext,
     this.onFilters,
@@ -148,6 +151,7 @@ class ZyraBrowseDesigns extends StatefulWidget {
   /// owner supplies its own inspection header/actions. Feed decision delegates
   /// are not evaluated in this mode; profile/source authority stays caller-owned.
   final bool showFeedChrome;
+  final bool localizeCopy;
   final int selectedIndex;
   final ZyraOneJourneyBrowseDesign design;
   final VoidCallback? onPrevious;
@@ -509,8 +513,8 @@ class _ZyraBrowseDesignsState extends State<ZyraBrowseDesigns> {
                     ),
                   ],
                 ),
-                child: Text(
-                  'Verify your identity to see photos',
+                child: ZyraAppText(
+                  ZyraPlannedCopy.k6d4d043af5c1,
                   style: ZyraText.body(size: 13, color: ZyraColors.goldText),
                 ),
               ),
@@ -542,7 +546,9 @@ class _ZyraBrowseDesignsState extends State<ZyraBrowseDesigns> {
     final request = widget.onRequest;
     final label =
         (preview == null ? widget.requestLabel?.call(profile) : null) ??
-        'Request a Journey';
+        (widget.localizeCopy
+            ? zyraAppCopy(context, 'Request a Journey')
+            : 'Request a Journey');
     final sent =
         preview == null && widget.invitationSent?.call(profile) == true;
     final allowed =
@@ -609,18 +615,19 @@ class _ZyraBrowseDesignsState extends State<ZyraBrowseDesigns> {
                     child: Text(
                       label,
                       textAlign: TextAlign.center,
-                      style:
-                          ZyraText.button(
-                            size: 14,
-                            color: sent
-                                ? const Color(0xFF845F24)
-                                : ZyraColors.espresso,
-                          ).copyWith(
-                            fontWeight: sent
-                                ? FontWeight.w500
-                                : FontWeight.w400,
-                            letterSpacing: 0,
-                          ),
+                      style: zyraAppReadingStyle(
+                        context,
+                        ZyraText.button(
+                          size: 14,
+                          color: sent
+                              ? const Color(0xFF845F24)
+                              : ZyraColors.espresso,
+                        ).copyWith(
+                          fontWeight: sent ? FontWeight.w500 : FontWeight.w400,
+                          letterSpacing: 0,
+                        ),
+                        text: label,
+                      ),
                     ),
                   ),
                 ),
@@ -703,9 +710,10 @@ class _ZyraBrowseDesignsState extends State<ZyraBrowseDesigns> {
 
   Widget _header({Widget? dots}) {
     const key = ValueKey('concept_browse_header');
-    const title = ZyraTabTitle(
+    final title = ZyraTabTitle(
       'Profiles',
-      textKey: ValueKey('concept_browse_title'),
+      localizeCopy: widget.localizeCopy,
+      textKey: const ValueKey('concept_browse_title'),
     );
     final action = widget.onBrowseMenu != null
         ? ZyraBrowseOptionsButton(
@@ -721,7 +729,7 @@ class _ZyraBrowseDesignsState extends State<ZyraBrowseDesigns> {
         : widget.onFilters != null
         ? IconButton(
             key: const ValueKey('concept_filters'),
-            tooltip: 'Profile filters',
+            tooltip: zyraAppCopy(context, 'Profile filters'),
             onPressed: ZyraTapFeedback.onTap(context, widget.onFilters),
             color: ZyraColors.journeyGold,
             constraints: const BoxConstraints(minWidth: 48, minHeight: 48),
@@ -845,7 +853,12 @@ class _ZyraBrowseDesignsState extends State<ZyraBrowseDesigns> {
     int? maxLines,
   }) {
     final painter = TextPainter(
-      text: TextSpan(text: text, style: style),
+      text: TextSpan(
+        text: text,
+        style: widget.localizeCopy
+            ? zyraAppReadingStyle(context, style, text: text)
+            : style,
+      ),
       textDirection: Directionality.of(context),
       textScaler: MediaQuery.textScalerOf(context),
       maxLines: maxLines,
@@ -1007,7 +1020,9 @@ class _ZyraBrowseDesignsState extends State<ZyraBrowseDesigns> {
             : 48.0;
         final titleHeight = showHeader
             ? _textHeight(
-                'Profiles',
+                widget.localizeCopy
+                    ? zyraAppCopy(context, ZyraPlannedCopy.k535e52e4a261)
+                    : 'Profiles',
                 headerHasDots
                     ? DefaultTextStyle.of(
                         context,
@@ -1085,7 +1100,7 @@ class _ZyraBrowseDesignsState extends State<ZyraBrowseDesigns> {
               ],
               if (afterDots > 0) SizedBox(height: afterDots),
               profile == null
-                  ? Text(
+                  ? ZyraAppText(
                       'No profiles to view right now.',
                       style: ZyraText.body(
                         size: 14,
@@ -1434,27 +1449,43 @@ class _BrowsePhotoPagerState extends State<_BrowsePhotoPager>
     }
     return Semantics(
       label: widget.selectedIndex == 0
-          ? 'Profile details'
+          ? zyraAppCopy(context, "Profile details")
           : widget.profileVideo != null &&
                 widget.selectedIndex == widget.photoCount - 1
-          ? 'Video'
+          ? zyraAppCopy(context, "Video")
           : widget.photoSources.isEmpty
-          ? 'No photos available'
-          : 'Photo ${widget.selectedIndex} of ${widget.photoSources.length}',
+          ? zyraAppCopy(context, "No photos available")
+          : zyraAppCopy(
+              context,
+              "Photo {0} of {1}",
+              arguments: {
+                '0': zyraAppArgument(context, widget.selectedIndex),
+                '1': zyraAppArgument(context, widget.photoSources.length),
+              },
+            ),
       button: widget.tapToAdvance && advance != null,
       onTap: widget.tapToAdvance ? advance : null,
       hint: widget.photoCount > 1
           ? widget.tapToAdvance
                 ? widget.allowPhotoDrag
-                      ? 'Tap or swipe to view details and photos'
-                      : 'Tap to view details and photos'
-                : 'Swipe to view details and photos'
+                      ? zyraAppCopy(
+                          context,
+                          "Tap or swipe to view details and photos",
+                        )
+                      : zyraAppCopy(context, "Tap to view details and photos")
+                : zyraAppCopy(context, "Swipe to view details and photos")
           : null,
       customSemanticsActions: select == null
           ? null
           : {
-              CustomSemanticsAction(label: 'Previous page'): () => select(-1),
-              CustomSemanticsAction(label: 'Next page'): () => select(1),
+              CustomSemanticsAction(
+                label: zyraAppCopy(context, "Previous page"),
+              ): () =>
+                  select(-1),
+              CustomSemanticsAction(
+                label: zyraAppCopy(context, "Next page"),
+              ): () =>
+                  select(1),
             },
       child: SizedBox(
         height: widget.height,

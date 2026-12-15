@@ -8,7 +8,6 @@ import 'package:supabase_flutter/supabase_flutter.dart';
 import 'package:zyra/dev/dev_discovery_directions.dart';
 import 'package:zyra/dev/zyra_draft_timeline_presentation.dart';
 import 'package:zyra/dev/zyra_full_profile_preview.dart';
-import 'package:zyra/dev/zyra_one_journey_browse_designs.dart';
 import 'package:zyra/dev/zyra_one_journey_concept_shell.dart';
 import 'package:zyra/dev/zyra_one_journey_inside_page.dart';
 import 'package:zyra/dev/zyra_one_journey_options.dart';
@@ -25,6 +24,7 @@ import 'package:zyra/widgets/floating_nav_bar.dart';
 import 'package:zyra/widgets/zyra_shell_navigation.dart';
 
 import 'support/zyra_hidden_dev_controls_driver.dart';
+import 'support/zyra_preview_ready.dart';
 
 const _people = [
   (id: 'draft-sara', name: 'Sara', fullName: 'Sara Ahmed'),
@@ -62,25 +62,7 @@ Future<void> _mount(WidgetTester tester, {bool enlarged = false}) async {
       ),
     ),
   );
-  await tester.pumpAndSettle();
-  // Sample codecs complete on the real event loop. Wait for the protected
-  // shell's prepared public deck before moving into Journey, preserving the
-  // actual photo, geometry and zero-network assertions below.
-  await tester.runAsync(() async {
-    final deadline = DateTime.now().add(const Duration(seconds: 5));
-    while (DateTime.now().isBefore(deadline)) {
-      final browse = tester.widget<ZyraOneJourneyBrowseDesigns>(
-        find.byType(ZyraOneJourneyBrowseDesigns),
-      );
-      if (browse.profiles.isNotEmpty &&
-          browse.profiles.every((profile) => profile.photos.isNotEmpty)) {
-        return;
-      }
-      await Future<void>.delayed(const Duration(milliseconds: 5));
-      await tester.pump();
-    }
-    fail('The offline Browse deck did not publish prepared photo frames.');
-  });
+  await waitForZyraPreviewShell(tester, photos: ZyraPreviewPhotos.all);
   await tester.pumpAndSettle();
   expect(tester.takeException(), isNull);
 }
@@ -298,6 +280,7 @@ void main() {
     () => WidgetController.hitTestWarningShouldBeFatal = previousFatal,
   );
   setUp(() {
+    SharedPreferences.setMockInitialValues({});
     ZyraText.useTestFontStubs = true;
     ZyraAccountState.resetForTesting();
     ZyraDeveloperAccess.resetAuthorizationForTesting();

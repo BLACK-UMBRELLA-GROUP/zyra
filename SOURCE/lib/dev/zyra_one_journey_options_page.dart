@@ -1,3 +1,5 @@
+import 'zyra_app_copy.dart';
+import 'zyra_planned_copy_keys.dart';
 import '../theme/zyra_button_style.dart';
 import '../widgets/zyra_developer_title.dart';
 import '../widgets/floating_nav_bar.dart';
@@ -30,7 +32,7 @@ class ZyraOneJourneyOptionsPage extends StatelessWidget {
   final VoidCallback onContinue;
   final Widget options;
 
-  Widget _identity() => Column(
+  Widget _identity(BuildContext context) => Column(
     children: [
       Container(
         key: ValueKey('journey_options_photo_$id'),
@@ -53,7 +55,15 @@ class ZyraOneJourneyOptionsPage extends StatelessWidget {
       ),
       const SizedBox(height: 8),
       Text(
-        'STAGE $stageNumber OF 8 · ${stageLabel.toUpperCase()}',
+        zyraAppCopy(
+          context,
+          "STAGE {0} OF {1} · {2}",
+          arguments: {
+            "0": zyraAppArgument(context, stageNumber),
+            "1": zyraAppArgument(context, 8),
+            "2": zyraAppCopy(context, stageLabel).toUpperCase(),
+          },
+        ),
         textAlign: TextAlign.center,
         style: ZyraText.label(color: ZyraColors.goldText).copyWith(height: 1.3),
       ),
@@ -88,8 +98,8 @@ class ZyraOneJourneyOptionsPage extends StatelessWidget {
             decoration: ZyraButtonStyle.decoration(),
             child: Padding(
               padding: const EdgeInsets.symmetric(horizontal: 16, vertical: 10),
-              child: Text(
-                'Continue Journey',
+              child: ZyraAppText(
+                ZyraPlannedCopy.k3f72465ed8ee,
                 textAlign: TextAlign.center,
                 style: ZyraText.button(size: 14, color: ZyraColors.espresso),
               ),
@@ -114,7 +124,10 @@ class ZyraOneJourneyOptionsPage extends StatelessWidget {
         crossAxisAlignment: CrossAxisAlignment.stretch,
         children: [
           ZyraDeveloperTitle(
-            child: Text('Journey', style: ZyraText.pageTitle()),
+            child: ZyraAppText(
+              ZyraPlannedCopy.kfe50ed105fe4,
+              style: ZyraText.pageTitle(),
+            ),
           ),
           const SizedBox(height: 22),
           Expanded(
@@ -142,7 +155,7 @@ class ZyraOneJourneyOptionsPage extends StatelessWidget {
                       bounds.maxHeight < 690 ||
                       bounds.maxWidth < 350;
                   final header = [
-                    _identity(),
+                    _identity(context),
                     const SizedBox(height: 12),
                     _continue(context),
                     const SizedBox(height: 12),

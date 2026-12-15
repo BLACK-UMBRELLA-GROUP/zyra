@@ -1,3 +1,6 @@
+import 'zyra_named_journey_copy_keys.dart';
+import 'zyra_app_copy.dart';
+import 'zyra_planned_copy_keys.dart';
 import '../theme/zyra_button_style.dart';
 import '../widgets/floating_nav_bar.dart';
 import '../widgets/zyra_state_widgets.dart';
@@ -210,7 +213,7 @@ class _ZyraOneJourneyTabState extends State<ZyraOneJourneyTab> {
               vertical: 10,
             ),
             child: Center(
-              child: Text(
+              child: ZyraAppText(
                 label,
                 textAlign: TextAlign.center,
                 style: ZyraText.button(
@@ -245,14 +248,15 @@ class _ZyraOneJourneyTabState extends State<ZyraOneJourneyTab> {
                 color: ZyraColors.journeyGold,
               ),
               const SizedBox(height: 12),
-              Text(
-                'More Journeys come with Seeker One',
+              ZyraAppText(
+                ZyraPlannedCopy.k0bfc45a1053b,
                 textAlign: TextAlign.center,
                 style: ZyraText.mainText(),
               ),
               const SizedBox(height: 4),
-              Text(
-                'Up to 3 at once.',
+              ZyraAppText(
+                "Up to {0} at once.",
+                arguments: {"0": zyraAppArgument(context, 3)},
                 textAlign: TextAlign.center,
                 style: ZyraText.helper(color: ZyraColors.ink(.65)),
               ),
@@ -352,14 +356,14 @@ class _ZyraOneJourneyTabState extends State<ZyraOneJourneyTab> {
                     ),
                   ),
                   const SizedBox(height: 8),
-                  Text(
-                    'Free place',
+                  ZyraAppText(
+                    ZyraPlannedCopy.kc73e0c731e40,
                     textAlign: TextAlign.center,
                     style: ZyraText.smallTitle(),
                   ),
                   const SizedBox(height: 8),
-                  Text(
-                    'Find someone in Profiles',
+                  ZyraAppText(
+                    ZyraPlannedCopy.ke891893c8ed0,
                     textAlign: TextAlign.center,
                     style: ZyraText.helper(color: ZyraColors.secondaryText),
                   ),
@@ -392,9 +396,9 @@ class _ZyraOneJourneyTabState extends State<ZyraOneJourneyTab> {
     children: [
       const ZyraJourneyIcon(size: 64, color: ZyraColors.secondaryText),
       const SizedBox(height: 12),
-      Text('User not found', style: ZyraText.smallTitle()),
+      ZyraAppText('User not found', style: ZyraText.smallTitle()),
       const SizedBox(height: 8),
-      Text(
+      ZyraAppText(
         'This Journey place is retained. The profile and conversation are unavailable.',
         textAlign: TextAlign.center,
         style: ZyraText.helper(color: ZyraColors.secondaryText),
@@ -419,16 +423,50 @@ class _ZyraOneJourneyTabState extends State<ZyraOneJourneyTab> {
   ) => Semantics(
     container: true,
     label: card.unavailable
-        ? 'User not found, ${index + 1} of ${widget.capacity}'
-        : 'Journey with ${card.firstName}, ${card.stageNumber > 0 ? 'stage ${card.stageNumber} of 8, ' : ''}'
-              '${card.stageLabel}, ${card.nextStep.replaceAll(' · ', ' ')}, '
-              '${index + 1} of ${widget.capacity}',
+        ? zyraAppCopy(
+            context,
+            "User not found, {0} of {1}",
+            arguments: {
+              "0": zyraAppArgument(context, index + 1),
+              "1": zyraAppArgument(context, widget.capacity),
+            },
+          )
+        : card.stageNumber > 0
+        ? zyraAppCopy(
+            context,
+            'Journey with {0}, stage {1} of {2}, {3}, {4}, {5} of {6}',
+            arguments: {
+              '0': card.firstName,
+              '1': zyraAppArgument(context, card.stageNumber),
+              '2': zyraAppArgument(context, 8),
+              '3': _journeyStageWords(context, card),
+              '4': card.nextStep.replaceAll(' · ', ' '),
+              '5': zyraAppArgument(context, index + 1),
+              '6': zyraAppArgument(context, widget.capacity),
+            },
+          )
+        : zyraAppCopy(
+            context,
+            'Journey with {0}, {1}, {2}, {3} of {4}',
+            arguments: {
+              '0': card.firstName,
+              '1': _journeyStageWords(context, card),
+              '2': card.nextStep.replaceAll(' · ', ' '),
+              '3': zyraAppArgument(context, index + 1),
+              '4': zyraAppArgument(context, widget.capacity),
+            },
+          ),
     child: ZyraJourneyProfilesCard(
       card: card,
       surfaceKey: ValueKey('journey_tab_person_${card.id}'),
       scrollKey: ValueKey('journey_tab_overlay_scroll_${card.id}'),
       facts: [
-        ('AGE', card.displayAge),
+        (
+          'AGE',
+          card.age == null
+              ? card.displayAge
+              : zyraAppArgument(context, card.age),
+        ),
         ('LOCATION', card.displayLocation),
         ('NEXT STEP', card.nextStep),
       ],
@@ -470,8 +508,8 @@ class _ZyraOneJourneyTabState extends State<ZyraOneJourneyTab> {
                   ConstrainedBox(
                     constraints: const BoxConstraints(minHeight: 44),
                     child: const Align(
-                      alignment: Alignment.topLeft,
-                      child: ZyraTabTitle('Journey'),
+                      alignment: AlignmentDirectional.topStart,
+                      child: ZyraTabTitle('Journey', localizeCopy: true),
                     ),
                   ),
                   const SizedBox(height: ZyraPreviewSpacing.cardToCard),
@@ -486,7 +524,10 @@ class _ZyraOneJourneyTabState extends State<ZyraOneJourneyTab> {
                             padding: EdgeInsetsDirectional.only(
                               end: hasOptions ? 44 : 0,
                             ),
-                            child: const ZyraTabTitle('Journey'),
+                            child: const ZyraTabTitle(
+                              'Journey',
+                              localizeCopy: true,
+                            ),
                           ),
                           const SizedBox(
                             height: ZyraPreviewSpacing.titleToDots,
@@ -521,7 +562,13 @@ class _ZyraOneJourneyTabState extends State<ZyraOneJourneyTab> {
                           height: 44,
                           child: IconButton(
                             key: ValueKey('draft_journey_options_${card.id}'),
-                            tooltip: 'Journey options for ${card.firstName}',
+                            tooltip: zyraAppCopy(
+                              context,
+                              "Journey options for {0}",
+                              arguments: {
+                                "0": zyraAppArgument(context, card.firstName),
+                              },
+                            ),
                             onPressed: ZyraTapFeedback.onTap(
                               context,
                               widget.onOptions,
@@ -592,9 +639,15 @@ BoxDecoration get _journeyTileDecoration => BoxDecoration(
 
 /// Preserve whole words, including stored hyphenated names and locations.
 /// TextPainter uses the same inherited font, bold setting and scaler as Text.
-TextPainter _journeyPainter(BuildContext context, TextStyle style) {
+TextPainter _journeyPainter(
+  BuildContext context,
+  TextStyle style,
+  String text,
+) {
   final inherited = DefaultTextStyle.of(context);
-  final effective = inherited.style.merge(style);
+  final effective = inherited.style.merge(
+    zyraAppReadingStyle(context, style, text: text),
+  );
   return TextPainter(
     textDirection: Directionality.of(context),
     textScaler: MediaQuery.textScalerOf(context),
@@ -614,7 +667,7 @@ bool _journeyWordFits(
   TextStyle style,
   double width,
 ) {
-  final painter = _journeyPainter(context, style);
+  final painter = _journeyPainter(context, style, text);
   final effective = painter.text!.style;
   try {
     for (final word in text.split(RegExp(r'\s+'))) {
@@ -636,7 +689,7 @@ Text _journeyWords(
   TextAlign? align,
   Key? key,
 }) {
-  final painter = _journeyPainter(context, style);
+  final painter = _journeyPainter(context, style, text);
   final effective = painter.text!.style;
   var rendered = text;
   var explicitLines = false;
@@ -681,7 +734,7 @@ Text _journeyWords(
     textAlign: align,
     softWrap: explicitLines ? false : null,
     overflow: explicitLines ? TextOverflow.visible : null,
-    style: style,
+    style: zyraAppReadingStyle(context, style, text: text),
   );
 }
 
@@ -732,7 +785,9 @@ class _JourneyAvatar extends StatelessWidget {
     );
     return Semantics(
       image: true,
-      label: card.seekerOne ? 'Seeker One profile photo' : 'Profile photo',
+      label: card.seekerOne
+          ? zyraAppCopy(context, 'Seeker One profile photo')
+          : zyraAppCopy(context, 'Profile photo'),
       excludeSemantics: true,
       child: Container(
         key: ValueKey('journey_tab_photo_${card.id}'),
@@ -847,7 +902,12 @@ class _JourneyTile extends StatelessWidget {
       mainAxisSize: MainAxisSize.min,
       crossAxisAlignment: CrossAxisAlignment.stretch,
       children: [
-        _journeyWords(context, label, labelStyle, width - 28),
+        _journeyWords(
+          context,
+          zyraAppCopy(context, label),
+          labelStyle,
+          width - 28,
+        ),
         const SizedBox(height: 4),
         _journeyWords(context, value, valueStyle, width - 28),
       ],
@@ -888,7 +948,7 @@ class ZyraJourneyProfilesCard extends StatelessWidget {
           (fact) =>
               _journeyWordFits(
                 context,
-                fact.$1,
+                zyraAppCopy(context, fact.$1),
                 _JourneyTile.labelStyle,
                 half - 30,
               ) &&
@@ -903,7 +963,7 @@ class ZyraJourneyProfilesCard extends StatelessWidget {
             28 +
             zyraCardTextHeight(
               context,
-              fact.$1,
+              zyraAppCopy(context, fact.$1),
               _JourneyTile.labelStyle,
               tileWidth - 28,
             ) +
@@ -926,9 +986,10 @@ class ZyraJourneyProfilesCard extends StatelessWidget {
           72.0,
           math.min(150.0, constraints.maxHeight * (scale > 1.2 ? .24 : .3)),
         );
+        final stageCopy = _journeyStageWords(context, card);
         final stage = card.stageNumber > 0
-            ? 'STAGE ${card.stageNumber} OF 8 · ${card.stageLabel.toUpperCase()}'
-            : card.stageLabel;
+            ? '${zyraAppCopy(context, ZyraPlannedCopy.k6e1cfbcabdff, arguments: {'0': zyraAppArgument(context, card.stageNumber), '1': zyraAppArgument(context, 8)}).toUpperCase()} · ${stageCopy.toUpperCase()}'
+            : stageCopy;
         final textHeight =
             zyraCardTextHeight(
               context,
@@ -1141,3 +1202,21 @@ class _JourneyDashedBorder extends CustomPainter {
       oldDelegate.radius != radius ||
       oldDelegate.strokeWidth != strokeWidth;
 }
+
+String _journeyStageWords(BuildContext context, ZyraJourneyTabCard card) =>
+    switch (card.stageLabel) {
+      'SHARED WITH ADAM’S MAIN GUARDIAN' => zyraAppCopy(
+        context,
+        ZyraNamedJourneyCopy.k706b07af0465,
+        arguments: {'0': 'Adam'},
+      ).toUpperCase(),
+      'Paused by family' => zyraAppCopy(
+        context,
+        ZyraNamedJourneyCopy.kf7f6f7aa4c2e,
+      ),
+      'Guardian Gate' => zyraAppCopy(
+        context,
+        ZyraNamedJourneyCopy.k6650426b4153,
+      ),
+      _ => zyraAppCopy(context, card.stageLabel),
+    };

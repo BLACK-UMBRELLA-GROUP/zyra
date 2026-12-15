@@ -15,6 +15,8 @@ import 'package:zyra/theme/zyra_colors.dart';
 import 'package:zyra/theme/zyra_text.dart';
 import 'package:zyra/widgets/zyra_state_widgets.dart';
 
+import 'support/zyra_rendered_text.dart';
+
 const _capture = String.fromEnvironment('ZYRA_TIMELINE_CAPTURE_DIR');
 const _boundary = ValueKey('timeline-presentation-capture');
 const _types = [
@@ -612,7 +614,8 @@ void main() {
     tester,
   ) async {
     await _mount(tester, _preview().view);
-    final title = tester.widget<Text>(
+    final title = renderedText(
+      tester,
       find.byKey(const ValueKey('draft_timeline_title')),
     );
     expect(title.data, 'Timeline');

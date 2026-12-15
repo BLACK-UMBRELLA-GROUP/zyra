@@ -1,3 +1,5 @@
+import '../dev/zyra_app_copy.dart';
+import '../dev/zyra_planned_copy_keys.dart';
 // Top bar for onboarding question screens.
 // Spec: Onboarding Rules & UX §SCREEN ANATOMY — TOP BAR.
 // Single row, always present: [progress area, flex-grows] [··· help button]
@@ -11,6 +13,8 @@ import 'zyra_onboarding_direction_style.dart';
 
 class OnboardingTopBar extends StatelessWidget {
   final String chapterName;
+  final bool sourceCopy;
+  final ZyraSourceCopy? chapterCopy, progressCopy;
   final double chapterProgress; // 0.0 - 1.0, resets each chapter
   final String? progressLabel;
   final bool chapterComplete;
@@ -25,17 +29,24 @@ class OnboardingTopBar extends StatelessWidget {
     required this.onHelpTap,
     this.chapterComplete = false,
     this.previewStyle,
+    this.sourceCopy = false,
+    this.chapterCopy,
+    this.progressCopy,
   });
 
   @override
   Widget build(BuildContext context) {
+    final shownChapter = chapterCopy?.display(context) ?? chapterName;
+    final shownProgress = progressCopy?.display(context) ?? progressLabel;
     final fillColor = chapterComplete
         ? ZyraColors.progressCompleteFill
         : ZyraColors.progressFill;
     return SafeArea(
       bottom: false,
       child: Padding(
-        padding: const EdgeInsets.fromLTRB(20, 12, 12, 0),
+        padding: sourceCopy
+            ? const EdgeInsetsDirectional.fromSTEB(20, 12, 12, 0)
+            : const EdgeInsets.fromLTRB(20, 12, 12, 0),
         child: Column(
           crossAxisAlignment: CrossAxisAlignment.start,
           children: [
@@ -59,20 +70,32 @@ class OnboardingTopBar extends StatelessWidget {
                     children: [
                       Expanded(
                         child: Text(
-                          chapterName.toUpperCase(),
+                          shownChapter.toUpperCase(),
                           maxLines: 1,
                           overflow: TextOverflow.ellipsis,
-                          style: ZyraText.chapterLabel(),
+                          style: chapterCopy == null
+                              ? ZyraText.chapterLabel()
+                              : zyraAppReadingStyle(
+                                  context,
+                                  ZyraText.chapterLabel(),
+                                  text: shownChapter,
+                                ),
                         ),
                       ),
                       const SizedBox(width: 10),
                       Flexible(
                         child: Text(
-                          progressLabel ??
+                          shownProgress ??
                               '${(chapterProgress * 100).round()}%',
                           textAlign: TextAlign.end,
                           maxLines: 2,
-                          style: ZyraText.chapterLabel(),
+                          style: progressCopy == null
+                              ? ZyraText.chapterLabel()
+                              : zyraAppReadingStyle(
+                                  context,
+                                  ZyraText.chapterLabel(),
+                                  text: shownProgress ?? '',
+                                ),
                         ),
                       ),
                     ],
@@ -82,7 +105,9 @@ class OnboardingTopBar extends StatelessWidget {
                 // ··· bare dots, no circle, no background — opens help sheet
                 Semantics(
                   button: true,
-                  label: 'Question details',
+                  label: sourceCopy
+                      ? zyraAppCopy(context, ZyraPlannedCopy.k86d7826cccd1)
+                      : 'Question details',
                   onTap: onHelpTap,
                   child: GestureDetector(
                     excludeFromSemantics: true,
@@ -100,7 +125,7 @@ class OnboardingTopBar extends StatelessWidget {
               OnboardingPreviewProgress(
                 style: previewStyle!,
                 progress: chapterProgress,
-                semanticValue: progressLabel,
+                semanticValue: shownProgress,
               )
             else
               ClipRRect(
@@ -109,9 +134,9 @@ class OnboardingTopBar extends StatelessWidget {
                   height: 1.5,
                   child: LinearProgressIndicator(
                     value: chapterProgress.clamp(0.0, 1.0),
-                    semanticsLabel: progressLabel == null
-                        ? chapterName
-                        : '$chapterName, $progressLabel',
+                    semanticsLabel: shownProgress == null
+                        ? shownChapter
+                        : '$shownChapter, $shownProgress',
                     backgroundColor: ZyraColors.progressTrack,
                     valueColor: AlwaysStoppedAnimation<Color>(fillColor),
                   ),

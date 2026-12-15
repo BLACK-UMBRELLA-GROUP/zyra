@@ -1,3 +1,5 @@
+import 'zyra_app_copy.dart';
+import 'zyra_planned_copy_keys.dart';
 import '../widgets/zyra_developer_title.dart';
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
@@ -41,15 +43,16 @@ class ZyraJourneyPeerGuardiansPresentation extends StatelessWidget {
           key: ValueKey('peer_guardians_$subjectId'),
           crossAxisAlignment: CrossAxisAlignment.stretch,
           children: [
-            Text(
-              'Journey with $firstName',
+            ZyraAppText(
+              ZyraPlannedCopy.kce04fa00d643,
+              arguments: {"0": zyraAppArgument(context, firstName)},
               key: const ValueKey('peer_guardians_context'),
               style: ZyraText.subtext(size: 13),
             ),
             const SizedBox(height: 12),
             ZyraDeveloperTitle(
-              child: Text(
-                'Guardians',
+              child: ZyraAppText(
+                ZyraPlannedCopy.k633c4afb66c2,
                 key: const ValueKey('peer_guardians_title'),
                 style: ZyraText.pageTitle(),
                 textAlign: TextAlign.left,
@@ -135,7 +138,14 @@ class _PeerGuardianPagerState extends State<_PeerGuardianPager> {
           Semantics(
             key: ValueKey('peer_guardians_position_${widget.subjectId}'),
             liveRegion: true,
-            label: 'Guardian ${_page + 1} of ${widget.people.length}',
+            label: zyraAppCopy(
+              context,
+              "Guardian {0} of {1}",
+              arguments: {
+                "0": zyraAppArgument(context, _page + 1),
+                "1": zyraAppArgument(context, widget.people.length),
+              },
+            ),
             child: ZyraProfilesDots(
               count: widget.people.length,
               index: _page,
@@ -162,9 +172,15 @@ class _PeerGuardianPagerState extends State<_PeerGuardianPager> {
             },
             itemBuilder: (context, index) => Semantics(
               key: ValueKey('peer_guardian_${widget.subjectId}_$index'),
-              label:
-                  'Guardian ${index + 1} of ${widget.people.length}: '
-                  '${widget.people[index].firstName}',
+              label: zyraAppCopy(
+                context,
+                "Guardian {0} of {1}: {2}",
+                arguments: {
+                  "0": zyraAppArgument(context, index + 1),
+                  "1": zyraAppArgument(context, widget.people.length),
+                  "2": zyraAppArgument(context, widget.people[index].firstName),
+                },
+              ),
               child: _PeerGuardianContent(
                 subjectId: widget.subjectId,
                 index: index,
@@ -215,10 +231,13 @@ class _PeerGuardianContent extends StatelessWidget {
     final identity = Column(
       crossAxisAlignment: CrossAxisAlignment.start,
       children: [
-        Text(name.isEmpty ? 'Guardian' : name, style: ZyraText.title()),
+        Text(
+          name.isEmpty ? zyraAppCopy(context, "Guardian") : name,
+          style: ZyraText.title(),
+        ),
         if (relationship != null) ...[
           const SizedBox(height: 3),
-          Text(
+          ZyraAppText(
             relationship,
             style: ZyraText.helper(color: ZyraColors.ink(.58)),
           ),
@@ -274,7 +293,7 @@ class _PeerGuardianContent extends StatelessWidget {
                 ),
                 const SizedBox(width: 7),
                 Expanded(
-                  child: Text(
+                  child: ZyraAppText(
                     guardian.isMain ? 'Main Guardian' : 'Additional Guardian',
                     style: ZyraText.body(
                       size: 13,
@@ -291,7 +310,12 @@ class _PeerGuardianContent extends StatelessWidget {
             const SizedBox(height: 16),
             if (hasCity) _RecordedDetail(label: 'City', value: city),
             if (hasCity && gender != null) const SizedBox(height: 16),
-            if (gender != null) _RecordedDetail(label: 'Gender', value: gender),
+            if (gender != null)
+              _RecordedDetail(
+                label: 'Gender',
+                value: gender,
+                sourceValue: true,
+              ),
           ],
         ],
       ),
@@ -300,18 +324,25 @@ class _PeerGuardianContent extends StatelessWidget {
 }
 
 class _RecordedDetail extends StatelessWidget {
-  const _RecordedDetail({required this.label, required this.value});
+  const _RecordedDetail({
+    required this.label,
+    required this.value,
+    this.sourceValue = false,
+  });
 
   final String label;
   final String value;
+  final bool sourceValue;
 
   @override
   Widget build(BuildContext context) => Column(
     crossAxisAlignment: CrossAxisAlignment.start,
     children: [
-      Text(label, style: ZyraText.detail()),
+      ZyraAppText(label, style: ZyraText.detail()),
       const SizedBox(height: 4),
-      Text(value, style: ZyraText.helper()),
+      sourceValue
+          ? ZyraAppText(value, style: ZyraText.helper())
+          : Text(value, style: ZyraText.helper()),
     ],
   );
 }
@@ -336,10 +367,10 @@ class _GuardianStatus extends StatelessWidget {
             ),
           ),
           const SizedBox(height: 16),
-          Text(
+          ZyraAppText(
             unavailable
-                ? 'Guardian details are unavailable.'
-                : 'No Guardians linked.',
+                ? "Guardian details are unavailable."
+                : "No Guardians linked.",
             key: ValueKey(
               unavailable
                   ? 'peer_guardians_unavailable'

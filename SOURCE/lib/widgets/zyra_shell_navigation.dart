@@ -12,6 +12,7 @@ class ZyraShellNavigation extends StatelessWidget {
     required this.currentIndex,
     required this.onTap,
     this.commitOnRelease = false,
+    this.semanticValueFor,
     this.contentEdgeInset,
     this.hapticLevel,
     this.lockedTabBar = false,
@@ -25,6 +26,7 @@ class ZyraShellNavigation extends StatelessWidget {
   final int currentIndex;
   final ValueChanged<int> onTap;
   final bool commitOnRelease;
+  final String? Function(FloatingNavItem item)? semanticValueFor;
 
   /// The fixed LOCK 6 V4 treatment for planned tabs.
   final bool lockedTabBar;
@@ -39,6 +41,7 @@ class ZyraShellNavigation extends StatelessWidget {
   @override
   Widget build(BuildContext context) => FloatingNavBar(
     items: items,
+    semanticValueFor: semanticValueFor,
     currentIndex: currentIndex,
     onTap: onTap,
     commitOnRelease: commitOnRelease,

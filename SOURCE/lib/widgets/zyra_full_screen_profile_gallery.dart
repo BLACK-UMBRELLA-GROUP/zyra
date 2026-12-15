@@ -1,3 +1,4 @@
+import '../dev/zyra_app_copy.dart';
 import 'package:flutter/material.dart';
 import 'package:flutter/semantics.dart' show CustomSemanticsAction;
 import 'package:flutter/services.dart' show SystemUiOverlayStyle;
@@ -122,15 +123,27 @@ class _ZyraFullScreenProfileGalleryState
                       child: LayoutBuilder(
                         builder: (context, constraints) => Semantics(
                           label: _index < widget.photos.length
-                              ? 'Photo ${_index + 1} of ${widget.photos.length}'
-                              : 'Video',
+                              ? zyraAppCopy(
+                                  context,
+                                  "Photo {0} of {1}",
+                                  arguments: {
+                                    '0': zyraAppArgument(context, _index + 1),
+                                    '1': zyraAppArgument(
+                                      context,
+                                      widget.photos.length,
+                                    ),
+                                  },
+                                )
+                              : zyraAppCopy(context, "Video"),
                           customSemanticsActions: {
                             if (_count > 1) ...{
-                              const CustomSemanticsAction(
-                                label: 'Previous',
+                              CustomSemanticsAction(
+                                label: zyraAppCopy(context, "Previous"),
                               ): () =>
                                   _turn(-1, select),
-                              const CustomSemanticsAction(label: 'Next'): () =>
+                              CustomSemanticsAction(
+                                label: zyraAppCopy(context, "Next"),
+                              ): () =>
                                   _turn(1, select),
                             },
                           },
@@ -176,7 +189,7 @@ class _ZyraFullScreenProfileGalleryState
               right: 16,
               child: IconButton.filled(
                 key: const ValueKey('bio-gallery-close'),
-                tooltip: 'Close',
+                tooltip: zyraAppCopy(context, 'Close'),
                 autofocus: true,
                 onPressed: close,
                 style: IconButton.styleFrom(

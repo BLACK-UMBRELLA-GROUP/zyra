@@ -1,4 +1,6 @@
 import 'package:flutter/material.dart';
+import '../dev/zyra_app_copy.dart';
+import '../dev/zyra_planned_copy_keys.dart';
 
 import '../data/zyra_membership_catalog.dart';
 import '../dev/zyra_legal_preview_content.dart';
@@ -23,6 +25,7 @@ class ZyraPurchaseFinePrint extends StatelessWidget {
     required this.offer,
     this.familyMonthlyPence,
     this.onNotice,
+    this.onSourceNotice,
     this.canAct,
     this.disclosureColor,
     this.canRetainLegal,
@@ -35,6 +38,7 @@ class ZyraPurchaseFinePrint extends StatelessWidget {
   final ZyraPurchaseOffer offer;
   final int? familyMonthlyPence;
   final ValueChanged<String>? onNotice;
+  final ValueChanged<ZyraSourceCopy>? onSourceNotice;
   final bool Function()? canAct;
 
   /// Q241 opt-in for the actual Basic comparison paragraph only.
@@ -48,32 +52,62 @@ class ZyraPurchaseFinePrint extends StatelessWidget {
       'ZYRA checks your Apple ID for earlier purchases.';
   static const appleNotice = "Apple's subscription sheet opens here.";
 
-  static String copyFor(ZyraPurchaseOffer offer, {int? familyMonthlyPence}) {
-    const renewal =
-        ' a month, renewing monthly until you cancel. Cancel at least 24 '
-        'hours before it renews, in Apple settings.';
-    const trial = ' One free trial per person.';
-    return switch (offer) {
-      ZyraPurchaseOffer.seekerOne =>
-        '14 days free, then ${ZyraMembershipCatalog.pounds(ZyraMembershipCatalog.seekerOneMonthlyPence)}$renewal$trial',
-      ZyraPurchaseOffer.guardianOne =>
-        '14 days free, then ${ZyraMembershipCatalog.pounds(ZyraMembershipCatalog.guardianOneMonthlyPence)}$renewal$trial',
-      ZyraPurchaseOffer.seekerBasic =>
-        'One payment of ${ZyraMembershipCatalog.pounds(ZyraMembershipCatalog.basicJoiningPence)}, charged to your Apple ID. Not a subscription.',
-      ZyraPurchaseOffer.compatibilityUnlocks =>
-        'Charged once to your Apple ID. Not a subscription.',
-      ZyraPurchaseOffer.zyraFamily =>
-        '${ZyraMembershipCatalog.pounds(familyMonthlyPence!)}$renewal',
-    };
-  }
+  static ZyraSourceCopy sourceCopyFor(
+    ZyraPurchaseOffer offer, {
+    int? familyMonthlyPence,
+  }) => switch (offer) {
+    ZyraPurchaseOffer.seekerOne => const ZyraSourceCopy(
+      '{0} days free, then £{1} a month, renewing monthly until you cancel. Cancel at least {2} hours before it renews, in Apple settings. One free trial per person.',
+      arguments: {
+        '0': 14,
+        '1': ZyraPoundsArgument(ZyraMembershipCatalog.seekerOneMonthlyPence),
+        '2': 24,
+      },
+    ),
+    ZyraPurchaseOffer.guardianOne => const ZyraSourceCopy(
+      '{0} days free, then £{1} a month, renewing monthly until you cancel. Cancel at least {2} hours before it renews, in Apple settings. One free trial per person.',
+      arguments: {
+        '0': 14,
+        '1': ZyraPoundsArgument(ZyraMembershipCatalog.guardianOneMonthlyPence),
+        '2': 24,
+      },
+    ),
+    ZyraPurchaseOffer.seekerBasic => const ZyraSourceCopy(
+      'One payment of £{0}, charged to your Apple ID. Not a subscription.',
+      arguments: {
+        '0': ZyraPoundsArgument(ZyraMembershipCatalog.basicJoiningPence),
+      },
+    ),
+    ZyraPurchaseOffer.compatibilityUnlocks => const ZyraSourceCopy(
+      'Charged once to your Apple ID. Not a subscription.',
+    ),
+    ZyraPurchaseOffer.zyraFamily => ZyraSourceCopy(
+      '£{0} a month, renewing monthly until you cancel. Cancel at least {1} hours before it renews, in Apple settings.',
+      arguments: {'0': ZyraPoundsArgument(familyMonthlyPence!), '1': 24},
+    ),
+  };
 
-  void _notice(BuildContext context, String message) {
+  static String copyFor(ZyraPurchaseOffer offer, {int? familyMonthlyPence}) =>
+      sourceCopyFor(offer, familyMonthlyPence: familyMonthlyPence).original;
+
+  void _notice(BuildContext context, ZyraSourceCopy copy) {
+    if (onSourceNotice case final callback?) {
+      callback(copy);
+      return;
+    }
+    final message = copy.original;
     if (onNotice case final callback?) {
       callback(message);
     } else {
-      ScaffoldMessenger.maybeOf(
-        context,
-      )?.showSnackBar(SnackBar(content: Text(message)));
+      final shown = copy.display(context);
+      ScaffoldMessenger.maybeOf(context)?.showSnackBar(
+        SnackBar(
+          content: Text(
+            shown,
+            style: zyraAppReadingStyle(context, const TextStyle(), text: shown),
+          ),
+        ),
+      );
     }
   }
 
@@ -102,7 +136,7 @@ class ZyraPurchaseFinePrint extends StatelessWidget {
           tapTargetSize: MaterialTapTargetSize.shrinkWrap,
           padding: const EdgeInsets.symmetric(horizontal: 6),
         ),
-        child: Text(
+        child: ZyraAppText(
           label,
           style: ZyraText.body(size: 12, color: const Color(0xFF845F24)),
         ),
@@ -124,15 +158,17 @@ class ZyraPurchaseFinePrint extends StatelessWidget {
     ],
   );
 
-  @override
-  Widget build(BuildContext context) => Column(
-    key: ValueKey('purchase-fine-print-${offer.name}'),
-    mainAxisSize: MainAxisSize.min,
-    children: [
-      Text(
-        copyFor(offer, familyMonthlyPence: familyMonthlyPence),
-        textAlign: TextAlign.center,
-        style: ZyraText.body(
+  Widget _disclosure(BuildContext context) {
+    final shown = sourceCopyFor(
+      offer,
+      familyMonthlyPence: familyMonthlyPence,
+    ).display(context);
+    return Text(
+      shown,
+      textAlign: TextAlign.center,
+      style: zyraAppReadingStyle(
+        context,
+        ZyraText.body(
           size: 12,
           color:
               disclosureColor ??
@@ -140,7 +176,17 @@ class ZyraPurchaseFinePrint extends StatelessWidget {
                   ? ZyraColors.espresso
                   : ZyraColors.secondaryText),
         ),
+        text: shown,
       ),
+    );
+  }
+
+  @override
+  Widget build(BuildContext context) => Column(
+    key: ValueKey('purchase-fine-print-${offer.name}'),
+    mainAxisSize: MainAxisSize.min,
+    children: [
+      _disclosure(context),
       const SizedBox(height: 4),
       Wrap(
         alignment: WrapAlignment.center,
@@ -161,7 +207,10 @@ class ZyraPurchaseFinePrint extends StatelessWidget {
             _linkWithSeparator(
               context,
               'Restore purchases',
-              () => _notice(context, restoreNotice),
+              () => _notice(
+                context,
+                const ZyraSourceCopy(ZyraPlannedCopy.k8a02cafd4c70),
+              ),
             ),
           ],
         ],

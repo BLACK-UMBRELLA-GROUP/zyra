@@ -61,13 +61,18 @@ void main() {
     expect(project, isNot(contains(retiredFreeTeamId)));
   });
 
-  test('all remaining iOS project configurations require iOS 15 or later', () {
+  test('all remaining iOS project configurations require iOS 15.5', () {
     final project = _read('ios/Runner.xcodeproj/project.pbxproj');
 
     expect(
-      RegExp(r'IPHONEOS_DEPLOYMENT_TARGET = 15\.0;').allMatches(project),
+      RegExp(r'IPHONEOS_DEPLOYMENT_TARGET = 15\.5;').allMatches(project),
       hasLength(6),
     );
+    expect(
+      RegExp('IPHONEOS_DEPLOYMENT_TARGET').allMatches(project),
+      hasLength(6),
+    );
+    expect(project, isNot(contains('IPHONEOS_DEPLOYMENT_TARGET = 15.0;')));
     expect(project, isNot(contains('IPHONEOS_DEPLOYMENT_TARGET = 13.0;')));
   });
 

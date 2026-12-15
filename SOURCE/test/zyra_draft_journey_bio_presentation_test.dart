@@ -334,7 +334,13 @@ void main() {
         color: Colors.pink,
       ),
     );
-    final title = tester.widget<Text>(_key('draft_journey_bio_title'));
+    final title = tester.widget<Text>(
+      find.descendant(
+        of: _key('draft_journey_bio_title'),
+        matching: find.byType(Text),
+        matchRoot: true,
+      ),
+    );
     expect(title.data, 'Journey Bio');
     expect(title.style, ZyraText.pageTitle());
     expect(title.style!.fontSize, 28);

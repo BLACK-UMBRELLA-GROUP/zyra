@@ -10,11 +10,11 @@ import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
+import 'package:shared_preferences/shared_preferences.dart';
 import 'package:zyra/dev/dev_discovery_directions.dart';
 import 'package:zyra/dev/zyra_draft_browse_utility_presentation.dart';
 import 'package:zyra/dev/zyra_draft_compatibility_presentation.dart';
 import 'package:zyra/dev/zyra_full_profile_preview.dart';
-import 'package:zyra/dev/zyra_one_journey_browse_designs.dart';
 import 'package:zyra/dev/zyra_one_journey_concept_shell.dart';
 import 'package:zyra/dev/zyra_one_journey_tab.dart';
 import 'package:zyra/dev/zyra_one_journey_options_page.dart';
@@ -29,6 +29,7 @@ import 'package:zyra/widgets/floating_nav_bar.dart';
 import 'package:zyra/widgets/zyra_shell_navigation.dart';
 
 import 'support/zyra_hidden_dev_controls_driver.dart';
+import 'support/zyra_preview_ready.dart';
 
 const _people = [
   (id: 'draft-sara', name: 'Sara'),
@@ -96,24 +97,7 @@ Future<void> _mount(
       ),
     ),
   );
-  await tester.pumpAndSettle();
-  // Wait for the same genuinely prepared local photo deck as the capacity
-  // and theme/action suites. Do not replace the shell or its action owners.
-  await tester.runAsync(() async {
-    final deadline = DateTime.now().add(const Duration(seconds: 5));
-    while (DateTime.now().isBefore(deadline)) {
-      final browse = tester.widget<ZyraOneJourneyBrowseDesigns>(
-        find.byType(ZyraOneJourneyBrowseDesigns),
-      );
-      if (browse.profiles.isNotEmpty &&
-          browse.profiles.every((person) => person.photos.isNotEmpty)) {
-        return;
-      }
-      await Future<void>.delayed(const Duration(milliseconds: 5));
-      await tester.pump();
-    }
-    fail('The prepared offline Browse deck did not publish.');
-  });
+  await waitForZyraPreviewShell(tester, photos: ZyraPreviewPhotos.all);
   await tester.pumpAndSettle();
   expect(tester.takeException(), isNull);
 }
@@ -435,6 +419,7 @@ void main() {
     () => WidgetController.hitTestWarningShouldBeFatal = previousFatal,
   );
   setUp(() {
+    SharedPreferences.setMockInitialValues({});
     ZyraText.useTestFontStubs = true;
     ZyraText.testReadingFontFamily = 'PoppinsJourneyExpansion';
     ZyraAccountState.resetForTesting();

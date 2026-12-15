@@ -15,6 +15,7 @@ import 'package:zyra/services/zyra_guardian_seeker_roster_resolver.dart';
 import 'package:zyra/theme/zyra_text.dart';
 import 'package:zyra/services/zyra_wali_link_service.dart';
 import 'package:zyra/widgets/zyra_quiet_dashboard.dart';
+import 'support/zyra_rendered_text.dart';
 
 // Pure, synthetic presentation fixtures. No login or developer grant is made,
 // and fake permissions never establish backend Guardian authority.
@@ -145,10 +146,14 @@ Future<void> _mount(
 void _expectTitle(WidgetTester tester, String key, String label, double width) {
   final finder = _key(key);
   expect(finder, findsOneWidget);
-  final text = tester.widget<Text>(finder);
+  final text = renderedText(tester, finder);
   expect(text.data, label);
   expect(text.style?.fontSize, 28);
-  expect(text.textAlign, TextAlign.left);
+  expect(Directionality.of(tester.element(finder)), TextDirection.ltr);
+  expect(
+    text.textAlign,
+    key == 'concept_connections_title' ? TextAlign.start : TextAlign.left,
+  );
   final rect = tester.getRect(finder);
   expect(rect.top, closeTo(40, .1));
   expect(rect.left, closeTo(20, .1));

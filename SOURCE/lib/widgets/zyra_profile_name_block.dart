@@ -48,6 +48,10 @@
 // LOCK52: the profile name is a page title, the surname a small title,
 // and the age/location line a Helper. LOCK33 name fitting remains intact.
 
+import '../dev/zyra_language_controller.dart';
+import 'zyra_photo_card_header.dart';
+import '../dev/zyra_app_copy.dart';
+import '../dev/zyra_original_text_direction.dart';
 import 'package:flutter/material.dart';
 
 import '../models/seeker_profile.dart';
@@ -105,8 +109,9 @@ class ZyraProfileNameBlock extends StatelessWidget {
     // the age alone rather than "36 · —", which reads as a bug.
     final city = profile.city.trim();
     final hasCity = city.isNotEmpty && city != '—';
+    final age = zyraAppArgument(context, profile.age);
     final meta = profile.age > 0
-        ? (hasCity ? '${profile.age} · $city' : '${profile.age}')
+        ? (hasCity ? '$age · $city' : age)
         : (hasCity ? city : '');
 
     return Column(
@@ -134,13 +139,25 @@ class ZyraProfileNameBlock extends StatelessWidget {
           const SizedBox(height: 2),
           Text(
             surname,
-            maxLines: 2,
-            overflow: TextOverflow.ellipsis,
+            textDirection: zyraOriginalTextDirection(context, surname),
+            textAlign: zyraOriginalTextAlign(
+              context,
+              TextAlign.start,
+              inheritWhenUnscoped: true,
+            ),
+            maxLines: ZyraLanguageScope.maybeOf(context) == null ? 2 : null,
+            overflow: ZyraLanguageScope.maybeOf(context) == null
+                ? TextOverflow.ellipsis
+                : TextOverflow.visible,
             semanticsLabel: '',
-            style: ZyraText.heading(size: _surnameSize).copyWith(
-              color: Colors.white.withValues(alpha: 0.95),
-              fontWeight: FontWeight.w500,
-              shadows: shadows,
+            style: zyraAppReadingStyle(
+              context,
+              ZyraText.heading(size: _surnameSize).copyWith(
+                color: Colors.white.withValues(alpha: 0.95),
+                fontWeight: FontWeight.w500,
+                shadows: shadows,
+              ),
+              text: surname,
             ),
           ),
         ],
@@ -158,12 +175,24 @@ class ZyraProfileNameBlock extends StatelessWidget {
           // the words either side, and scales with them.
           Text(
             meta,
-            style: ZyraText.body(
-              size: _metaSize,
-              color: Colors.white,
-            ).copyWith(shadows: shadows),
-            maxLines: 1,
-            overflow: TextOverflow.ellipsis,
+            textDirection: zyraOriginalTextDirection(context, meta),
+            textAlign: zyraOriginalTextAlign(
+              context,
+              TextAlign.start,
+              inheritWhenUnscoped: true,
+            ),
+            style: zyraAppReadingStyle(
+              context,
+              ZyraText.body(
+                size: _metaSize,
+                color: Colors.white,
+              ).copyWith(shadows: shadows),
+              text: meta,
+            ),
+            maxLines: ZyraLanguageScope.maybeOf(context) == null ? 1 : null,
+            overflow: ZyraLanguageScope.maybeOf(context) == null
+                ? TextOverflow.ellipsis
+                : TextOverflow.visible,
           ),
         ],
       ],
@@ -193,9 +222,24 @@ class ZyraFittedProfileFirstName extends StatelessWidget {
   final double? maxWidth;
 
   Widget _text(BuildContext context, double width) {
-    var effective = DefaultTextStyle.of(context).style.merge(style);
+    final readingStyle = zyraAppReadingStyle(context, style, text: name);
+    var effective = DefaultTextStyle.of(context).style.merge(readingStyle);
     if (MediaQuery.boldTextOf(context)) {
       effective = effective.copyWith(fontWeight: FontWeight.bold);
+    }
+    if (ZyraLanguageScope.maybeOf(context) != null) {
+      // LOCK54 keeps the stored name, point size and full words. The older
+      // app's LOCK33 shrink/ellipsis path below remains unchanged.
+      return zyraCardWords(
+        context,
+        name,
+        readingStyle,
+        width,
+        align: zyraOriginalTextAlign(context, textAlign) ?? textAlign,
+        textDirection: zyraOriginalTextDirection(context, name),
+        preserveWholeWords: true,
+        semanticsLabel: semanticsLabel,
+      );
     }
     final base = effective.fontSize!;
     final scaler = MediaQuery.textScalerOf(context);
@@ -205,7 +249,9 @@ class ZyraFittedProfileFirstName extends StatelessWidget {
           text: name,
           style: effective.copyWith(fontSize: size),
         ),
-        textDirection: Directionality.of(context),
+        textDirection:
+            zyraOriginalTextDirection(context, name) ??
+            Directionality.of(context),
         textScaler: scaler,
         locale: Localizations.maybeLocaleOf(context),
         maxLines: 1,
@@ -231,8 +277,9 @@ class ZyraFittedProfileFirstName extends StatelessWidget {
     }
     return Text(
       name,
-      style: style.copyWith(fontSize: size),
-      textAlign: textAlign,
+      style: readingStyle.copyWith(fontSize: size),
+      textDirection: zyraOriginalTextDirection(context, name),
+      textAlign: zyraOriginalTextAlign(context, textAlign),
       maxLines: 1,
       overflow: TextOverflow.ellipsis,
       semanticsLabel: semanticsLabel,

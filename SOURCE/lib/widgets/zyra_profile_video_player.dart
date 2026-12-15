@@ -1,3 +1,4 @@
+import '../dev/zyra_app_copy.dart';
 import 'dart:async';
 import 'dart:io';
 
@@ -534,7 +535,7 @@ class _ZyraProfileVideoPlayerState extends State<ZyraProfileVideoPlayer>
             !_failed)
           Center(
             child: IconButton.filled(
-              tooltip: 'Play video',
+              tooltip: zyraAppCopy(context, 'Play video'),
               style: IconButton.styleFrom(
                 backgroundColor: const Color(0xB3140E0A),
                 foregroundColor: Colors.white,

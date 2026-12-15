@@ -1,3 +1,5 @@
+import 'zyra_app_copy.dart';
+import 'zyra_planned_copy_keys.dart';
 import '../widgets/zyra_developer_title.dart';
 // LOCK 3: local Founder preview education, using current Profiles components.
 import '../widgets/zyra_tap_feedback.dart';
@@ -37,56 +39,87 @@ class _ZyraGuardianInfoPresentationState
   Widget build(BuildContext context) {
     final render = ++_render, authority = widget.canAct;
     bool current() => mounted && render == _render && authority();
-    final cards = <({IconData icon, String title, String subtitle, List<String> rows})>[
-      (
-        icon: Icons.verified_user_outlined,
-        title: 'Your Main Guardian',
-        subtitle: widget.mainGuardian,
-        rows: [
-          'Is part of every Journey you begin',
-          'Sees your Journey requests — sent and received — and who each is with',
-          'Sees that person’s profile as anyone browsing would',
-          'Decides each 48-hour Family Review',
-        ],
-      ),
-      (
-        icon: Icons.groups_outlined,
-        title: 'Your Additional Guardians',
-        subtitle: 'You choose, Journey by Journey',
-        rows: [
-          'See a Journey only if you switch View on',
-          'Write in it only if you switch Chat on and they have Guardian One',
-          'Don’t see your Journey requests',
-        ],
-      ),
-      (
-        icon: Icons.people_outline,
-        title: 'Other Seekers’ Guardians',
-        subtitle: 'When you send someone a request',
-        rows: [
-          'Their Main Guardian sees that you asked to begin a Journey',
-          'They see your profile as anyone browsing would',
-          'Nothing more',
-        ],
-      ),
-      (
-        icon: Icons.visibility_off_outlined,
-        title: 'No Guardian ever sees',
-        subtitle: 'Yours stays yours',
-        rows: [
-          'Your private answers',
-          'Your Compatibility Unlock details',
-          'Your past Journey summaries — except your Main Guardian, and Guardians you switch it on for',
-        ],
-      ),
-    ];
+    final cards =
+        <
+          ({
+            IconData icon,
+            String title,
+            String subtitle,
+            List<ZyraSourceCopy> rows,
+          })
+        >[
+          (
+            icon: Icons.verified_user_outlined,
+            title: 'Your Main Guardian',
+            subtitle: widget.mainGuardian,
+            rows: [
+              const ZyraSourceCopy('Is part of every Journey you begin'),
+              const ZyraSourceCopy(
+                'Sees your Journey requests — sent and received — and who each is with',
+              ),
+              const ZyraSourceCopy(
+                'Sees that person’s profile as anyone browsing would',
+              ),
+              ZyraSourceCopy.capture(
+                'Decides each {0}-hour Family Review',
+                arguments: {'0': 48},
+              ),
+            ],
+          ),
+          (
+            icon: Icons.groups_outlined,
+            title: 'Your Additional Guardians',
+            subtitle: 'You choose, Journey by Journey',
+            rows: [
+              const ZyraSourceCopy('See a Journey only if you switch View on'),
+              const ZyraSourceCopy(
+                'Write in it only if you switch Chat on and they have Guardian One',
+              ),
+              const ZyraSourceCopy('Don’t see your Journey requests'),
+            ],
+          ),
+          (
+            icon: Icons.people_outline,
+            title: 'Other Seekers’ Guardians',
+            subtitle: 'When you send someone a request',
+            rows: [
+              const ZyraSourceCopy(
+                'Their Main Guardian sees that you asked to begin a Journey',
+              ),
+              const ZyraSourceCopy(
+                'They see your profile as anyone browsing would',
+              ),
+              const ZyraSourceCopy('Nothing more'),
+            ],
+          ),
+          (
+            icon: Icons.visibility_off_outlined,
+            title: 'No Guardian ever sees',
+            subtitle: 'Yours stays yours',
+            rows: [
+              const ZyraSourceCopy('Your private answers'),
+              const ZyraSourceCopy('Your Compatibility Unlock details'),
+              const ZyraSourceCopy(
+                'Your past Journey summaries — except your Main Guardian, and Guardians you switch it on for',
+              ),
+            ],
+          ),
+        ];
     final dots = ZyraProfilesDots(
       count: 4,
       index: _index,
       dotKey: (i) => ValueKey('guardian_info_dot_$i'),
       targetKey: (i) => ValueKey('guardian_info_dot_target_$i'),
       canAct: current,
-      itemLabel: (i) => 'Show ${cards[i].title}, card ${i + 1} of 4',
+      itemLabel: (i) => zyraAppCopy(
+        context,
+        "Show {0}, card {1} of {2}",
+        arguments: {
+          "0": zyraAppCopy(context, cards[i].title),
+          "1": zyraAppArgument(context, i + 1),
+          "2": zyraAppArgument(context, 4),
+        },
+      ),
       exposeSemanticAction: true,
       onSelected: (i) {
         if (current()) _move(i);
@@ -105,7 +138,15 @@ class _ZyraGuardianInfoPresentationState
       itemBuilder: (context, index) {
         final card = cards[index];
         return Semantics(
-          label: '${card.title}, card ${index + 1} of 4',
+          label: zyraAppCopy(
+            context,
+            "{0}, card {1} of {2}",
+            arguments: {
+              "0": zyraAppCopy(context, card.title),
+              "1": zyraAppArgument(context, index + 1),
+              "2": zyraAppArgument(context, 4),
+            },
+          ),
           container: true,
           child: LayoutBuilder(
             builder: (context, constraints) => GestureDetector(
@@ -151,7 +192,7 @@ class _ZyraGuardianInfoPresentationState
                   ),
                   const SizedBox(height: 18),
                   ExcludeSemantics(
-                    child: Text(
+                    child: ZyraAppText(
                       card.title,
                       textAlign: TextAlign.center,
                       style: ZyraText.title(),
@@ -159,7 +200,9 @@ class _ZyraGuardianInfoPresentationState
                   ),
                   const SizedBox(height: 8),
                   Text(
-                    card.subtitle,
+                    index == 0
+                        ? card.subtitle
+                        : zyraAppCopy(context, card.subtitle),
                     textAlign: TextAlign.center,
                     style: ZyraText.helper(
                       color: index == 0
@@ -177,7 +220,14 @@ class _ZyraGuardianInfoPresentationState
                           top: BorderSide(color: ZyraColors.surfaceBorder),
                         ),
                       ),
-                      child: Text(row, style: ZyraText.mainText()),
+                      child: Text(
+                        row.display(context),
+                        style: zyraAppReadingStyle(
+                          context,
+                          ZyraText.mainText(),
+                          text: row.display(context),
+                        ),
+                      ),
                     ),
                 ],
               ),
@@ -192,7 +242,10 @@ class _ZyraGuardianInfoPresentationState
       onPressed: ZyraTapFeedback.onTap(context, () {
         if (current()) widget.onManage();
       }),
-      child: const Text('Manage your Guardians', textAlign: TextAlign.center),
+      child: const ZyraAppText(
+        ZyraPlannedCopy.k647c7472a32d,
+        textAlign: TextAlign.center,
+      ),
     );
     return SafeArea(
       child: LayoutBuilder(
@@ -209,8 +262,8 @@ class _ZyraGuardianInfoPresentationState
               crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
                 ZyraDeveloperTitle(
-                  child: Text(
-                    'What Guardians can do',
+                  child: ZyraAppText(
+                    ZyraPlannedCopy.k6195163cb60c,
                     style: ZyraText.pageTitle(),
                   ),
                 ),

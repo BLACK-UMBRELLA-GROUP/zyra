@@ -12,7 +12,6 @@ import 'package:zyra/dev/dev_discovery_directions.dart';
 import 'package:zyra/dev/zyra_circle_topics_presentation.dart';
 import 'package:zyra/dev/zyra_guardian_circle_preview.dart';
 import 'package:zyra/dev/zyra_guardian_circle_topic_options.dart';
-import 'package:zyra/dev/zyra_one_journey_browse_designs.dart';
 import 'package:zyra/dev/zyra_planned_family_messaging_screens.dart';
 import 'package:zyra/services/zyra_account_state.dart';
 import 'package:zyra/services/zyra_developer_access.dart';
@@ -25,6 +24,7 @@ import 'package:zyra/widgets/zyra_journey_icon.dart';
 import 'package:zyra/widgets/zyra_pull_down_back_scope.dart';
 
 import 'support/zyra_hidden_dev_controls_driver.dart';
+import 'support/zyra_preview_ready.dart';
 
 const _font = 'PoppinsCircleCloseIntegration';
 const _captures = String.fromEnvironment('ZYRA_CIRCLE_CLOSE_CAPTURE_DIR');
@@ -85,6 +85,12 @@ Future<void> _mount(
   addTearDown(tester.view.resetPhysicalSize);
   addTearDown(tester.view.resetDevicePixelRatio);
   await tester.pumpWidget(_app(screen, scale: scale, reduce: reduce));
+  if (screen is ViewRequestDraftScreen) {
+    await waitForZyraPreviewShell(
+      tester,
+      photos: screen.initialGuardianRole ? null : ZyraPreviewPhotos.all,
+    );
+  }
   await tester.pumpAndSettle();
   expect(
     MediaQuery.textScalerOf(tester.element(find.byKey(_captureKey))).scale(17),
@@ -114,25 +120,6 @@ Future<void> _mountShell(
     scale: scale,
     reduce: reduce,
   );
-  if (!guardian) {
-    await tester.runAsync(() async {
-      final deadline = DateTime.now().add(const Duration(seconds: 5));
-      while (DateTime.now().isBefore(deadline)) {
-        final target = find.byType(ZyraOneJourneyBrowseDesigns);
-        if (target.evaluate().isNotEmpty) {
-          final deck = tester.widget<ZyraOneJourneyBrowseDesigns>(target);
-          if (deck.profiles.isNotEmpty &&
-              deck.profiles.every((person) => person.photos.isNotEmpty)) {
-            return;
-          }
-        }
-        await Future<void>.delayed(const Duration(milliseconds: 5));
-        await tester.pump();
-      }
-      fail('The bundled local Browse deck did not prepare.');
-    });
-    await tester.pumpAndSettle();
-  }
 }
 
 Future<void> _press(WidgetTester tester, Finder target) async {

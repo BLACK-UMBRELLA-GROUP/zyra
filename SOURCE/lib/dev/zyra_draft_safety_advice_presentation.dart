@@ -1,3 +1,5 @@
+import 'zyra_app_copy.dart';
+import 'zyra_planned_copy_keys.dart';
 import '../widgets/zyra_developer_title.dart';
 // LOCK22 V5/V6: local Seeker and Guardian advice. Navigation and account authority stay in the host.
 import 'package:flutter/material.dart';
@@ -91,7 +93,10 @@ class ZyraDraftSafetyAdvicePresentation extends StatelessWidget {
             crossAxisAlignment: CrossAxisAlignment.stretch,
             children: [
               ZyraDeveloperTitle(
-                child: Text('Safety & advice', style: ZyraText.pageTitle()),
+                child: ZyraAppText(
+                  ZyraPlannedCopy.kdee10f271023,
+                  style: ZyraText.pageTitle(),
+                ),
               ),
               const SizedBox(height: 20),
               Center(
@@ -115,7 +120,7 @@ class ZyraDraftSafetyAdvicePresentation extends StatelessWidget {
                 ),
               ),
               const SizedBox(height: 12),
-              Text(
+              ZyraAppText(
                 guardian
                     ? 'Support a safe Journey'
                     : 'Stay safe on your Journey',
@@ -123,7 +128,7 @@ class ZyraDraftSafetyAdvicePresentation extends StatelessWidget {
                 style: ZyraText.bigLine(),
               ),
               const SizedBox(height: 4),
-              Text(
+              ZyraAppText(
                 guardian ? 'ZYRA SAFETY · GUARDIANS' : 'ZYRA SAFETY',
                 textAlign: TextAlign.center,
                 style: ZyraText.label(),
@@ -132,15 +137,21 @@ class ZyraDraftSafetyAdvicePresentation extends StatelessWidget {
               _card([
                 for (final (icon, title, copy)
                     in (guardian ? _guardianTips : _tips))
-                  ZyraInfoRow(icon: icon, title: title, copy: copy),
+                  ZyraInfoRow(
+                    sourceCopy: true,
+                    icon: icon,
+                    title: title,
+                    copy: copy,
+                  ),
               ]),
               SizedBox(height: compact ? 8 : 16),
               _card([
                 ZyraInfoRow(
+                  sourceCopy: true,
                   key: const ValueKey('draft_safety_advice_report'),
                   icon: Icons.outlined_flag,
-                  title: 'Report a profile',
-                  copy: 'Open their profile and choose Report',
+                  title: ZyraPlannedCopy.ka0ef30d81e30,
+                  copy: ZyraPlannedCopy.k3755b7e4c8be,
                   onTap: ZyraTapFeedback.onTap(
                     context,
                     onReport,
@@ -148,15 +159,17 @@ class ZyraDraftSafetyAdvicePresentation extends StatelessWidget {
                   ),
                 ),
                 ZyraInfoRow(
+                  sourceCopy: true,
                   key: const ValueKey('draft_safety_advice_help'),
                   icon: Icons.help_outline,
-                  title: 'Help & support',
+                  title: ZyraPlannedCopy.k7a34ff85344e,
                   onTap: ZyraTapFeedback.onTap(context, onHelp, canAct: canAct),
                 ),
               ]),
               SizedBox(height: compact ? 6 : 14),
-              Text(
-                'In danger right now? Call your local emergency number (999 in the UK).',
+              ZyraAppText(
+                "In danger right now? Call your local emergency number ({0} in the UK).",
+                arguments: {"0": zyraAppArgument(context, 999)},
                 key: const ValueKey('draft_safety_advice_emergency'),
                 textAlign: TextAlign.center,
                 style: ZyraText.subtext(

@@ -10,7 +10,6 @@ import 'package:flutter_test/flutter_test.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 import 'package:zyra/dev/dev_discovery_directions.dart';
 import 'package:zyra/dev/zyra_circle_topics_presentation.dart';
-import 'package:zyra/dev/zyra_one_journey_browse_designs.dart';
 import 'package:zyra/dev/zyra_one_journey_tab.dart';
 import 'package:zyra/dev/zyra_planned_family_messaging_screens.dart';
 import 'package:zyra/services/zyra_account_state.dart';
@@ -24,6 +23,8 @@ import 'package:zyra/widgets/zyra_journey_icon.dart';
 import 'package:zyra/widgets/zyra_pull_down_back_scope.dart';
 
 import 'support/zyra_hidden_dev_controls_driver.dart';
+import 'support/zyra_preview_ready.dart';
+import 'support/zyra_rendered_text.dart';
 
 const _font = 'PoppinsRequestShellTitles';
 const _top = 59.0;
@@ -76,22 +77,7 @@ Future<void> _mount(
       ),
     ),
   );
-  await tester.pumpAndSettle();
-  await tester.runAsync(() async {
-    final deadline = DateTime.now().add(const Duration(seconds: 5));
-    while (DateTime.now().isBefore(deadline)) {
-      final browse = tester.widget<ZyraOneJourneyBrowseDesigns>(
-        find.byType(ZyraOneJourneyBrowseDesigns),
-      );
-      if (browse.profiles.isNotEmpty &&
-          browse.profiles.every((profile) => profile.photos.isNotEmpty)) {
-        return;
-      }
-      await Future<void>.delayed(const Duration(milliseconds: 5));
-      await tester.pump();
-    }
-    fail('The prepared local Browse deck did not publish.');
-  });
+  await waitForZyraPreviewShell(tester, photos: ZyraPreviewPhotos.all);
   await tester.pumpAndSettle();
   expect(tester.takeException(), isNull);
 }
@@ -163,10 +149,16 @@ _TitleMetrics _expectTitle(
 }) {
   final target = key.isEmpty ? find.text(label) : _key(key);
   expect(target, findsOneWidget);
-  final title = tester.widget<Text>(target);
+  final title = renderedText(tester, target);
   final style = title.style!;
   expect(title.data, label);
-  expect(title.textAlign, TextAlign.left, reason: label);
+  // Localized titles align to the leading edge of this LTR shell.
+  final direction = Directionality.of(tester.element(target));
+  expect(direction, TextDirection.ltr, reason: label);
+  final alignment = title.textAlign == TextAlign.start
+      ? TextAlign.left
+      : title.textAlign;
+  expect(alignment, TextAlign.left, reason: label);
   expect(style.fontSize, 28, reason: label);
   expect(style.fontWeight, FontWeight.w300, reason: label);
   expect(style.fontFamily, _font, reason: label);

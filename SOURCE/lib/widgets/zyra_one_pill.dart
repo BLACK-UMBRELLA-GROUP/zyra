@@ -1,3 +1,5 @@
+import '../dev/zyra_app_copy.dart';
+import '../dev/zyra_planned_copy_keys.dart';
 import 'package:flutter/material.dart';
 
 import '../theme/zyra_colors.dart';
@@ -14,8 +16,8 @@ class ZyraOnePill extends StatelessWidget {
       borderRadius: BorderRadius.circular(999),
       border: Border.all(color: ZyraColors.journeyGold.withValues(alpha: .6)),
     ),
-    child: Text(
-      'ONE',
+    child: ZyraAppText(
+      ZyraPlannedCopy.k2192e8955d5e,
       style: ZyraText.body(
         size: 11,
         color: ZyraColors.goldText,

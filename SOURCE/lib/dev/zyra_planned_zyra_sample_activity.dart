@@ -1,3 +1,7 @@
+import 'zyra_language_routes.dart';
+import 'zyra_app_copy.dart';
+import 'zyra_language_controller.dart';
+import 'zyra_planned_copy_keys.dart';
 import 'package:flutter/material.dart';
 
 import '../data/zyra_journey_stages.dart';
@@ -13,7 +17,8 @@ import 'zyra_draft_timeline_preview.dart';
 import 'zyra_one_journey_discovery_presentation.dart';
 import 'zyra_request_activity_presentation.dart';
 import 'zyra_request_capacity_choice.dart';
-import 'zyra_view_request_draft_model.dart' show DraftProfile;
+import 'zyra_view_request_draft_model.dart'
+    show DraftProfile, DraftPastRequestOutcome;
 import '../state/app_state.dart';
 import '../state/zyra_developer_samples.dart';
 import '../theme/zyra_colors.dart';
@@ -25,6 +30,24 @@ import '../widgets/zyra_profile_image.dart';
 import 'zyra_planned_connections_section_controller.dart';
 
 final _samples = ZyraDeveloperSamples.instance;
+
+ZyraSourceCopy? _sampleScopedCopy(BuildContext context, ZyraSourceCopy copy) =>
+    ZyraLanguageScope.previewOf(context)?.region == null ? null : copy;
+
+ZyraSourceCopy _sampleRequestStatusCopy(
+  DraftPastRequestOutcome status,
+) => switch (status) {
+  DraftPastRequestOutcome.notTakenUp => const ZyraSourceCopy('Not taken up'),
+  DraftPastRequestOutcome.cancelled => const ZyraSourceCopy('Cancelled'),
+  DraftPastRequestOutcome.youDeclined => const ZyraSourceCopy('You declined'),
+  DraftPastRequestOutcome.youLetItGo => const ZyraSourceCopy('You let it go'),
+};
+
+// This reference field is produced only by ZyraDeveloperSamples._introductionFor
+// from its declared Father/Mother/Brother labels, separately from the name.
+ZyraSourceCopy _sampleIntroductionRelation(
+  ZyraSampleIntroduction introduction,
+) => ZyraSourceCopy(introduction.relation);
 
 void _sampleCompatibility(
   BuildContext context,
@@ -42,7 +65,8 @@ void _sampleCompatibility(
       _samples.isSampleProfileVisible(person.id);
   if (!admitted()) return;
   Navigator.of(context).push<void>(
-    MaterialPageRoute<void>(
+    zyraLanguageMaterialRoute<void>(
+      sourceContext: context,
       builder: (_) => Scaffold(
         body: _SamplePageCanvas(
           child: SafeArea(
@@ -88,7 +112,8 @@ Future<void> _sampleProfileOption(
   final lease = _samples.generation;
   if (option == ZyraFullProfileOption.report) {
     Navigator.of(profileContext).push<void>(
-      MaterialPageRoute<void>(
+      zyraLanguageMaterialRoute<void>(
+        sourceContext: profileContext,
         builder: (reportContext) => Scaffold(
           body: _SamplePageCanvas(
             child: SafeArea(
@@ -101,7 +126,8 @@ Future<void> _sampleProfileOption(
                   onSubmit: () {
                     if (!current()) return;
                     Navigator.of(reportContext).push<void>(
-                      MaterialPageRoute<void>(
+                      zyraLanguageMaterialRoute<void>(
+                        sourceContext: reportContext,
                         builder: (doneContext) => Scaffold(
                           body: _SamplePageCanvas(
                             child: ZyraHelpSafetyPreview(
@@ -194,6 +220,20 @@ Future<void> _sampleProfileOption(
           : hide
           ? 'Your Journey with ${person.firstName} has ended. ${person.firstName} won’t appear again.'
           : 'Your Journey with ${person.firstName} has ended and ${person.firstName} is blocked.',
+      sourceCopy: journey == null
+          ? hide
+                ? const ZyraSourceCopy(
+                    'Hidden. You can show them again in Settings → Hidden and blocked.',
+                  )
+                : const ZyraSourceCopy(
+                    'Blocked. They can no longer see you or contact you.',
+                  )
+          : ZyraSourceCopy(
+              hide
+                  ? 'Your Journey with {0} has ended. {1} won’t appear again.'
+                  : 'Your Journey with {0} has ended and {1} is blocked.',
+              arguments: {'0': person.firstName, '1': person.firstName},
+            ),
     );
   }
 }
@@ -206,6 +246,7 @@ void showZyraSampleProfile(
   DraftProfile person,
   bool Function() current, {
   String? suggestedBy,
+  ZyraSourceCopy? suggestedByCopy,
   bool familyIntroduction = false,
   ZyraFullProfileSituation situation = ZyraFullProfileSituation.general,
   VoidCallback? onAction,
@@ -216,7 +257,8 @@ void showZyraSampleProfile(
   if (!_foreground(context) || !current()) return;
   final originContext = context;
   Navigator.of(context).push<void>(
-    MaterialPageRoute<void>(
+    zyraLanguageMaterialRoute<void>(
+      sourceContext: context,
       fullscreenDialog: false,
       builder: (_) => ListenableBuilder(
         listenable: _samples,
@@ -226,6 +268,7 @@ void showZyraSampleProfile(
             profile: _samples.profileFor(person),
             situation: situation,
             introductionByline: suggestedBy,
+            introductionBylineCopy: suggestedByCopy,
             familyIntroduction: familyIntroduction,
             canAct: current,
             photoBuilder:
@@ -281,11 +324,20 @@ void showZyraSampleProfile(
   );
 }
 
-void _notice(BuildContext context, String text) {
+void _notice(BuildContext context, String text, {ZyraSourceCopy? sourceCopy}) {
   if (context.mounted) {
-    ScaffoldMessenger.maybeOf(
-      context,
-    )?.showSnackBar(SnackBar(content: Text(text)));
+    ScaffoldMessenger.maybeOf(context)?.showSnackBar(
+      SnackBar(
+        content: Text(
+          sourceCopy?.display(context) ?? text,
+          style: zyraAppReadingStyle(
+            context,
+            const TextStyle(),
+            text: sourceCopy?.display(context) ?? text,
+          ),
+        ),
+      ),
+    );
   }
 }
 
@@ -422,6 +474,22 @@ class _ZyraDeveloperJourneyRequestsScreenState
       key: ValueKey(id),
       headerKey: ValueKey('$id-header'),
       profile: _samples.profileFor(request.person),
+      subtitleCopy: request.incoming
+          ? request.suggestedByOwnGuardian
+                ? ZyraSourceCopy(
+                    'Suggested by {0}’s Guardian',
+                    arguments: {'0': request.person.firstName},
+                  )
+                : const ZyraSourceCopy('Journey request')
+          : expiry == null
+          ? const ZyraSourceCopy('Waiting for a response')
+          : _sampleScopedCopy(
+              context,
+              ZyraSourceCopy(
+                'Request sent. It expires on {0}.',
+                arguments: {'0': expiry.toLocal()},
+              ),
+            ),
       subtitle: request.incoming
           ? request.suggestedByOwnGuardian
                 ? 'Suggested by ${request.person.firstName}’s Guardian'
@@ -442,6 +510,7 @@ class _ZyraDeveloperJourneyRequestsScreenState
       },
       primary: ZyraOneJourneyConnectionsAction(
         label: 'View profile',
+        labelCopy: const ZyraSourceCopy('View profile'),
         icon: Icons.visibility_outlined,
         onTap: () => showZyraSampleProfile(
           context,
@@ -461,11 +530,12 @@ class _ZyraDeveloperJourneyRequestsScreenState
               ? () async {
                   if (!present()) return;
                   final confirmed = await showZyraConfirm(
+                    sourceCopy: true,
                     context: context,
-                    title: 'Decline this request?',
-                    body: 'This Journey request moves to Past.',
-                    primaryLabel: 'Decline',
-                    secondaryLabel: 'Keep request',
+                    title: ZyraPlannedCopy.k089868d4bc15,
+                    body: ZyraPlannedCopy.kf3bd5b35479e,
+                    primaryLabel: ZyraPlannedCopy.ka2d285b35287,
+                    secondaryLabel: ZyraPlannedCopy.k3259de868228,
                     canConfirm: present,
                     visibilityListenable: _samples,
                     isVisible: visible,
@@ -488,12 +558,14 @@ class _ZyraDeveloperJourneyRequestsScreenState
           ? (
               ZyraOneJourneyConnectionsAction(
                 label: 'Decline',
+                labelCopy: const ZyraSourceCopy('Decline'),
                 icon: null,
                 onTap: () =>
                     _showRequestRemoval(request, id, current, present, visible),
               ),
               ZyraOneJourneyConnectionsAction(
                 label: 'Accept request',
+                labelCopy: const ZyraSourceCopy('Accept request'),
                 icon: null,
                 onTap: _samples.canAccept(request)
                     ? () {
@@ -508,6 +580,7 @@ class _ZyraDeveloperJourneyRequestsScreenState
           : [
               ZyraOneJourneyConnectionsAction(
                 label: 'Cancel request',
+                labelCopy: const ZyraSourceCopy('Cancel request'),
                 icon: Icons.close,
                 onTap: () =>
                     _showRequestRemoval(request, id, current, present, visible),
@@ -533,7 +606,8 @@ class _ZyraDeveloperJourneyRequestsScreenState
         .join(',');
     ZyraSampleJourney? selected;
     final preparing = await Navigator.of(context).push<ZyraSampleJourney>(
-      MaterialPageRoute<ZyraSampleJourney>(
+      zyraLanguageMaterialRoute<ZyraSampleJourney>(
+        sourceContext: context,
         builder: (routeContext) => Scaffold(
           body: ListenableBuilder(
             listenable: _samples,
@@ -560,6 +634,13 @@ class _ZyraDeveloperJourneyRequestsScreenState
                             id: row.id,
                             name: _name(row.person),
                             subtitle: '${row.person.age} · ${row.person.city}',
+                            subtitleCopy: ZyraSourceCopy(
+                              '{0} · {1}',
+                              arguments: {
+                                '0': row.person.age,
+                                '1': row.person.city,
+                              },
+                            ),
                             portrait: ZyraProfileImage(
                               _samples.profileFor(row.person).photoUrl,
                               width: 52,
@@ -582,12 +663,16 @@ class _ZyraDeveloperJourneyRequestsScreenState
                               final ending = selected!;
                               if (!_foreground(context) || !present()) return;
                               final confirmed = await showZyraConfirm(
+                                sourceCopy: true,
+                                bodyArguments: {
+                                  "0": (ending.person.firstName).toString(),
+                                  "1": (request.person.firstName).toString(),
+                                },
                                 context: context,
-                                title: 'End this Journey and continue?',
-                                body:
-                                    'Your Journey with ${ending.person.firstName} ends and a place opens for ${request.person.firstName}.',
-                                primaryLabel: 'End and continue',
-                                secondaryLabel: 'Keep Journey',
+                                title: ZyraPlannedCopy.keb2d835f92f7,
+                                body: ZyraPlannedCopy.kceaffa8c1f45,
+                                primaryLabel: ZyraPlannedCopy.kd5c097a09fa8,
+                                secondaryLabel: ZyraPlannedCopy.k5e1229b96fde,
                                 canConfirm: present,
                                 visibilityListenable: _samples,
                                 isVisible: () =>
@@ -641,15 +726,18 @@ class _ZyraDeveloperJourneyRequestsScreenState
   ) async {
     if (!current()) return;
     final confirmed = await showZyraConfirm(
+      sourceCopy: true,
       context: context,
       title: request.incoming
-          ? 'Decline this request?'
-          : 'Cancel this request?',
+          ? ZyraPlannedCopy.k089868d4bc15
+          : ZyraPlannedCopy.k1046a5651648,
       body: request.incoming
-          ? 'This Journey request moves to Past.'
-          : 'Your Journey request moves to Past.',
-      primaryLabel: request.incoming ? 'Decline' : 'Cancel request',
-      secondaryLabel: 'Keep request',
+          ? ZyraPlannedCopy.kf3bd5b35479e
+          : ZyraPlannedCopy.k7c1c0c5c72e5,
+      primaryLabel: request.incoming
+          ? ZyraPlannedCopy.ka2d285b35287
+          : ZyraPlannedCopy.k56196683592d,
+      secondaryLabel: ZyraPlannedCopy.k3259de868228,
       canConfirm: present,
       visibilityListenable: _samples,
       isVisible: visible,
@@ -690,6 +778,20 @@ class _ZyraDeveloperJourneyRequestsScreenState
       key: ValueKey(id),
       cardId: id,
       profile: _samples.profileFor(request.person),
+      subtitleCopy: _sampleScopedCopy(
+        context,
+        ZyraSourceCopy(
+          grouped
+              ? request.incoming
+                    ? 'Last received {0} · {1} requests'
+                    : 'Last sent {0} · {1} requests'
+              : request.incoming
+              ? 'Received {0}'
+              : 'Sent {0}',
+          arguments: {'0': request.date, if (grouped) '1': group.length},
+        ),
+      ),
+      statusCopy: _sampleRequestStatusCopy(latest.status),
       subtitle: grouped
           ? 'Last ${direction.toLowerCase()} ${_date(request.date)} · ${group.length} requests'
           : '$direction ${_date(request.date)}',
@@ -700,6 +802,19 @@ class _ZyraDeveloperJourneyRequestsScreenState
           _samples.isCurrentLease(generation) &&
           _tab == 2 &&
           (_samples.history?.contains(latest) ?? false),
+      historyCopies:
+          !grouped || ZyraLanguageScope.previewOf(context)?.region == null
+          ? null
+          : [
+              for (final row in group)
+                (
+                  date: ZyraSourceCopy(
+                    request.incoming ? 'Received {0}' : 'Sent {0}',
+                    arguments: {'0': row.request.date},
+                  ),
+                  status: _sampleRequestStatusCopy(row.status),
+                ),
+            ],
       history: grouped
           ? [
               for (final row in group)
@@ -709,6 +824,15 @@ class _ZyraDeveloperJourneyRequestsScreenState
                 ),
             ]
           : const [],
+      askAgainCopy: askAgain == null
+          ? null
+          : _sampleScopedCopy(
+              context,
+              ZyraSourceCopy(
+                'You can ask {0} again from {1}.',
+                arguments: {'0': request.person.firstName, '1': askAgain},
+              ),
+            ),
       askAgain: askAgain != null
           ? 'You can ask ${request.person.firstName} again from ${_date(askAgain)}.'
           : null,
@@ -735,12 +859,13 @@ class ZyraSampleEndedJourneyCard extends StatelessWidget {
     bool current() => _samples.isCurrentLease(generation) && _present();
     if (!_foreground(context) || !current()) return;
     final confirm = await showZyraConfirm(
+      sourceCopy: true,
+      bodyArguments: {"0": (row.person.firstName).toString()},
       context: context,
-      title: 'Remove this Journey?',
-      body:
-          'It disappears from your Ended Journeys for good, with its Timeline and messages. You can’t undo this. ${row.person.firstName} still sees her copy.',
-      primaryLabel: 'Remove Journey',
-      secondaryLabel: 'Keep Journey',
+      title: ZyraPlannedCopy.kadb88971df27,
+      body: ZyraPlannedCopy.kd208874be58e,
+      primaryLabel: ZyraPlannedCopy.k87b4e97ef71e,
+      secondaryLabel: ZyraPlannedCopy.k5e1229b96fde,
       canConfirm: current,
       visibilityListenable: _samples,
       isVisible: current,
@@ -750,7 +875,11 @@ class ZyraSampleEndedJourneyCard extends StatelessWidget {
         _foreground(context) &&
         current() &&
         _samples.removeEnded(row)) {
-      _notice(context, 'Removed from your Journeys.');
+      _notice(
+        context,
+        'Removed from your Journeys.',
+        sourceCopy: const ZyraSourceCopy('Removed from your Journeys.'),
+      );
     }
   }
 
@@ -765,7 +894,8 @@ class ZyraSampleEndedJourneyCard extends StatelessWidget {
       return;
     }
     Navigator.of(context).push<void>(
-      MaterialPageRoute<void>(
+      zyraLanguageMaterialRoute<void>(
+        sourceContext: context,
         builder: (_) => Scaffold(
           body: ZyraSampleEndedJourneyArchive(
             row: row,
@@ -785,12 +915,14 @@ class ZyraSampleEndedJourneyCard extends StatelessWidget {
       return;
     }
     final confirm = await showZyraConfirm(
+      sourceCopy: true,
+      bodyArguments: {"0": (row.person.firstName).toString()},
       destructive: false,
       context: context,
-      title: 'Request a new Journey?',
-      body: 'Send a new Journey request to ${row.person.firstName}.',
-      primaryLabel: 'Send request',
-      secondaryLabel: 'Keep Journey',
+      title: ZyraPlannedCopy.k7916fa9d5243,
+      body: ZyraPlannedCopy.k25ae6e15058e,
+      primaryLabel: ZyraPlannedCopy.k3a69f897298e,
+      secondaryLabel: ZyraPlannedCopy.k5e1229b96fde,
       canConfirm: () => current() && _samples.mayRestart(row),
       visibilityListenable: _samples,
       isVisible: current,
@@ -801,7 +933,11 @@ class ZyraSampleEndedJourneyCard extends StatelessWidget {
         current() &&
         admitRestart?.call(context) != false &&
         _samples.restart(row)) {
-      _notice(context, 'Journey request sent.');
+      _notice(
+        context,
+        'Journey request sent.',
+        sourceCopy: const ZyraSourceCopy('Journey request sent.'),
+      );
     }
   }
 
@@ -815,6 +951,7 @@ class ZyraSampleEndedJourneyCard extends StatelessWidget {
       headerKey: ValueKey('$id-header'),
       profile: _samples.profileFor(row.person),
       subtitle: 'Journey ended · Timeline kept',
+      subtitleCopy: const ZyraSourceCopy('Journey ended · Timeline kept'),
       cardId: id,
       controller: controller,
       canInteract: () => _foreground(context) && current(),
@@ -828,12 +965,14 @@ class ZyraSampleEndedJourneyCard extends StatelessWidget {
       },
       primary: ZyraOneJourneyConnectionsAction(
         label: 'View Timeline',
+        labelCopy: const ZyraSourceCopy('View Timeline'),
         icon: Icons.history_outlined,
         onTap: () => _archive(context, generation),
       ),
       actions: [
         ZyraOneJourneyConnectionsAction(
           label: 'Request a new Journey',
+          labelCopy: const ZyraSourceCopy('Request a new Journey'),
           icon: Icons.people_outline,
           onTap: _samples.mayRestart(row)
               ? () => _restart(context, generation)
@@ -841,6 +980,7 @@ class ZyraSampleEndedJourneyCard extends StatelessWidget {
         ),
         ZyraOneJourneyConnectionsAction(
           label: 'Remove from my Journeys',
+          labelCopy: const ZyraSourceCopy('Remove from my Journeys'),
           icon: Icons.close,
           dangerLabel: true,
           onTap: () => _remove(context, generation),
@@ -933,7 +1073,8 @@ class _ZyraSampleEndedJourneyArchiveState
       return;
     }
     Navigator.of(context).push<void>(
-      MaterialPageRoute<void>(
+      zyraLanguageMaterialRoute<void>(
+        sourceContext: context,
         builder: (_) => Scaffold(
           body: _SamplePageCanvas(
             child: ListenableBuilder(
@@ -975,7 +1116,7 @@ class _ZyraSampleEndedJourneyArchiveState
                     padding: const EdgeInsets.fromLTRB(20, 16, 20, 110),
                     children: [
                       _SampleRouteTitle(
-                        title: Text(
+                        title: ZyraAppText(
                           bio ? 'Journey Bio' : 'Guardians',
                           style: ZyraText.pageTitle(),
                         ),
@@ -995,19 +1136,17 @@ class _ZyraSampleEndedJourneyArchiveState
                           child: Column(
                             crossAxisAlignment: CrossAxisAlignment.start,
                             children: [
-                              Text(
+                              ZyraAppText(
                                 bio
-                                    ? 'Not shared in this Journey'
-                                    : 'No saved Guardian details',
+                                    ? "Not shared in this Journey"
+                                    : "No saved Guardian details",
                                 style: ZyraText.smallTitle(),
                               ),
                               const SizedBox(height: 10),
-                              Text(
+                              ZyraAppText(
                                 bio
-                                    ? 'Journey Bio was not shared before this Journey ended. '
-                                          'Opening its archive does not unlock private details.'
-                                    : 'No Guardian details were saved in this archive. '
-                                          'Today’s Guardian list is not a record of this past Journey.',
+                                    ? "Journey Bio was not shared before this Journey ended. Opening its archive does not unlock private details."
+                                    : "No Guardian details were saved in this archive. Today’s Guardian list is not a record of this past Journey.",
                                 style: ZyraText.body(size: 14),
                               ),
                             ],
@@ -1032,7 +1171,8 @@ void _openSampleJourney(BuildContext context, ZyraSampleJourney row) {
   }
   final lease = _samples.generation;
   Navigator.of(context).push<void>(
-    MaterialPageRoute<void>(
+    zyraLanguageMaterialRoute<void>(
+      sourceContext: context,
       builder: (_) => _SampleJourneyScreen(attemptId: row.id, lease: lease),
     ),
   );
@@ -1072,8 +1212,11 @@ class _SampleJourneyScreen extends StatelessWidget {
                       const BackButton(),
                       Expanded(
                         child: ZyraDeveloperTitle(
-                          child: Text(
-                            'Journey with ${person.firstName}',
+                          child: ZyraAppText(
+                            ZyraPlannedCopy.kce04fa00d643,
+                            arguments: {
+                              "0": zyraAppArgument(context, person.firstName),
+                            },
                             style: ZyraText.pageTitle(),
                           ),
                         ),
@@ -1087,25 +1230,47 @@ class _SampleJourneyScreen extends StatelessWidget {
                     padding: const EdgeInsets.all(20),
                     children: [
                       if (row.preparing) ...[
-                        Text(
-                          'Choose to begin, together.',
+                        ZyraAppText(
+                          "Choose to begin, together.",
                           style: ZyraText.bigLine(),
                         ),
                         const SizedBox(height: 12),
-                        Text(
-                          'You both accepted the invitation. Each person still chooses to begin. Until then, no conversation or private compatibility result opens.',
+                        ZyraAppText(
+                          "You both accepted the invitation. Each person still chooses to begin. Until then, no conversation or private compatibility result opens.",
                           style: ZyraText.subtext(size: 14),
                         ),
                         const SizedBox(height: 16),
                         Text(
-                          'You: ${ownReady ? 'ready' : 'not yet confirmed'}',
+                          ownReady
+                              ? zyraAppCopy(context, "You: ready")
+                              : zyraAppCopy(context, "You: not yet confirmed"),
                           style: ZyraText.body(
                             size: 14,
                             color: ZyraColors.accentOnCanvas,
                           ),
                         ),
                         Text(
-                          '${person.firstName}: ${peerReady ? 'ready' : 'waiting'}',
+                          peerReady
+                              ? zyraAppCopy(
+                                  context,
+                                  "{0}: ready",
+                                  arguments: {
+                                    "0": zyraAppArgument(
+                                      context,
+                                      person.firstName,
+                                    ),
+                                  },
+                                )
+                              : zyraAppCopy(
+                                  context,
+                                  "{0}: waiting",
+                                  arguments: {
+                                    "0": zyraAppArgument(
+                                      context,
+                                      person.firstName,
+                                    ),
+                                  },
+                                ),
                           style: ZyraText.subtext(size: 14),
                         ),
                         const SizedBox(height: 16),
@@ -1117,8 +1282,8 @@ class _SampleJourneyScreen extends StatelessWidget {
                                     _samples.markReady(row, peer: false);
                                   }
                                 },
-                          child: Text(
-                            ownReady ? 'You are ready' : 'I’m ready to begin',
+                          child: ZyraAppText(
+                            ownReady ? "You are ready" : "I’m ready to begin",
                           ),
                         ),
                         OutlinedButton(
@@ -1141,12 +1306,12 @@ class _SampleJourneyScreen extends StatelessWidget {
                                   }
                                 }
                               : null,
-                          child: const Text('Begin your Journey'),
+                          child: const ZyraAppText('Begin your Journey'),
                         ),
                       ] else if (stage != null) ...[
-                        Text(stage.label, style: ZyraText.bigLine()),
+                        ZyraAppText(stage.label, style: ZyraText.bigLine()),
                         const SizedBox(height: 12),
-                        Text(
+                        ZyraAppText(
                           stage.introduction,
                           style: ZyraText.subtext(size: 14),
                         ),
@@ -1169,7 +1334,7 @@ class _SampleJourneyScreen extends StatelessWidget {
                             Navigator.of(context).pop();
                           }
                         },
-                        child: const Text('End Journey'),
+                        child: const ZyraAppText(ZyraPlannedCopy.k6d284de37f22),
                       ),
                     ],
                   ),
@@ -1190,13 +1355,15 @@ Future<bool> _confirmEnd(
   int lease,
 ) async =>
     await showZyraConfirm(
+      sourceCopy: true,
+      bodyArguments: {"0": (row.person.firstName).toString()},
       context: context,
-      title: 'End this Journey?',
+      title: ZyraPlannedCopy.k403e6b252d0e,
       body: row.preparing
-          ? 'Your Journey with ${row.person.firstName} ends before it begins. Your place is free.'
-          : 'Your Journey with ${row.person.firstName} will move to Ended Journeys.',
-      primaryLabel: 'End Journey',
-      secondaryLabel: 'Keep Journey',
+          ? ZyraPlannedCopy.kf54dc5997473
+          : ZyraPlannedCopy.k11ba5f5bdf57,
+      primaryLabel: ZyraPlannedCopy.k6d284de37f22,
+      secondaryLabel: ZyraPlannedCopy.k5e1229b96fde,
       canConfirm: present,
       visibilityListenable: _samples,
       isVisible: () => _samples.isCurrentLease(lease),
@@ -1260,7 +1427,7 @@ class ZyraSampleActiveJourneyCard extends StatelessWidget {
         onPressed: () {
           if (present()) _openSampleJourney(context, row);
         },
-        child: const Text('Continue Journey'),
+        child: const ZyraAppText(ZyraPlannedCopy.k3f72465ed8ee),
       ),
       actions: Row(
         children: [
@@ -1276,7 +1443,7 @@ class ZyraSampleActiveJourneyCard extends StatelessWidget {
                 _openSampleJourney(context, row);
               },
             ),
-            child: const Text('View profile'),
+            child: const ZyraAppText(ZyraPlannedCopy.kd4788f256f73),
           ),
           TextButton(
             onPressed: () async {
@@ -1289,7 +1456,7 @@ class ZyraSampleActiveJourneyCard extends StatelessWidget {
                 _samples.endActive(row);
               }
             },
-            child: const Text('End Journey'),
+            child: const ZyraAppText(ZyraPlannedCopy.k6d284de37f22),
           ),
         ],
       ),
@@ -1316,12 +1483,19 @@ Future<void> showZyraSampleFamilyAnswerOutcome(
   }
   switch (row.phase) {
     case ZyraFamilyIntroductionPhase.bothFamiliesOpen:
-      _notice(context, 'Your answer is saved.');
+      _notice(
+        context,
+        'Your answer is saved.',
+        sourceCopy: const ZyraSourceCopy('Your answer is saved.'),
+      );
     case ZyraFamilyIntroductionPhase.notTakenForward:
       onResolved?.call();
       _notice(
         context,
         'Not taken forward. Neither of you is told who answered no.',
+        sourceCopy: const ZyraSourceCopy(
+          'Not taken forward. Neither of you is told who answered no.',
+        ),
       );
     case ZyraFamilyIntroductionPhase.choosingPlace:
       await _prepareSampleFamily(
@@ -1345,6 +1519,10 @@ void _showSampleFamilyPreparation(
   _notice(
     context,
     'You both said yes. Your Journey with ${journey.person.firstName} is preparing.',
+    sourceCopy: ZyraSourceCopy(
+      'You both said yes. Your Journey with {0} is preparing.',
+      arguments: {'0': journey.person.firstName},
+    ),
   );
   _openSampleJourney(context, journey);
 }
@@ -1371,7 +1549,8 @@ Future<void> _prepareSampleFamily(
     if (choices.isEmpty) return;
     ZyraSampleJourney? selected;
     preparing = await Navigator.of(context).push<ZyraSampleJourney>(
-      MaterialPageRoute(
+      zyraLanguageMaterialRoute(
+        sourceContext: context,
         builder: (context) => Scaffold(
           body: _SamplePageCanvas(
             child: SafeArea(
@@ -1390,6 +1569,13 @@ Future<void> _prepareSampleFamily(
                           name: _name(journey.person),
                           subtitle:
                               '${journey.person.age} · ${journey.person.city}',
+                          subtitleCopy: ZyraSourceCopy(
+                            '{0} · {1}',
+                            arguments: {
+                              '0': journey.person.age,
+                              '1': journey.person.city,
+                            },
+                          ),
                           portrait: ZyraProfileImage(
                             _samples.profileFor(journey.person).photoUrl,
                             width: 52,
@@ -1418,12 +1604,16 @@ Future<void> _prepareSampleFamily(
                               return;
                             }
                             final confirmed = await showZyraConfirm(
+                              sourceCopy: true,
+                              bodyArguments: {
+                                "0": (ending.person.firstName).toString(),
+                                "1": (person.firstName).toString(),
+                              },
                               context: context,
-                              title: 'End this Journey and continue?',
-                              body:
-                                  'Your Journey with ${ending.person.firstName} ends and a place opens for ${person.firstName}.',
-                              primaryLabel: 'End and continue',
-                              secondaryLabel: 'Keep Journey',
+                              title: ZyraPlannedCopy.keb2d835f92f7,
+                              body: ZyraPlannedCopy.kceaffa8c1f45,
+                              primaryLabel: ZyraPlannedCopy.kd5c097a09fa8,
+                              secondaryLabel: ZyraPlannedCopy.k5e1229b96fde,
                               canConfirm: canChoose,
                               visibilityListenable: _samples,
                               isVisible: () => _samples.isCurrentLease(lease),
@@ -1587,6 +1777,35 @@ class _ZyraSampleIntroductionsListState
       key: ValueKey(id),
       headerKey: ValueKey('$id-header'),
       profile: _samples.profileFor(person),
+      subtitleCopy: held
+          ? ZyraSourceCopy(
+              'You both said yes · waiting for {0}',
+              arguments: {'0': other},
+            )
+          : choosing
+          ? const ZyraSourceCopy('You both said yes')
+          : waiting
+          ? ZyraSourceCopy(
+              'Your answer is saved · waiting for {0}',
+              arguments: {'0': person.firstName},
+            )
+          : const ZyraSourceCopy('Both families agree to introduce you'),
+      detailCopy: held
+          ? ending == null
+                ? ZyraSourceCopy(
+                    'Waiting for {0} to confirm. Nothing changes for you until then.',
+                    arguments: {'0': other},
+                  )
+                : ZyraSourceCopy(
+                    'Waiting for {0} to confirm. Your Journey with {1} ends only when they confirm.',
+                    arguments: {'0': other, '1': ending},
+                  )
+          : !waiting || choosing
+          ? null
+          : ZyraSourceCopy(
+              '{0} won’t see your answer, and you won’t see theirs, until you have both answered.',
+              arguments: {'0': person.firstName},
+            ),
       subtitle: held
           ? 'You both said yes · waiting for $other'
           : choosing
@@ -1606,6 +1825,7 @@ class _ZyraSampleIntroductionsListState
       quietAction: row.canChangeAnswer(side)
           ? ZyraOneJourneyConnectionsAction(
               label: 'Change my answer',
+              labelCopy: const ZyraSourceCopy('Change my answer'),
               icon: null,
               onTap: () {
                 if (current()) _samples.changeFamilyIntroductionAnswer(row);
@@ -1623,6 +1843,7 @@ class _ZyraSampleIntroductionsListState
       showPrimary: !waiting,
       primary: ZyraOneJourneyConnectionsAction(
         label: 'View profile',
+        labelCopy: const ZyraSourceCopy('View profile'),
         icon: Icons.visibility_outlined,
         onTap: () => showZyraSampleProfile(
           context,
@@ -1639,11 +1860,13 @@ class _ZyraSampleIntroductionsListState
           : (
               ZyraOneJourneyConnectionsAction(
                 label: 'Not for me',
+                labelCopy: const ZyraSourceCopy('Not for me'),
                 icon: null,
                 onTap: () => ownAnswer(false),
               ),
               ZyraOneJourneyConnectionsAction(
                 label: 'I’d like to begin',
+                labelCopy: const ZyraSourceCopy('I’d like to begin'),
                 icon: null,
                 onTap: () => ownAnswer(true),
               ),
@@ -1652,6 +1875,7 @@ class _ZyraSampleIntroductionsListState
         if (!waiting && widget.onAskMyGuardians != null)
           ZyraOneJourneyConnectionsAction(
             label: 'Ask my Guardians',
+            labelCopy: const ZyraSourceCopy('Ask my Guardians'),
             icon: Icons.chat_bubble_outline,
             onTap: () {
               if (current()) widget.onAskMyGuardians!(person.id, row.id);
@@ -1691,13 +1915,18 @@ class _ZyraSampleIntroductionsListState
                   }
                 } else if (_samples.letFamilyIntroductionGo(row)) {
                   _expansion.collapseAll();
-                  _notice(context, 'Not taken forward.');
+                  _notice(
+                    context,
+                    'Not taken forward.',
+                    sourceCopy: const ZyraSourceCopy('Not taken forward.'),
+                  );
                 }
               },
             )
         else if (choosing)
           ZyraOneJourneyConnectionsAction(
             label: 'Choose a place',
+            labelCopy: const ZyraSourceCopy('Choose a place'),
             icon: null,
             onTap: () {
               if (current()) showAnswerOutcome();
@@ -1720,6 +1949,13 @@ class _ZyraSampleIntroductionsListState
       profile: _samples.profileFor(person),
       subtitle:
           'Put forward by ${introduction.guardianName} · ${introduction.relation}',
+      subtitleCopy: ZyraSourceCopy(
+        'Put forward by {0} · {1}',
+        arguments: {
+          '0': introduction.guardianName,
+          '1': _sampleIntroductionRelation(introduction),
+        },
+      ),
       cardId: id,
       controller: _expansion,
       canInteract: current,
@@ -1733,6 +1969,7 @@ class _ZyraSampleIntroductionsListState
       },
       primary: ZyraOneJourneyConnectionsAction(
         label: 'View profile',
+        labelCopy: const ZyraSourceCopy('View profile'),
         icon: Icons.visibility_outlined,
         onTap: () => showZyraSampleProfile(
           context,
@@ -1740,6 +1977,13 @@ class _ZyraSampleIntroductionsListState
           present,
           suggestedBy:
               '${introduction.guardianName} · ${introduction.relation}',
+          suggestedByCopy: ZyraSourceCopy(
+            '{0} · {1}',
+            arguments: {
+              '0': introduction.guardianName,
+              '1': _sampleIntroductionRelation(introduction),
+            },
+          ),
           situation: ZyraFullProfileSituation.introduction,
           onActionFromProfile: (profileContext) {
             if (!present() ||
@@ -1753,6 +1997,10 @@ class _ZyraSampleIntroductionsListState
             _notice(
               context,
               'Request sent to ${person.firstName}. It’s in Journey requests → Sent.',
+              sourceCopy: ZyraSourceCopy(
+                'Request sent to {0}. It’s in Journey requests → Sent.',
+                arguments: {'0': person.firstName},
+              ),
             );
           },
           onSecondary: () {
@@ -1762,6 +2010,10 @@ class _ZyraSampleIntroductionsListState
             _notice(
               context,
               'Declined. ${introduction.guardianName} sees “Not taken forward”.',
+              sourceCopy: ZyraSourceCopy(
+                'Declined. {0} sees “Not taken forward”.',
+                arguments: {'0': introduction.guardianName},
+              ),
             );
           },
         ),
@@ -1770,6 +2022,7 @@ class _ZyraSampleIntroductionsListState
         if (widget.onAskMyGuardians != null)
           ZyraOneJourneyConnectionsAction(
             label: 'Ask my Guardians',
+            labelCopy: const ZyraSourceCopy('Ask my Guardians'),
             icon: Icons.chat_bubble_outline,
             onTap: () {
               if (current()) widget.onAskMyGuardians!(person.id, null);
@@ -1779,6 +2032,7 @@ class _ZyraSampleIntroductionsListState
       pairedActions: (
         ZyraOneJourneyConnectionsAction(
           label: 'Decline',
+          labelCopy: const ZyraSourceCopy('Decline'),
           icon: null,
           onTap: () {
             if (!current() || !_samples.declineIntroduction(person)) return;
@@ -1786,11 +2040,16 @@ class _ZyraSampleIntroductionsListState
             _notice(
               context,
               'Declined. ${introduction.guardianName} sees “Not taken forward”.',
+              sourceCopy: ZyraSourceCopy(
+                'Declined. {0} sees “Not taken forward”.',
+                arguments: {'0': introduction.guardianName},
+              ),
             );
           },
         ),
         ZyraOneJourneyConnectionsAction(
           label: 'Request a Journey',
+          labelCopy: const ZyraSourceCopy('Request a Journey'),
           icon: null,
           onTap: _samples.canRequestIntroduction(person)
               ? () {
@@ -1804,6 +2063,10 @@ class _ZyraSampleIntroductionsListState
                   _notice(
                     context,
                     'Request sent to ${person.firstName}. It’s in Journey requests → Sent.',
+                    sourceCopy: ZyraSourceCopy(
+                      'Request sent to {0}. It’s in Journey requests → Sent.',
+                      arguments: {'0': person.firstName},
+                    ),
                   );
                 }
               : null,
@@ -1836,6 +2099,16 @@ class _ZyraSampleIntroductionsListState
           cardId: 'past-family-introduction-${row.id}',
           profile: _samples.profileFor(_samples.familyIntroductionPerson(row)!),
           subtitle: 'Introduced ${_date(row.date)} · family introduction',
+          subtitleCopy: _sampleScopedCopy(
+            context,
+            ZyraSourceCopy(
+              'Introduced {0} · family introduction',
+              arguments: {'0': row.date},
+            ),
+          ),
+          statusCopy: row.phase == ZyraFamilyIntroductionPhase.preparing
+              ? const ZyraSourceCopy('You both said yes · Journey begun')
+              : const ZyraSourceCopy('Not taken forward'),
           status: row.phase == ZyraFamilyIntroductionPhase.preparing
               ? 'You both said yes · Journey begun'
               : 'Not taken forward',
@@ -1847,6 +2120,24 @@ class _ZyraSampleIntroductionsListState
           profile: _samples.profileFor(row.introduction.person),
           subtitle:
               'Introduced ${_date(row.introduction.introducedAt)} · from ${row.introduction.guardianName}',
+          statusCopy: switch (row.outcome) {
+            ZyraSampleIntroductionOutcome.requested => const ZyraSourceCopy(
+              'Journey requested',
+            ),
+            ZyraSampleIntroductionOutcome.declined => const ZyraSourceCopy(
+              'You declined',
+            ),
+          },
+          subtitleCopy: _sampleScopedCopy(
+            context,
+            ZyraSourceCopy(
+              'Introduced {0} · from {1}',
+              arguments: {
+                '0': row.introduction.introducedAt,
+                '1': row.introduction.guardianName,
+              },
+            ),
+          ),
           status: row.label,
         ),
     ];

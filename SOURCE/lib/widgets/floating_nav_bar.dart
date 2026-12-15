@@ -1,3 +1,4 @@
+import '../dev/zyra_app_copy.dart';
 import 'zyra_floating_surface.dart';
 // Shared floating glassmorphic nav bar — 2026-07-19.
 //
@@ -253,6 +254,9 @@ class FloatingNavBar extends StatefulWidget {
   final ValueChanged<int> onTap;
   final bool showLabels;
 
+  /// Caller-owned display projection; null preserves existing shared semantics.
+  final String? Function(FloatingNavItem item)? semanticValueFor;
+
   /// A protected/local caller may own its feedback setting independently.
   /// Null preserves the ordinary member's shared Personalisation choice.
   final ZyraHapticLevel? hapticLevel;
@@ -287,6 +291,7 @@ class FloatingNavBar extends StatefulWidget {
     required this.currentIndex,
     required this.onTap,
     this.showLabels = false,
+    this.semanticValueFor,
     this.commitOnRelease = false,
     this.contentEdgeInset,
     this.hapticLevel,
@@ -320,12 +325,15 @@ class _FloatingNavBarState extends State<FloatingNavBar> {
   bool _leftPressedCell = false;
   int _semanticsEpoch = 0;
   bool? _lastQuietMotion;
+  TextDirection? _lastDirection;
 
   @override
   void didChangeDependencies() {
     super.didChangeDependencies();
     final quietMotion = _quietNavigationMotion(context);
-    if (_lastQuietMotion != null && quietMotion != _lastQuietMotion) {
+    final direction = Directionality.of(context);
+    if ((_lastQuietMotion != null && quietMotion != _lastQuietMotion) ||
+        (_lastDirection != null && direction != _lastDirection)) {
       // Recreating an implicit-animation subtree settles any in-flight visual
       // motion. An interrupted pointer preview must not remain latched to it.
       _touchX = null;
@@ -335,6 +343,7 @@ class _FloatingNavBarState extends State<FloatingNavBar> {
       _semanticsEpoch++;
     }
     _lastQuietMotion = quietMotion;
+    _lastDirection = direction;
   }
 
   @override
@@ -374,8 +383,10 @@ class _FloatingNavBarState extends State<FloatingNavBar> {
 
   int _indexForX(double x, double barWidth) {
     final cellWidth = barWidth / widget.items.length;
-    final i = (x / cellWidth).floor();
-    return i.clamp(0, widget.items.length - 1);
+    final physical = (x / cellWidth).floor().clamp(0, widget.items.length - 1);
+    return Directionality.of(context) == TextDirection.rtl
+        ? widget.items.length - 1 - physical
+        : physical;
   }
 
   void _beginTouchAt(double x, double barWidth) {
@@ -455,6 +466,7 @@ class _FloatingNavBarState extends State<FloatingNavBar> {
     if (widget.lockedTabBar && !widget.commitOnRelease) {
       return _LockedFloatingTabBar(
         items: widget.items,
+        semanticValueFor: widget.semanticValueFor,
         currentIndex: widget.currentIndex,
         onTap: widget.onTap,
         contentEdgeInset: widget.contentEdgeInset,
@@ -597,7 +609,13 @@ class _FloatingNavBarState extends State<FloatingNavBar> {
                               0.0,
                               barWidth - highlightWidth,
                             )
-                          : cellWidth * widget.currentIndex +
+                          : cellWidth *
+                                    (Directionality.of(context) ==
+                                            TextDirection.rtl
+                                        ? widget.items.length -
+                                              1 -
+                                              widget.currentIndex
+                                        : widget.currentIndex) +
                                 (cellWidth - highlightWidth) / 2;
                       final liveIndex = dragging
                           ? _indexForX(_touchX!, barWidth)
@@ -777,10 +795,21 @@ class _FloatingNavBarState extends State<FloatingNavBar> {
                                       enabled: widget.interactionEnabled,
                                       selected: i == widget.currentIndex,
                                       label: item.label,
-                                      value: item.badge > 0
-                                          ? '${item.badge} unread'
+                                      value: widget.semanticValueFor != null
+                                          ? widget.semanticValueFor!(item)
+                                          : item.badge > 0
+                                          ? zyraAppCopy(
+                                              context,
+                                              '{0} unread',
+                                              arguments: {
+                                                '0': zyraAppArgument(
+                                                  context,
+                                                  item.badge,
+                                                ),
+                                              },
+                                            )
                                           : item.dot
-                                          ? 'New activity'
+                                          ? zyraAppCopy(context, 'New activity')
                                           : null,
                                       onTap: widget.interactionEnabled
                                           ? () => _activateSemanticItem(
@@ -901,6 +930,7 @@ class _FloatingNavBarState extends State<FloatingNavBar> {
 class _LockedFloatingTabBar extends StatefulWidget {
   const _LockedFloatingTabBar({
     required this.items,
+    required this.semanticValueFor,
     required this.currentIndex,
     required this.onTap,
     required this.contentEdgeInset,
@@ -909,6 +939,7 @@ class _LockedFloatingTabBar extends StatefulWidget {
   });
 
   final List<FloatingNavItem> items;
+  final String? Function(FloatingNavItem item)? semanticValueFor;
   final int currentIndex;
   final ValueChanged<int> onTap;
   final double? contentEdgeInset;
@@ -920,6 +951,21 @@ class _LockedFloatingTabBar extends StatefulWidget {
 }
 
 class _LockedFloatingTabBarState extends State<_LockedFloatingTabBar> {
+  TextDirection? _direction;
+  @override
+  void didChangeDependencies() {
+    super.didChangeDependencies();
+    final direction = Directionality.of(context);
+    if (_direction != null && _direction != direction) {
+      _epoch++;
+      _pointer = null;
+      _pointerEpoch = null;
+      _tapIndex = null;
+      _scrubIndex = null;
+    }
+    _direction = direction;
+  }
+
   static const _slot = 44.0;
   static const _icon = 21.0;
   static const _underlineInset = 10.0;
@@ -983,12 +1029,20 @@ class _LockedFloatingTabBarState extends State<_LockedFloatingTabBar> {
     widget.onTap(index);
   }
 
-  int _indexAt(double x, double cellWidth) =>
-      (x / cellWidth).floor().clamp(0, widget.items.length - 1);
+  int _indexAt(double x, double cellWidth) {
+    final physical = (x / cellWidth).floor().clamp(0, widget.items.length - 1);
+    return _direction == TextDirection.rtl
+        ? widget.items.length - 1 - physical
+        : physical;
+  }
 
   int? _tapSlot(Offset point, BoxConstraints bounds, double cellWidth) {
     final index = _indexAt(point.dx, cellWidth);
-    final center = (index + .5) * cellWidth;
+    final physical = (point.dx / cellWidth).floor().clamp(
+      0,
+      widget.items.length - 1,
+    );
+    final center = (physical + .5) * cellWidth;
     if ((point.dx - center).abs() > _slot / 2 ||
         (point.dy - bounds.maxHeight / 2).abs() > _slot / 2) {
       return null;
@@ -1023,10 +1077,16 @@ class _LockedFloatingTabBarState extends State<_LockedFloatingTabBar> {
           enabled: widget.interactionEnabled,
           selected: selected,
           label: item.label,
-          value: item.badge > 0
-              ? '${item.badge} unread'
+          value: widget.semanticValueFor != null
+              ? widget.semanticValueFor!(item)
+              : item.badge > 0
+              ? zyraAppCopy(
+                  context,
+                  '{0} unread',
+                  arguments: {'0': zyraAppArgument(context, item.badge)},
+                )
               : item.dot
-              ? 'New activity'
+              ? zyraAppCopy(context, 'New activity')
               : null,
           excludeSemantics: true,
           onTap: widget.interactionEnabled

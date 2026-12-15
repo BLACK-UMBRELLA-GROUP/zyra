@@ -1,3 +1,6 @@
+import '../dev/zyra_language_routes.dart';
+import '../dev/zyra_app_copy.dart';
+import '../dev/zyra_planned_copy_keys.dart';
 // Shared scaffold for every onboarding question screen — wires together
 // the gradient background, top bar, scrollable content, privacy
 // indicator, and FAB per Onboarding Rules & UX §SCREEN ANATOMY.
@@ -16,6 +19,12 @@ import 'zyra_onboarding_direction_style.dart';
 class OnboardingScaffold extends StatelessWidget {
   final ZyraBackgroundVariant background;
   final String chapterName;
+  final bool sourceCopy;
+  final ZyraSourceCopy? chapterCopy,
+      progressCopy,
+      questionCopy,
+      subtextCopy,
+      privacyCopy;
   final double chapterProgress;
   final String? progressLabel;
   final bool chapterComplete;
@@ -71,7 +80,29 @@ class OnboardingScaffold extends StatelessWidget {
     this.accountExitExpectedUserId,
     this.continueActionKey = const ValueKey('onboarding_continue'),
     this.onFinishLater,
+    this.sourceCopy = false,
+    this.chapterCopy,
+    this.progressCopy,
+    this.questionCopy,
+    this.subtextCopy,
+    this.privacyCopy,
   });
+
+  Widget _sourceText(
+    BuildContext context,
+    String original,
+    ZyraSourceCopy? copy, {
+    required TextStyle style,
+    TextAlign? textAlign,
+  }) {
+    if (copy == null) return Text(original, style: style, textAlign: textAlign);
+    final shown = copy.display(context);
+    return Text(
+      shown,
+      style: zyraAppReadingStyle(context, style, text: shown),
+      textAlign: textAlign == TextAlign.left ? TextAlign.start : textAlign,
+    );
+  }
 
   void _showHelpSheet(BuildContext context) {
     showModalBottomSheet(
@@ -80,34 +111,58 @@ class OnboardingScaffold extends StatelessWidget {
       shape: const RoundedRectangleBorder(
         borderRadius: BorderRadius.vertical(top: Radius.circular(20)),
       ),
-      builder: (ctx) => SafeArea(
-        child: Padding(
-          padding: const EdgeInsets.all(20),
-          child: Column(
-            mainAxisSize: MainAxisSize.min,
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              Text('Question details', style: ZyraText.heading(size: 16)),
-              SizedBox(height: 14),
-              Text(question, style: ZyraText.body(size: 14)),
-              if (subtext != null) ...[
-                const SizedBox(height: 10),
-                Text(subtext!, style: ZyraText.subtext(size: 13)),
+      builder: zyraLanguageRouteBuilder(
+        context,
+        (ctx) => SafeArea(
+          child: Padding(
+            padding: const EdgeInsets.all(20),
+            child: Column(
+              mainAxisSize: MainAxisSize.min,
+              crossAxisAlignment: CrossAxisAlignment.start,
+              children: [
+                _sourceText(
+                  ctx,
+                  (const ZyraSourceCopy(
+                    ZyraPlannedCopy.k86d7826cccd1,
+                  )).original,
+                  sourceCopy
+                      ? const ZyraSourceCopy(ZyraPlannedCopy.k86d7826cccd1)
+                      : null,
+                  style: ZyraText.heading(size: 16),
+                ),
+                SizedBox(height: 14),
+                _sourceText(
+                  ctx,
+                  question,
+                  questionCopy,
+                  style: ZyraText.body(size: 14),
+                ),
+                if (subtext != null) ...[
+                  const SizedBox(height: 10),
+                  _sourceText(
+                    ctx,
+                    subtext!,
+                    subtextCopy,
+                    style: ZyraText.subtext(size: 13),
+                  ),
+                ],
+                if (privacy != null)
+                  PrivacyIndicator(
+                    level: privacy!,
+                    overrideText: privacyOverrideText,
+                    sourceCopy: sourceCopy,
+                    overrideCopy: privacyCopy,
+                  ),
+                const SizedBox(height: 18),
+                Align(
+                  alignment: Alignment.centerRight,
+                  child: TextButton(
+                    onPressed: () => Navigator.of(ctx).pop(),
+                    child: const ZyraAppText(ZyraPlannedCopy.k7d9eb7acb13e),
+                  ),
+                ),
               ],
-              if (privacy != null)
-                PrivacyIndicator(
-                  level: privacy!,
-                  overrideText: privacyOverrideText,
-                ),
-              const SizedBox(height: 18),
-              Align(
-                alignment: Alignment.centerRight,
-                child: TextButton(
-                  onPressed: () => Navigator.of(ctx).pop(),
-                  child: const Text('Close'),
-                ),
-              ),
-            ],
+            ),
           ),
         ),
       ),
@@ -123,6 +178,9 @@ class OnboardingScaffold extends StatelessWidget {
             MediaQuery.textScalerOf(context).scale(1) > 1.2);
     final topBar = OnboardingTopBar(
       chapterName: chapterName,
+      sourceCopy: sourceCopy,
+      chapterCopy: chapterCopy,
+      progressCopy: progressCopy,
       chapterProgress: chapterProgress,
       progressLabel: progressLabel,
       chapterComplete: chapterComplete,
@@ -157,8 +215,8 @@ class OnboardingScaffold extends StatelessWidget {
                 child: TextButton(
                   key: const ValueKey('onboarding_finish_later'),
                   onPressed: onFinishLater,
-                  child: Text(
-                    'Finish later',
+                  child: ZyraAppText(
+                    ZyraPlannedCopy.kebe1b4195ee4,
                     style: ZyraText.subtext(
                       size: 12,
                       color: ZyraColors.goldText,
@@ -191,8 +249,10 @@ class OnboardingScaffold extends StatelessWidget {
             ],
             SizedBox(
               width: double.infinity,
-              child: Text(
+              child: _sourceText(
+                context,
                 question,
+                questionCopy,
                 textAlign: previewStyle?.centered == true
                     ? TextAlign.center
                     : TextAlign.left,
@@ -203,8 +263,10 @@ class OnboardingScaffold extends StatelessWidget {
               SizedBox(height: 8),
               SizedBox(
                 width: double.infinity,
-                child: Text(
+                child: _sourceText(
+                  context,
                   subtext!,
+                  subtextCopy,
                   textAlign: previewStyle?.centered == true
                       ? TextAlign.center
                       : TextAlign.left,
@@ -226,6 +288,8 @@ class OnboardingScaffold extends StatelessWidget {
               PrivacyIndicator(
                 level: privacy!,
                 overrideText: privacyOverrideText,
+                sourceCopy: sourceCopy,
+                overrideCopy: privacyCopy,
               ),
           ],
         ),
@@ -252,7 +316,10 @@ class OnboardingScaffold extends StatelessWidget {
               key: continueActionKey,
               onPressed: fabActive ? onContinue : null,
               style: previewStyle.primaryButtonStyle,
-              child: Text('Continue', style: ZyraText.button()),
+              child: ZyraAppText(
+                ZyraPlannedCopy.k31fbef162594,
+                style: ZyraText.button(),
+              ),
             ),
           );
     return Scaffold(
@@ -316,7 +383,7 @@ class _OnboardingBackCue extends StatelessWidget {
   Widget build(BuildContext context) {
     return Semantics(
       button: true,
-      label: 'Previous page',
+      label: zyraAppCopy(context, "Previous page"),
       child: InkWell(
         key: const ValueKey('onboarding_back'),
         onTap: onPressed,
@@ -331,7 +398,7 @@ class _OnboardingBackCue extends StatelessWidget {
                 size: 21,
               ),
               if (showLabel)
-                Text(
+                ZyraAppText(
                   'Previous page',
                   style: ZyraText.subtext(
                     size: 13,
@@ -363,7 +430,7 @@ class _OnboardingContinueCue extends StatelessWidget {
     return Semantics(
       button: true,
       enabled: active,
-      label: 'Continue',
+      label: zyraAppCopy(context, "Continue"),
       child: InkWell(
         key: actionKey,
         onTap: active ? onPressed : null,
@@ -374,7 +441,10 @@ class _OnboardingContinueCue extends StatelessWidget {
             children: [
               Icon(Icons.keyboard_arrow_down_rounded, color: color, size: 25),
               SizedBox(height: 3),
-              Text('Continue', style: ZyraText.helper(color: color)),
+              ZyraAppText(
+                ZyraPlannedCopy.k31fbef162594,
+                style: ZyraText.helper(color: color),
+              ),
             ],
           ),
         ),

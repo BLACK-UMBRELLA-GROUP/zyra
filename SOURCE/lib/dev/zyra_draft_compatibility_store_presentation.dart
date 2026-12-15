@@ -1,3 +1,6 @@
+import 'zyra_app_copy.dart';
+import 'zyra_membership_copy.dart';
+import 'zyra_planned_copy_keys.dart';
 import '../theme/zyra_button_style.dart';
 import '../widgets/zyra_developer_title.dart';
 import 'package:flutter/material.dart';
@@ -22,6 +25,7 @@ class ZyraDraftCompatibilityStorePresentation extends StatefulWidget {
     this.onTerms,
     this.founderPreview = false,
     this.onPurchaseNotice,
+    this.onSourceNotice,
     this.canRetainLegal,
     this.storePlatform = TargetPlatform.iOS,
   }) : assert(balance == null || balance >= 0);
@@ -32,6 +36,7 @@ class ZyraDraftCompatibilityStorePresentation extends StatefulWidget {
   final VoidCallback? onTerms;
   final bool founderPreview;
   final ValueChanged<String>? onPurchaseNotice;
+  final ValueChanged<ZyraSourceCopy>? onSourceNotice;
   final bool Function()? canRetainLegal;
   final TargetPlatform storePlatform;
 
@@ -64,11 +69,24 @@ class _ZyraDraftCompatibilityStorePresentationState
       final scaler = MediaQuery.textScalerOf(context);
       final direction = Directionality.of(context);
       final balance = widget.balance ?? 0;
-      final balanceLabel = balance == 1 ? 'Unlock left' : 'Unlocks left';
-      final membershipLine = widget.isSeekerOne
-          ? '3 MORE EACH MONTH WITH SEEKER ONE'
-          : 'SEEKER ONE INCLUDES 3 EACH MONTH';
-      final ringSize = _balanceDiameter(balance, width, scaler, direction);
+      final balanceLabel = zyraAppCopy(
+        context,
+        balance == 1 ? 'Unlock left' : 'Unlocks left',
+      );
+      final membershipLine = zyraAppCopy(
+        context,
+        widget.isSeekerOne
+            ? '{0} MORE EACH MONTH WITH SEEKER ONE'
+            : 'SEEKER ONE INCLUDES {0} EACH MONTH',
+        arguments: {'0': zyraAppArgument(context, 3)},
+      );
+      final ringSize = _balanceDiameter(
+        context,
+        balance,
+        width,
+        scaler,
+        direction,
+      );
       final rail = (width - 16) / 3 < scaler.scale(78);
       // Offer text inherits button tracking; reserve the metrics it renders.
       final offerTextStyle =
@@ -78,15 +96,17 @@ class _ZyraDraftCompatibilityStorePresentationState
           Theme.of(context).textTheme.labelLarge ??
           const TextStyle();
       final cardWidth = rail
-          ? _preferredCardWidth(scaler, direction, offerTextStyle)
+          ? _preferredCardWidth(context, scaler, direction, offerTextStyle)
           : (width - 16) / 3;
       final cardHeight = _cardHeight(
+        context,
         cardWidth,
         scaler,
         direction,
         offerTextStyle,
       );
       final pagerHeight = _previewHeight(
+        context,
         width,
         scaler,
         direction,
@@ -97,6 +117,7 @@ class _ZyraDraftCompatibilityStorePresentationState
           : ringSize +
                 14 +
                 _textSize(
+                  context,
                   balanceLabel,
                   _headStyle,
                   scaler,
@@ -105,6 +126,7 @@ class _ZyraDraftCompatibilityStorePresentationState
                 ).height +
                 8 +
                 _textSize(
+                  context,
                   membershipLine,
                   _capsStyle,
                   scaler,
@@ -114,13 +136,15 @@ class _ZyraDraftCompatibilityStorePresentationState
                 22;
       final groupHeight = headHeight + pagerHeight + 16 + cardHeight;
       final titleHeight = _textSize(
-        'Compatibility Unlocks',
+        context,
+        zyraAppCopy(context, 'Compatibility Unlocks'),
         _pageTitleStyle,
         scaler,
         direction,
         width,
       ).height;
       final footerHeight = _footerHeight(
+        context,
         width,
         scaler,
         direction,
@@ -163,8 +187,8 @@ class _ZyraDraftCompatibilityStorePresentationState
               Semantics(
                 header: true,
                 child: ZyraDeveloperTitle(
-                  child: Text(
-                    'Compatibility Unlocks',
+                  child: ZyraAppText(
+                    ZyraPlannedCopy.k66a9b88c9996,
                     key: const ValueKey('draft_compatibility_store_title'),
                     style: _pageTitleStyle,
                   ),
@@ -245,7 +269,9 @@ class _ZyraDraftCompatibilityStorePresentationState
             onPressed: widget.founderPreview
                 ? () {
                     if (!_current(revision)) return;
-                    _previewNotice("Purchasing isn't available yet.");
+                    _previewSourceNotice(
+                      const ZyraSourceCopy(ZyraPlannedCopy.k7c9621f5cfe9),
+                    );
                   }
                 : null,
             style: ZyraButtonStyle.main(
@@ -264,8 +290,8 @@ class _ZyraDraftCompatibilityStorePresentationState
                 tapTargetSize: MaterialTapTargetSize.shrinkWrap,
               ),
             ),
-            child: Text(
-              'Continue',
+            child: ZyraAppText(
+              ZyraPlannedCopy.k31fbef162594,
               textAlign: TextAlign.center,
               style: _buttonStyle.copyWith(color: ZyraColors.onPrimaryAction),
             ),
@@ -276,6 +302,7 @@ class _ZyraDraftCompatibilityStorePresentationState
           ZyraPurchaseFinePrint(
             offer: ZyraPurchaseOffer.compatibilityUnlocks,
             onNotice: _previewNotice,
+            onSourceNotice: _previewSourceNotice,
             canAct: () => _current(revision),
             canRetainLegal:
                 widget.canRetainLegal ??
@@ -306,9 +333,9 @@ class _ZyraDraftCompatibilityStorePresentationState
                   disabledForegroundColor: ZyraColors.secondaryText,
                   tapTargetSize: MaterialTapTargetSize.shrinkWrap,
                 ),
-                child: Text('Purchase terms', style: _detailStyle),
+                child: ZyraAppText('Purchase terms', style: _detailStyle),
               ),
-              Text(
+              ZyraAppText(
                 ' · Purchasing isn’t available yet',
                 key: const ValueKey('draft_compatibility_store_unavailable'),
                 textAlign: TextAlign.center,
@@ -318,6 +345,18 @@ class _ZyraDraftCompatibilityStorePresentationState
           ),
       ],
     );
+  }
+
+  void _previewSourceNotice(ZyraSourceCopy copy) {
+    if (widget.onSourceNotice case final callback?) {
+      callback(copy);
+    } else if (widget.onPurchaseNotice case final callback?) {
+      callback(copy.original);
+    } else {
+      ScaffoldMessenger.maybeOf(
+        context,
+      )?.showSnackBar(SnackBar(content: Text(copy.display(context))));
+    }
   }
 
   void _previewNotice(String message) {
@@ -362,8 +401,9 @@ class _BalanceHead extends StatelessWidget {
             ),
           ),
           child: Center(
-            child: Text(
-              '$balance',
+            child: ZyraAppText(
+              ZyraPlannedCopy.ka00644508de9,
+              arguments: {"0": zyraAppArgument(context, balance)},
               key: const ValueKey('draft_compatibility_store_balance_count'),
               textAlign: TextAlign.center,
               style: _balanceCountStyle,
@@ -376,14 +416,14 @@ class _BalanceHead extends StatelessWidget {
         label,
         key: const ValueKey('draft_compatibility_store_balance_label'),
         textAlign: TextAlign.center,
-        style: _headStyle,
+        style: zyraAppReadingStyle(context, _headStyle, text: label),
       ),
       const SizedBox(height: 8),
       Text(
         membershipLine,
         key: const ValueKey('draft_compatibility_store_membership_line'),
         textAlign: TextAlign.center,
-        style: _capsStyle,
+        style: zyraAppReadingStyle(context, _capsStyle, text: membershipLine),
       ),
     ],
   );
@@ -422,7 +462,9 @@ class _ScorePreviewPagerState extends State<_ScorePreviewPager> {
       key: ValueKey(
         'draft_compatibility_store_preview_${previous ? 'previous' : 'next'}',
       ),
-      tooltip: previous ? 'Previous preview page' : 'Next preview page',
+      tooltip: previous
+          ? zyraAppCopy(context, "Previous preview page")
+          : zyraAppCopy(context, "Next preview page"),
       constraints: const BoxConstraints.tightFor(width: 44, height: 44),
       padding: const EdgeInsets.all(10),
       style: IconButton.styleFrom(
@@ -452,18 +494,33 @@ class _ScorePreviewPagerState extends State<_ScorePreviewPager> {
       _arrow(previous: true),
       SizedBox(
         width: _previewCounterSize(
+          context,
           MediaQuery.textScalerOf(context),
           Directionality.of(context),
           DefaultTextStyle.of(context).style.merge(_previewCounterStyle),
         ).width,
         child: Text(
-          '${_page + 1} / $_pageCount',
+          _previewCounterText(context, _page + 1, _pageCount),
+          textDirection: TextDirection.ltr,
           key: const ValueKey('draft_compatibility_store_preview_position'),
           semanticsLabel: _page == 0
-              ? 'Score preview page 1 of $_pageCount: Locked score. '
-                    'Swipe left or right to see the illustrated design.'
-              : 'Score preview page ${_page + 1} of $_pageCount: '
-                    '${_sampleScores[_page - 1].title}. Not a real profile result.',
+              ? zyraAppCopy(
+                  context,
+                  "Score preview page {0} of {1}: Locked score. Swipe left or right to see the illustrated design.",
+                  arguments: {
+                    "0": zyraAppArgument(context, 1),
+                    "1": zyraAppArgument(context, _pageCount),
+                  },
+                )
+              : zyraAppCopy(
+                  context,
+                  'Score preview page {0} of {1}: {2}. Not a real profile result.',
+                  arguments: {
+                    '0': zyraAppArgument(context, _page + 1),
+                    '1': zyraAppArgument(context, _pageCount),
+                    '2': _sampleScores[_page - 1].titleCopy.display(context),
+                  },
+                ),
           textAlign: TextAlign.center,
           softWrap: false,
           maxLines: 1,
@@ -508,6 +565,13 @@ class _ScorePreviewPagerState extends State<_ScorePreviewPager> {
                   icon: Icons.lock_outline_rounded,
                   title: 'Your match, revealed',
                   subtitle: 'One profile. Every score.',
+                  titleCopy: const ZyraSourceCopy('Your match, revealed'),
+                  subtitleCopy: const ZyraSourceCopy(
+                    'One profile. Every score.',
+                  ),
+                  semanticsCopy: const ZyraSourceCopy(
+                    'Locked compatibility score preview. No scores or Guardian information are loaded.',
+                  ),
                   semanticsLabel:
                       'Locked compatibility score preview. No scores or Guardian information are loaded.',
                 )
@@ -559,17 +623,21 @@ class _PreviewRow extends StatelessWidget {
     required this.title,
     required this.subtitle,
     required this.semanticsLabel,
+    required this.titleCopy,
+    required this.subtitleCopy,
+    required this.semanticsCopy,
     this.page,
   });
   final IconData icon;
   final String title;
   final String subtitle;
   final String semanticsLabel;
+  final ZyraSourceCopy titleCopy, subtitleCopy, semanticsCopy;
   final int? page;
 
   @override
   Widget build(BuildContext context) => Semantics(
-    label: semanticsLabel,
+    label: semanticsCopy.display(context),
     child: ExcludeSemantics(
       child: Row(
         children: [
@@ -581,22 +649,30 @@ class _PreviewRow extends StatelessWidget {
               crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
                 Text(
-                  title,
+                  titleCopy.display(context),
                   key: page == null
                       ? null
                       : ValueKey(
                           'draft_compatibility_store_example_title_$page',
                         ),
-                  style: _bodyStyle,
+                  style: zyraAppReadingStyle(
+                    context,
+                    _bodyStyle,
+                    text: titleCopy.display(context),
+                  ),
                 ),
                 Text(
-                  subtitle,
+                  subtitleCopy.display(context),
                   key: page == null
                       ? null
                       : ValueKey(
                           'draft_compatibility_store_example_score_$page',
                         ),
-                  style: _helperStyle,
+                  style: zyraAppReadingStyle(
+                    context,
+                    _helperStyle,
+                    text: subtitleCopy.display(context),
+                  ),
                 ),
               ],
             ),
@@ -609,9 +685,15 @@ class _PreviewRow extends StatelessWidget {
 
 /// Locked sample bands describe the included design, never a real profile.
 class _SampleScore {
-  const _SampleScore(this.title, this.subtitle);
+  const _SampleScore(
+    this.title,
+    this.subtitle,
+    this.titleCopy,
+    this.subtitleCopy,
+  );
   final String title;
   final String subtitle;
+  final ZyraSourceCopy titleCopy, subtitleCopy;
 }
 
 // Fixed V388 sample order; these do not calculate or load a member result.
@@ -630,9 +712,19 @@ const _sampleBands = [
   ZyraCompatibilityBand.good,
 ];
 final _sampleScores = [
-  const _SampleScore('Overall', '76%'),
+  const _SampleScore(
+    'Overall',
+    '76%',
+    ZyraSourceCopy('Overall'),
+    ZyraSourceCopy('{0}%', arguments: {'0': 76}),
+  ),
   for (final area in ZyraCompatibilityArea.values)
-    _SampleScore(area.label, _sampleBands[area.index].label),
+    _SampleScore(
+      area.label,
+      _sampleBands[area.index].label,
+      ZyraSourceCopy(area.label),
+      ZyraSourceCopy(_sampleBands[area.index].label),
+    ),
 ];
 
 class _SampleScorePreview extends StatelessWidget {
@@ -647,6 +739,12 @@ class _SampleScorePreview extends StatelessWidget {
       icon: Icons.insights_outlined,
       title: sample.title,
       subtitle: sample.subtitle,
+      titleCopy: sample.titleCopy,
+      subtitleCopy: sample.subtitleCopy,
+      semanticsCopy: ZyraSourceCopy.capture(
+        'Score preview. {0}: {1}. Not a real profile result.',
+        arguments: {'0': sample.titleCopy, '1': sample.subtitleCopy},
+      ),
       page: page,
       semanticsLabel:
           'Score preview. ${sample.title}: '
@@ -668,6 +766,22 @@ class _StoreOffer {
   final int pricePence;
   final String unitLine;
   String get quantity => '$count ${count == 1 ? 'Unlock' : 'Unlocks'}';
+  ZyraSourceCopy get quantityCopy => ZyraSourceCopy.capture(
+    count == 1 ? '{0} Unlock' : '{0} Unlocks',
+    arguments: {'0': count},
+  );
+  ZyraSourceCopy get unitCopy => switch (id) {
+    'unlock_single' => const ZyraSourceCopy('For one profile'),
+    'unlock_three' => const ZyraSourceCopy(
+      '£{0} each',
+      arguments: {'0': ZyraPoundsArgument(233)},
+    ),
+    'unlock_five' => const ZyraSourceCopy(
+      '£{0} each',
+      arguments: {'0': ZyraPoundsArgument(200)},
+    ),
+    _ => throw StateError('Unknown fixed offer'),
+  };
 }
 
 const _offers = [
@@ -711,9 +825,9 @@ class _SelectableOffer extends StatelessWidget {
     button: true,
     onTap: ZyraTapFeedback.onTap(context, onSelect, canAct: canAct),
     label: [
-      offer.quantity,
-      ZyraMembershipCatalog.pounds(offer.pricePence),
-      offer.unitLine,
+      offer.quantityCopy.display(context),
+      ZyraMembershipCopy.amount(offer.pricePence).display(context),
+      offer.unitCopy.display(context),
     ].join(', '),
     child: ExcludeSemantics(
       child: ZyraFloatingSurface(
@@ -742,23 +856,37 @@ class _SelectableOffer extends StatelessWidget {
             mainAxisAlignment: MainAxisAlignment.center,
             children: [
               Text(
-                offer.quantity,
+                offer.quantityCopy.display(context),
                 textAlign: TextAlign.center,
-                style: _helperStyle.copyWith(
-                  color: selected ? ZyraColors.goldText : null,
+                style: zyraAppReadingStyle(
+                  context,
+                  _helperStyle.copyWith(
+                    color: selected ? ZyraColors.goldText : null,
+                  ),
+                  text: offer.quantityCopy.display(context),
                 ),
               ),
               const SizedBox(height: 4),
               Text(
-                ZyraMembershipCatalog.pounds(offer.pricePence),
+                ZyraMembershipCopy.amount(offer.pricePence).display(context),
                 textAlign: TextAlign.center,
-                style: _priceStyle,
+                style: zyraAppReadingStyle(
+                  context,
+                  _priceStyle,
+                  text: ZyraMembershipCopy.amount(
+                    offer.pricePence,
+                  ).display(context),
+                ),
               ),
               const SizedBox(height: 4),
               Text(
-                offer.unitLine,
+                offer.unitCopy.display(context),
                 textAlign: TextAlign.center,
-                style: _helperStyle,
+                style: zyraAppReadingStyle(
+                  context,
+                  _helperStyle,
+                  text: offer.unitCopy.display(context),
+                ),
               ),
             ],
           ),
@@ -769,6 +897,7 @@ class _SelectableOffer extends StatelessWidget {
 }
 
 Size _textSize(
+  BuildContext context,
   String text,
   TextStyle style,
   TextScaler scaler,
@@ -776,7 +905,10 @@ Size _textSize(
   double maxWidth,
 ) {
   final painter = TextPainter(
-    text: TextSpan(text: text, style: style),
+    text: TextSpan(
+      text: text,
+      style: zyraAppReadingStyle(context, style, text: text),
+    ),
     textDirection: direction,
     textScaler: scaler,
   )..layout(maxWidth: maxWidth.clamp(1, double.infinity).toDouble());
@@ -786,13 +918,15 @@ Size _textSize(
 }
 
 double _balanceDiameter(
+  BuildContext context,
   int balance,
   double width,
   TextScaler scaler,
   TextDirection direction,
 ) {
   final number = _textSize(
-    '$balance',
+    context,
+    zyraAppArgument(context, balance),
     _balanceCountStyle,
     scaler,
     direction,
@@ -802,6 +936,7 @@ double _balanceDiameter(
 }
 
 double _preferredCardWidth(
+  BuildContext context,
   TextScaler scaler,
   TextDirection direction,
   TextStyle buttonTextStyle,
@@ -809,12 +944,16 @@ double _preferredCardWidth(
   var width = 96.0;
   for (final offer in _offers) {
     for (final (text, style) in [
-      (offer.quantity, _helperStyle),
-      (ZyraMembershipCatalog.pounds(offer.pricePence), _priceStyle),
-      (offer.unitLine, _helperStyle),
+      (offer.quantityCopy.display(context), _helperStyle),
+      (
+        ZyraMembershipCopy.amount(offer.pricePence).display(context),
+        _priceStyle,
+      ),
+      (offer.unitCopy.display(context), _helperStyle),
     ]) {
       final candidate =
           _textSize(
+            context,
             text,
             buttonTextStyle.merge(style),
             scaler,
@@ -829,6 +968,7 @@ double _preferredCardWidth(
 }
 
 double _cardHeight(
+  BuildContext context,
   double width,
   TextScaler scaler,
   TextDirection direction,
@@ -838,21 +978,24 @@ double _cardHeight(
   for (final offer in _offers) {
     final candidate =
         _textSize(
-          offer.quantity,
+          context,
+          offer.quantityCopy.display(context),
           buttonTextStyle.merge(_helperStyle),
           scaler,
           direction,
           width - 14,
         ).height +
         _textSize(
-          ZyraMembershipCatalog.pounds(offer.pricePence),
+          context,
+          ZyraMembershipCopy.amount(offer.pricePence).display(context),
           buttonTextStyle.merge(_priceStyle),
           scaler,
           direction,
           width - 14,
         ).height +
         _textSize(
-          offer.unitLine,
+          context,
+          offer.unitCopy.display(context),
           buttonTextStyle.merge(_helperStyle),
           scaler,
           direction,
@@ -868,25 +1011,44 @@ bool _stackPreview(double width, TextScaler scaler) =>
     width < 340 || scaler.scale(14) > 18;
 
 double _previewHeight(
+  BuildContext context,
   double width,
   TextScaler scaler,
   TextDirection direction,
   TextStyle counterStyle,
 ) {
   final stacked = _stackPreview(width, scaler);
-  final counter = _previewCounterSize(scaler, direction, counterStyle);
+  final counter = _previewCounterSize(context, scaler, direction, counterStyle);
   final counterWidth = counter.width;
   final textWidth = width - 34 - 32 - (stacked ? 0 : counterWidth + 94);
   // PF-3 / PF-7: reserve the tallest of all 14 actual pages at this width and
   // text scale. Paging changes content, never this row's geometry.
   var textHeight = 0.0;
   for (final (title, subtitle) in [
-    ('Your match, revealed', 'One profile. Every score.'),
-    for (final sample in _sampleScores) (sample.title, sample.subtitle),
+    (
+      zyraAppCopy(context, 'Your match, revealed'),
+      zyraAppCopy(context, 'One profile. Every score.'),
+    ),
+    for (final sample in _sampleScores)
+      (sample.titleCopy.display(context), sample.subtitleCopy.display(context)),
   ]) {
     final height =
-        _textSize(title, _bodyStyle, scaler, direction, textWidth).height +
-        _textSize(subtitle, _helperStyle, scaler, direction, textWidth).height;
+        _textSize(
+          context,
+          title,
+          _bodyStyle,
+          scaler,
+          direction,
+          textWidth,
+        ).height +
+        _textSize(
+          context,
+          subtitle,
+          _helperStyle,
+          scaler,
+          direction,
+          textWidth,
+        ).height;
     if (height > textHeight) textHeight = height;
   }
   final navigationHeight = counter.height.clamp(44, double.infinity).toDouble();
@@ -900,12 +1062,24 @@ TextStyle get _previewCounterStyle =>
     _detailStyle.copyWith(fontFeatures: const [FontFeature.tabularFigures()]);
 
 Size _previewCounterSize(
+  BuildContext context,
   TextScaler scaler,
   TextDirection direction,
   TextStyle style,
-) => _textSize('14 / 14', style, scaler, direction, double.infinity);
+) => _textSize(
+  context,
+  _previewCounterText(context, 14, 14),
+  style,
+  scaler,
+  TextDirection.ltr,
+  double.infinity,
+);
+
+String _previewCounterText(BuildContext context, int page, int count) =>
+    '${zyraAppArgument(context, page)} / ${zyraAppArgument(context, count)}';
 
 double _footerHeight(
+  BuildContext context,
   double width,
   TextScaler scaler,
   TextDirection direction, {
@@ -913,7 +1087,8 @@ double _footerHeight(
 }) {
   final button =
       (_textSize(
-                'Continue',
+                context,
+                zyraAppCopy(context, 'Continue'),
                 _buttonStyle,
                 scaler,
                 direction,
@@ -924,7 +1099,10 @@ double _footerHeight(
           .toDouble();
   if (founderPreview) {
     final copy = _textSize(
-      ZyraPurchaseFinePrint.copyFor(ZyraPurchaseOffer.compatibilityUnlocks),
+      context,
+      ZyraPurchaseFinePrint.sourceCopyFor(
+        ZyraPurchaseOffer.compatibilityUnlocks,
+      ).display(context),
       ZyraText.detail(),
       scaler,
       direction,
@@ -933,14 +1111,16 @@ double _footerHeight(
     return button + 6 + copy.height + 4 + 44;
   }
   final terms = _textSize(
-    'Purchase terms',
+    context,
+    zyraAppCopy(context, 'Purchase terms'),
     _detailStyle,
     scaler,
     direction,
     width,
   );
   final notice = _textSize(
-    ' · Purchasing isn’t available yet',
+    context,
+    zyraAppCopy(context, ' · Purchasing isn’t available yet'),
     _detailStyle,
     scaler,
     direction,

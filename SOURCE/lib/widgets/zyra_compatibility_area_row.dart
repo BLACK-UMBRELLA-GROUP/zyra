@@ -1,3 +1,4 @@
+import '../dev/zyra_app_copy.dart';
 import 'package:flutter/material.dart';
 
 import '../models/zyra_compatibility_area.dart';
@@ -23,12 +24,13 @@ class ZyraCompatibilityAreaRow extends StatelessWidget {
     final width = availableWidth;
     return width == null
         ? LayoutBuilder(
-            builder: (context, constraints) => _row(constraints.maxWidth),
+            builder: (context, constraints) =>
+                _row(context, constraints.maxWidth),
           )
-        : _row(width);
+        : _row(context, width);
   }
 
-  Widget _row(double width) {
+  Widget _row(BuildContext context, double width) {
     return Container(
       constraints: const BoxConstraints(minHeight: 30),
       decoration: BoxDecoration(
@@ -41,8 +43,8 @@ class ZyraCompatibilityAreaRow extends StatelessWidget {
         children: [
           Expanded(
             child: Padding(
-              padding: const EdgeInsets.only(right: 10),
-              child: Text(
+              padding: const EdgeInsetsDirectional.only(end: 10),
+              child: ZyraAppText(
                 area.label,
                 style: ZyraText.mainText().copyWith(letterSpacing: 0),
               ),
@@ -50,14 +52,14 @@ class ZyraCompatibilityAreaRow extends StatelessWidget {
           ),
           ConstrainedBox(
             constraints: BoxConstraints(maxWidth: width * .48),
-            child: _status(),
+            child: _status(context),
           ),
         ],
       ),
     );
   }
 
-  Widget _status() {
+  Widget _status(BuildContext context) {
     final value = band;
     if (value == null) {
       return Row(
@@ -70,13 +72,16 @@ class ZyraCompatibilityAreaRow extends StatelessWidget {
           ),
           const SizedBox(width: 5),
           Flexible(
-            child: Text('Locked', style: _statusStyle(ZyraColors.mutedText)),
+            child: ZyraAppText(
+              'Locked',
+              style: _statusStyle(ZyraColors.mutedText),
+            ),
           ),
         ],
       );
     }
     if (value == ZyraCompatibilityBand.notEnoughAnswers) {
-      return Text(
+      return ZyraAppText(
         value.label,
         textAlign: TextAlign.end,
         style: _statusStyle(
@@ -99,7 +104,7 @@ class ZyraCompatibilityAreaRow extends StatelessWidget {
               : ZyraColors.divider,
         ),
       ),
-      child: Text(
+      child: ZyraAppText(
         value.label,
         textAlign: TextAlign.end,
         style: _statusStyle(good ? ZyraColors.goldText : ZyraColors.espresso),

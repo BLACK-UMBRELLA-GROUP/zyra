@@ -16,6 +16,7 @@ import 'package:zyra/theme/zyra_text.dart';
 import 'package:zyra/widgets/zyra_pull_down_back_scope.dart';
 
 import 'support/zyra_hidden_dev_controls_driver.dart';
+import 'support/zyra_rendered_text.dart';
 
 const _captures = String.fromEnvironment('ZYRA_PHOTO_ADD_CAPTURE_DIR');
 const _captureKey = ValueKey('photo-add-capture');
@@ -731,7 +732,7 @@ void main() {
       try {
         final action = tester.getRect(_add);
         final icon = tester.widget<Icon>(_key('photos-add-page-icon'));
-        final title = tester.widget<Text>(_key('photos-add-page-title'));
+        final title = renderedText(tester, _key('photos-add-page-title'));
         expect(icon.size, 64);
         expect(action.width, greaterThanOrEqualTo(44));
         expect(action.height, greaterThanOrEqualTo(44));

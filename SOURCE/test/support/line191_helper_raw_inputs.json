@@ -1,0 +1,76 @@
+{
+  "authority": "LOCK54 original member data stays original; canonical Sample message composer is developer instrumentation; held preview action is developer diagnostics.",
+  "file": "lib/dev/zyra_one_journey_concept_shell.dart",
+  "entries": [
+    {
+      "helper": "_body",
+      "enclosing": "build",
+      "argument": 0,
+      "expression": "_noticeCopy?.display(context) ?? _notice!",
+      "proof": "The typed notice projects its source metadata before this display; the fallback remains an original diagnostic String. No rendered value is used as a lookup key."
+    },
+    {
+      "helper": "_body",
+      "enclosing": "_guardianAccessAgreement",
+      "argument": 0,
+      "expression": "guardian.firstName",
+      "proof": "Original member first name in the list of Additional Guardians; never an app-copy key."
+    },
+    {
+      "helper": "_heading",
+      "enclosing": "_heldPreviewAction",
+      "argument": 0,
+      "expression": "_heldTitle",
+      "proof": "Developer-only held-preview diagnostic title, outside the planned member surface."
+    },
+    {
+      "helper": "_body",
+      "enclosing": "_heldPreviewAction",
+      "argument": 0,
+      "expression": "_heldDetail",
+      "proof": "Developer-only held-preview diagnostic detail; keeps the original diagnostic."
+    },
+    {
+      "helper": "_body",
+      "enclosing": "_heading",
+      "argument": 0,
+      "expression": "description",
+      "proof": "Object metadata forwarded by the typed heading helper; its caller is checked by this same gate."
+    },
+    {
+      "helper": "_button",
+      "enclosing": "_journeyLocalActions",
+      "argument": 1,
+      "expression": "'Demo: ${p.firstName} confirms readiness'",
+      "proof": "Exact developer readiness control, consistent with the prior case review's Demo exclusions."
+    },
+    {
+      "helper": "_button",
+      "enclosing": "_stageContent",
+      "argument": 1,
+      "expression": "'Add sample message'",
+      "proof": "Exact canonical Sample message composer is developer instrumentation, as the integration handover records."
+    },
+    {
+      "helper": "_connectionAction",
+      "enclosing": "_requests",
+      "argument": 1,
+      "expression": "'Demo: ${p.firstName} confirms'",
+      "proof": "Exact existing developer-only request simulation control; original member name remains original."
+    },
+    {
+      "helper": "_connectionAction",
+      "enclosing": "_requests",
+      "argument": 1,
+      "expression": "\"Demo: ${p.firstName} doesn't go ahead\"",
+      "proof": "Exact existing developer-only request simulation control; original member name remains original."
+    },
+    {
+      "helper": "_connectionAction",
+      "enclosing": "_requests",
+      "argument": 1,
+      "expression": "'Demo: ${p.firstName} accepts'",
+      "proof": "Exact existing developer-only request simulation control; original member name remains original."
+    }
+  ]
+}

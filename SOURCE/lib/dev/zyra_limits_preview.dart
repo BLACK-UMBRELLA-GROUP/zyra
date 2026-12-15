@@ -1,3 +1,7 @@
+import 'zyra_app_copy.dart';
+import 'zyra_language_controller.dart';
+import 'package:intl/intl.dart' as intl;
+import 'zyra_planned_copy_keys.dart';
 import '../theme/zyra_button_style.dart';
 import 'package:flutter/material.dart';
 
@@ -49,19 +53,41 @@ class ZyraPreviewBrowseWindow {
       _people.add(profileId);
 }
 
+// The fallback string remains the caller's original English projection.
+String _refillDisplay(BuildContext context, String original, DateTime? at) {
+  final region = ZyraLanguageScope.previewOf(context)?.region;
+  return region == null || at == null
+      ? original
+      : intl.DateFormat.jm(region.locale.toString()).format(at);
+}
+
 class ZyraProfilesLimitBar extends StatelessWidget {
   const ZyraProfilesLimitBar({
     super.key,
     required this.count,
     required this.refillTime,
+    this.refillAt,
   });
 
   final int count;
   final String refillTime;
 
+  /// Original instant supplied by the source; never parsed from refillTime.
+  final DateTime? refillAt;
+
   double heightFor(BuildContext context) {
     final painter = TextPainter(
-      text: TextSpan(text: '0 of 25 profiles', style: ZyraText.body(size: 12)),
+      text: TextSpan(
+        text: zyraAppCopy(
+          context,
+          "{0} of {1} profiles",
+          arguments: {
+            "0": zyraAppArgument(context, 0),
+            "1": zyraAppArgument(context, 25),
+          },
+        ),
+        style: ZyraText.body(size: 12),
+      ),
       textDirection: Directionality.of(context),
       textScaler: MediaQuery.textScalerOf(context),
     )..layout();
@@ -79,11 +105,21 @@ class ZyraProfilesLimitBar extends StatelessWidget {
       children: [
         Row(
           children: [
-            Expanded(child: Text('$count of $cap profiles', style: text)),
+            Expanded(
+              child: ZyraAppText(
+                ZyraPlannedCopy.k14cf03efd735,
+                arguments: {
+                  "0": zyraAppArgument(context, count),
+                  "1": zyraAppArgument(context, cap),
+                },
+                style: text,
+              ),
+            ),
             const SizedBox(width: 8),
             Expanded(
-              child: Text(
-                '${count == cap ? 'More' : 'more'} at $refillTime',
+              child: ZyraAppText(
+                count == cap ? 'More at {0}' : 'more at {0}',
+                arguments: {'0': _refillDisplay(context, refillTime, refillAt)},
                 textAlign: TextAlign.end,
                 style: text,
               ),
@@ -109,10 +145,14 @@ class ZyraProfilesLimitCard extends StatelessWidget {
   const ZyraProfilesLimitCard({
     super.key,
     required this.refillTime,
+    this.refillAt,
     required this.onUpgrade,
   });
 
   final String refillTime;
+
+  /// Original instant supplied by the source; never parsed from refillTime.
+  final DateTime? refillAt;
   final VoidCallback onUpgrade;
 
   @override
@@ -137,8 +177,9 @@ class ZyraProfilesLimitCard extends StatelessWidget {
                 children: [
                   const _LimitIcon(Icons.search, size: 64),
                   const SizedBox(height: 18),
-                  Text(
-                    'You’ve seen your 25 for now',
+                  ZyraAppText(
+                    "You’ve seen your {0} for now",
+                    arguments: {"0": zyraAppArgument(context, 25)},
                     textAlign: TextAlign.center,
                     style: ZyraText.heading(
                       size: 24,
@@ -148,8 +189,11 @@ class ZyraProfilesLimitCard extends StatelessWidget {
                   Center(
                     child: ConstrainedBox(
                       constraints: const BoxConstraints(maxWidth: 286),
-                      child: Text(
-                        'More profiles at $refillTime. Seeker One has no limit.',
+                      child: ZyraAppText(
+                        'More profiles at {0}. Seeker One has no limit.',
+                        arguments: {
+                          '0': _refillDisplay(context, refillTime, refillAt),
+                        },
                         textAlign: TextAlign.center,
                         style: ZyraText.body(
                           size: 13,
@@ -160,7 +204,10 @@ class ZyraProfilesLimitCard extends StatelessWidget {
                   ),
                   const SizedBox(height: 20),
                   _LimitButton(
-                    label: 'Try Seeker One free for 14 days',
+                    label: const ZyraSourceCopy(
+                      'Try Seeker One free for {0} days',
+                      arguments: {'0': 14},
+                    ),
                     onPressed: onUpgrade,
                     primary: true,
                   ),
@@ -187,9 +234,14 @@ class ZyraSentRequestCount extends StatelessWidget {
   @override
   Widget build(BuildContext context) => Padding(
     padding: const EdgeInsets.fromLTRB(4, 6, 4, 0),
-    child: Text(
-      '$waiting of $cap requests waiting'
-      '${waiting >= cap ? ' · cancel one to ask someone new' : ''}',
+    child: ZyraAppText(
+      waiting >= cap
+          ? '{0} of {1} requests waiting · cancel one to ask someone new'
+          : '{0} of {1} requests waiting',
+      arguments: {
+        '0': zyraAppArgument(context, waiting),
+        '1': zyraAppArgument(context, cap),
+      },
       style: ZyraText.body(size: 13, color: ZyraColors.secondaryText),
     ),
   );
@@ -230,8 +282,8 @@ class ZyraRequestsFullSheet extends StatelessWidget {
               const ZyraIvorySheetHandle(bottomSpacing: 16),
               const _LimitIcon(Icons.send_rounded),
               const SizedBox(height: 12),
-              Text(
-                'Your requests are full',
+              ZyraAppText(
+                ZyraPlannedCopy.kd35730d55c54,
                 textAlign: TextAlign.center,
                 style: ZyraText.heading(
                   size: 20,
@@ -241,10 +293,14 @@ class ZyraRequestsFullSheet extends StatelessWidget {
               Center(
                 child: ConstrainedBox(
                   constraints: const BoxConstraints(maxWidth: 300),
-                  child: Text(
-                    'You have $cap requests waiting. To ask someone new, '
-                    'cancel one you’ve sent.'
-                    '${basic ? ' Seeker One lets you have 20 waiting.' : ''}',
+                  child: ZyraAppText(
+                    basic
+                        ? 'You have {0} requests waiting. To ask someone new, cancel one you’ve sent. Seeker One lets you have {1} waiting.'
+                        : 'You have {0} requests waiting. To ask someone new, cancel one you’ve sent.',
+                    arguments: {
+                      '0': zyraAppArgument(context, cap),
+                      if (basic) '1': zyraAppArgument(context, 20),
+                    },
                     textAlign: TextAlign.center,
                     style: ZyraText.body(
                       size: 13,
@@ -255,16 +311,23 @@ class ZyraRequestsFullSheet extends StatelessWidget {
               ),
               const SizedBox(height: 20),
               _LimitButton(
-                label: 'See sent requests',
+                label: const ZyraSourceCopy('See sent requests'),
                 onPressed: onSent,
                 primary: true,
               ),
               if (basic) ...[
                 const SizedBox(height: 10),
-                _LimitButton(label: 'See Seeker One', onPressed: onUpgrade),
+                _LimitButton(
+                  label: const ZyraSourceCopy('See Seeker One'),
+                  onPressed: onUpgrade,
+                ),
               ],
               const SizedBox(height: 8),
-              _LimitButton(label: 'Not now', onPressed: onDismiss, quiet: true),
+              _LimitButton(
+                label: const ZyraSourceCopy('Not now'),
+                onPressed: onDismiss,
+                quiet: true,
+              ),
             ],
           ),
         ),
@@ -304,7 +367,7 @@ class _LimitButton extends StatelessWidget {
     this.quiet = false,
   });
 
-  final String label;
+  final ZyraSourceCopy label;
   final VoidCallback onPressed;
   final bool primary;
   final bool quiet;
@@ -319,7 +382,15 @@ class _LimitButton extends StatelessWidget {
             backgroundColor: Colors.transparent,
             textStyle: ZyraText.button(size: 13),
           ),
-          child: Text(label, textAlign: TextAlign.center),
+          child: Text(
+            label.display(context),
+            textAlign: TextAlign.center,
+            style: zyraAppReadingStyle(
+              context,
+              const TextStyle(),
+              text: label.display(context),
+            ),
+          ),
         )
       : DecoratedBox(
           decoration: BoxDecoration(
@@ -350,7 +421,15 @@ class _LimitButton extends StatelessWidget {
               apply: primary,
             ),
             onPressed: ZyraTapFeedback.onTap(context, onPressed),
-            child: Text(label, textAlign: TextAlign.center),
+            child: Text(
+              label.display(context),
+              textAlign: TextAlign.center,
+              style: zyraAppReadingStyle(
+                context,
+                const TextStyle(),
+                text: label.display(context),
+              ),
+            ),
           ),
         );
 }

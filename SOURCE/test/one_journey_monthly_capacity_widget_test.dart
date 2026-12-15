@@ -31,6 +31,7 @@ import 'package:zyra/widgets/zyra_shell_navigation.dart';
 import 'package:zyra/widgets/zyra_state_widgets.dart';
 
 import 'support/zyra_hidden_dev_controls_driver.dart';
+import 'support/zyra_preview_ready.dart';
 
 // Retired control identities remain absence-only regression evidence.
 const _historicalBrowseControlNames = [
@@ -99,25 +100,7 @@ Future<void> _mount(
       ),
     ),
   );
-  await tester.pumpAndSettle();
-  // Sample image codecs complete on the real event loop. Wait for the
-  // protected shell's prepared public deck before switching to Journey or
-  // Guardian pages; keep all subsequent lifecycle and geometry checks intact.
-  await tester.runAsync(() async {
-    final deadline = DateTime.now().add(const Duration(seconds: 5));
-    while (DateTime.now().isBefore(deadline)) {
-      final browse = tester.widget<ZyraOneJourneyBrowseDesigns>(
-        find.byType(ZyraOneJourneyBrowseDesigns),
-      );
-      if (browse.profiles.isNotEmpty &&
-          browse.profiles.every((profile) => profile.photos.isNotEmpty)) {
-        return;
-      }
-      await Future<void>.delayed(const Duration(milliseconds: 5));
-      await tester.pump();
-    }
-    fail('The offline Browse deck did not publish prepared photo frames.');
-  });
+  await waitForZyraPreviewShell(tester, photos: ZyraPreviewPhotos.all);
   await tester.pumpAndSettle();
   expect(tester.takeException(), isNull);
 }
@@ -358,6 +341,7 @@ void main() {
     WidgetController.hitTestWarningShouldBeFatal = previousFatalHitTests;
   });
   setUp(() {
+    SharedPreferences.setMockInitialValues({});
     ZyraText.useTestFontStubs = true;
     ZyraText.testReadingFontFamily = 'PoppinsMonthlyJourneyAudit';
     ZyraText.testWordmarkFontFamily = 'SyneMonthlyJourneyAudit';

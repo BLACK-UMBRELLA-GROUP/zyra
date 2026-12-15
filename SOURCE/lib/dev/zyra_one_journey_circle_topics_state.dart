@@ -188,6 +188,7 @@ extension _CircleTopicsState on _ZyraGuardianCircleScreenState {
       name: topic.firstName,
       journeyReferenceId: detail?.journeyReferenceId,
       stage: detail?.stage,
+      stageCopy: detail?.stageCopy,
       photo: widget.viewerIsSeeker || !topic.isPast ? detail?.photo : null,
       startedOn: archive?.startedOn,
       endedOn: archive?.endedOn,
@@ -289,6 +290,7 @@ extension _CircleTopicsState on _ZyraGuardianCircleScreenState {
         messages.add(
           ZyraCircleTopicMessage(
             message: message,
+            senderRoleCopyKey: topics.senderRoleCopyKey?.call(message),
             introduction: topics.introductionAttachment?.call(
               context,
               message.id,
@@ -334,6 +336,7 @@ extension _CircleTopicsState on _ZyraGuardianCircleScreenState {
             child: SafeArea(
               bottom: false,
               child: ZyraCircleTopicsPresentation(
+                sourceCopy: widget.preview,
                 viewerIsSeeker: widget.viewerIsSeeker,
                 guardianBasic: topics.guardianBasic,
                 senderId: data.senderId,
@@ -367,6 +370,41 @@ extension _CircleTopicsState on _ZyraGuardianCircleScreenState {
                             : null,
                       ),
                 messages: messages,
+                memberTextBuilder: !widget.preview
+                    ? null
+                    : (message) {
+                        final epoch = _topicsEpoch,
+                            thread = _threadId,
+                            send = _sendRequest;
+                        final selection = _topicsSelection, past = _topicsPast;
+                        bool current() =>
+                            mounted &&
+                            _topicsEnabled &&
+                            _canActOnCircleRoute &&
+                            epoch == _topicsEpoch &&
+                            thread == _threadId &&
+                            send == _sendRequest &&
+                            selection == _topicsSelection &&
+                            past == _topicsPast &&
+                            _topicsSheet == null &&
+                            _messages.any(
+                              (original) => identical(original, message),
+                            );
+                        return ZyraMemberText(
+                          original: message.body,
+                          style: ZyraText.mainText(),
+                          identity: (
+                            epoch,
+                            thread,
+                            send,
+                            selection,
+                            past,
+                            message.id,
+                          ),
+                          scope: ZyraLanguageScope.previewOf(context),
+                          canTranslate: current,
+                        );
+                      },
                 now: _topicsNow,
                 scrollController: _topicMessageScroll,
                 composer: _composer,
@@ -416,7 +454,12 @@ extension _CircleTopicsState on _ZyraGuardianCircleScreenState {
     );
   }
 
-  void _toggleTopicsMute(String? id, String chat, VoidCallback clearToast) {
+  void _toggleTopicsMute(
+    String? id,
+    String chat,
+    VoidCallback clearToast, {
+    ZyraSourceCopy? chatCopy,
+  }) {
     final key = _previewData!.muteKey(id);
     final muted = !_topicMuted(id);
     if (muted) {
@@ -434,6 +477,10 @@ extension _CircleTopicsState on _ZyraGuardianCircleScreenState {
     _topicsToast = muted
         ? '$chat muted — no alerts, messages still arrive.'
         : '$chat unmuted.';
+    _topicsToastCopy = ZyraSourceCopy.capture(
+      muted ? '{0} muted — no alerts, messages still arrive.' : '{0} unmuted.',
+      arguments: {'0': chatCopy ?? chat},
+    );
     _topicsToastTimer = Timer(const Duration(milliseconds: 1700), clearToast);
   }
 
@@ -469,7 +516,7 @@ extension _CircleTopicsState on _ZyraGuardianCircleScreenState {
         shape: const RoundedRectangleBorder(
           borderRadius: BorderRadius.vertical(top: Radius.circular(26)),
         ),
-        builder: (sheetContext) {
+        builder: zyraLanguageRouteBuilder(context, (sheetContext) {
           owned = sheetContext;
           return _guardRoute(
             sheetContext,
@@ -488,12 +535,16 @@ extension _CircleTopicsState on _ZyraGuardianCircleScreenState {
                   };
                 }
 
-                void toggle(String? id, String name) {
+                void toggle(
+                  String? id,
+                  String name, {
+                  ZyraSourceCopy? nameCopy,
+                }) {
                   if (!current()) return;
                   _topicsChange(
                     () => _toggleTopicsMute(id, name, () {
                       if (current()) update(() => _topicsToast = null);
-                    }),
+                    }, chatCopy: nameCopy),
                   );
                   update(() => revision++);
                 }
@@ -511,11 +562,31 @@ extension _CircleTopicsState on _ZyraGuardianCircleScreenState {
                       : selection == null
                       ? 'the Main chat'
                       : chatName,
+                  chatLabelCopy: selection == null
+                      ? const ZyraSourceCopy('the Main chat')
+                      : ZyraSourceCopy.capture(
+                          '{0}’s chat',
+                          arguments: {'0': selection.firstName},
+                        ),
                   toast: _topicsToast,
+                  toastCopy: _topicsToastCopy,
                   bind: bind,
                   onDone: () => Navigator.of(sheetContext).pop(),
-                  onMute: () => toggle(null, 'Circle'),
-                  onMuteChat: () => toggle(chatId, chatName),
+                  onMute: () => toggle(
+                    null,
+                    'Circle',
+                    nameCopy: const ZyraSourceCopy('Circle'),
+                  ),
+                  onMuteChat: () => toggle(
+                    chatId,
+                    chatName,
+                    nameCopy: selection == null
+                        ? const ZyraSourceCopy('Main chat')
+                        : ZyraSourceCopy.capture(
+                            '{0}’s chat',
+                            arguments: {'0': selection.firstName},
+                          ),
+                  ),
                   onReport: () => Navigator.of(sheetContext).pop('report'),
                   onManage: () => Navigator.of(sheetContext).pop('manage'),
                   onBasic: (id) => Navigator.of(sheetContext).pop('basic:$id'),
@@ -523,7 +594,7 @@ extension _CircleTopicsState on _ZyraGuardianCircleScreenState {
               },
             ),
           );
-        },
+        }),
       );
     } finally {
       _topicsToastTimer?.cancel();
@@ -575,7 +646,7 @@ extension _CircleTopicsState on _ZyraGuardianCircleScreenState {
         shape: const RoundedRectangleBorder(
           borderRadius: BorderRadius.vertical(top: Radius.circular(26)),
         ),
-        builder: (context) {
+        builder: zyraLanguageRouteBuilder(context, (context) {
           owned = context;
           return _guardRoute(
             context,
@@ -595,7 +666,7 @@ extension _CircleTopicsState on _ZyraGuardianCircleScreenState {
               },
             ),
           );
-        },
+        }),
       );
     } finally {
       if (identical(_topicsSheet, lease)) _topicsSheet = null;
@@ -618,6 +689,8 @@ class _CircleTopicsMenu extends StatelessWidget {
     required this.chatMuted,
     required this.chatLabel,
     required this.toast,
+    this.toastCopy,
+    this.chatLabelCopy,
     required this.onMuteChat,
     required this.bind,
     required this.onDone,
@@ -631,6 +704,7 @@ class _CircleTopicsMenu extends StatelessWidget {
   final Set<String> readOnly, oneParticipantIds;
   final bool viewerIsSeeker, muted, chatMuted;
   final String? chatLabel, toast;
+  final ZyraSourceCopy? chatLabelCopy, toastCopy;
   final VoidCallback Function(BuildContext, VoidCallback) bind;
   final VoidCallback onDone, onMute, onMuteChat, onReport, onManage;
   final ValueChanged<String> onBasic;
@@ -692,10 +766,11 @@ class _CircleTopicsMenu extends StatelessWidget {
       VoidCallback callback,
       String key, {
       bool selected = false,
+      ZyraSourceCopy? semanticsCopy,
     }) {
       final activate = bind(context, callback);
       return Semantics(
-        label: semantics,
+        label: (semanticsCopy ?? ZyraSourceCopy(semantics)).display(context),
         button: true,
         selected: selected,
         excludeSemantics: true,
@@ -725,7 +800,7 @@ class _CircleTopicsMenu extends StatelessWidget {
                 child: Icon(icon, size: 22, color: const Color(0xFFA9792E)),
               ),
               const SizedBox(height: 6),
-              Text(
+              ZyraAppText(
                 label,
                 textAlign: TextAlign.center,
                 style: ZyraText.detail(
@@ -747,6 +822,10 @@ class _CircleTopicsMenu extends StatelessWidget {
           onMuteChat,
           'circle_topics_mute_chat',
           selected: chatMuted,
+          semanticsCopy: ZyraSourceCopy.capture(
+            chatMuted ? 'Unmute {0}' : 'Mute {0}',
+            arguments: {'0': chatLabelCopy ?? label},
+          ),
         ),
       action(
         muted ? 'Unmute Circle' : 'Mute Circle',
@@ -798,12 +877,19 @@ class _CircleTopicsMenu extends StatelessWidget {
                 child: Column(
                   crossAxisAlignment: CrossAxisAlignment.start,
                   children: [
-                    Text(
-                      person.isCurrentUser ? 'You' : person.firstName,
-                      style: ZyraText.mainText(),
-                    ),
+                    if (person.isCurrentUser)
+                      ZyraAppText('You', style: ZyraText.mainText())
+                    else
+                      Text(
+                        person.firstName,
+                        textDirection: zyraOriginalTextDirection(
+                          context,
+                          person.firstName,
+                        ),
+                        style: ZyraText.mainText(),
+                      ),
                     const SizedBox(height: 2),
-                    Text(
+                    ZyraAppText(
                       person.memberRole == 'seeker'
                           ? 'SEEKER'
                           : person.isMainGuardian
@@ -829,7 +915,7 @@ class _CircleTopicsMenu extends StatelessWidget {
                         : const Color(0xFFA9792E).withValues(alpha: .5),
                   ),
                 ),
-                child: Text(
+                child: ZyraAppText(
                   readsOnly ? 'Reads only' : 'Writes',
                   style: ZyraText.helper(
                     color: readsOnly
@@ -890,8 +976,8 @@ class _CircleTopicsMenu extends StatelessWidget {
                         clipBehavior: Clip.none,
                         children: [
                           for (var i = 0; i < participants.length; i++)
-                            Positioned(
-                              left: i * 44,
+                            PositionedDirectional(
+                              start: i * 44,
                               child: DecoratedBox(
                                 decoration: const BoxDecoration(
                                   shape: BoxShape.circle,
@@ -914,14 +1000,15 @@ class _CircleTopicsMenu extends StatelessWidget {
             },
           ),
           const SizedBox(height: 10),
-          Text(
-            'Guardian Circle',
+          ZyraAppText(
+            ZyraPlannedCopy.keaa684fa0ebf,
             style: ZyraText.smallTitle(),
             textAlign: TextAlign.center,
           ),
           const SizedBox(height: 2),
-          Text(
-            '${participants.length} in this circle',
+          ZyraAppText(
+            ZyraPlannedCopy.kdfcd41ae4cf8,
+            arguments: {"0": zyraAppArgument(context, participants.length)},
             style: ZyraText.helper(),
             textAlign: TextAlign.center,
           ),
@@ -983,7 +1070,10 @@ class _CircleTopicsMenu extends StatelessWidget {
                   ),
                 ),
               ),
-              child: Text('Done', style: ZyraText.button(size: 14)),
+              child: ZyraAppText(
+                ZyraPlannedCopy.k11a6767d5674,
+                style: ZyraText.button(size: 14),
+              ),
             ),
           ),
         ],
@@ -1014,9 +1104,13 @@ class _CircleTopicsMenu extends StatelessWidget {
                       vertical: 10,
                     ),
                     child: Text(
-                      text,
+                      toastCopy?.display(context) ?? text,
                       textAlign: TextAlign.center,
-                      style: ZyraText.mainText(color: const Color(0xFFFFFFFE)),
+                      style: zyraAppReadingStyle(
+                        context,
+                        ZyraText.mainText(color: const Color(0xFFFFFFFE)),
+                        text: toastCopy?.display(context) ?? text,
+                      ),
                     ),
                   ),
                 ),

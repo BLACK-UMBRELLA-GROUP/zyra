@@ -27,6 +27,7 @@ import 'package:zyra/widgets/zyra_shell_navigation.dart';
 
 import 'support/profile_swipe_driver.dart';
 import 'support/zyra_hidden_dev_controls_driver.dart';
+import 'support/zyra_preview_ready.dart';
 
 // Retired control identities remain absence-only regression evidence.
 const _historicalBrowseControlNames = [
@@ -115,6 +116,9 @@ Future<void> _mount(
       top: top,
     ),
   );
+  if (home == null || home is ViewRequestDraftScreen) {
+    await waitForZyraPreviewShell(tester);
+  }
   await tester.pumpAndSettle();
   expect(tester.takeException(), isNull);
 }
@@ -724,6 +728,8 @@ void main() {
       ),
     );
     await _press(tester, 'test-open-compact-preview');
+    await waitForZyraPreviewShell(tester);
+    await tester.pumpAndSettle();
     await _controls(tester);
     await _press(tester, 'draft_close');
     expect(find.text('Current app fixture'), findsOneWidget);

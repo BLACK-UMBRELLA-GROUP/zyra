@@ -1,3 +1,5 @@
+import 'zyra_app_copy.dart';
+import 'zyra_planned_copy_keys.dart';
 import '../widgets/zyra_profile_content_sheet.dart';
 import '../theme/zyra_button_style.dart';
 import 'package:flutter/material.dart';
@@ -32,6 +34,7 @@ class ZyraPausePrivatePreview extends StatelessWidget {
   Widget build(BuildContext context) =>
       privatePage && ZyraProfileSheetScope.of(context)
       ? ZyraProfileSheetBody(
+          sourceCopy: true,
           title: 'Private mode',
           children: [
             ..._privateContent(context),
@@ -68,7 +71,7 @@ class ZyraPausePrivatePreview extends StatelessWidget {
                             ConstrainedBox(
                               constraints: const BoxConstraints(minHeight: 44),
                               child: ZyraDeveloperTitle(
-                                child: Text(
+                                child: ZyraAppText(
                                   privatePage
                                       ? 'Private mode'
                                       : 'Pause My Profile',
@@ -132,8 +135,8 @@ class ZyraPausePrivatePreview extends StatelessWidget {
     ]),
     Padding(
       padding: const EdgeInsets.fromLTRB(2, 12, 2, 0),
-      child: Text(
-        'Your profile, Guardians, membership and Journeys are kept. Your membership keeps running while paused.',
+      child: ZyraAppText(
+        ZyraPlannedCopy.kbacdf317b4a1,
         style: ZyraText.subtext(size: 13).copyWith(height: 1.5),
       ),
     ),
@@ -142,8 +145,8 @@ class ZyraPausePrivatePreview extends StatelessWidget {
   List<Widget> _privateContent(BuildContext context) => [
     Padding(
       padding: const EdgeInsets.fromLTRB(2, 4, 2, 12),
-      child: Text(
-        'Browse quietly. You stay out of Profiles, but you can still find people and send Journey requests.',
+      child: ZyraAppText(
+        ZyraPlannedCopy.ke5dc5c13e1a1,
         style: ZyraText.helper().copyWith(height: 1.5),
       ),
     ),
@@ -168,8 +171,8 @@ class ZyraPausePrivatePreview extends StatelessWidget {
     ]),
     Padding(
       padding: const EdgeInsets.fromLTRB(2, 4, 2, 0),
-      child: Text(
-        'Want a full break instead? Use Pause My Profile.',
+      child: ZyraAppText(
+        ZyraPlannedCopy.k2d7ac5c48f8c,
         style: ZyraText.subtext(
           size: 13,
           color: ZyraColors.strongSecondaryText,
@@ -194,7 +197,7 @@ class ZyraPausePrivatePreview extends StatelessWidget {
 
   Widget _section(String text) => Padding(
     padding: const EdgeInsets.fromLTRB(2, 30, 2, 10),
-    child: Text(text, style: ZyraText.label()),
+    child: ZyraAppText(text, style: ZyraText.label()),
   );
 
   Widget _status() {
@@ -226,13 +229,13 @@ class ZyraPausePrivatePreview extends StatelessWidget {
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.start,
               children: [
-                Text(
+                ZyraAppText(
                   paused ? 'Your profile is paused' : 'Your profile is visible',
                   key: const ValueKey('pause_profile_status'),
                   style: ZyraText.smallTitle(),
                 ),
                 const SizedBox(height: 2),
-                Text(detail, style: ZyraText.subtext(size: 13)),
+                ZyraAppText(detail, style: ZyraText.subtext(size: 13)),
               ],
             ),
           ),
@@ -259,9 +262,9 @@ class ZyraPausePrivatePreview extends StatelessWidget {
                   child: Column(
                     crossAxisAlignment: CrossAxisAlignment.start,
                     children: [
-                      Text(rows[i].$2, style: ZyraText.body(size: 14)),
+                      ZyraAppText(rows[i].$2, style: ZyraText.body(size: 14)),
                       const SizedBox(height: 3),
-                      Text(
+                      ZyraAppText(
                         rows[i].$3,
                         style: ZyraText.subtext(
                           size: 13,
@@ -281,7 +284,7 @@ class ZyraPausePrivatePreview extends StatelessWidget {
 
   Widget _privateSwitch(BuildContext context) => _card(
     Semantics(
-      label: 'Private mode',
+      label: zyraAppCopy(context, 'Private mode'),
       toggled: privateMode && seekerOne,
       child: Material(
         color: Colors.transparent,
@@ -307,7 +310,10 @@ class ZyraPausePrivatePreview extends StatelessWidget {
                           runSpacing: 2,
                           crossAxisAlignment: WrapCrossAlignment.center,
                           children: [
-                            Text('Private mode', style: ZyraText.mainText()),
+                            ZyraAppText(
+                              ZyraPlannedCopy.kdefb207e462d,
+                              style: ZyraText.mainText(),
+                            ),
                             Container(
                               padding: const EdgeInsets.symmetric(
                                 horizontal: 7,
@@ -321,8 +327,8 @@ class ZyraPausePrivatePreview extends StatelessWidget {
                                   ),
                                 ),
                               ),
-                              child: Text(
-                                'ONE',
+                              child: ZyraAppText(
+                                ZyraPlannedCopy.k2192e8955d5e,
                                 style: ZyraText.body(
                                   size: 11,
                                   color: ZyraColors.goldText,
@@ -332,7 +338,7 @@ class ZyraPausePrivatePreview extends StatelessWidget {
                           ],
                         ),
                         const SizedBox(height: 2),
-                        Text(
+                        ZyraAppText(
                           privateMode && seekerOne
                               ? 'On · only people you send a request to can see you'
                               : 'Off · families can find you in Profiles',
@@ -401,7 +407,7 @@ class ZyraPausePrivatePreview extends StatelessWidget {
               tapTargetSize: MaterialTapTargetSize.shrinkWrap,
             ),
           ),
-          child: Text(
+          child: ZyraAppText(
             label,
             textAlign: TextAlign.center,
             style: ZyraText.button(size: 14, color: ZyraColors.onAction)
@@ -459,14 +465,14 @@ class ZyraPausedProfilesCard extends StatelessWidget {
                   ),
                 ),
                 const SizedBox(height: 16),
-                Text(
-                  'Your profile is paused',
+                ZyraAppText(
+                  ZyraPlannedCopy.ka5c2271c130b,
                   textAlign: TextAlign.center,
                   style: ZyraText.smallTitle().copyWith(height: 1.45),
                 ),
                 const SizedBox(height: 6),
-                Text(
-                  'Until you turn it off',
+                ZyraAppText(
+                  ZyraPlannedCopy.ke8a440c9d253,
                   textAlign: TextAlign.center,
                   style: ZyraText.subtext(size: 13).copyWith(height: 1.5),
                 ),
@@ -491,8 +497,8 @@ class ZyraPausedProfilesCard extends StatelessWidget {
                         tapTargetSize: MaterialTapTargetSize.shrinkWrap,
                       ),
                     ),
-                    child: Text(
-                      'Show my profile again',
+                    child: ZyraAppText(
+                      ZyraPlannedCopy.k63996e3b22b5,
                       textAlign: TextAlign.center,
                       style: ZyraText.button(
                         size: 14,

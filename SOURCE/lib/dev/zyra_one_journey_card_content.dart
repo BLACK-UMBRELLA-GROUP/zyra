@@ -3,6 +3,8 @@
 import 'package:flutter/material.dart';
 
 import '../models/seeker_profile.dart';
+import 'zyra_app_copy.dart';
+import 'zyra_reference_copy.dart';
 import '../theme/zyra_colors.dart';
 import '../theme/zyra_text.dart';
 
@@ -50,33 +52,48 @@ class ZyraOneJourneyCardContent extends StatelessWidget {
     child: SizedBox(width: 104, height: 104, child: photo),
   );
 
-  Widget _identity() => Column(
-    crossAxisAlignment: CrossAxisAlignment.start,
-    children: [
-      Text(
-        '${profile.firstName} ${profile.surnameLine ?? ''}'.trim(),
-        style: ZyraText.smallTitle(),
-        maxLines: 1,
-        overflow: TextOverflow.ellipsis,
-        semanticsLabel: '${profile.firstName} ${profile.surnameLine ?? ''}'
-            .trim(),
-      ),
-      const SizedBox(height: 4),
-      Text(
-        '${profile.age} · ${profile.city}',
-        style: ZyraText.helper(color: ZyraColors.ink(.78)),
-      ),
-      if ((profile.publicNationality ?? '').trim().isNotEmpty)
+  Widget _identity() => Builder(
+    builder: (context) => Column(
+      crossAxisAlignment: CrossAxisAlignment.start,
+      children: [
         Text(
-          'Nationality: ${profile.publicNationality!.trim()}',
-          style: ZyraText.subtext(size: 12, color: ZyraColors.ink(.78)),
+          '${profile.firstName} ${profile.surnameLine ?? ''}'.trim(),
+          style: ZyraText.smallTitle(),
+          maxLines: 1,
+          overflow: TextOverflow.ellipsis,
+          semanticsLabel: '${profile.firstName} ${profile.surnameLine ?? ''}'
+              .trim(),
         ),
-      if ((profile.publicEthnicity ?? '').trim().isNotEmpty)
+        const SizedBox(height: 4),
         Text(
-          'Ethnicity: ${profile.publicEthnicity!.trim()}',
-          style: ZyraText.subtext(size: 12, color: ZyraColors.ink(.78)),
+          '${zyraAppArgument(context, profile.age)} · ${profile.city}',
+          style: ZyraText.helper(color: ZyraColors.ink(.78)),
         ),
-    ],
+        if ((profile.publicNationality ?? '').trim().isNotEmpty)
+          ZyraAppText(
+            'Nationality: {0}',
+            arguments: {
+              '0': zyraReferenceCopy(
+                context,
+                ZyraReferenceCopyKind.nationality,
+                profile.publicNationality!.trim(),
+              ),
+            },
+            style: ZyraText.subtext(size: 12, color: ZyraColors.ink(.78)),
+          ),
+        if ((profile.publicEthnicity ?? '').trim().isNotEmpty)
+          ZyraAppText(
+            'Ethnicity: {0}',
+            arguments: {
+              '0': zyraReferenceEthnicitiesCopy(
+                context,
+                profile.publicEthnicity!.trim(),
+              ),
+            },
+            style: ZyraText.subtext(size: 12, color: ZyraColors.ink(.78)),
+          ),
+      ],
+    ),
   );
 
   Widget _header() => Row(

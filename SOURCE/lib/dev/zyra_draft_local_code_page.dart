@@ -1,3 +1,6 @@
+import 'zyra_preview_context_menu.dart';
+import 'zyra_app_copy.dart';
+import 'zyra_planned_copy_keys.dart';
 import '../theme/zyra_button_style.dart';
 import '../widgets/zyra_floating_surface.dart';
 import 'dart:async';
@@ -133,7 +136,14 @@ class _ZyraLocalCodePageState extends State<ZyraLocalCodePage>
   final _errorKey = GlobalKey();
   final _legacyKey = GlobalKey();
   ZyraLocalCodeIdentity? _person;
-  String? _error;
+  String? _errorValue;
+  ZyraSourceCopy? _errorCopy;
+  String? get _error => _errorValue;
+  set _error(String? value) {
+    _errorValue = value;
+    _errorCopy = null;
+  }
+
   ({String? code})? _legacyOffer;
   bool _theirCode = false, _invalidScan = false, _scannedEntry = false;
   Timer? _invalidScanTimer;
@@ -288,6 +298,11 @@ class _ZyraLocalCodePageState extends State<ZyraLocalCodePage>
     _person = widget.isLocal ? null : _acceptedIdentity(linkEntry.person);
     if (_person == null) {
       _error = linkEntry.error ?? _unavailableCodeMessage;
+      // Arbitrary link/callback errors stay original; only the controlled
+      // fallback getter carries a source-owned lookup key.
+      if (linkEntry.error == null) {
+        _errorCopy = ZyraSourceCopy(_unavailableCodeMessage);
+      }
     }
     _reveal();
   }
@@ -314,9 +329,14 @@ class _ZyraLocalCodePageState extends State<ZyraLocalCodePage>
         _reveal();
         return;
       }
-      ScaffoldMessenger.of(
-        context,
-      ).showSnackBar(const SnackBar(content: Text('Enter all 20 characters.')));
+      ScaffoldMessenger.of(context).showSnackBar(
+        SnackBar(
+          content: ZyraAppText(
+            ZyraPlannedCopy.k204651c35a52,
+            arguments: {'0': zyraAppArgument(context, 20)},
+          ),
+        ),
+      );
       return;
     }
     final epoch = _epoch();
@@ -339,6 +359,7 @@ class _ZyraLocalCodePageState extends State<ZyraLocalCodePage>
     setState(() => _busy = true);
     ZyraLocalCodeIdentity? person;
     String? failure;
+    ZyraSourceCopy? failureCopy;
     try {
       if (canonical != null && isCurrent()) {
         final lookup = widget.guardedLookupCode;
@@ -357,7 +378,8 @@ class _ZyraLocalCodePageState extends State<ZyraLocalCodePage>
     } on ZyraCodeCheckFailure catch (e) {
       failure = e.message;
     } catch (_) {
-      failure = "The code couldn't be checked. Please try again.";
+      failureCopy = const ZyraSourceCopy(ZyraPlannedCopy.kd092169f125f);
+      failure = failureCopy.original;
     } finally {
       leaseOpen = false;
     }
@@ -374,6 +396,9 @@ class _ZyraLocalCodePageState extends State<ZyraLocalCodePage>
           _legacyOffer = (code: null);
         }
         _error = failure ?? _unavailableCodeMessage;
+        _errorCopy = failure == null
+            ? ZyraSourceCopy(_unavailableCodeMessage)
+            : failureCopy;
       }
     });
     _focus.unfocus();
@@ -633,7 +658,10 @@ class _ZyraLocalCodePageState extends State<ZyraLocalCodePage>
             onPressed: widget.onRotate == null
                 ? null
                 : ZyraTapFeedback.onTap(context, _bound(widget.onRotate!)),
-            child: Text('Get a new code', style: ZyraText.helper()),
+            child: ZyraAppText(
+              ZyraPlannedCopy.k42cc251ca8e5,
+              style: ZyraText.helper(),
+            ),
           ),
         ],
         ?widget.myCodeStatus,
@@ -657,7 +685,7 @@ class _ZyraLocalCodePageState extends State<ZyraLocalCodePage>
         child: ZyraTabTitle(title, developerTitle: false),
       ),
       const SizedBox(height: 5),
-      Text(
+      ZyraAppText(
         scan
             ? 'Scan or enter their ZYRA Code to find their profile.'
             : 'A code only sends a request. You choose who joins.',
@@ -787,8 +815,8 @@ class _ZyraLocalCodePageState extends State<ZyraLocalCodePage>
       ),
       if (_cameraLive) ...[
         const SizedBox(height: 10),
-        Text(
-          'Point at their ZYRA Code',
+        ZyraAppText(
+          ZyraPlannedCopy.k29b724be0982,
           key: const ValueKey('local-code-camera-caption'),
           textAlign: TextAlign.center,
           style: ZyraText.detail(),
@@ -870,14 +898,19 @@ class _ZyraLocalCodePageState extends State<ZyraLocalCodePage>
                       children: [
                         Text(person.firstName, style: ZyraText.smallTitle()),
                         const SizedBox(height: 3),
-                        Text(
-                          '${person.role} · first name and role only',
+                        ZyraAppText(
+                          person.role == 'Guardian'
+                              ? ZyraPlannedCopy.k48e0f7de9fb9
+                              : ZyraPlannedCopy.kc73da0506210,
                           style: ZyraText.helper(),
                         ),
                         if (_sent) ...[
                           const SizedBox(height: 4),
-                          Text(
-                            _expired ? 'Expired after 14 days' : 'Request sent',
+                          ZyraAppText(
+                            _expired
+                                ? ZyraPlannedCopy.k14ca1a51993b
+                                : ZyraPlannedCopy.ka73f99f6bfc8,
+                            arguments: {'0': zyraAppArgument(context, 14)},
                             style: ZyraText.helper(color: ZyraColors.goldText),
                           ),
                         ],
@@ -889,10 +922,18 @@ class _ZyraLocalCodePageState extends State<ZyraLocalCodePage>
               if (!scan) ...[
                 const SizedBox(height: 12),
                 if (_sent && !_expired)
-                  Text(
+                  ZyraAppText(
                     widget.isLocal
-                        ? '${person.firstName} has 14 days to accept. You’ll see them in ${widget.mode == ZyraLocalCodeContext.addGuardian ? 'Guardians' : 'Seekers'} once they accept.'
-                        : '${person.firstName} chooses whether to link. You’ll see them in ${widget.mode == ZyraLocalCodeContext.addGuardian ? 'Guardians' : 'Seekers'} once they accept.',
+                        ? (widget.mode == ZyraLocalCodeContext.addGuardian
+                              ? ZyraPlannedCopy.k490f8f582000
+                              : ZyraPlannedCopy.kfde51d924031)
+                        : (widget.mode == ZyraLocalCodeContext.addGuardian
+                              ? ZyraPlannedCopy.k39b25a4e0f1c
+                              : ZyraPlannedCopy.kb871ed90bb21),
+                    arguments: {
+                      '0': person.firstName,
+                      '1': zyraAppArgument(context, 14),
+                    },
                     style: ZyraText.mainText(
                       color: ZyraColors.secondaryText,
                     ).copyWith(height: 1.5),
@@ -943,7 +984,11 @@ class _ZyraLocalCodePageState extends State<ZyraLocalCodePage>
       if (_error != null)
         Padding(
           padding: const EdgeInsets.only(top: 12),
-          child: Text(_error!, key: _errorKey, style: ZyraText.helper()),
+          child: Text(
+            _errorCopy?.display(context) ?? _error!,
+            key: _errorKey,
+            style: ZyraText.helper(),
+          ),
         ),
     ],
   );
@@ -1053,7 +1098,11 @@ class _CodeBoxesState extends State<_CodeBoxes> {
     final controller = widget.controller;
     final onCheck = widget.onCheck;
     return Semantics(
-      label: 'ZYRA Code, 20 characters',
+      label: zyraAppCopy(
+        context,
+        'ZYRA Code, {0} characters',
+        arguments: {'0': zyraAppArgument(context, 20)},
+      ),
       textField: true,
       child: Stack(
         children: [
@@ -1062,6 +1111,7 @@ class _CodeBoxesState extends State<_CodeBoxes> {
             child: SizedBox(
               height: 56,
               child: TextField(
+                contextMenuBuilder: zyraPreviewTextFieldContextMenu(context),
                 style: ZyraText.subheading(),
                 key: const ValueKey('local-code-field'),
                 controller: controller,
@@ -1259,7 +1309,7 @@ class _CodeAction extends StatelessWidget {
                   ),
           ),
           alignment: Alignment.center,
-          child: Text(
+          child: ZyraAppText(
             label,
             textAlign: TextAlign.center,
             style: gold
@@ -1304,7 +1354,11 @@ class _CodeDivider extends StatelessWidget {
   Widget build(BuildContext context) {
     final text = Padding(
       padding: const EdgeInsets.symmetric(horizontal: 10),
-      child: Text(label, textAlign: TextAlign.center, style: ZyraText.label()),
+      child: ZyraAppText(
+        label,
+        textAlign: TextAlign.center,
+        style: ZyraText.label(),
+      ),
     );
     return Row(
       children: [
@@ -1375,7 +1429,7 @@ class _CodeCameraFrameState extends State<_CodeCameraFrame> {
   @override
   Widget build(BuildContext context) => Semantics(
     key: const ValueKey('local-code-camera'),
-    label: 'ZYRA Code camera frame',
+    label: zyraAppCopy(context, 'ZYRA Code camera frame'),
     button: widget.onTap != null,
     child: GestureDetector(
       onTap: ZyraTapFeedback.onTap(context, widget.onTap),
@@ -1511,7 +1565,7 @@ class _CodeHelper extends StatelessWidget {
   final Color? color;
 
   @override
-  Widget build(BuildContext context) => Text(
+  Widget build(BuildContext context) => ZyraAppText(
     label,
     textAlign: TextAlign.center,
     style: ZyraText.helper(color: color),

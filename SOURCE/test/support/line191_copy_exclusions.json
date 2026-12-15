@@ -1,0 +1,648 @@
+{
+  "authority": "LOCK54 planned-app scope; exact reader exclusions from 6 December case review. Changes require a current source-consumer proof.",
+  "source": "inventory_helper/REVIEWED_REMAINING_SINKS.json",
+  "entries": [
+    {
+      "file": "lib/dev/zyra_draft_local_code_page.dart",
+      "class": "_ZyraLocalCodePageState",
+      "enclosing": "_myCode",
+      "expression": "code.replaceAll('-', ' · ')",
+      "decision": "original_identity",
+      "proof": "original code and its characters/semantics, name/initial or ZYRA wordmark"
+    },
+    {
+      "file": "lib/dev/zyra_draft_local_code_page.dart",
+      "class": "_ZyraLocalCodePageState",
+      "enclosing": "_theirEntry",
+      "expression": "'Check an older invite code'",
+      "decision": "old_app_only",
+      "proof": "_canOfferLegacy requires !widget.isLocal; current shell/local code caller isLocal:true"
+    },
+    {
+      "file": "lib/dev/zyra_draft_local_code_page.dart",
+      "class": "_ZyraLocalCodePageState",
+      "enclosing": "_theirEntry",
+      "expression": "person.firstName.substring(0, 1).toUpperCase()",
+      "decision": "original_identity",
+      "proof": "original code and its characters/semantics, name/initial or ZYRA wordmark"
+    },
+    {
+      "file": "lib/dev/zyra_draft_local_code_page.dart",
+      "class": "_ZyraLocalCodePageState",
+      "enclosing": "_theirEntry",
+      "expression": "person.firstName",
+      "decision": "original_identity",
+      "proof": "original code and its characters/semantics, name/initial or ZYRA wordmark"
+    },
+    {
+      "file": "lib/dev/zyra_draft_local_code_page.dart",
+      "class": "_CodeBoxesState",
+      "enclosing": "width",
+      "expression": "value",
+      "decision": "original_identity",
+      "proof": "original code and its characters/semantics, name/initial or ZYRA wordmark"
+    },
+    {
+      "file": "lib/dev/zyra_draft_local_code_page.dart",
+      "class": "_CodeBoxesState",
+      "enclosing": "build",
+      "expression": "values[i]",
+      "decision": "original_identity",
+      "proof": "original code and its characters/semantics, name/initial or ZYRA wordmark"
+    },
+    {
+      "file": "lib/dev/zyra_draft_local_code_page.dart",
+      "class": "_CodeBoxesState",
+      "enclosing": "build",
+      "expression": "'ZYRA'",
+      "decision": "original_identity",
+      "proof": "original code and its characters/semantics, name/initial or ZYRA wordmark"
+    },
+    {
+      "file": "lib/dev/zyra_help_safety_preview.dart",
+      "class": "_ZyraHelpSafetyPreviewState",
+      "enclosing": "_symbol",
+      "expression": "initial",
+      "decision": "original_identity",
+      "proof": "initial is the first character of original firstName"
+    },
+    {
+      "file": "lib/dev/zyra_legal_reader_preview.dart",
+      "class": "_ZyraLegalReaderPreviewState",
+      "enclosing": "build",
+      "expression": "_page.webAddress",
+      "decision": "original_identity",
+      "proof": "canonical source URL remains original"
+    },
+    {
+      "file": "lib/dev/zyra_one_journey_settings_details.dart",
+      "class": "_HiddenProfileCard",
+      "enclosing": "build",
+      "expression": "person.name",
+      "decision": "original_identity",
+      "proof": "name and age/city data, not source copy; this hidden overview currently intercepted by PrivacySecurity except older accepted checkpoints"
+    },
+    {
+      "file": "lib/dev/zyra_one_journey_settings_details.dart",
+      "class": "_HiddenProfileCard",
+      "enclosing": "build",
+      "expression": "person.detail",
+      "decision": "original_identity",
+      "proof": "name and age/city data, not source copy; this hidden overview currently intercepted by PrivacySecurity except older accepted checkpoints"
+    },
+    {
+      "file": "lib/dev/zyra_one_journey_settings_details.dart",
+      "class": "_HiddenProfileCard",
+      "enclosing": "build",
+      "expression": "'Unhide profile'",
+      "decision": "old_app_only",
+      "proof": "current hidden action is intercepted by PrivacySecurity; old overview restoration/manual fixture alone excluded by parent scope judgment"
+    },
+    {
+      "file": "lib/dev/zyra_one_journey_settings_details.dart",
+      "class": "_SettingsPage",
+      "enclosing": "build",
+      "expression": "note",
+      "decision": "developer_only",
+      "proof": "previewNote explicitly describes preview/server/approval limitations and is excluded from current exact catalog; preserve original diagnostic text"
+    },
+    {
+      "file": "lib/dev/zyra_one_journey_settings_details.dart",
+      "class": "_FounderLaunchNote",
+      "enclosing": "build",
+      "expression": "'Founder input needed before launch'",
+      "decision": "developer_only",
+      "proof": "Founder launch readiness note/chrome; exclude diagnostics copy from app catalog"
+    },
+    {
+      "file": "lib/dev/zyra_one_journey_settings_details.dart",
+      "class": "_FounderLaunchNote",
+      "enclosing": "build",
+      "expression": "ZyraFounderLaunchPageStyle.noteFor(ZyraFounderLaunchPageStyle.pendingOf(context))",
+      "decision": "developer_only",
+      "proof": "Founder launch readiness note/chrome; exclude diagnostics copy from app catalog"
+    },
+    {
+      "file": "lib/dev/zyra_planned_help_support_screen.dart",
+      "class": "_HelpSupportScreenState",
+      "enclosing": "_previewPage",
+      "expression": "'Help & Support'",
+      "decision": "old_app_only",
+      "proof": "both admitted preview callers supply onContact and return ZyraHelpSupportPage before this fallback; retain original legacy fallback"
+    },
+    {
+      "file": "lib/dev/zyra_planned_help_support_screen.dart",
+      "class": "_HelpSupportScreenState",
+      "enclosing": "build",
+      "expression": "'Your safety reports'",
+      "decision": "old_app_only",
+      "proof": "ordinary Help default shows this only errorReference==null; preview Help routes onContact branch; FullScreenError always supplies referenceCode"
+    },
+    {
+      "file": "lib/dev/zyra_planned_help_support_screen.dart",
+      "class": "_ContactCard",
+      "enclosing": "build",
+      "expression": "HelpSupportScreen.supportEmail",
+      "decision": "original_identity",
+      "proof": "original support address/current account email"
+    },
+    {
+      "file": "lib/dev/zyra_planned_help_support_screen.dart",
+      "class": "_ContactCard",
+      "enclosing": "build",
+      "expression": "TextSpan(children: [TextSpan(text: 'Signed in as  ', style: ZyraText.helper()), TextSpan(text: email, style: ZyraText.body(size: 13, color: ZyraColors.foreground))])",
+      "decision": "old_app_only",
+      "proof": "current default reader always has errorReference nonnull and passes showAccount:false; no signed-in prefix/email row mounted"
+    },
+    {
+      "file": "lib/dev/zyra_planned_help_support_screen.dart",
+      "class": "_ContactCard",
+      "enclosing": "build",
+      "expression": "",
+      "decision": "old_app_only",
+      "proof": "current default reader always has errorReference nonnull and passes showAccount:false; no signed-in prefix/email row mounted"
+    },
+    {
+      "file": "lib/dev/zyra_planned_help_support_screen.dart",
+      "class": "_ContactCard",
+      "enclosing": "build",
+      "expression": "'Signed in as  '",
+      "decision": "old_app_only",
+      "proof": "current default reader always has errorReference nonnull and passes showAccount:false; no signed-in prefix/email row mounted"
+    },
+    {
+      "file": "lib/dev/zyra_planned_help_support_screen.dart",
+      "class": "_ContactCard",
+      "enclosing": "build",
+      "expression": "email",
+      "decision": "original_identity",
+      "proof": "original support address/current account email"
+    },
+    {
+      "file": "lib/dev/zyra_planned_identity_verification_screen.dart",
+      "class": "_InitialIdentityCheckScreenState",
+      "enclosing": "_buildSessionChanged",
+      "expression": "'Your sign-in has changed.'",
+      "decision": "old_app_only",
+      "proof": "Current two shell InitialIdentityCheckScreen producers pass devPreview:true, typed developerPanelAccess, and fixed requireDuplicateResolution. build denies the preview before _buildIdentity when panel authority is lost. _IdentityPreviewAuthority.available compares captured account generation, signingOut and verifiedLifetime, so current principal loss yields blank preview. Legacy no-panel mode mutation is the explicit earlier _buildIdentity branch; neither current producer mutates the fixed mode or duplicate-resolution parameter."
+    },
+    {
+      "file": "lib/dev/zyra_planned_identity_verification_screen.dart",
+      "class": "_InitialIdentityCheckScreenState",
+      "enclosing": "_buildSessionChanged",
+      "expression": "'Close and reopen ZYRA to continue with your current account. '\n          'No verification access has been granted from this page.'",
+      "decision": "old_app_only",
+      "proof": "Current two shell InitialIdentityCheckScreen producers pass devPreview:true, typed developerPanelAccess, and fixed requireDuplicateResolution. build denies the preview before _buildIdentity when panel authority is lost. _IdentityPreviewAuthority.available compares captured account generation, signingOut and verifiedLifetime, so current principal loss yields blank preview. Legacy no-panel mode mutation is the explicit earlier _buildIdentity branch; neither current producer mutates the fixed mode or duplicate-resolution parameter."
+    },
+    {
+      "file": "lib/dev/zyra_planned_identity_verification_screen.dart",
+      "class": "_InitialIdentityCheckScreenState",
+      "enclosing": "_signupAccountExitButton",
+      "expression": "'Use a different account'",
+      "decision": "old_app_only",
+      "proof": "_showsSignupAccountExit is !_isDevPreview; accepted shell always passes devPreview:true"
+    },
+    {
+      "file": "lib/dev/zyra_planned_identity_verification_screen.dart",
+      "class": "_ErrorText",
+      "enclosing": "build",
+      "expression": "text",
+      "decision": "old_app_only",
+      "proof": "normal local consent/refusal/unavailable actions are synchronous/pure and have no finalizer or service call; guarded authority loss hides the preview; ordinary service/finalizer errors remain original"
+    },
+    {
+      "file": "lib/dev/zyra_privacy_security_preview.dart",
+      "class": "_ZyraPrivacySecurityPreviewState",
+      "enclosing": "_personRow",
+      "expression": "person.firstName",
+      "decision": "original_identity",
+      "proof": "member/sample name, original email or device model remains unchanged"
+    },
+    {
+      "file": "lib/dev/zyra_privacy_security_preview.dart",
+      "class": "_ZyraPrivacySecurityPreviewState",
+      "enclosing": "_confirmUnblock",
+      "expression": "person.firstName[0]",
+      "decision": "original_identity",
+      "proof": "member/sample name, original email or device model remains unchanged"
+    },
+    {
+      "file": "lib/dev/zyra_privacy_security_preview.dart",
+      "class": "_ZyraPrivacySecurityPreviewState",
+      "enclosing": "_signIn",
+      "expression": "widget.email",
+      "decision": "original_identity",
+      "proof": "member/sample name, original email or device model remains unchanged"
+    },
+    {
+      "file": "lib/dev/zyra_privacy_security_preview.dart",
+      "class": "_ZyraPrivacySecurityPreviewState",
+      "enclosing": "_device",
+      "expression": "name",
+      "decision": "original_identity",
+      "proof": "member/sample name, original email or device model remains unchanged"
+    },
+    {
+      "file": "lib/screens/profile/seeker_profile_screen.dart",
+      "class": "_SeekerProfileScreenState",
+      "enclosing": "build",
+      "expression": "'Suggested by ${widget.suggestedBy!.trim()}'",
+      "decision": "exact_current_reader_exclusion",
+      "proof": "Both planned Circle call sites pass swipeDownToDismiss:true and omit suggestedBy. Suggested-by needs nonempty suggestedBy; Close only renders when !swipeDownToDismiss. Ordinary Seeker/Wali profile callers are outside this planned reader."
+    },
+    {
+      "file": "lib/screens/profile/seeker_profile_screen.dart",
+      "class": "_SeekerProfileScreenState",
+      "enclosing": "build",
+      "expression": "'Close'",
+      "decision": "exact_current_reader_exclusion",
+      "proof": "Both planned Circle call sites pass swipeDownToDismiss:true and omit suggestedBy. Suggested-by needs nonempty suggestedBy; Close only renders when !swipeDownToDismiss. Ordinary Seeker/Wali profile callers are outside this planned reader."
+    },
+    {
+      "file": "lib/screens/profile/photo_crop_review_screen.dart",
+      "class": "_Header",
+      "enclosing": "build",
+      "expression": "'Cancel photo editing'",
+      "decision": "exact_current_reader_exclusion",
+      "proof": "This exact tooltip is inside the ordinary !widget.preview branch. Planned photo review passes preview:true; no on-screen Back is introduced."
+    },
+    {
+      "file": "lib/screens/profile/avatar_adjust_screen.dart",
+      "class": "_AvatarAdjustScreenState",
+      "enclosing": "_header",
+      "expression": "'Back'",
+      "decision": "exact_current_reader_exclusion",
+      "proof": "Back tooltip is inside !widget.preview. The admitted planned avatar flow passes preview:true and retains its current gesture/cancel controls."
+    },
+    {
+      "file": "lib/dev/zyra_planned_help_support_screen.dart",
+      "class": "_HelpSupportScreenState",
+      "enclosing": "build",
+      "expression": "'Help & Support'",
+      "decision": "exact_current_reader_exclusion",
+      "proof": "Planned HelpSupportScreen.preview returns the shared local Help presenter before ordinary service UI; retained typed-source callers use sourceCopy:true. This exact raw caption is an ordinary/sourceCopy:false fallback, not an admitted untranslated branch."
+    },
+    {
+      "file": "lib/dev/zyra_planned_help_support_screen.dart",
+      "class": "_ContactCard",
+      "enclosing": "_emailSupport",
+      "expression": "'No email app opened. Email support@zyraconnect.app directly.'",
+      "decision": "exact_current_reader_exclusion",
+      "proof": "Planned HelpSupportScreen.preview returns the shared local Help presenter before ordinary service UI; retained typed-source callers use sourceCopy:true. This exact raw caption is an ordinary/sourceCopy:false fallback, not an admitted untranslated branch."
+    },
+    {
+      "file": "lib/dev/zyra_planned_help_support_screen.dart",
+      "class": "_ContactCard",
+      "enclosing": "build",
+      "expression": "'Still need us?'",
+      "decision": "exact_current_reader_exclusion",
+      "proof": "Planned HelpSupportScreen.preview returns the shared local Help presenter before ordinary service UI; retained typed-source callers use sourceCopy:true. This exact raw caption is an ordinary/sourceCopy:false fallback, not an admitted untranslated branch."
+    },
+    {
+      "file": "lib/dev/zyra_planned_help_support_screen.dart",
+      "class": "_ContactCard",
+      "enclosing": "build",
+      "expression": "'Contact support by email. This opens your email app; no message '\n                  'is sent until you send it there. Support is not an emergency service.'",
+      "decision": "exact_current_reader_exclusion",
+      "proof": "Planned HelpSupportScreen.preview returns the shared local Help presenter before ordinary service UI; retained typed-source callers use sourceCopy:true. This exact raw caption is an ordinary/sourceCopy:false fallback, not an admitted untranslated branch."
+    },
+    {
+      "file": "lib/widgets/zyra_wordmark.dart",
+      "class": "ZyraWordmarkGroup",
+      "enclosing": "build",
+      "expression": "'ZYRA'",
+      "decision": "exact_current_reader_exclusion",
+      "proof": "Exact ZYRA wordmark artwork/brand name. LOCK54 mirrors direction but does not translate or mirror logos."
+    },
+    {
+      "file": "lib/dev/zyra_one_journey_guardian_tabs.dart",
+      "class": "_ZyraGuardianPrivateChatState",
+      "enclosing": "build",
+      "expression": "'N'",
+      "decision": "exact_current_reader_exclusion",
+      "proof": "Exact original Noor monogram initial, an identity/photo placeholder. Never translate original names or initials."
+    },
+    {
+      "file": "lib/dev/zyra_planned_family_messaging_screens.dart",
+      "class": "ZyraFamilyMessageComposer",
+      "enclosing": "_maximumEditorHeight",
+      "expression": "'M'",
+      "decision": "exact_current_reader_exclusion",
+      "proof": "Exact TextPainter measurement probe for composer height; this glyph is not emitted as member-visible text. Actual composer text remains the member original."
+    },
+    {
+      "file": "lib/dev/zyra_one_journey_switch_signup_preview.dart",
+      "class": "ZyraSwitchSignupPreview",
+      "enclosing": "build",
+      "expression": "'Your $_current profile is ready. Add a $_target profile without another email or signing out.'",
+      "decision": "exact_current_reader_exclusion",
+      "proof": "Exact false branch of setupOverview; the current sole planned producer passes setupOverview:true. Its true branch has its own explicit source-copy metadata."
+    },
+    {
+      "file": "lib/dev/zyra_one_journey_switch_signup_preview.dart",
+      "class": "ZyraSwitchSignupPreview",
+      "enclosing": "_currentProfile",
+      "expression": "'$_current profile'",
+      "decision": "exact_current_reader_exclusion",
+      "proof": "Current sole planned constructor in _switchSignupView passes setupOverview:true. These two helpers occur only in its else branch for setupOverview:false; the new setup route uses _setupSteps instead."
+    },
+    {
+      "file": "lib/dev/zyra_one_journey_switch_signup_preview.dart",
+      "class": "ZyraSwitchSignupPreview",
+      "enclosing": "_currentProfile",
+      "expression": "'CURRENT'",
+      "decision": "exact_current_reader_exclusion",
+      "proof": "Current sole planned constructor in _switchSignupView passes setupOverview:true. These two helpers occur only in its else branch for setupOverview:false; the new setup route uses _setupSteps instead."
+    },
+    {
+      "file": "lib/dev/zyra_one_journey_switch_signup_preview.dart",
+      "class": "ZyraSwitchSignupPreview",
+      "enclosing": "_missingProfile",
+      "expression": "'$_target profile'",
+      "decision": "exact_current_reader_exclusion",
+      "proof": "Current sole planned constructor in _switchSignupView passes setupOverview:true. These two helpers occur only in its else branch for setupOverview:false; the new setup route uses _setupSteps instead."
+    },
+    {
+      "file": "lib/dev/zyra_one_journey_switch_signup_preview.dart",
+      "class": "ZyraSwitchSignupPreview",
+      "enclosing": "_missingProfile",
+      "expression": "'Not set up yet'",
+      "decision": "exact_current_reader_exclusion",
+      "proof": "Current sole planned constructor in _switchSignupView passes setupOverview:true. These two helpers occur only in its else branch for setupOverview:false; the new setup route uses _setupSteps instead."
+    },
+    {
+      "file": "lib/dev/zyra_one_journey_switch_signup_preview.dart",
+      "class": "ZyraSwitchSignupPreview",
+      "enclosing": "_missingProfile",
+      "expression": "'Create your own Seeker profile when you are ready to begin your marriage journey.'",
+      "decision": "exact_current_reader_exclusion",
+      "proof": "Current sole planned constructor in _switchSignupView passes setupOverview:true. These two helpers occur only in its else branch for setupOverview:false; the new setup route uses _setupSteps instead."
+    },
+    {
+      "file": "lib/dev/zyra_one_journey_switch_signup_preview.dart",
+      "class": "ZyraSwitchSignupPreview",
+      "enclosing": "_missingProfile",
+      "expression": "'Create your Guardian profile before you can support someone in their Journey.'",
+      "decision": "exact_current_reader_exclusion",
+      "proof": "Current sole planned constructor in _switchSignupView passes setupOverview:true. These two helpers occur only in its else branch for setupOverview:false; the new setup route uses _setupSteps instead."
+    },
+    {
+      "file": "lib/widgets/zyra_account_switch_sheet.dart",
+      "class": "ZyraAccountSwitchScreen",
+      "enclosing": "build",
+      "expression": "'Back'",
+      "decision": "exact_current_reader_exclusion",
+      "proof": "Current planned shell owns its local wallet/switch-signup routes; this shared account-switch screen/button is called only by retired Seeker/Wali profile screens, as the current route review verifies."
+    },
+    {
+      "file": "lib/widgets/zyra_account_switch_sheet.dart",
+      "class": "ZyraAccountSwitchScreen",
+      "enclosing": "build",
+      "expression": "'Switch Account'",
+      "decision": "exact_current_reader_exclusion",
+      "proof": "Current planned shell owns its local wallet/switch-signup routes; this shared account-switch screen/button is called only by retired Seeker/Wali profile screens, as the current route review verifies."
+    },
+    {
+      "file": "lib/widgets/zyra_account_switch_sheet.dart",
+      "class": "ZyraAccountSwitchScreen",
+      "enclosing": "build",
+      "expression": "'CHOOSE YOUR ACCOUNT'",
+      "decision": "exact_current_reader_exclusion",
+      "proof": "Current planned shell owns its local wallet/switch-signup routes; this shared account-switch screen/button is called only by retired Seeker/Wali profile screens, as the current route review verifies."
+    },
+    {
+      "file": "lib/widgets/zyra_account_switch_sheet.dart",
+      "class": "ZyraAccountSwitchScreen",
+      "enclosing": "build",
+      "expression": "'Move between your Seeker and Guardian experiences without signing out.'",
+      "decision": "exact_current_reader_exclusion",
+      "proof": "Current planned shell owns its local wallet/switch-signup routes; this shared account-switch screen/button is called only by retired Seeker/Wali profile screens, as the current route review verifies."
+    },
+    {
+      "file": "lib/widgets/zyra_account_switch_sheet.dart",
+      "class": "ZyraAccountSwitchScreen",
+      "enclosing": "build",
+      "expression": "'ONE TRUSTED IDENTITY'",
+      "decision": "exact_current_reader_exclusion",
+      "proof": "Current planned shell owns its local wallet/switch-signup routes; this shared account-switch screen/button is called only by retired Seeker/Wali profile screens, as the current route review verifies."
+    },
+    {
+      "file": "lib/widgets/zyra_account_switch_sheet.dart",
+      "class": "ZyraAccountSwitchButton",
+      "enclosing": "build",
+      "expression": "'Switch Account'",
+      "decision": "exact_current_reader_exclusion",
+      "proof": "Current planned shell owns its local wallet/switch-signup routes; this shared account-switch screen/button is called only by retired Seeker/Wali profile screens, as the current route review verifies."
+    },
+    {
+      "file": "lib/dev/zyra_planned_compatibility_editors.dart",
+      "class": "_HardRequirementsEditor",
+      "enclosing": "build",
+      "expression": "'No hard requirements'",
+      "decision": "exact_current_reader_exclusion",
+      "proof": "Exact unadmitted editor kind. Every accepted planned preview producer chooses CompatibilityEditorKind.trafficLights; the hardRequirements branch has no planned caller."
+    },
+    {
+      "file": "lib/dev/zyra_planned_compatibility_editors.dart",
+      "class": "_HardRequirementsEditor",
+      "enclosing": "build",
+      "expression": "'First mark an answer Not for me in Partner preferences. You can then decide here whether it must block an introduction.'",
+      "decision": "exact_current_reader_exclusion",
+      "proof": "Exact unadmitted editor kind. Every accepted planned preview producer chooses CompatibilityEditorKind.trafficLights; the hardRequirements branch has no planned caller."
+    },
+    {
+      "file": "lib/widgets/searchable_list_picker.dart",
+      "class": "_PickerSheetState",
+      "enclosing": "build",
+      "expression": "'Done (${_selected.length})'",
+      "decision": "exact_current_reader_exclusion",
+      "proof": "This exact Done(count) caption belongs to the multi-select branch. Current planned accepted picker is single-select; showMultiSearchPicker is called only by retired chapter2 onboarding."
+    },
+    {
+      "file": "lib/dev/zyra_planned_zyra_sample_activity.dart",
+      "class": "_SampleJourneyScreen",
+      "enclosing": "build",
+      "expression": "'Demo: ${person.firstName} confirms readiness'",
+      "decision": "exact_current_reader_exclusion",
+      "proof": "Exact developer readiness instrumentation; original Demo controls remain outside the planned member catalog, consistent with the prior case review."
+    },
+    {
+      "file": "lib/dev/zyra_one_journey_inside_page.dart",
+      "class": "_InsidePageState",
+      "enclosing": "greeting",
+      "expression": "'وعليكم السلام ورحمة الله وبركاته'",
+      "decision": "exact_current_reader_exclusion",
+      "proof": "LOCK54 section4 explicitly keeps the fixed Arabic Salam on top, and only the member-language line underneath is translated. This exact Arabic original is not an app-language lookup."
+    },
+    {
+      "file": "lib/dev/zyra_one_journey_inside_page.dart",
+      "class": "_InsidePageState",
+      "enclosing": "greeting",
+      "expression": "'السلام عليكم ورحمة الله وبركاته'",
+      "decision": "exact_current_reader_exclusion",
+      "proof": "LOCK54 section4 explicitly keeps the fixed Arabic Salam on top, and only the member-language line underneath is translated. This exact Arabic original is not an app-language lookup."
+    },
+    {
+      "file": "lib/widgets/zyra_onboarding_account_exit.dart",
+      "class": "_ZyraOnboardingAccountExitState",
+      "enclosing": "build",
+      "expression": "'Signing out…'",
+      "decision": "exact_current_reader_exclusion",
+      "proof": "Only ordinary live-account onboarding shows this widget: showAccountExit && !devPreview with a nonnull live principal. Shared scaffold defaults showAccountExit:false; the planned preview is devPreview:true."
+    },
+    {
+      "file": "lib/widgets/zyra_onboarding_account_exit.dart",
+      "class": "_ZyraOnboardingAccountExitState",
+      "enclosing": "build",
+      "expression": "'Use a different account'",
+      "decision": "exact_current_reader_exclusion",
+      "proof": "Only ordinary live-account onboarding shows this widget: showAccountExit && !devPreview with a nonnull live principal. Shared scaffold defaults showAccountExit:false; the planned preview is devPreview:true."
+    },
+    {
+      "file": "lib/dev/zyra_planned_zyra_code_screen.dart",
+      "class": "_ZyraCodeScreenState",
+      "enclosing": "_chooseRelationship",
+      "expression": "'How are you related?'",
+      "decision": "exact_current_reader_exclusion",
+      "proof": "Current accepted local/signup preview constructs ZyraLocalCodePage with owned local callbacks, bypassing ordinary relationship/request-card service UI. These exact captions belong to that unadmitted ordinary branch."
+    },
+    {
+      "file": "lib/dev/zyra_planned_zyra_code_screen.dart",
+      "class": "_ZyraCodeScreenState",
+      "enclosing": "_relationshipPicker",
+      "expression": "'How are you related?'",
+      "decision": "exact_current_reader_exclusion",
+      "proof": "Current accepted local/signup preview constructs ZyraLocalCodePage with owned local callbacks, bypassing ordinary relationship/request-card service UI. These exact captions belong to that unadmitted ordinary branch."
+    },
+    {
+      "file": "lib/dev/zyra_planned_zyra_code_screen.dart",
+      "class": "_ZyraCodeScreenState",
+      "enclosing": "_requestRows",
+      "expression": "'REQUESTS'",
+      "decision": "exact_current_reader_exclusion",
+      "proof": "Current accepted local/signup preview constructs ZyraLocalCodePage with owned local callbacks, bypassing ordinary relationship/request-card service UI. These exact captions belong to that unadmitted ordinary branch."
+    },
+    {
+      "file": "lib/dev/zyra_planned_zyra_code_screen.dart",
+      "class": "_RequestCard",
+      "enclosing": "build",
+      "expression": "'Wants to link with you'",
+      "decision": "exact_current_reader_exclusion",
+      "proof": "Current accepted local/signup preview constructs ZyraLocalCodePage with owned local callbacks, bypassing ordinary relationship/request-card service UI. These exact captions belong to that unadmitted ordinary branch."
+    },
+    {
+      "file": "lib/dev/zyra_planned_zyra_code_screen.dart",
+      "class": "_RequestCard",
+      "enclosing": "build",
+      "expression": "'Waiting for their answer'",
+      "decision": "exact_current_reader_exclusion",
+      "proof": "Current accepted local/signup preview constructs ZyraLocalCodePage with owned local callbacks, bypassing ordinary relationship/request-card service UI. These exact captions belong to that unadmitted ordinary branch."
+    },
+    {
+      "file": "lib/dev/zyra_planned_zyra_code_screen.dart",
+      "class": "_RequestCard",
+      "enclosing": "build",
+      "expression": "'Accept'",
+      "decision": "exact_current_reader_exclusion",
+      "proof": "Current accepted local/signup preview constructs ZyraLocalCodePage with owned local callbacks, bypassing ordinary relationship/request-card service UI. These exact captions belong to that unadmitted ordinary branch."
+    },
+    {
+      "file": "lib/dev/zyra_planned_compatibility_editors.dart",
+      "class": "_QuickCheckCard",
+      "enclosing": "build",
+      "expression": "'$count ${count == 1 ? 'answer' : 'answers'} to check'",
+      "proof": "Current planned compatibility editor passes plannedSpacing:true; _PreferenceGroups forces quickCheck count=0 and uses _PreferenceRowsCard. _QuickCheckCard requires count>0; _CategoryDoor is solely the plannedSpacing:false branch. Exact inactive old layout reader, not an exclusion of controlled preference values."
+    },
+    {
+      "file": "lib/dev/zyra_planned_compatibility_editors.dart",
+      "class": "_CategoryDoor",
+      "enclosing": "build",
+      "expression": "'$toCheck to check'",
+      "proof": "Current planned compatibility editor passes plannedSpacing:true; _PreferenceGroups forces quickCheck count=0 and uses _PreferenceRowsCard. _QuickCheckCard requires count>0; _CategoryDoor is solely the plannedSpacing:false branch. Exact inactive old layout reader, not an exclusion of controlled preference values."
+    },
+    {
+      "file": "lib/dev/zyra_planned_zyra_sample_activity.dart",
+      "class": "_SampleJourneyScreen",
+      "enclosing": "build",
+      "expression": "'Demo: ${person.firstName} confirms readiness'",
+      "proof": "Exact canonical developer simulation action, outside planned app-owned copy per root current case review; original member name stays original."
+    },
+    {
+      "file": "lib/dev/zyra_planned_zyra_sample_activity.dart",
+      "class": "_ZyraSampleIntroductionsListState",
+      "enclosing": "_familyCard",
+      "expression": "'Demo: ${person.firstName} says ${yes ? 'yes' : 'no'}'",
+      "proof": "Exact canonical developer simulation action, outside planned app-owned copy per root current case review; original member name stays original."
+    },
+    {
+      "file": "lib/dev/zyra_planned_zyra_sample_activity.dart",
+      "class": "_ZyraSampleIntroductionsListState",
+      "enclosing": "_familyCard",
+      "expression": "'Demo: $other confirms'",
+      "proof": "Exact canonical developer simulation action, outside planned app-owned copy per root current case review; original member name stays original."
+    },
+    {
+      "file": "lib/dev/zyra_planned_zyra_sample_activity.dart",
+      "class": "_ZyraSampleIntroductionsListState",
+      "enclosing": "_familyCard",
+      "expression": "'Demo: $other doesn’t go ahead'",
+      "proof": "Exact canonical developer simulation action, outside planned app-owned copy per root current case review; original member name stays original."
+    },
+    {
+      "file": "lib/dev/zyra_planned_edit_photos_screen.dart",
+      "class": "_EditPhotosScreenState",
+      "enclosing": "build",
+      "expression": "'Back'",
+      "proof": "This IconButton is explicitly inside if (!_previewMode). _previewMode is captured from widget._preview in initState and never admits an ordinary editor after revocation. The current shell manage_photos producer exclusively instantiates EditPhotosScreen.preview, whose constructor sets _preview:true. The planned preview uses its retained pull-down navigation instead."
+    },
+    {
+      "file": "lib/widgets/zyra_browse_designs.dart",
+      "class": "_ZyraBrowseDesignsState",
+      "enclosing": "_identityMinimumHeight",
+      "expression": "'28 · City'",
+      "proof": "_identityMinimumHeight passes this exact synthetic metric probe only to _textHeight. That helper creates a TextPainter, lays out a TextSpan, reads height and disposes it; it never paints or builds visible text. Actual profile age/city remain independently supplied member data. This excludes only this exact technical probe."
+    },
+    {
+      "file": "lib/dev/zyra_privacy_security_preview.dart",
+      "class": "_ZyraPrivacySecurityPreviewState",
+      "enclosing": "_signIn",
+      "expression": "'iPhone 15'",
+      "proof": "Exact caller-supplied device product identity in the signed-in-device sample. _device renders its name unchanged; names/model numbers are original device identifiers, not app-owned copy. Its separate status and structured month/day date are already projected through app copy and phone-region formatting. Only these three exact product-name literals are excluded."
+    },
+    {
+      "file": "lib/dev/zyra_privacy_security_preview.dart",
+      "class": "_ZyraPrivacySecurityPreviewState",
+      "enclosing": "_signIn",
+      "expression": "'iPad'",
+      "proof": "Exact caller-supplied device product identity in the signed-in-device sample. _device renders its name unchanged; names/model numbers are original device identifiers, not app-owned copy. Its separate status and structured month/day date are already projected through app copy and phone-region formatting. Only these three exact product-name literals are excluded."
+    },
+    {
+      "file": "lib/dev/zyra_privacy_security_preview.dart",
+      "class": "_ZyraPrivacySecurityPreviewState",
+      "enclosing": "_signIn",
+      "expression": "'iPhone 12'",
+      "proof": "Exact caller-supplied device product identity in the signed-in-device sample. _device renders its name unchanged; names/model numbers are original device identifiers, not app-owned copy. Its separate status and structured month/day date are already projected through app copy and phone-region formatting. Only these three exact product-name literals are excluded."
+    },
+    {
+      "file": "lib/dev/zyra_planned_zyra_code_screen.dart",
+      "class": "_ZyraCodeScreenState",
+      "enclosing": "_copy",
+      "expression": "\"Your code couldn't be copied. Please try again.\"",
+      "proof": "The current shell _guardianInvite -> LinkGuardianScreen -> ZyraCodeScreen always supplies non-null ZyraCodeLocalPreview, captured as _localRequested:true. _copy/_share each return through their local-information path before any Clipboard/SharePlus platform operation or this catch. signupPreview also returns before this catch. This exact raw failure toast is confined to ordinary/legacy platform callers; current planned local page never reaches it."
+    },
+    {
+      "file": "lib/dev/zyra_planned_zyra_code_screen.dart",
+      "class": "_ZyraCodeScreenState",
+      "enclosing": "_share",
+      "expression": "\"Your code couldn't be shared. Please try again.\"",
+      "proof": "The current shell _guardianInvite -> LinkGuardianScreen -> ZyraCodeScreen always supplies non-null ZyraCodeLocalPreview, captured as _localRequested:true. _copy/_share each return through their local-information path before any Clipboard/SharePlus platform operation or this catch. signupPreview also returns before this catch. This exact raw failure toast is confined to ordinary/legacy platform callers; current planned local page never reaches it."
+    },
+    {
+      "file": "lib/dev/zyra_planned_zyra_code_screen.dart",
+      "class": "_ZyraCodeScreenState",
+      "enclosing": "build",
+      "expression": "'Choose how you are related first.'",
+      "proof": "The surrounding onLocalSend callback is supplied only for local && !_localRequested && !widget.signupPreview. Current shell _guardianInvite supplies non-null localPreview, so _localRequested is captured true and this callback is null. The exact relationship-picker validation toast belongs only to the ordinary/manual legacy developer path, not the current planned local/signup page."
+    }
+  ]
+}

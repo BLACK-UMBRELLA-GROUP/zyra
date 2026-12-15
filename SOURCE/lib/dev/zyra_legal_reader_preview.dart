@@ -1,6 +1,9 @@
+import 'zyra_language_routes.dart';
+import 'zyra_language_controller.dart';
+import 'zyra_app_copy.dart';
+import 'zyra_planned_copy_keys.dart';
 import 'dart:math' as math;
 
-import 'package:flutter/cupertino.dart' show CupertinoPageRoute;
 import 'package:flutter/material.dart';
 import 'package:flutter/rendering.dart';
 import 'package:flutter/scheduler.dart';
@@ -71,9 +74,7 @@ Future<void> openZyraLegalReader(
                   if (signup) {
                     ScaffoldMessenger.maybeOf(readerContext)?.showSnackBar(
                       const SnackBar(
-                        content: Text(
-                          'Opens the support form — no sign-in needed.',
-                        ),
+                        content: ZyraAppText(ZyraPlannedCopy.kd36be94698ef),
                       ),
                     );
                   } else {
@@ -103,8 +104,8 @@ Future<void> openZyraLegalReader(
 
 PageRoute<void> _legalRoute(BuildContext context, WidgetBuilder builder) =>
     Theme.of(context).platform == TargetPlatform.iOS
-    ? CupertinoPageRoute<void>(builder: builder)
-    : MaterialPageRoute<void>(builder: builder);
+    ? zyraLanguageCupertinoRoute<void>(sourceContext: context, builder: builder)
+    : zyraLanguageMaterialRoute<void>(sourceContext: context, builder: builder);
 
 /// The reader and its children withdraw with their exact retained owner.
 /// Removal is deferred out of navigator notifications and never pops a sibling.
@@ -369,10 +370,10 @@ class _ZyraLegalReaderPreviewState extends State<ZyraLegalReaderPreview> {
       context: context,
       backgroundColor: Colors.transparent,
       barrierColor: const Color(0x611E1610),
-      barrierLabel: 'Close',
+      barrierLabel: zyraAppCopy(context, ZyraPlannedCopy.k7d9eb7acb13e),
       useSafeArea: false,
       isScrollControlled: true,
-      builder: (context) {
+      builder: zyraLanguageRouteBuilder(context, (context) {
         final sheet = LayoutBuilder(
           builder: (context, bounds) => ConstrainedBox(
             constraints: BoxConstraints(maxHeight: bounds.maxHeight * .76),
@@ -403,7 +404,10 @@ class _ZyraLegalReaderPreviewState extends State<ZyraLegalReaderPreview> {
                     Padding(
                       padding: const EdgeInsets.fromLTRB(8, 13, 8, 8),
                       child: _label(
-                        'ON THIS PAGE · ${sections.length} SECTIONS',
+                        ZyraPlannedCopy.k003b771cc3b9,
+                        arguments: {
+                          '0': zyraAppArgument(context, sections.length),
+                        },
                       ),
                     ),
                     Flexible(
@@ -438,7 +442,7 @@ class _ZyraLegalReaderPreviewState extends State<ZyraLegalReaderPreview> {
           ),
         );
         return owner?.wrap(sheet, origin) ?? sheet;
-      },
+      }),
     );
     _sheetOpen = false;
     if (section != null && _canUseReader() && document == _document) {
@@ -463,8 +467,9 @@ class _ZyraLegalReaderPreviewState extends State<ZyraLegalReaderPreview> {
               children: [
                 _readerTitle(),
                 const SizedBox(height: 3),
-                Text(
-                  'Last updated ${_page.date}',
+                ZyraAppText(
+                  ZyraPlannedCopy.ka6951068dff8,
+                  arguments: {'0': _shownDate(context)},
                   style: ZyraText.helper(color: ZyraColors.secondaryText),
                 ),
               ],
@@ -489,7 +494,7 @@ class _ZyraLegalReaderPreviewState extends State<ZyraLegalReaderPreview> {
                   else
                     Padding(
                       padding: const EdgeInsets.fromLTRB(2, 4, 2, 0),
-                      child: Text(
+                      child: ZyraAppText(
                         _page.lead!,
                         style: ZyraText.mainText().copyWith(height: 1.45),
                       ),
@@ -504,8 +509,8 @@ class _ZyraLegalReaderPreviewState extends State<ZyraLegalReaderPreview> {
                   Wrap(
                     spacing: 4,
                     children: [
-                      Text(
-                        'Also on the web at',
+                      ZyraAppText(
+                        ZyraPlannedCopy.k37ecd8cbc104,
                         style: ZyraText.detail(
                           color: ZyraColors.secondaryStrong,
                         ),
@@ -527,12 +532,24 @@ class _ZyraLegalReaderPreviewState extends State<ZyraLegalReaderPreview> {
     ),
   );
 
+  String _shownDate(BuildContext context) {
+    final parts = _page.dateParts;
+    final region = ZyraLanguageScope.previewOf(context)?.region;
+    if (parts == null || region == null) return _page.date;
+    return region.date(DateTime(parts.year, parts.month, parts.day));
+  }
+
   Widget _readerTitle() {
-    final style = ZyraText.title().copyWith(letterSpacing: .2, height: 1.15);
+    final shownTitle = zyraAppCopy(context, _page.title);
+    final style = zyraAppReadingStyle(
+      context,
+      ZyraText.title().copyWith(letterSpacing: .2, height: 1.15),
+      text: shownTitle,
+    );
     return LayoutBuilder(
       builder: (context, bounds) {
         final measured = TextPainter(
-          text: TextSpan(text: _page.title, style: style),
+          text: TextSpan(text: shownTitle, style: style),
           textDirection: Directionality.of(context),
           textScaler: MediaQuery.textScalerOf(context),
           maxLines: 1,
@@ -541,16 +558,16 @@ class _ZyraLegalReaderPreviewState extends State<ZyraLegalReaderPreview> {
             _document == ZyraLegalPreviewDocument.photos &&
             measured.didExceedMaxLines;
         measured.dispose();
-        final words = _page.title.split(' ');
+        final words = shownTitle.split(' ');
         final split = (words.length + 1) ~/ 2;
         return Semantics(
           header: true,
-          label: wrapPhotos ? _page.title : null,
+          label: wrapPhotos ? shownTitle : null,
           excludeSemantics: wrapPhotos,
           child: Text(
             wrapPhotos
                 ? '${words.take(split).join(' ')}\n${words.skip(split).join(' ')}'
-                : _page.title,
+                : shownTitle,
             style: style,
           ),
         );
@@ -566,7 +583,7 @@ class _ZyraLegalReaderPreviewState extends State<ZyraLegalReaderPreview> {
     child: Row(
       children: [
         Tooltip(
-          message: 'All sections',
+          message: zyraAppCopy(context, ZyraPlannedCopy.k1fb871c02fb1),
           child: _chip(
             index: null,
             label: const Icon(
@@ -583,8 +600,12 @@ class _ZyraLegalReaderPreviewState extends State<ZyraLegalReaderPreview> {
             key: _chipPositions[i],
             child: _chip(
               index: i,
-              label: Text(
-                '${i + 1} · ${_page.sections[i].chip}',
+              label: ZyraAppText(
+                ZyraPlannedCopy.kcd55a9d95751,
+                arguments: {
+                  '0': zyraAppArgument(context, i + 1),
+                  '1': zyraAppCopy(context, _page.sections[i].chip),
+                },
                 softWrap: false,
                 style: ZyraText.helper(
                   color: _activeSection == i
@@ -607,8 +628,15 @@ class _ZyraLegalReaderPreviewState extends State<ZyraLegalReaderPreview> {
   }) {
     return ZyraRequestTabPill(
       label: index == null
-          ? 'All sections'
-          : '${index + 1} · ${_page.sections[index].chip}',
+          ? zyraAppCopy(context, ZyraPlannedCopy.k1fb871c02fb1)
+          : zyraAppCopy(
+              context,
+              ZyraPlannedCopy.kcd55a9d95751,
+              arguments: {
+                '0': zyraAppArgument(context, index + 1),
+                '1': zyraAppCopy(context, _page.sections[index].chip),
+              },
+            ),
       selected: index == _activeSection,
       tapKey: ValueKey(
         index == null ? 'legal_all_sections' : 'legal_chip_$index',
@@ -626,7 +654,7 @@ class _ZyraLegalReaderPreviewState extends State<ZyraLegalReaderPreview> {
       child: Column(
         crossAxisAlignment: CrossAxisAlignment.start,
         children: [
-          _label('IN SHORT'),
+          _label(ZyraPlannedCopy.kdeff8eb79348),
           const SizedBox(height: 7),
           for (final point in points)
             Padding(
@@ -644,7 +672,7 @@ class _ZyraLegalReaderPreviewState extends State<ZyraLegalReaderPreview> {
                   ),
                   const SizedBox(width: 9),
                   Expanded(
-                    child: Text(
+                    child: ZyraAppText(
                       point,
                       style: ZyraText.mainText().copyWith(
                         height: 1.5,
@@ -669,8 +697,8 @@ class _ZyraLegalReaderPreviewState extends State<ZyraLegalReaderPreview> {
         child: _numbered(index, section.heading, heading: true),
       ),
       Padding(
-        padding: const EdgeInsets.only(left: 27, top: 7),
-        child: Text(
+        padding: const EdgeInsetsDirectional.only(start: 27, top: 7),
+        child: ZyraAppText(
           section.body,
           style: ZyraText.mainText(
             color: const Color(0xFF3A302A),
@@ -686,13 +714,14 @@ class _ZyraLegalReaderPreviewState extends State<ZyraLegalReaderPreview> {
     children: [
       SizedBox(
         width: 27,
-        child: Text(
-          '${index + 1}',
+        child: ZyraAppText(
+          ZyraPlannedCopy.ka00644508de9,
+          arguments: {"0": zyraAppArgument(context, index + 1)},
           style: ZyraText.helper(color: ZyraColors.journeyGold),
         ),
       ),
       Expanded(
-        child: Text(
+        child: ZyraAppText(
           title,
           style: (heading ? ZyraText.subheading() : ZyraText.mainText())
               .copyWith(height: 1.35),
@@ -704,7 +733,7 @@ class _ZyraLegalReaderPreviewState extends State<ZyraLegalReaderPreview> {
   Widget _readNextCard() => Column(
     crossAxisAlignment: CrossAxisAlignment.start,
     children: [
-      _label('READ NEXT', secondary: true),
+      _label(ZyraPlannedCopy.kb00ed27d14a5, secondary: true),
       const SizedBox(height: 10),
       _card(
         Column(
@@ -736,7 +765,7 @@ class _ZyraLegalReaderPreviewState extends State<ZyraLegalReaderPreview> {
         padding: const EdgeInsets.fromLTRB(22, 11, 20, 11),
         child: Row(
           children: [
-            Expanded(child: Text(label, style: ZyraText.mainText())),
+            Expanded(child: ZyraAppText(label, style: ZyraText.mainText())),
             const SizedBox(width: 8),
             const Icon(Icons.chevron_right, size: 18, color: Color(0xFFAB9E8E)),
           ],
@@ -758,8 +787,13 @@ class _ZyraLegalReaderPreviewState extends State<ZyraLegalReaderPreview> {
     ),
   );
 
-  Widget _label(String text, {bool secondary = false}) => Text(
-    text,
+  Widget _label(
+    String copyKey, {
+    bool secondary = false,
+    Map<String, String> arguments = const {},
+  }) => ZyraAppText(
+    copyKey,
+    arguments: arguments,
     style: ZyraText.label(
       color: secondary ? ZyraColors.secondaryText : const Color(0xFF845F24),
     ),

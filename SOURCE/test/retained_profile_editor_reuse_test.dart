@@ -16,6 +16,7 @@ import 'package:zyra/theme/zyra_text.dart';
 import 'package:zyra/widgets/zyra_pull_down_back_scope.dart';
 
 import 'support/zyra_hidden_dev_controls_driver.dart';
+import 'support/zyra_rendered_text.dart';
 
 class _LocalEditorRepository implements ZyraCompatibilityEditorRepository {
   @override
@@ -320,7 +321,8 @@ void main() {
         final owner = _Owner();
         await _mountHub(tester, repository, owner);
         expect(repository.loads, 1);
-        final title = tester.widget<Text>(
+        final title = renderedText(
+          tester,
           find.byKey(const ValueKey('edit_profile_preview_title')),
         );
         expect(title.data, 'Edit profile');
