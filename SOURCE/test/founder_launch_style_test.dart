@@ -3257,6 +3257,9 @@ void main() {
           resumeElapsedForTesting: () => elapsed,
         ),
       );
+      final old = tester.widget<ZyraOneJourneyConceptShell>(
+        find.byType(ZyraOneJourneyConceptShell),
+      );
       await _withHeldBrowsePhotos(tester, (photos) async {
         tester.binding.handleAppLifecycleStateChanged(
           AppLifecycleState.inactive,
@@ -3279,7 +3282,28 @@ void main() {
         expect(_key('founder_resume_quiet_background'), findsNothing);
         expect(_key('founder_resume_recovery'), findsOneWidget);
         expect(forwarded, 0);
+        expect(old.canAct(), isFalse);
+        final releasedAt = tester.binding.clock.now();
         photos.complete();
+        // The generic wait does not observe the recovery panel during photo
+        // decoding. Require a fresh painted page on real asset completion
+        // without advancing the recovery clock.
+        await _waitForFastResumeHandover(
+          tester,
+          'founder_resume_recovery',
+          old,
+        );
+        expect(tester.binding.clock.now(), releasedAt);
+        expect(old.canAct(), isFalse);
+        expect(forwarded, 0);
+        final fresh = tester.widget<ZyraOneJourneyConceptShell>(
+          find.byType(ZyraOneJourneyConceptShell),
+        );
+        expect(fresh, isNot(same(old)));
+        expect(fresh.canAct(), isTrue);
+        expect(ZyraDeveloperAccess.canUseDeveloperTools, isTrue);
+        expect(find.byType(ZyraOneJourneyConceptShell), findsOneWidget);
+        expect(find.text('My ZYRA'), findsOneWidget);
         await _settle(tester);
         expect(_key('founder_resume_recovery'), findsNothing);
         expect(find.text('My ZYRA'), findsOneWidget);
